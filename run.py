@@ -28,11 +28,16 @@ def buttons(dept, draft_id):
              {"text": "❌ Отклонить", "callback_data": f"rej:{dept}:{draft_id}"}]]
 
 
+def status_button(text):
+    return [[{"text": text, "callback_data": "noop"}]]
+
+
 def send_draft(dept, cfg, draft):
-    note = f"\n\n<i>📝 Черновик · {cfg['name']} · важность {draft['score']}/10\n" \
-           f"Ответьте на это сообщение своим текстом, чтобы заменить пост.</i>"
-    msg = tg.send(ADMIN, draft["text"] + note, buttons(dept, draft["id"]), preview=False)
-    draft["admin_msg_id"] = msg["message_id"]
+    note = f"\n\n<i>📝 {cfg['name']} · важность {draft['score']}/10 · " \
+           f"ответьте текстом или фото, чтобы заменить</i>"
+    photo = draft.pop("image", None) or draft.get("photo")  # bytes не храним в state
+    msg_id, file_id = tg.send_post(ADMIN, draft["text"] + note, photo, buttons(dept, draft["id"]))
+    draft["admin_msg_id"], draft["photo"] = msg_id, file_id
 
 
 def handle_updates(states, cfgs):
@@ -56,28 +61,37 @@ def handle_updates(states, cfgs):
             continue  # чужим людям бот не подчиняется
 
         if cb:
+            if cb["data"] == "noop":
+                tg.answer(cb["id"])
+                continue
             action, dept, draft_id = cb["data"].split(":")
             draft = states.get(dept, {}).get("drafts", {}).get(draft_id)
             if not draft or draft["status"] != "pending":
                 tg.answer(cb["id"], "Уже обработано")
                 continue
             if action == "pub":
-                tg.send(cfgs[dept]["channel"], draft["text"])
+                tg.send_post(cfgs[dept]["channel"], draft["text"], draft.get("photo"))
                 draft["status"] = "published"
-                tg.edit(ADMIN, draft["admin_msg_id"], "✅ Опубликовано\n\n" + draft["text"])
+                tg.set_buttons(ADMIN, draft["admin_msg_id"], status_button("✅ Опубликовано"))
                 tg.answer(cb["id"], "Опубликовано")
             else:
                 draft["status"] = "rejected"
-                tg.edit(ADMIN, draft["admin_msg_id"], "❌ Отклонено\n\n" + draft["text"])
+                tg.set_buttons(ADMIN, draft["admin_msg_id"], status_button("❌ Отклонено"))
                 tg.answer(cb["id"], "Отклонено")
         elif msg and msg.get("reply_to_message"):
             replied = msg["reply_to_message"]["message_id"]
             for dept, s in states.items():
                 for draft in s.get("drafts", {}).values():
-                    if draft.get("admin_msg_id") == replied and draft["status"] == "pending":
-                        draft["text"] = tg.esc(msg.get("text", ""))
-                        tg.edit(ADMIN, replied, "✏️ Заменено новой версией ниже")
-                        send_draft(dept, cfgs[dept], draft)
+                    if draft.get("admin_msg_id") != replied or draft["status"] != "pending":
+                        continue
+                    if msg.get("photo"):  # прислали свою картинку
+                        draft["photo"] = msg["photo"][-1]["file_id"]
+                        if msg.get("caption"):
+                            draft["text"] = tg.esc(msg["caption"])
+                    elif msg.get("text"):
+                        draft["text"] = tg.esc(msg["text"])
+                    tg.set_buttons(ADMIN, replied, status_button("✏️ Заменено — новая версия ниже"))
+                    send_draft(dept, cfgs[dept], draft)
         elif msg and msg.get("text", "").startswith("/stats"):
             lines = ["📊 <b>Фабрика агентов</b>"]
             for dept, s in states.items():
@@ -132,7 +146,8 @@ def run_department(dept, cfg, s, force):
     for draft in drafts:
         draft.update(status="pending", created=time.time())
         if cfg.get("auto_publish"):
-            tg.send(cfg["channel"], draft["text"])
+            image = draft.pop("image", None)
+            _, draft["photo"] = tg.send_post(cfg["channel"], draft["text"], image)
             draft["status"] = "published"
         else:
             send_draft(dept, cfg, draft)

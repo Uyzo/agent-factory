@@ -2,7 +2,7 @@
 import json
 import time
 
-from factory import llm, sources
+from factory import images, llm, sources
 from factory.telegram import esc
 
 SCORE_SCHEMA = {
@@ -15,10 +15,11 @@ SCORE_SCHEMA = {
     "required": ["items"], "additionalProperties": False,
 }
 
+POST_FIELDS = ("uz_title", "uz_text", "ru_title", "ru_text", "image_prompt")
 POST_SCHEMA = {
     "type": "object",
-    "properties": {k: {"type": "string"} for k in ("uz_title", "uz_text", "ru_title", "ru_text")},
-    "required": ["uz_title", "uz_text", "ru_title", "ru_text"], "additionalProperties": False,
+    "properties": {k: {"type": "string"} for k in POST_FIELDS},
+    "required": list(POST_FIELDS), "additionalProperties": False,
 }
 
 
@@ -78,5 +79,9 @@ def collect(cfg, state, cost, dry_run=False):
                 f"🇷🇺 <b>{esc(post['ru_title'])}</b>\n{esc(post['ru_text'])}\n\n"
                 f"🔗 <a href=\"{esc(item['link'])}\">Manba / Источник: {esc(item['source'])}</a>\n"
                 f"{esc(cfg['footer'])}")
-        drafts.append({"id": item["id"], "text": text, "score": score, "link": item["link"]})
+        draft = {"id": item["id"], "text": text, "score": score, "link": item["link"]}
+        img_cfg = cfg.get("images", {})
+        if img_cfg.get("enabled") and images.available():
+            draft["image"] = images.make(post["image_prompt"], img_cfg)  # bytes или None
+        drafts.append(draft)
     return drafts

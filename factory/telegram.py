@@ -1,5 +1,6 @@
 """Минимальный клиент Telegram Bot API."""
 import html
+import json
 import os
 
 import requests
@@ -25,6 +26,44 @@ def send(chat_id, text, buttons=None, preview=True):
     if buttons:
         params["reply_markup"] = {"inline_keyboard": buttons}
     return call("sendMessage", **params)
+
+
+CAPTION_LIMIT = 1024  # лимит подписи к фото у ботов
+
+
+def send_post(chat_id, text, photo=None, buttons=None):
+    """Пост с картинкой (bytes или file_id) или без.
+    Возвращает (id сообщения с кнопками, file_id картинки)."""
+    if not photo:
+        return send(chat_id, text, buttons)["message_id"], None
+    fits = len(text) <= CAPTION_LIMIT
+    data = {"chat_id": chat_id, "parse_mode": "HTML"}
+    if fits:
+        data["caption"] = text
+        if buttons:
+            data["reply_markup"] = json.dumps({"inline_keyboard": buttons})
+    if isinstance(photo, bytes):
+        r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendPhoto", data=data,
+                          files={"photo": ("post.jpg", photo, "image/jpeg")}, timeout=60).json()
+        if not r.get("ok"):
+            raise RuntimeError(f"Telegram sendPhoto: {r.get('description')}")
+        msg = r["result"]
+    else:
+        msg = call("sendPhoto", photo=photo, **{k: (json.loads(v) if k == "reply_markup" else v)
+                                                for k, v in data.items()})
+    file_id = msg["photo"][-1]["file_id"]
+    if fits:
+        return msg["message_id"], file_id
+    # длинный текст: картинка отдельно, текст с кнопками следом
+    return send(chat_id, text, buttons, preview=False)["message_id"], file_id
+
+
+def set_buttons(chat_id, message_id, buttons):
+    try:
+        call("editMessageReplyMarkup", chat_id=chat_id, message_id=message_id,
+             reply_markup={"inline_keyboard": buttons})
+    except RuntimeError:
+        pass
 
 
 def edit(chat_id, message_id, text):
