@@ -38,7 +38,11 @@ def send_draft(dept, cfg, draft):
 def handle_updates(states, cfgs):
     """Кнопки «Опубликовать/Отклонить», правки ответом, команды /start и /stats."""
     bot = st.load("_bot")
-    for upd in tg.updates(bot.get("offset", 0)):
+    me = tg.call("getMe")
+    batch = tg.updates(bot.get("offset", 0))
+    print(f"[info] бот @{me['username']}: новых событий {len(batch)}, "
+          f"ADMIN_CHAT_ID {'задан' if ADMIN else 'не задан'}")
+    for upd in batch:
         bot["offset"] = upd["update_id"] + 1
         cb, msg = upd.get("callback_query"), upd.get("message")
 
