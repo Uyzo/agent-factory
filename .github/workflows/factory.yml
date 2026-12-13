@@ -1,0 +1,43 @@
+name: factory
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # каждые 15 минут: кнопки одобрения; сбор новостей — по config.yaml
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Собрать новости прямо сейчас"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: factory
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run factory
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ADMIN_CHAT_ID: ${{ secrets.ADMIN_CHAT_ID }}
+        run: python run.py ${{ inputs.force && '--force' || '' }}
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "agent-factory-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || (git commit -m "state: update" && git pull --rebase && git push)

@@ -1,0 +1,5 @@
+anthropic
+feedparser
+requests
+beautifulsoup4
+pyyaml
