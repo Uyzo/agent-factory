@@ -131,8 +131,21 @@ def main():
             st.save(dept, states[dept])
 
 
+def track_members(cfg, s):
+    """Раз в 6 часов записываем число подписчиков канала — для дашборда и аналитики роста."""
+    hist = s.setdefault("members", [])
+    if hist and time.time() - hist[-1][0] < 6 * 3600:
+        return
+    try:
+        hist.append([time.time(), tg.call("getChatMemberCount", chat_id=cfg["channel"])])
+        s["members"] = hist[-500:]
+    except RuntimeError as e:
+        print(f"[warn] подписчики: {e}")
+
+
 def run_department(dept, cfg, s, force):
-    due = time.time() - s.get("last_collect", 0) >= cfg["collect_every_hours"] * 3600
+    track_members(cfg, s)
+    due =time.time() - s.get("last_collect", 0) >= cfg["collect_every_hours"] * 3600
     if not (due or force):
         return
     s["last_collect"] = time.time()

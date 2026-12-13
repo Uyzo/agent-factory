@@ -8,7 +8,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 CF_ACCOUNT = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip()
 CF_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
-MODEL = "@cf/black-forest-labs/flux-1-schnell"
+MODEL = "@cf/black-forest-labs/flux-2-klein-4b"     # качественнее, ~100 нейронов за картинку
+FALLBACK = "@cf/black-forest-labs/flux-1-schnell"   # запасная, если основная недоступна
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 
@@ -24,16 +25,23 @@ def _font(path, size):
         return ImageFont.load_default()
 
 
-def generate(prompt):
-    """Сырая картинка от FLUX-1-schnell (PIL.Image)."""
-    r = requests.post(
-        f"https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT}/ai/run/{MODEL}",
-        headers={"Authorization": f"Bearer {CF_TOKEN}"},
-        json={"prompt": prompt, "steps": 8}, timeout=90)
+def _run(model, **kwargs):
+    r = requests.post(f"https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT}/ai/run/{model}",
+                      headers={"Authorization": f"Bearer {CF_TOKEN}"}, timeout=120, **kwargs)
     data = r.json()
     if not data.get("success"):
-        raise RuntimeError(f"Cloudflare: {data.get('errors')}")
+        raise RuntimeError(f"Cloudflare {model}: {data.get('errors')}")
     return Image.open(io.BytesIO(base64.b64decode(data["result"]["image"]))).convert("RGB")
+
+
+def generate(prompt):
+    """Картинка 1024×1024 (PIL.Image). FLUX.2 принимает только multipart/form-data."""
+    try:
+        return _run(MODEL, files={"prompt": (None, prompt), "width": (None, "1024"),
+                                  "height": (None, "1024")})
+    except Exception as e:
+        print(f"[warn] {e} — пробую запасную модель")
+        return _run(FALLBACK, json={"prompt": prompt, "steps": 8})
 
 
 def brand(img, brand_text, label):

@@ -15,12 +15,23 @@ SCORE_SCHEMA = {
     "required": ["items"], "additionalProperties": False,
 }
 
-POST_FIELDS = ("uz_title", "uz_text", "ru_title", "ru_text", "image_prompt")
+POST_FIELDS = ("uz_title", "uz_text", "uz_hook", "ru_title", "ru_text", "ru_hook", "image_prompt")
 POST_SCHEMA = {
     "type": "object",
-    "properties": {k: {"type": "string"} for k in POST_FIELDS},
-    "required": list(POST_FIELDS), "additionalProperties": False,
+    "properties": {"skip": {"type": "boolean"},
+                   **{k: {"type": "string"} for k in POST_FIELDS}},
+    "required": ["skip", *POST_FIELDS], "additionalProperties": False,
 }
+
+
+def render(post, item, cfg):
+    def part(flag, lang):
+        hook = post[f"{lang}_hook"].strip()
+        return (f"{flag} <b>{esc(post[f'{lang}_title'])}</b>\n{esc(post[f'{lang}_text'])}"
+                + (f"\n💬 <i>{esc(hook)}</i>" if hook else ""))
+    return (f"{part('🇺🇿', 'uz')}\n\n{part('🇷🇺', 'ru')}\n\n"
+            f"🔗 <a href=\"{esc(item['link'])}\">Manba / Источник: {esc(item['source'])}</a>\n"
+            f"{esc(cfg['footer'])}")
 
 
 def collect(cfg, state, cost, dry_run=False):
@@ -51,20 +62,22 @@ def collect(cfg, state, cost, dry_run=False):
         seen[i["id"]] = now  # оценённое больше не оцениваем
 
     by_id = {i["id"]: i for i in fresh}
-    picked, stories = [], set(state.get("recent_stories", []))
+    candidates, stories = [], set(state.get("recent_stories", []))
     for s in sorted(scored, key=lambda s: s["score"], reverse=True):
         if s["score"] < cfg["min_score"] or s["id"] not in by_id or s["story_key"] in stories:
             continue
         stories.add(s["story_key"])
-        picked.append((by_id[s["id"]], s["score"]))
-        if len(picked) >= cfg["max_drafts_per_run"]:
-            break
+        candidates.append((by_id[s["id"]], s["score"]))
     state["recent_stories"] = list(stories)[-200:]
-    print(f"[info] отобрано: {len(picked)}")
+    stats = {"fetched": len(fresh), "candidates": len(candidates), "written": 0,
+             "skipped": 0, "images": 0}
+    print(f"[info] кандидатов: {len(candidates)}")
 
-    # 2. Автор (сильная модель): пост на двух языках
+    # 2. Автор: пост на двух языках; пустые материалы пропускает и берёт следующий
     drafts = []
-    for item, score in picked:
+    for item, score in candidates:
+        if len(drafts) >= cfg["max_drafts_per_run"]:
+            break
         body = sources.article_text(item["link"]) or item["summary"]
         material = json.dumps({"title": item["title"], "source": item["source"],
                                "text": body}, ensure_ascii=False)
@@ -75,13 +88,18 @@ def collect(cfg, state, cost, dry_run=False):
         except Exception as e:
             print(f"[warn] автор не справился с {item['link']}: {e}")
             continue
-        text = (f"🇺🇿 <b>{esc(post['uz_title'])}</b>\n{esc(post['uz_text'])}\n\n"
-                f"🇷🇺 <b>{esc(post['ru_title'])}</b>\n{esc(post['ru_text'])}\n\n"
-                f"🔗 <a href=\"{esc(item['link'])}\">Manba / Источник: {esc(item['source'])}</a>\n"
-                f"{esc(cfg['footer'])}")
-        draft = {"id": item["id"], "text": text, "score": score, "link": item["link"]}
+        if post["skip"]:
+            stats["skipped"] += 1
+            print(f"[info] автор пропустил (мало фактов): {item['title']}")
+            continue
+        draft = {"id": item["id"], "text": render(post, item, cfg), "score": score,
+                 "link": item["link"], "title": post["ru_title"]}
         img_cfg = cfg.get("images", {})
         if img_cfg.get("enabled") and images.available():
             draft["image"] = images.make(post["image_prompt"], img_cfg)  # bytes или None
+            stats["images"] += bool(draft["image"])
         drafts.append(draft)
+    stats["written"] = len(drafts)
+    state.setdefault("runs", []).append({"ts": time.time(), **stats})
+    state["runs"] = state["runs"][-100:]
     return drafts

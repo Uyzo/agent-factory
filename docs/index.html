@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Фабрика агентов — офис</title>
+<style>
+  :root { --bg:#0e1117; --panel:#161b24; --line:#252c3a; --text:#e8ecf3; --muted:#8a94a7;
+          --accent:#00b5e2; --ok:#3ccf8e; --warn:#f5b740; --bad:#ef5b5b; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+         background:var(--bg); color:var(--text); }
+  header { padding:20px 28px; border-bottom:1px solid var(--line); display:flex;
+           align-items:center; gap:16px; flex-wrap:wrap; }
+  h1 { font-size:20px; margin:0; letter-spacing:.2px; }
+  h2 { font-size:15px; margin:0 0 12px; color:var(--muted); font-weight:600;
+       text-transform:uppercase; letter-spacing:.8px; }
+  .updated { color:var(--muted); margin-left:auto; font-size:13px; }
+  main { padding:24px 28px; max-width:1280px; margin:0 auto; display:grid; gap:28px; }
+  .tabs { display:flex; gap:8px; }
+  .tab { padding:6px 14px; border-radius:999px; border:1px solid var(--line); color:var(--muted); }
+  .tab.on { background:var(--accent); border-color:var(--accent); color:#001018; font-weight:600; }
+  .tab.soon { opacity:.5; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; }
+  .kpi { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px; }
+  .kpi b { display:block; font-size:26px; margin-top:4px; font-variant-numeric:tabular-nums; }
+  .kpi span { color:var(--muted); font-size:13px; }
+  .office { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+  .agent { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:16px;
+           display:grid; gap:8px; position:relative; }
+  .agent .face { font-size:34px; width:56px; height:56px; display:grid; place-items:center;
+                 background:#1e2532; border-radius:14px; }
+  .agent .name { font-weight:700; font-size:15px; }
+  .agent .role { color:var(--muted); font-size:13px; }
+  .agent .last { font-size:13px; border-top:1px solid var(--line); padding-top:8px; }
+  .dot { position:absolute; top:16px; right:16px; font-size:12px; color:var(--muted);
+         display:flex; align-items:center; gap:6px; }
+  .dot::before { content:""; width:8px; height:8px; border-radius:50%; background:var(--muted); }
+  .dot.busy::before { background:var(--ok); box-shadow:0 0 0 4px #3ccf8e33; }
+  .dot.wait::before { background:var(--warn); }
+  .cols { display:grid; grid-template-columns:2fr 1fr; gap:20px; }
+  @media (max-width:900px) { .cols { grid-template-columns:1fr; } }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:16px; }
+  .draft { display:flex; gap:10px; padding:10px 0; border-bottom:1px solid var(--line); }
+  .draft:last-child { border:0; }
+  .draft .st { flex:none; font-size:12px; padding:2px 8px; border-radius:999px; height:fit-content; }
+  .st.pending { background:#f5b74022; color:var(--warn); }
+  .st.published { background:#3ccf8e22; color:var(--ok); }
+  .st.rejected { background:#ef5b5b22; color:var(--bad); }
+  .draft a { color:var(--text); text-decoration:none; }
+  .draft small { color:var(--muted); display:block; }
+  .bars { display:flex; align-items:flex-end; gap:3px; height:120px; }
+  .bars div { flex:1; background:var(--accent); border-radius:3px 3px 0 0; min-height:2px; opacity:.85; }
+  .muted { color:var(--muted); }
+  .err { color:var(--bad); }
+</style>
+</head>
+<body>
+<header>
+  <h1>🏭 Фабрика агентов</h1>
+  <div class="tabs">
+    <span class="tab on">📰 Новости UZ</span>
+    <span class="tab soon" title="скоро">🎬 Сериалы</span>
+    <span class="tab soon" title="скоро">📱 Приложения</span>
+  </div>
+  <span class="updated" id="updated">загрузка…</span>
+</header>
+<main>
+  <section class="kpis" id="kpis"></section>
+  <section>
+    <h2>Офис отдела «Новости UZ»</h2>
+    <div class="office" id="office"></div>
+  </section>
+  <section class="cols">
+    <div class="panel"><h2>Черновики и публикации</h2><div id="drafts"></div></div>
+    <div class="panel">
+      <h2>Подписчики</h2><div id="members" class="muted">данные копятся</div>
+      <h2 style="margin-top:20px">Найдено новостей по сборам</h2><div class="bars" id="bars"></div>
+    </div>
+  </section>
+</main>
+<script>
+const SRC = "https://raw.githubusercontent.com/Uyzo/agent-factory/main/state/news_uz.json";
+const fmt = ts => new Date(ts * 1000).toLocaleString("ru-RU",
+  { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+const ago = ts => { const m = Math.round((Date.now() / 1000 - ts) / 60);
+  return m < 60 ? `${m} мин назад` : m < 1440 ? `${Math.round(m / 60)} ч назад` : `${Math.round(m / 1440)} дн назад`; };
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const titleOf = d => d.title || (d.text.match(/🇷🇺 <b>(.*?)<\/b>/) || [, "без заголовка"])[1];
+
+function render(s) {
+  const drafts = Object.values(s.drafts || {}).sort((a, b) => b.created - a.created);
+  const runs = s.runs || [];
+  const last = runs[runs.length - 1] || {};
+  const month = Object.values(s.costs || {}).pop() || {};
+  const members = s.members || [];
+  const now = Date.now() / 1000;
+  const pending = drafts.filter(d => d.status === "pending").length;
+  const week = drafts.filter(d => d.status === "published" && now - d.created < 7 * 86400).length;
+  const sinceCollect = s.last_collect ? now - s.last_collect : 1e9;
+
+  document.getElementById("updated").textContent =
+    s.last_collect ? `последний сбор: ${ago(s.last_collect)}` : "сборов ещё не было";
+
+  const kpi = (label, value) => `<div class="kpi"><span>${label}</span><b>${value}</b></div>`;
+  document.getElementById("kpis").innerHTML =
+    kpi("👥 Подписчики", members.length ? members[members.length - 1][1] : "—") +
+    kpi("📝 Ждут одобрения", pending) +
+    kpi("✅ Опубликовано за 7 дней", week) +
+    kpi("💰 Расход за месяц", `$${(month.usd || 0).toFixed(3)}`);
+
+  const status = recent => recent ? ["busy", "работал недавно"] : pending ? ["wait", "ждёт вас"] : ["", "отдыхает"];
+  const agents = [
+    ["🛰️", "Сборщик", "Читает 9 новостных сайтов каждые 3 часа", `нашёл новых: ${last.fetched ?? "—"}`],
+    ["🧐", "Отборщик", "Claude Haiku · оценивает важность 1–10", `кандидатов: ${last.candidates ?? "—"}`],
+    ["✍️", "Автор", "Claude Haiku · пост на UZ + RU с цепляющей фразой",
+      `написал: ${last.written ?? "—"}, пропустил пустых: ${last.skipped ?? 0}`],
+    ["🎨", "Художник", "FLUX.2 · иллюстрация в стиле канала", `нарисовал: ${last.images ?? "—"}`],
+    ["📣", "Публикатор", "Ждёт вашей кнопки и постит в канал", `ждут одобрения: ${pending}`],
+    ["📈", "Аналитик", "Следит за подписчиками и расходами", `$${(month.usd || 0).toFixed(3)} за ${month.calls || 0} запросов`],
+  ];
+  document.getElementById("office").innerHTML = agents.map(([face, name, role, lastTxt], i) => {
+    const [cls, label] = i === 4 ? (pending ? ["wait", "ждёт вас"] : ["", "свободен"])
+                                 : status(sinceCollect < 20 * 60);
+    return `<div class="agent"><span class="dot ${cls}">${label}</span>
+      <div class="face">${face}</div><div class="name">${name}</div>
+      <div class="role">${role}</div><div class="last">${esc(lastTxt)}</div></div>`;
+  }).join("");
+
+  const label = { pending: "ждёт", published: "в канале", rejected: "отклонён" };
+  document.getElementById("drafts").innerHTML = drafts.slice(0, 15).map(d =>
+    `<div class="draft"><span class="st ${d.status}">${label[d.status]}</span>
+     <div><a href="${esc(d.link)}" target="_blank">${esc(titleOf(d))}</a>
+     <small>${fmt(d.created)} · важность ${d.score}/10</small></div></div>`).join("")
+    || `<p class="muted">Пока пусто</p>`;
+
+  if (members.length > 1) {
+    const first = members[0][1], cur = members[members.length - 1][1];
+    document.getElementById("members").innerHTML =
+      `${cur} сейчас · ${cur - first >= 0 ? "+" : ""}${cur - first} с ${fmt(members[0][0])}`;
+  }
+  const max = Math.max(1, ...runs.map(r => r.fetched || 0));
+  document.getElementById("bars").innerHTML = runs.slice(-40).map(r =>
+    `<div style="height:${(r.fetched || 0) / max * 100}%" title="${fmt(r.ts)}: ${r.fetched} новых, ${r.written} постов"></div>`).join("");
+}
+
+async function load() {
+  try {
+    const r = await fetch(`${SRC}?t=${Date.now()}`, { cache: "no-store" });
+    render(await r.json());
+  } catch (e) {
+    document.getElementById("updated").innerHTML = `<span class="err">не удалось загрузить данные</span>`;
+  }
+}
+load();
+setInterval(load, 60_000);
+</script>
+</body>
+</html>
