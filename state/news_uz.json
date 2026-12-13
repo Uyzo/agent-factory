@@ -1,11 +1,31 @@
 {
  "costs": {
   "2026-12": {
-   "calls": 4,
-   "usd": 0.004298
+   "calls": 7,
+   "usd": 0.00681
   }
  },
  "drafts": {
+  "2968cab3a8ba": {
+   "admin_msg_id": 7,
+   "created": 1797184447.8863304,
+   "id": "2968cab3a8ba",
+   "link": "https://upl.uz/pogoda/69033-news.html",
+   "photo": "AgACAgIAAxkDAAMHax7bwqvQGkH4nkcEXDCcBf1MX5MAAnUkaxv90vBImu95ZSzdq8EBAAMCAAN5AAM9BA",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🌤 Toshkentda yangi hafta boshida ob-havo qanday bo'ladi?</b>\nMaterial sarlavhasiga ko'ra, gap Toshkentda yangi hafta boshidagi ob-havo prognozi haqida ketmoqda, biroq yuborilgan matnda prognozning o'zi keltirilmagan. Aniq ma'lumot uchun rasmiy ob-havo xizmatlarini kuzatib boring.\n\n🇷🇺 <b>🌤 Какая погода ожидается в Ташкенте в начале недели?</b>\nСогласно заголовку материала, речь идёт о прогнозе погоды в Ташкенте на начало новой недели, однако в присланном тексте сам прогноз не приведён. Для точных данных следите за сообщениями официальных метеослужб.\n\n🔗 <a href=\"https://upl.uz/pogoda/69033-news.html\">Manba / Источник: UPL</a>\n📲 @tashkent_life_today"
+  },
+  "3798a415854d": {
+   "admin_msg_id": 8,
+   "created": 1797184451.1041584,
+   "id": "3798a415854d",
+   "link": "https://kun.uz/ru/news/2026/12/13/shakhmatnaya-korona-toplivnyy-defitsit-novye-ekzameny-i-zashchita-pokupateley-zhilya-novosti-nedeli-64588",
+   "photo": "AgACAgIAAxkDAAMIax7bw4ytVaFLwOW2vIoS0VnLLH4AAnYkaxv90vBIGIhe8xfNx4kBAAMCAAN5AAM9BA",
+   "score": 7,
+   "status": "pending",
+   "text": "🇺🇿 <b>🔇 11 dekabrdan yangi shovqin qoidalari: jarima 2,2 mln so'mgacha</b>\n11 dekabrdan shovqinga qarshi yangi qoidalar kuchga kiradi. Sukunat vaqti: ish kunlari 23:00–07:00, dam olish va bayram kunlari 22:00–09:00. Jarima: baland musiqa va ta'mirlash uchun 2,2 mln so'mgacha, takror bo'lsa 3,08 mln so'mgacha; shovqinli glushitel uchun 440 ming so'm.\n\n🇷🇺 <b>🔇 С 11 декабря — новые правила тишины: штрафы до 2,2 млн сумов</b>\nС 11 декабря в стране действуют новые правила защиты от шума. Тишина: в будни с 23:00 до 07:00, в выходные и праздники — с 22:00 до 09:00. Штрафы за громкую музыку и ремонт — до 2,2 млн сумов, за повторные — до 3,08 млн, за шумный выхлоп — 440 тысяч.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/13/shakhmatnaya-korona-toplivnyy-defitsit-novye-ekzameny-i-zashchita-pokupateley-zhilya-novosti-nedeli-64588\">Manba / Источник: Kun.uz</a>\n📲 @tashkent_life_today"
+  },
   "b2e376a2100a": {
    "admin_msg_id": 4,
    "created": 1797182972.7676144,
@@ -34,15 +54,19 @@
    "text": "🇺🇿 <b>⛽ Yirik gaz konlarida zaxiralar kamaymoqda — energetika vaziri</b>\nEnergetika vaziri Sherzod Xodjayevning so'zicha, O'zbekistonda tabiiy gaz qazib olish hajmi asosan yirik konlardagi zaxiralarning kamayishi bilan bog'liq. Yangi konlar ochilayotgani va yangi quduqlardan gaz olinayotganiga qaramay, bu qo'shimcha hajmlar eski konlardagi pasayishni to'liq qoplay olmayapti. Vazir bu jahon miqyosida tabiiy jarayon ekanini ta'kidladi. Shuningdek, u isitishga gaz sarfi yuqori ekanini aytib, energiya tejamkorligiga o'tish zarurligini bildirdi.\n\n🇷🇺 <b>⛽ В Узбекистане сокращаются запасы на крупных газовых месторождениях</b>\nМинистр энергетики Шерзод Ходжаев сообщил, что добыча газа снижается из-за сокращения запасов на крупных месторождениях. Новые месторождения и скважины не полностью компенсируют спад на старых. По его словам, для роста добычи придётся работать на больших глубинах и в более сложных условиях. Министр также отметил высокий перерасход газа на отопление и необходимость перехода к энергоэффективности.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/13/v-uzbekistane-sokrashayutsya-zapasi-na-krupnix-gazovix-mestorojdeniyax-ministr-energetiki/\">Manba / Источник: Daryo</a>\n📲 @tashkent_life_today"
   }
  },
- "last_collect": 1797182931.9989798,
+ "last_collect": 1797184413.6064937,
  "recent_stories": [
   "gas_decline",
+  "weekly_digest",
   "fuel_shortage",
-  "winter_hotels"
+  "winter_hotels",
+  "tashkent_weather"
  ],
  "seen": {
   "036b9d84e1fb": 1797182957.4581828,
+  "0476e0357d4f": 1797184427.300832,
   "04e23322eccb": 1797182957.4581828,
+  "05b833c70a80": 1797184427.300832,
   "0d75d3be3101": 1797182957.4581828,
   "193ad99ccace": 1797182957.4581828,
   "1ccb11af90c9": 1797182957.4581828,
@@ -51,11 +75,15 @@
   "23720ae1319f": 1797182957.4581828,
   "23f0b698937e": 1797182957.4581828,
   "26bf7d487098": 1797182957.4581828,
+  "2968cab3a8ba": 1797184427.300832,
+  "2dad9af755f7": 1797184427.300832,
   "2e36d6ce3042": 1797182957.4581828,
   "313b94697d40": 1797182957.4581828,
+  "33f765a8ea26": 1797184427.300832,
   "3554594c90b3": 1797182957.4581828,
   "3629523c4f2c": 1797182957.4581828,
   "36645f21cb72": 1797182957.4581828,
+  "3798a415854d": 1797184427.300832,
   "3cc2348fea4d": 1797182957.4581828,
   "4177c8e18cf6": 1797182957.4581828,
   "41aa8306ded7": 1797182957.4581828,
@@ -68,6 +96,7 @@
   "6a6bb50b3ec4": 1797182957.4581828,
   "705429e44e52": 1797182957.4581828,
   "73ac34adba70": 1797182957.4581828,
+  "7bfbb494973e": 1797184427.300832,
   "838a62036b67": 1797182957.4581828,
   "8a5011859b16": 1797182957.4581828,
   "8bfeacefa772": 1797182957.4581828,
@@ -79,12 +108,14 @@
   "a055ded75a6b": 1797182957.4581828,
   "a3e7ef65709d": 1797182957.4581828,
   "a7439df74f69": 1797182957.4581828,
+  "a765bddca3e2": 1797184427.300832,
   "ab79cc3ba6dd": 1797182957.4581828,
   "b2e376a2100a": 1797182957.4581828,
   "b6b55852d034": 1797182957.4581828,
   "b842664b3f3c": 1797182957.4581828,
   "b95956ec2252": 1797182957.4581828,
   "bb4ae9faa73e": 1797182957.4581828,
+  "bfdd8ab1da7e": 1797184427.300832,
   "c1937373f622": 1797182957.4581828,
   "c3d0c29e62ae": 1797182957.4581828,
   "d78af2fae050": 1797182957.4581828,
@@ -94,6 +125,8 @@
   "de979d0cc7a8": 1797182957.4581828,
   "df1a144d5ce7": 1797182957.4581828,
   "dfbde6427c45": 1797182957.4581828,
+  "e340468c0cbc": 1797184427.300832,
+  "e5f77061e796": 1797184427.300832,
   "ef714c30ddee": 1797182957.4581828,
   "f00aaf110202": 1797182957.4581828,
   "f062ba19f48c": 1797182957.4581828,
