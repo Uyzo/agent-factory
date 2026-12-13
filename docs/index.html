@@ -110,6 +110,11 @@ function render(s) {
     kpi("💰 Расход за месяц", `$${(month.usd || 0).toFixed(3)}`);
 
   const status = recent => recent ? ["busy", "работал недавно"] : pending ? ["wait", "ждёт вас"] : ["", "отдыхает"];
+  const contacts = Object.values(s.growth?.contacts || {});
+  const cnt = st => contacts.filter(c => c.status === st).length;
+  const growthTxt = contacts.length
+    ? `найдено ${contacts.length}, написали ${cnt("sent") + cnt("deal") + cnt("no")}, договорились ${cnt("deal")}`
+    : "ещё не запускался";
   const agents = [
     ["🛰️", "Сборщик", "Читает 9 новостных сайтов каждые 3 часа", `нашёл новых: ${last.fetched ?? "—"}`],
     ["🧐", "Отборщик", "Claude Haiku · оценивает важность 1–10", `кандидатов: ${last.candidates ?? "—"}`],
@@ -117,7 +122,9 @@ function render(s) {
       `написал: ${last.written ?? "—"}, пропустил пустых: ${last.skipped ?? 0}`],
     ["🎨", "Художник", "FLUX.2 · иллюстрация в стиле канала", `нарисовал: ${last.images ?? "—"}`],
     ["📣", "Публикатор", "Ждёт вашей кнопки и постит в канал", `ждут одобрения: ${pending}`],
-    ["📈", "Аналитик", "Следит за подписчиками и расходами", `$${(month.usd || 0).toFixed(3)} за ${month.calls || 0} запросов`],
+    ["📈", "Аналитик", "Раз в неделю: отчёт и 3 действия · /report",
+      (s.analyst?.last_run ? `отчёт ${ago(s.analyst.last_run)} · ` : "") + `$${(month.usd || 0).toFixed(3)} за месяц`],
+    ["🌱", "Агент роста", "Ищет каналы для взаимопиара · /growth", growthTxt],
   ];
   document.getElementById("office").innerHTML = agents.map(([face, name, role, lastTxt], i) => {
     const [cls, label] = i === 4 ? (pending ? ["wait", "ждёт вас"] : ["", "свободен"])

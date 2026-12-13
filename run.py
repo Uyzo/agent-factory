@@ -11,11 +11,19 @@ import time
 
 import yaml
 
+from factory import analyst, growth
 from factory import state as st
 from factory import telegram as tg
 
 DEPARTMENTS = ["news_uz"]
 ADMIN = os.environ.get("ADMIN_CHAT_ID", "").strip()
+FORCED = set()  # агенты, вызванные командой боту: "growth", "report"
+
+HELP = ("🏭 <b>Фабрика агентов</b>\n"
+        "/stats — расходы и черновики\n"
+        "/growth — агент роста: найти каналы для взаимопиара сейчас\n"
+        "/report — отчёт аналитика сейчас\n"
+        "Ответьте на черновик текстом или фото — заменю.")
 
 
 def load_cfg(dept):
@@ -49,26 +57,38 @@ def handle_updates(states, cfgs):
           f"ADMIN_CHAT_ID {'задан' if ADMIN else 'не задан'}")
     for upd in batch:
         bot["offset"] = upd["update_id"] + 1
-        cb, msg = upd.get("callback_query"), upd.get("message")
+        try:
+            handle_update(upd, states, cfgs)
+        except Exception as e:  # одно сломанное событие не должно стопорить остальные
+            print(f"[error] событие {upd['update_id']}: {e}")
+    st.save("_bot", bot)
 
+
+def handle_update(upd, states, cfgs):
+    cb, msg = upd.get("callback_query"), upd.get("message")
+    if True:
         if msg and not ADMIN:
             # первичная настройка: подсказываем chat id
             tg.send(msg["chat"]["id"], f"Ваш chat id: <code>{msg['chat']['id']}</code>\n"
                                        f"Добавьте его в секрет ADMIN_CHAT_ID на GitHub.")
-            continue
+            return
         sender = str((cb or msg or {}).get("from", {}).get("id", ""))
         if sender != ADMIN:
-            continue  # чужим людям бот не подчиняется
+            return  # чужим людям бот не подчиняется
 
         if cb:
             if cb["data"] == "noop":
                 tg.answer(cb["id"])
-                continue
+                return
+            if cb["data"].startswith("grw:"):
+                _, dept, username, action = cb["data"].split(":")
+                growth.on_button(ADMIN, cb, dept, username, action, states[dept])
+                return
             action, dept, draft_id = cb["data"].split(":")
             draft = states.get(dept, {}).get("drafts", {}).get(draft_id)
             if not draft or draft["status"] != "pending":
                 tg.answer(cb["id"], "Уже обработано")
-                continue
+                return
             if action == "pub":
                 tg.send_post(cfgs[dept]["channel"], draft["text"], draft.get("photo"))
                 draft["status"] = "published"
@@ -102,7 +122,42 @@ def handle_updates(states, cfgs):
                              f"ждут одобрения: {sum(x['status'] == 'pending' for x in d)}, "
                              f"опубликовано за 7 дней: {sum(x['status'] == 'published' for x in d)}")
             tg.send(ADMIN, "\n".join(lines))
-    st.save("_bot", bot)
+        elif msg and msg.get("text", "").startswith(("/growth", "/report")):
+            FORCED.add(msg["text"][1:7])
+            tg.send(ADMIN, "⏳ Принято, займусь в этом же запуске (обычно 1–3 минуты).")
+        elif msg and msg.get("text", "").startswith(("/start", "/help")):
+            tg.send(ADMIN, HELP)
+
+
+def run_weekly_agents(dept, cfg, s):
+    """Агент роста и аналитик — раз в N дней или по команде /growth, /report."""
+    cost = st.month_cost(s)
+    for key, cfg_key, fn in (("growth", "growth", run_growth), ("report", "analyst", run_analyst)):
+        acfg = cfg.get(cfg_key, {})
+        if not acfg.get("enabled"):
+            continue
+        last = s.setdefault(cfg_key, {}).get("last_run", 0)
+        if key not in FORCED and time.time() - last < acfg.get("every_days", 7) * 86400:
+            continue
+        s[cfg_key]["last_run"] = time.time()
+        try:
+            fn(dept, cfg, s, cost)
+        except Exception as e:
+            print(f"[error] {dept}/{key}: {e}")
+            tg.send(ADMIN, f"⚠️ {cfg['name']}: ошибка агента «{key}» — {tg.esc(str(e))[:500]}")
+
+
+def run_growth(dept, cfg, s, cost):
+    members = s.get("members", [])
+    cards = growth.find(cfg, s, cost, members[-1][1] if members else None)
+    if cards:
+        growth.send_cards(ADMIN, dept, cfg, s, cards)
+    else:
+        tg.send(ADMIN, f"🌱 Агент роста ({cfg['name']}): новых подходящих каналов не нашёл, попробую через неделю.")
+
+
+def run_analyst(dept, cfg, s, cost):
+    analyst.report(ADMIN, cfg, s, cost)
 
 
 def main():
@@ -125,6 +180,7 @@ def main():
         if ADMIN:
             for dept in DEPARTMENTS:
                 run_department(dept, cfgs[dept], states[dept], args.force)
+                run_weekly_agents(dept, cfgs[dept], states[dept])
     finally:
         # сохраняем состояние даже при ошибке, чтобы не было двойных публикаций
         for dept in DEPARTMENTS:
