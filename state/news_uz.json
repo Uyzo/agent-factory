@@ -64,8 +64,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 32,
-   "usd": 0.089362
+   "calls": 33,
+   "usd": 0.089548
   }
  },
  "daily": {
@@ -87,11 +87,11 @@
    "title": "🎓 В Узбекистане вводят единую систему оценивания и экзаменов для школьников"
   },
   "0791b13b8642": {
-   "admin_msg_id": 39,
+   "admin_msg_id": 43,
    "created": 1797260282.4656858,
    "id": "0791b13b8642",
    "link": "https://kun.uz/ru/news/2026/12/14/uzbekistan-zakazal-52-samoleta-boeing-64764",
-   "photo": "AgACAgIAAxkDAAMmayAD-9qEtrnWCYNCAjErs9cjBfUAAlooaxsGXQFJ6HxNusw_Kd4BAAMCAAN5AAM9BA",
+   "photo": "AgACAgIAAxkDAAMqayAFj0IzASsWMV0NCoP5HYJ3oFcAAmwoaxsGXQFJbacoWQ2VqpQBAAMCAAN5AAM9BA",
    "rubric": "Авиация",
    "score": 6,
    "status": "pending",
@@ -309,6 +309,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing",
    "ts": 1797260284
+  },
+  {
+   "agent": "artist",
+   "text": "перерисовал: широкофюзеляжный Boeing 787 Dreamliner в ливрее Uzbekistan A",
+   "ts": 1797260687
   }
  ],
  "goals": {
