@@ -10,11 +10,28 @@ import os
 import re
 import time
 
+import requests
 import yaml
 
 from factory import analyst, growth, hosting, images, llm, metrics, office
 from factory import state as st
 from factory import telegram as tg
+
+_get = requests.get
+
+
+def _get_with_retry(*args, **kwargs):
+    """Сеть иногда рвёт соединение — GET-запросы (чтение сайтов, t.me, погода) повторяем до 3 раз."""
+    for attempt in range(3):
+        try:
+            return _get(*args, **kwargs)
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt == 2:
+                raise
+            time.sleep(3 * (attempt + 1))
+
+
+requests.get = _get_with_retry
 
 DEPARTMENTS = ["news_uz"]
 ADMIN = os.environ.get("ADMIN_CHAT_ID", "").strip()
@@ -263,7 +280,10 @@ def run_growth(dept, cfg, s, cost, want):
 
 
 def run_department(dept, cfg, s, force):
-    metrics.track(cfg, s)
+    try:
+        metrics.track(cfg, s)
+    except Exception as e:  # статистика подождёт до следующего часа
+        print(f"[warn] метрики: {e}")
     due = time.time() - s.get("last_collect", 0) >= cfg["collect_every_hours"] * 3600
     pipeline = importlib.import_module(f"departments.{dept}.pipeline")
     drafts = []

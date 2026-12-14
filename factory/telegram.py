@@ -2,6 +2,7 @@
 import html
 import json
 import os
+import time
 
 import requests
 
@@ -9,7 +10,15 @@ TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 
 
 def call(method, **params):
-    r = requests.post(f"https://api.telegram.org/bot{TOKEN}/{method}", json=params, timeout=30)
+    url = f"https://api.telegram.org/bot{TOKEN}/{method}"
+    try:
+        r = requests.post(url, json=params, timeout=30)
+    except requests.ConnectionError:
+        # повторяем один раз; публикацию в канал не повторяем, чтобы не было дублей
+        if method.startswith("send") and str(params.get("chat_id", "")).startswith("@"):
+            raise
+        time.sleep(3)
+        r = requests.post(url, json=params, timeout=30)
     data = r.json()
     if not data.get("ok"):
         raise RuntimeError(f"Telegram {method}: {data.get('description')}")
