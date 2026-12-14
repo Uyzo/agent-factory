@@ -384,6 +384,13 @@
    "title": "🌙 Главное за день"
   }
  },
+ "errors": [
+  {
+   "text": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "ts": 1797271235.1258245,
+   "where": "adapters.py:711"
+  }
+ ],
  "events": [
   {
    "agent": "publisher",
@@ -566,7 +573,7 @@
   ]
  ],
  "metrics": {
-  "last": 1797266746.0098774
+  "last": 1797271234.5356085
  },
  "posts": [
   {
