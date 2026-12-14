@@ -12,7 +12,7 @@ import time
 
 import yaml
 
-from factory import analyst, growth, hosting, metrics, office
+from factory import analyst, growth, hosting, images, llm, metrics, office
 from factory import state as st
 from factory import telegram as tg
 
@@ -26,6 +26,7 @@ HELP = ("🏭 <b>Фабрика агентов</b>\n"
         "/growth — найти 5 каналов для взаимопиара, /growth 10 — десять\n"
         "/report — недельный отчёт аналитика, /day — итог дня сейчас\n"
         "/rubric — пост рубрики (например, «Авиация») прямо сейчас\n"
+        "Ответ на черновик: /img описание — перерисовать картинку\n"
         "Ответ (reply) на черновик текстом или фото — заменю пост.\n"
         "Ответ (reply) на карточку партнёра его сообщением — подготовлю, что ответить.")
 
@@ -146,7 +147,23 @@ def handle_update(upd, bot, states, cfgs):
             for draft in s.get("drafts", {}).values():
                 if draft.get("admin_msg_id") != replied or draft["status"] != "pending":
                     continue
-                if msg.get("photo"):  # прислали свою картинку
+                if text.lower().startswith(("/img", "/pic")):  # перерисовать картинку по описанию
+                    wish = text.split(maxsplit=1)[1] if len(text.split()) > 1 else "точнее по смыслу поста"
+                    tg.send(ADMIN, "🎨 Художник перерисовывает — 1–2 минуты.")
+                    prompt = llm.ask_json("claude-haiku-5-5",
+                        "Write one English prompt for an image generator: a realistic editorial illustration "
+                        "for this news post, following the editor's wish exactly. Concrete objects, no text.",
+                        f"Wish: {wish}\n\nPost:\n{draft['text'][:1500]}",
+                        {"type": "object", "properties": {"prompt": {"type": "string"}},
+                         "required": ["prompt"], "additionalProperties": False},
+                        st.month_cost(s))["prompt"]
+                    img = images.make(prompt, cfgs[d].get("images", {}))
+                    if not img:
+                        tg.send(ADMIN, "⚠️ Картинка не получилась — попробуйте ещё раз или пришлите своё фото.")
+                        return
+                    draft["image"], draft["photo"] = img, None
+                    st.event(s, "artist", f"перерисовал: {wish[:60]}")
+                elif msg.get("photo"):  # прислали свою картинку
                     draft["photo"] = msg["photo"][-1]["file_id"]
                     if msg.get("caption"):
                         draft["text"] = tg.esc(msg["caption"])
