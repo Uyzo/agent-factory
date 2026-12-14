@@ -369,6 +369,19 @@
    "text": "🇺🇿 <b>⛽ Benzin eksporti to‘xtatiladi, importi osonlashadi</b>\nHukumat 2027-yil 1-aprelgacha avtomobil benzinini eksport qilishni to‘liq taqiqladi. Shu bilan birga import tartiboti soddalashtiriladi va benzin hamda suyultirilgan gazni yoqilg‘i quyish shoxobchalarida naqd pulga sotishga ruxsat beriladi.\n💬 <i>Endi benzinni naqd pulga olish osonroq bo‘ladi. Siz bu qarorni qanday baholaysiz? 🙂</i>\n\n🇷🇺 <b>⛽ Экспорт бензина запрещен, импорт упрощен</b>\nПравительство ввело полный запрет на экспорт автомобильного бензина до 1 апреля 2027 года. Одновременно упрощаются процедуры импорта, а на АЗС разрешена розничная продажа бензина и сжиженного газа за наличные.\n💬 <i>Теперь заправиться за наличные станет проще. Как думаете, почувствуем ли мы это на ценах? 🤔</i>\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/13/uzbekistan-ogranichivaet-eksport-benzina-i-uproshchaet-import-64621\">Manba / Источник: Kun.uz</a>\n📲 @tashkent_life_today",
    "title": "⛽ Экспорт бензина запрещен, импорт упрощен"
   },
+  "welcome-1797272873": {
+   "admin_msg_id": 58,
+   "created": 1797272873.4215224,
+   "id": "welcome-1797272873",
+   "link": "#",
+   "photo": "AgACAgIAAxkDAAM6ayA1KuBYxx8pXadysND8_NHoon8AAs8paxsGXQFJ8fEFkytSbzsBAAMCAAN5AAM9BA",
+   "pin": true,
+   "rubric": "Приветствие",
+   "score": 10,
+   "status": "pending",
+   "text": "🇺🇿 <b>👋 Tashkent Life Today'ga xush kelibsiz!</b>\nToshkent haqida eng muhimi — qisqa, har kuni:\n☀️ <b>8:00</b> — tonggi xabarlar: ob-havo, kurs, o'chirishlar\n⚡ <b>kun davomida</b> — shahar yangiliklari\n✈️ <b>dush/chor/jum</b> — aviatsiya va sayohat\n🎉 <b>pay</b> — dam olish kunlari qayerga borish va chegirmalar\n🌙 <b>20:00</b> — kun yangiliklari\n💬 Izohlarda muhokama qilamiz. Bildirishnomalarni yoqing 🔔\n\n🇷🇺 <b>👋 Добро пожаловать в Tashkent Life Today!</b>\nВсё важное о Ташкенте — коротко, каждый день:\n☀️ <b>8:00</b> — утренняя сводка: погода, курс, отключения\n⚡ <b>днём</b> — главные новости города\n✈️ <b>пн/ср/пт</b> — авиация и путешествия\n🎉 <b>чт</b> — куда сходить на выходных и где скидки\n🌙 <b>20:00</b> — главное за день\n💬 Обсуждаем в комментариях. Включите уведомления 🔔\n\n📲 @tashkent_life_today",
+   "title": "📌 Приветственный пост"
+  },
   "Вечер-2026-12-14": {
    "admin_msg_id": 49,
    "channel_msg_id": 34,
@@ -491,6 +504,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🌨 Первые морозы сезона: ночью 8–13 градусов мороза",
    "ts": 1797265005
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 📌 Приветственный пост",
+   "ts": 1797272875
   }
  ],
  "goals": {
