@@ -105,6 +105,26 @@ def publish(dept, cfg, s, draft):
             tg.send(ADMIN, f"📌 Не смог закрепить (дайте боту право «Закреплять сообщения»): {tg.esc(str(e)[:200])}")
     st.bump(s, "published")
     st.event(s, "publisher", f"опубликовал: {draft.get('title', '')}")
+    auto_instagram(cfg, s, draft, draft.get("photo") or photo)
+
+
+def auto_instagram(cfg, s, draft, photo):
+    """Автопостинг: сразу после Telegram — в Instagram (не больше max_per_day в сутки)."""
+    ig = cfg.get("instagram", {})
+    if not (ig.get("auto") and instagram.available(cfg) and photo) or draft.get("pin") \
+            or draft.get("rubric") in ig.get("skip_rubrics", []):
+        return
+    if st.day(s).get("ig_posts", 0) >= ig.get("max_per_day", 6):
+        return  # лимит на сегодня — остальное можно отправить кнопкой
+    try:
+        link = instagram.publish(cfg, s, draft, photo)
+        st.bump(s, "ig_posts")
+        if draft.get("admin_msg_id"):
+            tg.set_buttons(ADMIN, draft["admin_msg_id"],
+                           status_button("✅ Опубликовано") + [[{"text": "📸 В Instagram — открыть", "url": link}]]
+                           if link else status_button("✅ Опубликовано · 📸 в Instagram"))
+    except Exception as e:
+        report_error(s, RuntimeError(f"Instagram: {e}"))
 
 
 def handle_updates(states, cfgs):
@@ -175,8 +195,10 @@ def handle_update(upd, bot, states, cfgs):
                 tg.answer(cb["id"], "Уже обработано")
             elif action == "pub":
                 tg.answer(cb["id"], "Публикую…")
+                tg.set_buttons(ADMIN, draft["admin_msg_id"], status_button("⏳ Публикую…"))
                 publish(d, cfgs[d], states[d], draft)
-                tg.set_buttons(ADMIN, draft["admin_msg_id"], published_buttons(d, cfgs[d], draft))
+                if not draft.get("ig"):
+                    tg.set_buttons(ADMIN, draft["admin_msg_id"], published_buttons(d, cfgs[d], draft))
             else:
                 draft["status"] = "rejected"
                 st.bump(states[d], "rejected")

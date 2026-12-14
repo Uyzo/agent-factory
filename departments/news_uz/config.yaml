@@ -142,6 +142,9 @@ schedule:
 # После публикации в Telegram под черновиком появится кнопка «📸 Ещё и в Instagram».
 instagram:
   enabled: true
+  auto: true          # true = сразу после Telegram публикуем и в Instagram; false = только кнопкой
+  max_per_day: 6      # больше постов в день Instagram не любит — остальные только кнопкой
+  skip_rubrics: ["Вечер", "Приветствие"]  # дайджест из ссылок и приветствие в Instagram не нужны
   account_id: "17841426593563765"
   cta: "📲 Все новости Ташкента — в Telegram: t.me/tashkent_life_today (ссылка в шапке профиля)"
   hashtags: ["#ташкент", "#tashkent", "#узбекистан", "#uzbekistan", "#новоститашкента", "#toshkent", "#yangiliklar"]
