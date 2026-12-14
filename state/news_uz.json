@@ -30,6 +30,12 @@
    "usd": 0.088171
   }
  },
+ "daily": {
+  "2026-12-14": {
+   "members": 10,
+   "published": 2
+  }
+ },
  "drafts": {
   "0658947cc1b4": {
    "admin_msg_id": 25,
@@ -87,12 +93,14 @@
   },
   "317b1c3600fd": {
    "admin_msg_id": 28,
+   "channel_msg_id": 31,
    "created": 1797242518.34714,
    "id": "317b1c3600fd",
    "link": "https://kun.uz/news/2026/12/14/yangi-yilda-kimlar-4-kun-dam-oladi-kimlar-2-yanvardayoq-ishga-chiqadi-64722",
    "photo": "AgACAgIAAxkDAAMcax--l_9ghg2AKZDp4Bpy7ToF7PkAApIjaxv90vhIshu8lcx08-sBAAMCAAN5AAM9BA",
+   "published": 1797258276.528747,
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🗓 Yangi yilda kimlar 4 kun dam oladi?</b>\n5 kunlik ish haftasidagilar yangi yilda 4 kun dam oladi: 31-dekabr payshanbaga ko'chirildi, 1-yanvar esa bayram. 4-yanvar, dushanba kuni ishga chiqiladi. 6 kunlik haftadagilarga 31-dekabr qo'shimcha dam olish kuni.\n💬 <i>4 kun dam olish — yaxshi-ku! 😄 Siz 5 kunlikmi yoki 6 kunlikmi?</i>\n\n🇷🇺 <b>🗓 Кто отдохнёт 4 дня в новогодние праздники?</b>\nРаботающие 5 дней в неделю отдохнут 4 дня подряд: 31 декабря перенесён на четверг, 1 января — праздник. Выход на работу — понедельник, 4 января. Для 6-дневки дополнительный выходной — 31 декабря.\n💬 <i>4 выходных подряд — это уже праздник! 😄 Вы работаете 5 или 6 дней?</i>\n\n🔗 <a href=\"https://kun.uz/news/2026/12/14/yangi-yilda-kimlar-4-kun-dam-oladi-kimlar-2-yanvardayoq-ishga-chiqadi-64722\">Manba / Источник: Kun.uz (uz)</a>\n📲 @tashkent_life_today",
    "title": "🗓 Кто отдохнёт 4 дня в новогодние праздники?"
   },
@@ -108,12 +116,14 @@
   },
   "6582e3ce59d0": {
    "admin_msg_id": 27,
+   "channel_msg_id": 30,
    "created": 1797242517.3615954,
    "id": "6582e3ce59d0",
    "link": "https://kun.uz/ru/news/2026/12/14/pochemu-otklyuchayut-elektrichestvo-ministr-energetiki-priznal-vvod-planovykh-ogranicheniy-64741",
    "photo": "AgACAgIAAxkDAAMbax--ls9UznvugXH8plw3xUj-cvgAApEjaxv90vhIr3FwRDkYVPYBAAMCAAN5AAM9BA",
+   "published": 1797258275.4308825,
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>⚡ Vazir elektr bo'yicha rejali cheklovlar borligini tan oldi</b>\nEnergetika vaziri Sherzod Xodjayev bu qish elektr ta'minotida rejali cheklovlar borligini tan oldi. Eng yuqori yuklama soatlaridagi uzilishlar quvvat tanqisligida ishga tushadigan favqulodda himoya tizimining natijasi.\n💬 <i>Shamni oldindan topib qo'yish vaqti keldi 😅 Sizning mahallada uzilishlar tez-tezmi?</i>\n\n🇷🇺 <b>⚡ Министр признал плановые ограничения электроэнергии этой зимой</b>\nМинистр энергетики Шерзод Ходжаев признал, что этой зимой в электроснабжении есть плановые ограничения. По его словам, отключения в часы пик — противоаварийная мера при дефиците электроэнергии.\n💬 <i>Похоже, пора держать свечи и павербанк под рукой 😅 А у вас свет часто отключают?</i>\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/14/pochemu-otklyuchayut-elektrichestvo-ministr-energetiki-priznal-vvod-planovykh-ogranicheniy-64741\">Manba / Источник: Kun.uz</a>\n📲 @tashkent_life_today",
    "title": "⚡ Министр признал плановые ограничения электроэнергии этой зимой"
   },
@@ -222,12 +232,24 @@
    "title": "⛽ Экспорт бензина запрещен, импорт упрощен"
   }
  },
+ "events": [
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⚡ Министр признал плановые ограничения электроэнергии этой зимой",
+   "ts": 1797258275
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🗓 Кто отдохнёт 4 дня в новогодние праздники?",
+   "ts": 1797258277
+  }
+ ],
  "goals": {
   "days_left": 106,
   "need_per_day": 9.3,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 9,
+  "subscribers_now": 10,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -261,8 +283,118 @@
   [
    1797250540.165189,
    9
+  ],
+  [
+   1797258277,
+   10
   ]
  ],
+ "metrics": {
+  "last": 1797258276.866368
+ },
+ "posts": [
+  {
+   "id": "6582e3ce59d0",
+   "msg_id": 30,
+   "rubric": null,
+   "score": 9,
+   "title": "⚡ Министр признал плановые ограничения электроэнергии этой зимой",
+   "ts": 1797258275.4308856
+  },
+  {
+   "id": "317b1c3600fd",
+   "msg_id": 31,
+   "rubric": null,
+   "score": 9,
+   "title": "🗓 Кто отдохнёт 4 дня в новогодние праздники?",
+   "ts": 1797258276.5287495
+  }
+ ],
+ "posts_stats": {
+  "1": {
+   "date": "2025-04-06T09:52:53",
+   "text": "Channel created",
+   "views": 0
+  },
+  "13": {
+   "date": "2026-02-25T17:01:46",
+   "text": "Привет! Здесь — всё лучшее о Ташкенте 🔥 : ✅ где поесть ✅ куда сходить ✅ скидки ✅ вакансии ",
+   "views": 18
+  },
+  "14": {
+   "date": "2026-02-25T18:17:45",
+   "text": "✨ “Хочешь начинать день красиво и вкусно? Тогда Socials Minor — то, что нужно! 🥑 ☕ Большой",
+   "views": 21
+  },
+  "16": {
+   "date": "2026-03-02T18:05:26",
+   "text": "🔥 Лайфхак: как найти лучшее кафе за 30 секунд Не нужно спрашивать друзей и листать Instagr",
+   "views": 20
+  },
+  "17": {
+   "date": "2026-03-10T11:08:47",
+   "text": "🏰 MAGIC CITY — бесплатный «Диснейленд» в Ташкенте Если ещё не были — вот что нужно знать: ",
+   "views": 50
+  },
+  "20": {
+   "date": "2026-12-13T18:24:43",
+   "text": "🇺🇿 ⛽ Benzin eksporti to‘xtatiladi, importi osonlashadi Hukumat 2027-yil 1-aprelgacha avtom",
+   "views": 7
+  },
+  "21": {
+   "date": "2026-12-13T18:48:34",
+   "text": "🇺🇿 🔇 11 dekabrdan yangi shovqin qoidalari: jarima 2,2 mln so'mgacha 11 dekabrdan shovqinga",
+   "views": 7
+  },
+  "22": {
+   "date": "2026-12-14T03:47:38",
+   "text": "🇺🇿 🚔 Toshkentda giyohvand modda tarqatgan guruh a'zolari ushlandi Toshkentda giyohvandlik ",
+   "views": 7
+  },
+  "23": {
+   "date": "2026-12-14T04:14:32",
+   "text": "🇺🇿 ❄️ Toshkentdagi 30 ta mehmonxona qishda 50% gacha chegirma taklif qiladi Turizm qo'mita",
+   "views": 8
+  },
+  "24": {
+   "date": "2026-12-14T07:08:30",
+   "text": "🇺🇿 ❄️ −13 gacha sovuq va qor: 14–21 dekabrda ob-havo 14–21 dekabrda Oʻzbekistonda sovuq ob",
+   "views": 8
+  },
+  "25": {
+   "date": "2026-12-14T07:09:45",
+   "text": "🇺🇿 ⚡ Yashnobod tumanida elektr vaqtincha o'chirildi Yashnobod tumanida bir qism aholi vaqt",
+   "views": 8
+  },
+  "26": {
+   "date": "2026-12-14T07:09:47",
+   "views": 8
+  },
+  "27": {
+   "date": "2026-12-14T07:09:48",
+   "text": "🇺🇿 🎓 Maktablar uchun yagona baholash va imtihon tizimi joriy etiladi Yagona baholash va im",
+   "views": 8
+  },
+  "28": {
+   "date": "2026-12-14T10:03:36",
+   "views": 5
+  },
+  "29": {
+   "date": "2026-12-14T10:03:39",
+   "text": "🇺🇿 🏫 Ustozlarga 30 million so'mgacha mukofot va ustamalar joriy etiladi Har bir tumanda va",
+   "views": 5
+  },
+  "30": {
+   "date": "2026-12-14T14:24:35",
+   "text": "🇺🇿 ⚡ Vazir elektr bo'yicha rejali cheklovlar borligini tan oldi Energetika vaziri Sherzod ",
+   "views": 1
+  },
+  "31": {
+   "date": "2026-12-14T14:24:36",
+   "text": "🇺🇿 🗓 Yangi yilda kimlar 4 kun dam oladi? 5 kunlik ish haftasidagilar yangi yilda 4 kun dam",
+   "views": 1
+  }
+ },
  "recent_stories": [
   "traffic_labo",
   "weather_frost",
@@ -641,5 +773,11 @@
   "fe48dac5c1cc": 1797197444.608864,
   "febe221a694b": 1797185317.2094572,
   "ffd97b1cee32": 1797231653.5531917
- }
+ },
+ "views_hist": [
+  [
+   1797258279,
+   182
+  ]
+ ]
 }
