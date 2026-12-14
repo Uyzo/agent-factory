@@ -64,8 +64,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 31,
-   "usd": 0.088171
+   "calls": 32,
+   "usd": 0.089362
   }
  },
  "daily": {
@@ -85,6 +85,18 @@
    "status": "published",
    "text": "🇺🇿 <b>🎓 Maktablar uchun yagona baholash va imtihon tizimi joriy etiladi</b>\nYagona baholash va imtihon tizimi 2027/2028 o‘quv yilining oxirida Navoiy va Toshkent viloyatlarida tajriba tariqasida ishga tushiriladi. Shuningdek, har yili ta’lim sifatini baholash bo‘yicha milliy tadqiqot o‘tkaziladi. Bu prezident farmonida nazarda tutilgan. Pilot loyiha doirasida 11-sinf bitiruvchilarining yagona davlat imtihoni natijalari kasb-hunar va oliy o‘quv yurtlariga qabul qilishda faqat bitiruvchining xohishi bilan hisobga olinadi.\n💬 <i>Imtihonlar kamroq bo‘lsa, yaxshi bo‘lardi-ku! Sizningcha, bu tizim samarali bo‘ladimi? 🤔</i>\n\n🇷🇺 <b>🎓 В Узбекистане вводят единую систему оценивания и экзаменов для школьников</b>\nЕдиную систему оценивания и экзаменов планируют запустить в экспериментальном порядке в конце 2027/2028 учебного года в Навоийской и Ташкентской областях. Также ежегодно будет проводиться национальное исследование качества образования. Это предусмотрено указом президента от 10 декабря. В пилотном проекте результаты ЕГЭ для 11-классников при поступлении в колледжи и вузы будут учитываться только по желанию выпускника.\n💬 <i>Меньше отдельных экзаменов — меньше нервов у выпускников. Как думаете, это реально упростит жизнь школьникам? 🤔</i>\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/14/v-uzbekistane-vvedut-edinuyu-sistemu-otsenivaniya-i-ekzamenov-dlya-shkolnikov/\">Manba / Источник: Daryo</a>\n📲 @tashkent_life_today",
    "title": "🎓 В Узбекистане вводят единую систему оценивания и экзаменов для школьников"
+  },
+  "0791b13b8642": {
+   "admin_msg_id": 39,
+   "created": 1797260282.4656858,
+   "id": "0791b13b8642",
+   "link": "https://kun.uz/ru/news/2026/12/14/uzbekistan-zakazal-52-samoleta-boeing-64764",
+   "photo": "AgACAgIAAxkDAAMmayAD-9qEtrnWCYNCAjErs9cjBfUAAlooaxsGXQFJ6HxNusw_Kd4BAAMCAAN5AAM9BA",
+   "rubric": "Авиация",
+   "score": 6,
+   "status": "pending",
+   "text": "🇺🇿 <b>✈️ Uzbekistan Airways va My Freighter Boeing samolyotlarini buyurtma qildi</b>\nBoeing o'zbekistonlik aviakompaniyalar bilan yangi kelishuvlar e'lon qildi: Uzbekistan Airways 22 ta Boeing 787 va 25 ta 737 MAX buyurtma qildi, My Freighter 5 ta 777-8F oladi. Yetkazib berish muddatlari hali aytilmagan.\n💬 <i>Toshkentliklar, yangi samolyotlarda uchishni xohlaysizmi? Fikringizni izohda yozing ✈️</i>\n\n🇷🇺 <b>✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing</b>\nBoeing объявила о соглашениях с узбекистанскими авиакомпаниями: Uzbekistan Airways заказала 22 Boeing 787 и 25 Boeing 737 MAX, грузовая My Freighter — 5 Boeing 777-8F. Сроки поставок не названы.\n💬 <i>Ташкентцы, какой самолет Boeing хотели бы увидеть в своем следующем рейсе? ✈️</i>\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/14/uzbekistan-zakazal-52-samoleta-boeing-64764\">Manba / Источник: Kun.uz</a>\n✈️ Больше об авиации — @Tashkent_SkyNews\n📲 @tashkent_life_today",
+   "title": "✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing"
   },
   "0c2a6287fcb6": {
    "admin_msg_id": 15,
@@ -287,6 +299,16 @@
    "agent": "publisher",
    "text": "опубликовал: 💵 Курс доллара приблизился к 12 200 сумов — впервые с апреля",
    "ts": 1797258637
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Авиация»: ✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing",
+   "ts": 1797260282
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: ✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing",
+   "ts": 1797260284
   }
  ],
  "goals": {
@@ -486,6 +508,168 @@
   "fuel-export-ban",
   "fuel_prices"
  ],
+ "rubric_pool": {
+  "Авиация": [
+   {
+    "id": "ace84927ee7f",
+    "link": "https://kun.uz/ru/news/2026/12/14/uzbekistan-planiruet-realizovat-novye-proekty-s-ssha-na-33-mlrd-64687",
+    "score": 6,
+    "source": "Kun.uz",
+    "summary": "Узбекистан и США подготовили пакет новых совместных инициатив на сумму $33 млрд. В рамках сотрудничества планируется запустить в Узбекистане спутниковый интернет, приобрести новые самолеты и локомотивы, а также привлечь американские компании к строительству Нового Ташкента.",
+    "title": "Узбекистан планирует реализовать новые проекты с США на $33 млрд",
+    "ts": 1797260267.0984235
+   },
+   {
+    "id": "85898e897d9b",
+    "link": "https://kun.uz/news/2026/12/14/ozbekiston-52-ta-boeing-samolyotiga-buyurtma-berdi-64752",
+    "score": 6,
+    "source": "Kun.uz (uz)",
+    "summary": "Özbekiston aviatsiya parki önlab yangi samolyotlar bilan kengaytiriladi. Boeing kompaniyasi Özbekistonning yölovçi va yuk taşuvçi aviakompaniyalari bilan hamkorlikka oid yangi kelişuvlarni maʼlum qildi.",
+    "title": "Özbekiston 52 ta Boeing samolyotiga buyurtma berdi",
+    "ts": 1797260267.0984237
+   },
+   {
+    "id": "9048334fe7de",
+    "link": "https://www.gazeta.uz/ru/2026/12/14/uzbekistan-airways-boeing-737-max/",
+    "score": 6,
+    "source": "Gazeta.uz",
+    "summary": "Uzbekistan Airways подписала с Boeing соглашение о приобретении 25 среднемагистральных самолётов Boeing 737 MAX. Такие самолёты в парке перевозчика появятся впервые. Документ был заключён в рамках Узбекско-американского бизнес-форума в Майами, где участвовал президент Узбекистана Шавкат Мирзиёев.",
+    "title": "Uzbekistan Airways приобретёт 25 самолётов Boeing 737 MAX",
+    "ts": 1797260267.0984244
+   },
+   {
+    "id": "4a3e74278404",
+    "link": "https://www.gazeta.uz/ru/2026/12/14/myfreighter-boeing-777/",
+    "score": 6,
+    "source": "Gazeta.uz",
+    "summary": "Грузовая авиакомпания My Freighter, входящая в Centrum Holdings, подписала в Майами соглашение с Boeing о приобретении пяти грузовых самолётов Boeing 777-8F. Всего перевозчик намерен купить 15 таких самолётов.",
+    "title": "My Freighter приобретёт пять грузовых самолётов Boeing 777-8F",
+    "ts": 1797260267.0984247
+   },
+   {
+    "id": "ae0dacc65610",
+    "link": "https://daryo.uz/ru/2026/12/14/aviapark-uzbekistana-popolnyat-pyat-novix-gruzovix-boeing-777-8f/",
+    "score": 6,
+    "source": "Daryo",
+    "summary": "Эти воздушные суда приобретет компания My Freighter, входящая в состав Centrum Holdings. Общее количество самолетов, заказанных узбекскими компаниями у Boeing, достигло 52 единиц. На бизнес-форуме Узбекистан и США подписали ряд соглашений.",
+    "title": "Авиапарк Узбекистана пополнят пять новых грузовых Boeing 777-8F",
+    "ts": 1797260267.098425
+   },
+   {
+    "id": "3fdf4332bdd1",
+    "link": "https://podrobno.uz/cat/economic/uzbekistan-uvelichil-zakaz-samoletov-boeing-do-52-bortov-video/",
+    "score": 6,
+    "source": "Podrobno.uz",
+    "summary": "",
+    "title": "Узбекистан увеличил заказ самолетов Boeing до 52 бортов. Видео",
+    "ts": 1797260267.0984251
+   },
+   {
+    "id": "202ce8d20b0f",
+    "link": "https://www.spot.uz/ru/2026/12/14/swiss-flights/",
+    "score": 6,
+    "source": "Spot.uz",
+    "summary": "Авиакомпании двух стран смогут выполнять до 28 пассажирских рейсов в неделю. На рынок Узбекистана может выйти SWISS, входящая в немецкую Lufthansa Group.",
+    "title": "Узбекистан и Швейцария договорились о возобновлении прямого авиасообщения",
+    "ts": 1797260267.0984254
+   },
+   {
+    "id": "f24951056d53",
+    "link": "https://www.spot.uz/ru/2026/12/14/boeing-777/",
+    "score": 6,
+    "source": "Spot.uz",
+    "summary": "С учетом новых сделок авиакомпании Узбекистана за последний год заказали у Boeing уже 52 самолета.",
+    "title": "Uzbekistan Airways купит у Boeing 25 самолетов 737 MAX, My Freighter — пять грузовых 777−8 F",
+    "ts": 1797260267.0984256
+   },
+   {
+    "id": "2b60708ed0cf",
+    "link": "https://www.spot.uz/ru/2026/12/14/vietnam-flights/",
+    "score": 6,
+    "source": "Spot.uz",
+    "summary": "Страны впервые за 31 год обновили соглашение об авиасообщении. Документ также снимает все ограничения на грузовые перевозки и открывает путь к новым прямым направлениям.",
+    "title": "Узбекистан и Вьетнам вдвое увеличат число пассажирских авиарейсов",
+    "ts": 1797260267.098426
+   },
+   {
+    "id": "3b394a52b9f8",
+    "link": "https://www.spot.uz/ru/2026/12/14/us-uzb-forum/",
+    "score": 6,
+    "source": "Spot.uz",
+    "summary": "В него входят создание дата-центров с Nvidia, закупка новых самолетов Boeing и запуск спутникового интернета Amazon Leo.",
+    "title": "Узбекистан и США подготовили пакет бизнес-проектов на $33 млрд",
+    "ts": 1797260267.0984263
+   },
+   {
+    "id": "f7b51d58380c",
+    "link": "https://uza.uz/ru/posts/novoe-soglashenie-o-priobretenii-samoletov_958919",
+    "score": 6,
+    "source": "UzA",
+    "summary": "В рамках сотрудничества с Узбекистаном компания Boeing получила заказ на поставку 22 самолетов \"Boeing 787 Dreamliner\" общей стоимостью 8,5 миллиарда долларов. Реализация данной договоренности будет способствовать поддержке 35 тысяч рабочих мест в США.",
+    "title": "Новое соглашение о приобретении самолетов",
+    "ts": 1797260267.0984263
+   },
+   {
+    "id": "2535e0dee475",
+    "link": "https://uza.uz/ru/posts/sotrudnichestvo-rasshiryaetsya_958706",
+    "score": 6,
+    "source": "UzA",
+    "summary": "Между Навоийским международным аэропортом и авиационными организациями Республики Беларусь достигнуты важные соглашения по развитию сотрудничества и реализации перспективных проектов.",
+    "title": "Сотрудничество расширяется",
+    "ts": 1797260267.0984266
+   },
+   {
+    "id": "ef09b95915cf",
+    "link": "https://nuz.uz/2026/12/14/uzbekistan-zakupit-eshhyo-pyat-boeing-obshhee-chislo-zakazannyh-samolyotov-dostiglo-52/",
+    "score": 6,
+    "source": "Nuz.uz",
+    "summary": "Узбекистанская компания My Freighter заключила соглашение о покупке пяти грузовых самолётов Boeing 777-8F. Документ подписали на узбекско-американском бизнес-форуме в Майами. Таким образом, общее число самолётов Boeing, заказанных компаниями Узбекистана, достигло 52. О новом соглашении сообщил президент Boeing Global Брендан Нельсон. По его словам, покупка станет важным шагом в расширении грузового авиапарка My Freighter, входящей в […] Сообщение Узбекистан закупит ещё пять Boeing: общее число з",
+    "title": "Узбекистан закупит ещё пять Boeing: общее число заказанных самолётов достигло 52",
+    "ts": 1797260267.0984268
+   },
+   {
+    "id": "a9e4d48844c4",
+    "link": "https://nuz.uz/2026/12/14/lufthansa-smozhet-vernutsya-v-uzbekistan-posle-bolee-chem-desyati-let-pereryva/",
+    "score": 6,
+    "source": "Nuz.uz",
+    "summary": "Узбекистан и Германия договорились расширить авиасообщение между странами. Новое соглашение открывает возможность возвращения Lufthansa на узбекский рынок после более чем десятилетнего перерыва. Кроме того, число разрешённых рейсов увеличили с 10 до 56 в неделю. Как сообщили в Министерстве транспорта, стороны подписали соответствующий протокол на международной конференции ICAN-2026. Документ вступил в силу в день подписания. Согласно […] Сообщение Lufthansa сможет вернуться в Узбекистан после бо",
+    "title": "Lufthansa сможет вернуться в Узбекистан после более чем десяти лет перерыва",
+    "ts": 1797260267.098427
+   },
+   {
+    "id": "9cf14eda19a1",
+    "link": "https://upl.uz/incidents/69051-news.html",
+    "score": 6,
+    "source": "UPL",
+    "summary": "Задержана женщина за торговлю людьми - сообщает пресс-служба УВД Наманганской области. Сотрудниками органов внутренних дел было проведено специальное оперативное мероприятие на территории Международного аэропорта города Ташкента имени Ислама Каримова. В ходе мероприятия была задержана жительница Нарынского района, которая пыталась посадить на рейс в Стамбул двух своих знакомых: жительницу Уйчинского района и жительницу Нарынского района. Выяснилось, что задержанная вступила в преступный сговор с",
+    "title": "Жительница Намангана пыталась продать двух своих подруг в сексуальное рабство",
+    "ts": 1797260267.0984273
+   },
+   {
+    "id": "d49dcbadf03c",
+    "link": "https://upl.uz/economy/69044-news.html",
+    "score": 6,
+    "source": "UPL",
+    "summary": "Мы ранее сообщали об участии главы Узбекистана Шавката Мирзиёева в саммите G 20. Во время поездки в США Узбекистану удалось подготовить новый пакет инициатив с Вашингтоном. Сумма инициатив составила 33 млрд долларов. В новый пакет вошли следующие договоренности: поставка самолётов Boeing; поставка локомотивов Wabtec; развитие дата-центров совместно с Nvidia; запуск спутникового интернета через Amazon Leo; сотрудничество в горнодобывающей промышленности с Traxys и Eldridge. Стоит отметить, что в ",
+    "title": "Узбекистан подписал с США новый пакет инициатив на 33 млрд долларов",
+    "ts": 1797260267.0984275
+   },
+   {
+    "id": "0b80aba462f8",
+    "link": "https://upl.uz/obshestvo/69041-news.html",
+    "score": 6,
+    "source": "UPL",
+    "summary": "12 декабря гражданка Узбекистана, собиравшаяся вылететь из Стамбула в Ташкент, незадолго до отправления самолёта почувствовала себя плохо. Ей незамедлительно оказали медицинскую помощь, после чего прямо на территории аэропорта она родила девочку. Как сообщили в Генеральном консульстве Узбекистана, женщина направлялась на родину рейсом Стамбул - Ташкент. Представительство авиакомпании Uzbekistan Airways в Стамбуле оперативно организовало оказание ей необходимой помощи. После родов женщину достави",
+    "title": "Узбекистанка родила девочку прямо в аэропорту Стамбула",
+    "ts": 1797260267.0984282
+   }
+  ]
+ },
+ "rubrics": {
+  "Авиация": {
+   "last": "2026-12-14"
+  }
+ },
  "runs": [
   {
    "candidates": 1,
