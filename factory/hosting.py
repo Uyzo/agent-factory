@@ -53,5 +53,5 @@ def publish_image(photo):
             time.sleep(2)
         print("[warn] картинка не появилась по ссылке вовремя")
     except Exception as e:
-        print(f"[warn] хостинг картинки: {e}")
+        print(f"[warn] хостинг картинки: {e} {getattr(e, 'stderr', '')}")
     return None

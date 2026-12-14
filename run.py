@@ -87,7 +87,7 @@ def handle_updates(states, cfgs):
         except Exception as e:  # одно сломанное событие не должно стопорить остальные
             print(f"[error] событие {upd['update_id']}: {e}")
             if ADMIN:
-                tg.send(ADMIN, f"⚠️ Не смог обработать действие: {tg.esc(str(e))[:400]}")
+                tg.send(ADMIN, f"⚠️ Не смог обработать действие: {tg.esc(str(e)[:400])}")
     st.save("_bot", bot)
 
 
@@ -171,7 +171,7 @@ def handle_update(upd, bot, states, cfgs):
                          f"ждут одобрения: {sum(x['status'] == 'pending' for x in dr)}, "
                          f"опубликовано за 7 дней: {sum(x['status'] == 'published' for x in dr)}")
         tg.send(ADMIN, "\n".join(lines))
-    elif cmd == "/growth":
+    elif cmd == "/growth" or (cmd == "/start" and text.endswith("growth")):
         n = re.search(r"\d+", text)
         FORCED["growth"] = max(1, min(20, int(n.group()) if n else cfgs[dept]["growth"].get("per_request", 5)))
         tg.send(ADMIN, f"🌱 Ищу {FORCED['growth']} каналов для взаимопиара — пришлю через 2–5 минут.")
@@ -217,7 +217,7 @@ def run_agents(dept, cfg, s):
             job()
         except Exception as e:
             print(f"[error] {dept}/{name}: {e}")
-            tg.send(ADMIN, f"⚠️ {cfg['name']}: ошибка агента «{name}» — {tg.esc(str(e))[:500]}")
+            tg.send(ADMIN, f"⚠️ {cfg['name']}: ошибка агента «{name}» — {tg.esc(str(e)[:500])}")
 
 
 def run_growth(dept, cfg, s, cost, want):
@@ -242,7 +242,7 @@ def run_department(dept, cfg, s, force):
         drafts = pipeline.collect(cfg, s, st.month_cost(s))
     except Exception as e:
         print(f"[error] {dept}: {e}")
-        tg.send(ADMIN, f"⚠️ {cfg['name']}: ошибка при сборе — {tg.esc(str(e))[:500]}")
+        tg.send(ADMIN, f"⚠️ {cfg['name']}: ошибка при сборе — {tg.esc(str(e)[:500])}")
         return
     for draft in drafts:
         draft.update(status="pending", created=time.time())
@@ -280,6 +280,13 @@ def main():
         for dept in DEPARTMENTS:
             s = states[dept]
             s["goals"] = analyst.goal_status(cfgs[dept], s)  # для пульта
+            c = cfgs[dept]
+            s["cfg"] = {"name": c["name"], "channel": c["channel"], "sources": len(c["sources"]),
+                        **{k: c.get(k) for k in ("collect_every_hours", "max_drafts_per_run", "min_score",
+                                                 "auto_publish", "models", "goals")},
+                        "growth": {k: c.get("growth", {}).get(k) for k in ("every_days", "per_week", "per_request")},
+                        "rubrics": [{k: r.get(k) for k in ("name", "days", "credit")} for r in c.get("rubrics", [])],
+                        "daily_hour": c.get("analyst", {}).get("daily_hour", 21)}
             st.save(dept, s)
 
 
