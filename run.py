@@ -265,6 +265,27 @@ def run_department(dept, cfg, s, force):
             st.event(s, "publisher", f"прислал на одобрение: {draft.get('title', '')}")
 
 
+def redact(text):
+    """Убираем секреты из текста ошибки (в URL Telegram есть токен бота)."""
+    for k in ("TELEGRAM_BOT_TOKEN", "ANTHROPIC_API_KEY", "CLOUDFLARE_API_TOKEN", "GITHUB_TOKEN"):
+        if os.environ.get(k):
+            text = text.replace(os.environ[k], "***")
+    return re.sub(r"bot\d+:[\w-]+", "bot***", text)
+
+
+def report_error(s, e):
+    import traceback
+    where = traceback.extract_tb(e.__traceback__)[-1]
+    place = f"{os.path.basename(where.filename)}:{where.lineno}"
+    msg = redact(f"{type(e).__name__}: {e}")[:300]
+    print(f"[error] {place} {msg}")
+    s["errors"] = (s.get("errors", []) + [{"ts": time.time(), "where": place, "text": msg}])[-20:]
+    try:
+        tg.send(ADMIN, f"⚠️ Ошибка в фабрике ({place}): {tg.esc(msg)}")
+    except Exception:
+        pass
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true")
@@ -284,13 +305,20 @@ def main():
         handle_updates(states, cfgs)
         if ADMIN:
             for dept in DEPARTMENTS:
-                run_department(dept, cfgs[dept], states[dept], args.force)
-                run_agents(dept, cfgs[dept], states[dept])
+                for step in (lambda: run_department(dept, cfgs[dept], states[dept], args.force),
+                             lambda: run_agents(dept, cfgs[dept], states[dept])):
+                    try:
+                        step()
+                    except Exception as e:  # одна поломка не должна ронять весь запуск
+                        report_error(states[dept], e)
     finally:
         # сохраняем состояние даже при ошибке, чтобы не было двойных публикаций
         for dept in DEPARTMENTS:
             s = states[dept]
-            s["goals"] = analyst.goal_status(cfgs[dept], s)  # для пульта
+            try:
+                s["goals"] = analyst.goal_status(cfgs[dept], s)  # для пульта
+            except Exception as e:
+                report_error(s, e)
             c = cfgs[dept]
             s["cfg"] = {"name": c["name"], "channel": c["channel"], "sources": len(c["sources"]),
                         **{k: c.get(k) for k in ("collect_every_hours", "max_drafts_per_run", "min_score",
