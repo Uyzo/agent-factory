@@ -71,7 +71,7 @@
  "daily": {
   "2026-12-14": {
    "members": 10,
-   "published": 3
+   "published": 4
   }
  },
  "drafts": {
@@ -88,13 +88,15 @@
   },
   "0791b13b8642": {
    "admin_msg_id": 43,
+   "channel_msg_id": 33,
    "created": 1797260282.4656858,
    "id": "0791b13b8642",
    "link": "https://kun.uz/ru/news/2026/12/14/uzbekistan-zakazal-52-samoleta-boeing-64764",
    "photo": "AgACAgIAAxkDAAMqayAFj0IzASsWMV0NCoP5HYJ3oFcAAmwoaxsGXQFJbacoWQ2VqpQBAAMCAAN5AAM9BA",
+   "published": 1797260735.386888,
    "rubric": "Авиация",
    "score": 6,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>✈️ Uzbekistan Airways va My Freighter Boeing samolyotlarini buyurtma qildi</b>\nBoeing o'zbekistonlik aviakompaniyalar bilan yangi kelishuvlar e'lon qildi: Uzbekistan Airways 22 ta Boeing 787 va 25 ta 737 MAX buyurtma qildi, My Freighter 5 ta 777-8F oladi. Yetkazib berish muddatlari hali aytilmagan.\n💬 <i>Toshkentliklar, yangi samolyotlarda uchishni xohlaysizmi? Fikringizni izohda yozing ✈️</i>\n\n🇷🇺 <b>✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing</b>\nBoeing объявила о соглашениях с узбекистанскими авиакомпаниями: Uzbekistan Airways заказала 22 Boeing 787 и 25 Boeing 737 MAX, грузовая My Freighter — 5 Boeing 777-8F. Сроки поставок не названы.\n💬 <i>Ташкентцы, какой самолет Boeing хотели бы увидеть в своем следующем рейсе? ✈️</i>\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/14/uzbekistan-zakazal-52-samoleta-boeing-64764\">Manba / Источник: Kun.uz</a>\n✈️ Больше об авиации — @Tashkent_SkyNews\n📲 @tashkent_life_today",
    "title": "✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing"
   },
@@ -314,6 +316,11 @@
    "agent": "artist",
    "text": "перерисовал: широкофюзеляжный Boeing 787 Dreamliner в ливрее Uzbekistan A",
    "ts": 1797260687
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing",
+   "ts": 1797260735
   }
  ],
  "goals": {
@@ -388,6 +395,14 @@
    "score": 9,
    "title": "💵 Курс доллара приблизился к 12 200 сумов — впервые с апреля",
    "ts": 1797258637.1085074
+  },
+  {
+   "id": "0791b13b8642",
+   "msg_id": 33,
+   "rubric": "Авиация",
+   "score": 6,
+   "title": "✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing",
+   "ts": 1797260735.3868904
   }
  ],
  "posts_stats": {
