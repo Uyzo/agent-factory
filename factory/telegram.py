@@ -20,9 +20,11 @@ def esc(text):
     return html.escape(text or "", quote=False)
 
 
-def send(chat_id, text, buttons=None, preview=True):
-    params = dict(chat_id=chat_id, text=text, parse_mode="HTML",
-                  link_preview_options={"is_disabled": not preview})
+def send(chat_id, text, buttons=None, preview=True, image_url=None):
+    """image_url: показать картинку по ссылке над текстом — пост одним сообщением."""
+    lp = ({"url": image_url, "show_above_text": True, "prefer_large_media": True}
+          if image_url else {"is_disabled": not preview})
+    params = dict(chat_id=chat_id, text=text, parse_mode="HTML", link_preview_options=lp)
     if buttons:
         params["reply_markup"] = {"inline_keyboard": buttons}
     return call("sendMessage", **params)
@@ -83,4 +85,4 @@ def answer(callback_id, text=""):
 
 def updates(offset):
     return call("getUpdates", offset=offset, timeout=0,
-                allowed_updates=["message", "callback_query"])
+                allowed_updates=["message", "callback_query", "chat_member"])

@@ -80,3 +80,96 @@ def report(admin, cfg, s, cost):
     reports = s.setdefault("analyst", {}).setdefault("reports", [])
     reports.append({"ts": time.time(), **r})
     del reports[:-10]
+    st.event(s, "analyst", "прислал недельный отчёт")
+
+
+DAILY_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "summary": {"type": "string"},
+        "done": {"type": "array", "items": {"type": "string"}},
+        "worked": {"type": "array", "items": {"type": "string"}},
+        "failed": {"type": "array", "items": {"type": "string"}},
+        "tomorrow": {"type": "array", "items": {"type": "string"}},
+        "goal_tomorrow": {"type": "string"},
+    },
+    "required": ["summary", "done", "worked", "failed", "tomorrow", "goal_tomorrow"],
+    "additionalProperties": False,
+}
+
+DAILY_SYSTEM = """Ты — аналитик Telegram-канала с новостями (UZ+RU). В конце дня пишешь владельцу \
+итог дня по цифрам и целям. По-русски, коротко, конкретно, с числами, без воды.
+- summary: 1–2 предложения: как прошёл день относительно целей.
+- done: что сделали за день (посты, переписки, поиск партнёров) — до 4 пунктов.
+- worked: что получилось (с цифрами) — до 3.
+- failed: что не получилось и почему (с цифрами относительно цели) — до 3.
+- tomorrow: 2–3 конкретных действия на завтра, которые реально выполнить.
+- goal_tomorrow: одна измеримая цель на завтра (например «+8 подписчиков и 3 поста по 120+ просмотров»).
+Не выдумывай данных. Не советуй накрутку."""
+
+
+def goal_status(cfg, s):
+    """Прогресс по целям из config.yaml → dict для отчёта и пульта."""
+    g = cfg.get("goals", {})
+    if not g:
+        return {}
+    members = s.get("members", [])
+    now_m = members[-1][1] if members else 0
+    out = {"subscribers_now": now_m, "subscribers_target": g.get("subscribers")}
+    if g.get("subscribers") and g.get("subscribers_by"):
+        left_days = max(1, (time.mktime(time.strptime(g["subscribers_by"], "%Y-%m-%d")) - time.time()) / 86400)
+        out["need_per_day"] = round(max(0, g["subscribers"] - now_m) / left_days, 1)
+        out["days_left"] = int(left_days)
+    for k in ("new_per_day", "views_per_post", "posts_per_day"):
+        if k in g:
+            out[k] = g[k]
+    return out
+
+
+def daily_facts(cfg, s):
+    today = st.today()
+    d = st.day(s, today)
+    published = [p for p in s.get("posts", []) if st.today(p["ts"]) == today]
+    stats = s.get("posts_stats", {})
+    week_posts = [p for p in s.get("posts", []) if time.time() - p["ts"] < 7 * 86400]
+    return {
+        "дата": today,
+        "цели": goal_status(cfg, s),
+        "подписались": d.get("joined", 0), "отписались": d.get("left", 0),
+        "подписчиков_сейчас": (s.get("members") or [[0, None]])[-1][1],
+        "просмотров_за_день": d.get("views", 0),
+        "черновиков_за_день": d.get("drafts", 0),
+        "опубликовано_сегодня": [{"тема": p["title"], "просмотры": stats.get(str(p.get("msg_id")), {}).get("views")}
+                                  for p in published],
+        "посты_недели_по_просмотрам": sorted(
+            ({"тема": p["title"], "просмотры": stats.get(str(p.get("msg_id")), {}).get("views", 0)}
+             for p in week_posts), key=lambda x: -x["просмотры"])[:8],
+        "ждут_одобрения": sum(x["status"] == "pending" for x in s.get("drafts", {}).values()),
+        "события_дня": [f"{e['agent']}: {e['text']}" for e in s.get("events", [])
+                        if st.today(e["ts"]) == today][-25:],
+        "расход_за_месяц_usd": st.month_cost(s).get("usd", 0),
+    }
+
+
+def daily(admin, cfg, s, cost):
+    facts = daily_facts(cfg, s)
+    r = llm.ask_json(cfg.get("analyst", {}).get("model", "claude-haiku-5-5"), DAILY_SYSTEM,
+                     json.dumps(facts, ensure_ascii=False, indent=1), DAILY_SCHEMA, cost,
+                     effort="low", max_tokens=3000)
+    g = facts["цели"]
+    goal_line = ""
+    if g.get("subscribers_target"):
+        goal_line = (f"🎯 Цель: {g['subscribers_target']} подписчиков, сейчас {g['subscribers_now']}"
+                     + (f", нужно ≈{g['need_per_day']}/день" if "need_per_day" in g else "") + "\n")
+    bullets = lambda items: "\n".join(f"• {tg.esc(x)}" for x in items) or "—"
+    tg.send(admin,
+            f"🌙 <b>Итог дня · {cfg['name']} · {facts['дата']}</b>\n{goal_line}"
+            f"👥 +{facts['подписались']} / −{facts['отписались']} · 👁 {facts['просмотров_за_день']} просмотров · "
+            f"📰 {len(facts['опубликовано_сегодня'])} постов\n\n{tg.esc(r['summary'])}\n\n"
+            f"<b>Сделали</b>\n{bullets(r['done'])}\n\n<b>Получилось</b>\n{bullets(r['worked'])}\n\n"
+            f"<b>Не получилось</b>\n{bullets(r['failed'])}\n\n<b>Завтра</b>\n{bullets(r['tomorrow'])}\n\n"
+            f"🎯 <b>Цель на завтра:</b> {tg.esc(r['goal_tomorrow'])}", preview=False)
+    reports = s.setdefault("analyst", {}).setdefault("daily", [])
+    reports.append({"ts": time.time(), "date": facts["дата"], **r})
+    del reports[:-30]
+    st.event(s, "analyst", "прислал итог дня")

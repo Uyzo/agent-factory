@@ -1,8 +1,9 @@
-"""Отдел «Новости UZ»: сборщик → отборщик → автор → черновик на одобрение."""
+"""Отдел «Новости UZ»: сборщик → отборщик → автор → художник → черновик на одобрение."""
 import json
 import time
 
 from factory import images, llm, sources
+from factory import state as st
 from factory.telegram import esc
 
 SCORE_SCHEMA = {
@@ -24,18 +25,19 @@ POST_SCHEMA = {
 }
 
 
-def render(post, item, cfg):
+def render(post, item, cfg, credit=""):
     def part(flag, lang):
         hook = post[f"{lang}_hook"].strip()
         return (f"{flag} <b>{esc(post[f'{lang}_title'])}</b>\n{esc(post[f'{lang}_text'])}"
                 + (f"\n💬 <i>{esc(hook)}</i>" if hook else ""))
     return (f"{part('🇺🇿', 'uz')}\n\n{part('🇷🇺', 'ru')}\n\n"
             f"🔗 <a href=\"{esc(item['link'])}\">Manba / Источник: {esc(item['source'])}</a>\n"
-            f"{esc(cfg['footer'])}")
+            + (f"{esc(credit)}\n" if credit else "")
+            + f"{esc(cfg['footer'])}")
 
 
 def collect(cfg, state, cost, dry_run=False):
-    """Возвращает список новых черновиков: [{id, text, score, link}]."""
+    """Возвращает список новых черновиков: [{id, text, score, link, title, image?, rubric?}]."""
     seen = state.setdefault("seen", {})
     fresh = [i for i in sources.fetch_feeds(cfg["sources"], cfg["max_age_hours"])
              if i["id"] not in seen]
@@ -48,29 +50,31 @@ def collect(cfg, state, cost, dry_run=False):
         for i in fresh[:15]:
             print(f"  - [{i['source']}] {i['title']}")
         return []
-    if not fresh:
-        return []
+    st.event(state, "collector", f"прочитал источники: новых материалов {len(fresh)}")
+    stats = {"fetched": len(fresh), "candidates": 0, "written": 0, "skipped": 0, "images": 0}
+    candidates = []
+    if fresh:
+        # 1. Отборщик (дешёвая модель): оценка важности и группировка одинаковых историй
+        listing = "\n".join(f"{i['id']} | {i['source']} | {i['title']} | {i['summary'][:200]}"
+                            for i in fresh)
+        scored = llm.ask_json(cfg["models"]["scorer_model"], cfg["scorer_prompt"],
+                              f"Новости (id | источник | заголовок | анонс):\n{listing}",
+                              SCORE_SCHEMA, cost)["items"]
+        now = time.time()
+        for i in fresh:
+            seen[i["id"]] = now  # оценённое больше не оцениваем
 
-    # 1. Отборщик (дешёвая модель): оценка важности и группировка одинаковых историй
-    listing = "\n".join(f"{i['id']} | {i['source']} | {i['title']} | {i['summary'][:200]}"
-                        for i in fresh)
-    scored = llm.ask_json(cfg["models"]["scorer_model"], cfg["scorer_prompt"],
-                          f"Новости (id | источник | заголовок | анонс):\n{listing}",
-                          SCORE_SCHEMA, cost)["items"]
-    now = time.time()
-    for i in fresh:
-        seen[i["id"]] = now  # оценённое больше не оцениваем
-
-    by_id = {i["id"]: i for i in fresh}
-    candidates, stories = [], set(state.get("recent_stories", []))
-    for s in sorted(scored, key=lambda s: s["score"], reverse=True):
-        if s["score"] < cfg["min_score"] or s["id"] not in by_id or s["story_key"] in stories:
-            continue
-        stories.add(s["story_key"])
-        candidates.append((by_id[s["id"]], s["score"]))
-    state["recent_stories"] = list(stories)[-200:]
-    stats = {"fetched": len(fresh), "candidates": len(candidates), "written": 0,
-             "skipped": 0, "images": 0}
+        by_id = {i["id"]: i for i in fresh}
+        stories = set(state.get("recent_stories", []))
+        for s in sorted(scored, key=lambda s: s["score"], reverse=True):
+            if s["score"] < cfg["min_score"] or s["id"] not in by_id or s["story_key"] in stories:
+                continue
+            stories.add(s["story_key"])
+            candidates.append((by_id[s["id"]], s["score"]))
+        state["recent_stories"] = list(stories)[-200:]
+        remember_for_rubrics(cfg, state, fresh, {s["id"]: s["score"] for s in scored})
+        stats["candidates"] = len(candidates)
+        st.event(state, "scorer", f"оценил {len(scored)}, важных (≥{cfg['min_score']}): {len(candidates)}")
     print(f"[info] кандидатов: {len(candidates)}")
 
     # 2. Автор: пост на двух языках; пустые материалы пропускает и берёт следующий
@@ -78,28 +82,92 @@ def collect(cfg, state, cost, dry_run=False):
     for item, score in candidates:
         if len(drafts) >= cfg["max_drafts_per_run"]:
             break
-        body = sources.article_text(item["link"]) or item["summary"]
-        material = json.dumps({"title": item["title"], "source": item["source"],
-                               "text": body}, ensure_ascii=False)
-        try:
-            post = llm.ask_json(cfg["models"]["writer_model"], cfg["writer_prompt"],
-                                f"Материал:\n{material}", POST_SCHEMA, cost,
-                                effort=cfg["models"].get("writer_effort"))
-        except Exception as e:
-            print(f"[warn] автор не справился с {item['link']}: {e}")
-            continue
-        if post["skip"]:
-            stats["skipped"] += 1
-            print(f"[info] автор пропустил (мало фактов): {item['title']}")
-            continue
-        draft = {"id": item["id"], "text": render(post, item, cfg), "score": score,
-                 "link": item["link"], "title": post["ru_title"]}
-        img_cfg = cfg.get("images", {})
-        if img_cfg.get("enabled") and images.available():
-            draft["image"] = images.make(post["image_prompt"], img_cfg)  # bytes или None
-            stats["images"] += bool(draft["image"])
-        drafts.append(draft)
+        draft = write(cfg, item, score, cost, stats)
+        if draft:
+            drafts.append(draft)
+    rubric = rubric_draft(cfg, state, cost, stats, {d["id"] for d in drafts})
+    if rubric:
+        drafts.append(rubric)
+
     stats["written"] = len(drafts)
+    if drafts or stats["skipped"]:
+        st.event(state, "writer", f"написал постов: {len(drafts)}, пропустил пустых: {stats['skipped']}")
+    if stats["images"]:
+        st.event(state, "artist", f"нарисовал иллюстраций: {stats['images']}")
+    st.bump(state, "drafts", len(drafts))
     state.setdefault("runs", []).append({"ts": time.time(), **stats})
     state["runs"] = state["runs"][-100:]
     return drafts
+
+
+def write(cfg, item, score, cost, stats, extra="", credit=""):
+    """Автор + художник: один материал → черновик (или None, если писать не о чем)."""
+    body = sources.article_text(item["link"]) or item["summary"]
+    material = json.dumps({"title": item["title"], "source": item["source"],
+                           "text": body}, ensure_ascii=False)
+    try:
+        post = llm.ask_json(cfg["models"]["writer_model"], cfg["writer_prompt"] + extra,
+                            f"Материал:\n{material}", POST_SCHEMA, cost,
+                            effort=cfg["models"].get("writer_effort"))
+    except Exception as e:
+        print(f"[warn] автор не справился с {item['link']}: {e}")
+        return None
+    if post["skip"]:
+        stats["skipped"] += 1
+        print(f"[info] автор пропустил (мало фактов): {item['title']}")
+        return None
+    draft = {"id": item["id"], "text": render(post, item, cfg, credit), "score": score,
+             "link": item["link"], "title": post["ru_title"]}
+    img_cfg = cfg.get("images", {})
+    if img_cfg.get("enabled") and images.available():
+        draft["image"] = images.make(post["image_prompt"], img_cfg)  # bytes или None
+        stats["images"] += bool(draft["image"])
+    return draft
+
+
+# ---------- Рубрики с партнёрами (например, «Авиация» с @Tashkent_SkyNews) ----------
+
+DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
+
+
+def _matches(rubric, item):
+    text = f"{item['title']} {item['summary']}".lower()
+    return any(k.lower() in text for k in rubric["keywords"])
+
+
+def remember_for_rubrics(cfg, state, fresh, score_of):
+    """Подходящие под рубрики материалы откладываем в запас на 3 дня."""
+    pool = state.setdefault("rubric_pool", {})
+    now = time.time()
+    for r in cfg.get("rubrics", []):
+        items = pool.setdefault(r["name"], [])
+        for i in fresh:
+            if _matches(r, i) and all(x["id"] != i["id"] for x in items):
+                items.append({**{k: i[k] for k in ("id", "title", "summary", "link", "source")},
+                              "score": score_of.get(i["id"], 5), "ts": now})
+        pool[r["name"]] = [x for x in items if now - x["ts"] < 3 * 86400][-30:]
+
+
+def rubric_draft(cfg, state, cost, stats, taken):
+    """В дни рубрики — один пост на её тему из запаса (если подходящая новость есть)."""
+    today = st.today()
+    weekday = DAYS[time.gmtime(time.time() + st.TZ_OFFSET).tm_wday]
+    done = state.setdefault("rubrics", {})
+    for r in cfg.get("rubrics", []):
+        if weekday not in r["days"] or done.get(r["name"], {}).get("last") == today:
+            continue
+        pool = sorted((x for x in state.get("rubric_pool", {}).get(r["name"], [])
+                       if x["id"] not in taken and x["id"] not in state.get("drafts", {})),
+                      key=lambda x: -x["score"])
+        for item in pool[:3]:
+            state["rubric_pool"][r["name"]] = [x for x in state["rubric_pool"][r["name"]]
+                                               if x["id"] != item["id"]]
+            draft = write(cfg, item, item["score"], cost, stats,
+                          extra=f"\n\nЭто пост рубрики «{r['name']}». {r.get('writer_note', '')}",
+                          credit=r.get("credit", ""))
+            if draft:
+                draft["rubric"] = r["name"]
+                done[r["name"]] = {"last": today}
+                st.event(state, "writer", f"рубрика «{r['name']}»: {draft['title']}")
+                return draft
+    return None
