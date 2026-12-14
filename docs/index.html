@@ -7,215 +7,260 @@
 <style>
   :root {
     color-scheme: dark;
-    --bg: #0f1115; --surface-1: #191919; --surface-2: #222326; --line: #2e3036;
-    --text-primary: #efefef; --text-secondary: #9c9c9c; --text-muted: #6f7178;
+    --bg: #05080f; --panel: rgba(13,20,33,.86); --panel-2: #111c2e; --line: #1d3350; --line-hot: #2f6ea8;
+    --text-primary: #e8f1ff; --text-secondary: #93a7c3; --text-muted: #5d6f8a;
     --series-1: #338ced; --series-neg: #eb6263;
     --seq-250: #84b9f3; --seq-400: #338ced; --seq-550: #1b64be; --seq-600: #1757ac;
     --good: #0aac23; --warning: #fbb315; --critical: #dc3c3d;
-    --accent: #338ced;
+    --cyan: #49c6ff; --glow: 0 0 18px rgba(73,198,255,.35);
+    --mono: ui-monospace, "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text-primary);
+  body { margin: 0; background: var(--bg); color: var(--text-primary); overflow-x: hidden;
          font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  header { display: flex; align-items: center; gap: 16px; padding: 16px 24px; border-bottom: 1px solid var(--line);
-           position: sticky; top: 0; background: rgba(15,17,21,.92); backdrop-filter: blur(8px); z-index: 20; }
-  header h1 { font-size: 18px; margin: 0; }
-  .tabs { display: flex; gap: 6px; margin-left: 16px; }
-  .tab { padding: 6px 12px; border-radius: 8px; color: var(--text-secondary); background: transparent; border: 1px solid var(--line); }
-  .tab.on { color: var(--text-primary); background: var(--surface-2); }
+  /* фон: сетка + медленная «развёртка» как на мониторах ЦУПа */
+  body::before { content: ""; position: fixed; inset: 0; z-index: -2;
+    background: radial-gradient(900px 500px at 15% -10%, rgba(51,140,237,.18), transparent 60%),
+                radial-gradient(700px 500px at 100% 0%, rgba(73,198,255,.10), transparent 60%),
+                linear-gradient(rgba(73,198,255,.045) 1px, transparent 1px) 0 0 / 40px 40px,
+                linear-gradient(90deg, rgba(73,198,255,.045) 1px, transparent 1px) 0 0 / 40px 40px, var(--bg); }
+  body::after { content: ""; position: fixed; left: 0; right: 0; height: 160px; z-index: -1; pointer-events: none;
+    background: linear-gradient(transparent, rgba(73,198,255,.06), transparent); animation: sweep 9s linear infinite; }
+  @keyframes sweep { from { top: -160px; } to { top: 100%; } }
+  .num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+  header { display: flex; align-items: center; gap: 14px; padding: 12px 24px; border-bottom: 1px solid var(--line);
+           position: sticky; top: 0; background: rgba(5,8,15,.82); backdrop-filter: blur(10px); z-index: 20; flex-wrap: wrap; }
+  header h1 { font-size: 16px; margin: 0; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; }
+  header h1 span { color: var(--cyan); text-shadow: var(--glow); }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tab { padding: 5px 11px; border-radius: 6px; color: var(--text-secondary); border: 1px solid var(--line); font-size: 13px; white-space: nowrap; }
+  .tab.on { color: var(--text-primary); border-color: var(--line-hot); box-shadow: inset 0 0 12px rgba(73,198,255,.15); }
   .tab small { color: var(--text-muted); }
-  .live { margin-left: auto; color: var(--text-secondary); font-size: 13px; display: flex; gap: 8px; align-items: center; }
-  .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--good); box-shadow: 0 0 0 0 rgba(10,172,35,.6); animation: pulse 2s infinite; }
-  @keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(10,172,35,0); } 100% { box-shadow: 0 0 0 0 rgba(10,172,35,0); } }
-  main { padding: 20px 24px 60px; max-width: 1400px; margin: 0 auto; display: grid; gap: 16px; }
-  .card { background: var(--surface-1); border: 1px solid var(--line); border-radius: 14px; padding: 16px; position: relative; }
-  .card h2 { font-size: 13px; margin: 0 0 12px; color: var(--text-secondary); font-weight: 600; letter-spacing: .02em; text-transform: uppercase; }
+  .live { margin-left: auto; color: var(--text-secondary); font-size: 12px; display: flex; gap: 10px; align-items: center; white-space: nowrap; }
+  .clock { font-family: var(--mono); color: var(--cyan); font-size: 15px; text-shadow: var(--glow); }
+  .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--good); animation: pulse 2s infinite; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(10,172,35,.6); } 70% { box-shadow: 0 0 0 10px rgba(10,172,35,0); } 100% { box-shadow: 0 0 0 0 rgba(10,172,35,0); } }
+
+  main { padding: 18px 24px 60px; max-width: 1440px; margin: 0 auto; display: grid; gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 16px; position: relative; min-width: 0;
+          clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px)); }
+  .card::before, .card::after { content: ""; position: absolute; width: 14px; height: 14px; border: 2px solid var(--cyan); opacity: .7; }
+  .card::before { top: -1px; left: -1px; border-right: 0; border-bottom: 0; }
+  .card::after { bottom: -1px; right: -1px; border-left: 0; border-top: 0; }
+  .card h2 { font-size: 12px; margin: 0 0 12px; color: var(--cyan); font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
   .card h2 small { text-transform: none; letter-spacing: 0; color: var(--text-muted); font-weight: 400; margin-left: 6px; }
   .grid { display: grid; gap: 16px; }
-  .g-kpi { grid-template-columns: repeat(6, 1fr); }
-  .g-2 { grid-template-columns: 2fr 1fr; }
-  .g-3 { grid-template-columns: repeat(3, 1fr); }
-  .g-11 { grid-template-columns: 1fr 1fr; }
-  @media (max-width: 1100px) { .g-kpi { grid-template-columns: repeat(3, 1fr); } .g-2, .g-3, .g-11 { grid-template-columns: 1fr; } }
-  @media (max-width: 600px) { .g-kpi { grid-template-columns: repeat(2, 1fr); } main { padding: 12px; } }
+  .g-kpi { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .g-2 { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .g-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .g-11 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 1150px) { .g-kpi { grid-template-columns: repeat(3, minmax(0, 1fr)); } .g-2, .g-3, .g-11 { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 600px) { .g-kpi { grid-template-columns: repeat(2, minmax(0, 1fr)); } main { padding: 12px; } }
 
   /* KPI */
-  .kpi .label { color: var(--text-secondary); font-size: 12px; }
-  .kpi .value { font-size: 30px; font-weight: 700; margin: 4px 0 2px; font-variant-numeric: tabular-nums; }
-  .kpi .sub { font-size: 12px; color: var(--text-secondary); }
+  .kpi .label { color: var(--text-secondary); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .value { font: 700 30px/1.15 var(--mono); margin: 6px 0 2px; text-shadow: 0 0 14px rgba(51,140,237,.35); white-space: nowrap; }
+  .kpi .sub { font-size: 12px; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .up { color: var(--good); } .down { color: var(--series-neg); }
-  .spark { margin-top: 8px; height: 28px; }
+  .spark { margin-top: 8px; height: 28px; display: block; }
 
-  /* Office */
-  .office { position: relative; aspect-ratio: 1000 / 430; border-radius: 12px; overflow: hidden;
-            background: radial-gradient(1200px 400px at 50% -10%, #1d2a44 0%, transparent 60%),
-                        repeating-linear-gradient(90deg, #15171c 0 49px, #181a20 49px 50px),
-                        repeating-linear-gradient(0deg, #15171c 0 49px, #181a20 49px 50px); }
-  .office svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .flow { fill: none; stroke: #2c3a55; stroke-width: 2; stroke-dasharray: 6 6; }
-  .flow.hot { stroke: #3c6bb0; animation: dash 1.2s linear infinite; }
-  @keyframes dash { to { stroke-dashoffset: -24; } }
-  .agent { position: absolute; transform: translate(-50%, -50%); width: 150px; text-align: center; cursor: pointer; }
-  .desk { margin: 0 auto; width: 92px; height: 92px; border-radius: 22px; background: linear-gradient(160deg, #262a33, #1b1e24);
-          border: 1px solid #333844; display: grid; place-items: center; position: relative; transition: transform .2s, border-color .2s; }
-  .agent:hover .desk { transform: translateY(-3px) scale(1.04); border-color: var(--accent); }
-  .face { font-size: 40px; animation: bob 3.2s ease-in-out infinite; display: inline-block; }
-  .agent.busy .face { animation: type .35s ease-in-out infinite alternate; }
-  .agent.busy .desk { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(51,140,237,.15), 0 0 28px rgba(51,140,237,.35); }
-  .agent.wait .desk { border-color: var(--warning); box-shadow: 0 0 24px rgba(251,179,21,.25); }
-  @keyframes bob { 50% { transform: translateY(-4px); } }
-  @keyframes type { from { transform: translateY(0) rotate(-3deg); } to { transform: translateY(-2px) rotate(3deg); } }
-  .laptop { position: absolute; bottom: -10px; right: -10px; font-size: 22px; }
-  .agent .name { margin-top: 8px; font-weight: 600; font-size: 13px; }
-  .state { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; color: var(--text-secondary); }
-  .state i { width: 7px; height: 7px; border-radius: 50%; background: var(--text-muted); }
-  .busy .state i { background: var(--accent); } .wait .state i { background: var(--warning); }
-  .bubble { position: absolute; bottom: 118px; left: 50%; transform: translateX(-50%) translateY(6px); width: 190px;
-            background: #f4f6fb; color: #15171c; font-size: 12px; padding: 7px 9px; border-radius: 10px; opacity: 0;
-            transition: opacity .35s, transform .35s; pointer-events: none; z-index: 5; }
-  .bubble::after { content: ""; position: absolute; left: 50%; bottom: -6px; border: 6px solid transparent; border-bottom: 0; border-top-color: #f4f6fb; transform: translateX(-50%); }
-  .bubble.show { opacity: 1; transform: translateX(-50%) translateY(0); }
-  @media (max-width: 900px) { .agent { width: 96px; } .desk { width: 58px; height: 58px; border-radius: 16px; } .face { font-size: 26px; }
-    .laptop { font-size: 14px; bottom: -6px; right: -6px; } .agent .name { font-size: 11px; margin-top: 4px; } .state { font-size: 10px; }
-    .bubble { bottom: 78px; width: 150px; font-size: 11px; } .node b { font-size: 22px; } }
+  /* Офис */
+  .office-wrap { overflow-x: auto; }
+  .office { position: relative; min-width: 940px; height: 440px; border-radius: 4px; overflow: hidden;
+            background: radial-gradient(800px 300px at 50% 0%, rgba(51,140,237,.16), transparent 70%),
+                        linear-gradient(180deg, #08101d, #060b14); border: 1px solid var(--line); }
+  .office > svg.links { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .flow { fill: none; stroke: #1d3350; stroke-width: 2; stroke-dasharray: 4 7; }
+  .flow.hot { stroke: var(--cyan); filter: drop-shadow(0 0 4px rgba(73,198,255,.7)); animation: dash 1s linear infinite; }
+  @keyframes dash { to { stroke-dashoffset: -22; } }
+  .agent { position: absolute; transform: translate(-50%, -50%); width: 160px; text-align: center; cursor: pointer; }
+  .agent .fig { width: 132px; height: 104px; display: block; margin: 0 auto; transition: transform .25s; }
+  .agent:hover .fig { transform: translateY(-4px) scale(1.06); }
+  .agent .name { font-weight: 700; font-size: 13px; letter-spacing: .04em; }
+  .agent .task { font-size: 11px; color: var(--text-secondary); margin-top: 2px; line-height: 1.3; height: 2.6em; overflow: hidden;
+                 display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; padding: 0 4px; }
+  .agent.busy .task { color: var(--cyan); } .agent.wait .task { color: var(--warning); }
+  .agent .halo { position: absolute; left: 50%; top: 50px; width: 120px; height: 34px; transform: translateX(-50%); border-radius: 50%;
+                 background: radial-gradient(closest-side, rgba(73,198,255,.0), transparent); pointer-events: none; }
+  .agent.busy .halo { background: radial-gradient(closest-side, rgba(73,198,255,.35), transparent); animation: halo 1.6s ease-in-out infinite; }
+  .agent.wait .halo { background: radial-gradient(closest-side, rgba(251,179,21,.35), transparent); animation: halo 1.6s ease-in-out infinite; }
+  @keyframes halo { 50% { opacity: .45; } }
+  .agent.ping .fig { animation: ping .9s ease-out; }
+  @keyframes ping { 30% { transform: translateY(-8px) scale(1.08); } }
   .node { position: absolute; transform: translate(-50%, -50%); text-align: center; font-size: 12px; color: var(--text-secondary); }
-  .node b { display: block; font-size: 30px; }
-  .packet { font-size: 16px; }
+  .node b { display: grid; place-items: center; width: 54px; height: 54px; margin: 0 auto 4px; font-size: 26px; border-radius: 50%;
+            border: 1px solid var(--line-hot); background: radial-gradient(circle, rgba(73,198,255,.18), transparent 70%); box-shadow: var(--glow); }
+  /* фигурки */
+  .fig .body { animation: breathe 3.6s ease-in-out infinite; transform-origin: 38px 78px; }
+  @keyframes breathe { 50% { transform: scaleY(1.035); } }
+  .fig .arm { transform-origin: 46px 60px; }
+  .busy .fig .arm, .cab .fig .arm { animation: typing .28s ease-in-out infinite alternate; }
+  @keyframes typing { from { transform: rotate(-6deg); } to { transform: rotate(8deg); } }
+  .fig .scr rect { animation: code 2.4s linear infinite; }
+  .busy .fig .scr rect, .cab .fig .scr rect { animation-duration: .8s; }
+  @keyframes code { 0% { transform: translateY(0); } 100% { transform: translateY(-8px); } }
+  .fig .head { animation: look 7s ease-in-out infinite; transform-origin: 38px 42px; }
+  @keyframes look { 0%, 70%, 100% { transform: rotate(0); } 78% { transform: rotate(-8deg); } 88% { transform: rotate(6deg); } }
 
-  /* Feed */
-  .feed { max-height: 430px; overflow: auto; display: grid; gap: 2px; }
-  .ev { display: grid; grid-template-columns: 28px 1fr auto; gap: 8px; padding: 7px 6px; border-radius: 8px; align-items: start; }
-  .ev:hover { background: var(--surface-2); }
+  /* Лента */
+  .feed { max-height: 330px; overflow: auto; display: grid; gap: 2px; }
+  .ev { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 8px; padding: 6px; border-radius: 4px; align-items: start; }
+  .ev:hover { background: rgba(73,198,255,.06); }
   .ev.new { animation: flash 1.6s ease-out; }
-  @keyframes flash { from { background: rgba(51,140,237,.25); } }
-  .ev .t { color: var(--text-muted); font-size: 12px; white-space: nowrap; }
-  .ev .who { font-size: 12px; color: var(--text-secondary); }
+  @keyframes flash { from { background: rgba(73,198,255,.25); } }
+  .ev .t { color: var(--text-muted); font: 11px var(--mono); white-space: nowrap; }
+  .ev .who { font-size: 11px; color: var(--text-muted); }
+  .ev div { overflow-wrap: anywhere; }
 
-  /* Charts */
+  /* Период */
+  .toolbar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .toolbar .title { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--cyan); }
+  .seg { display: inline-flex; border: 1px solid var(--line-hot); border-radius: 4px; overflow: hidden; }
+  .seg button { background: transparent; color: var(--text-secondary); border: 0; padding: 6px 14px; font: 12px var(--mono); cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--line); }
+  .seg button.on { background: rgba(73,198,255,.16); color: var(--text-primary); box-shadow: inset 0 -2px 0 var(--cyan); }
+  .toolbar .range { color: var(--text-muted); font: 12px var(--mono); }
+
+  /* Графики */
   .chart { width: 100%; height: 220px; display: block; }
-  .chart text { fill: var(--text-secondary); font-size: 11px; }
-  .chart .grid line { stroke: #2a2c31; }
+  .chart text { fill: var(--text-secondary); font-size: 11px; font-family: var(--mono); }
+  .chart .grid line { stroke: #16263c; }
   .chart .val { fill: var(--text-primary); font-size: 11px; font-weight: 600; }
-  .tip { position: fixed; z-index: 50; pointer-events: none; background: #f4f6fb; color: #15171c; padding: 7px 9px; border-radius: 8px;
-         font-size: 12px; box-shadow: 0 6px 24px rgba(0,0,0,.4); opacity: 0; transition: opacity .12s; max-width: 260px; }
+  .tip { position: fixed; z-index: 80; pointer-events: none; background: #0d1626; color: var(--text-primary); padding: 7px 10px; border-radius: 4px;
+         border: 1px solid var(--line-hot); font-size: 12px; box-shadow: 0 6px 24px rgba(0,0,0,.6), var(--glow); opacity: 0; transition: opacity .12s; max-width: 280px; }
   .legend { display: flex; gap: 14px; font-size: 12px; color: var(--text-secondary); margin: -4px 0 6px; }
-  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
 
-  /* Goals */
+  /* Цели */
   .goal { margin-bottom: 14px; }
-  .goal .row { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 5px; }
-  .goal .row b { font-variant-numeric: tabular-nums; }
-  .bar { height: 10px; background: var(--surface-2); border-radius: 6px; overflow: hidden; }
-  .bar > div { height: 100%; border-radius: 6px; transition: width 1s ease; }
-  .badge { font-size: 11px; padding: 1px 7px; border-radius: 10px; border: 1px solid currentColor; margin-left: 6px; }
+  .goal .row { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; margin-bottom: 5px; }
+  .goal .row b { font-family: var(--mono); white-space: nowrap; }
+  .bar { height: 8px; background: #0b1424; border: 1px solid var(--line); border-radius: 2px; overflow: hidden; }
+  .bar > div { height: 100%; transition: width 1s ease; box-shadow: 0 0 10px currentColor; }
+  .badge { font-size: 11px; padding: 0 7px; border-radius: 10px; border: 1px solid currentColor; margin-left: 6px; white-space: nowrap; }
 
-  /* Report */
-  .report h3 { font-size: 13px; margin: 12px 0 4px; }
+  .report h3 { font-size: 12px; margin: 12px 0 4px; letter-spacing: .06em; }
   .report ul { margin: 0; padding-left: 18px; color: var(--text-secondary); }
   .report .sum { font-size: 15px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .chip { background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; font-size: 12px; }
-  .partner { display: flex; justify-content: space-between; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
-  .partner:last-child { border-bottom: 0; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; font-size: 12px; }
+  .row-item { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+  .row-item > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+  .row-item > span:last-child { white-space: nowrap; }
+  .row-item:last-child { border-bottom: 0; }
   .muted { color: var(--text-muted); }
-  a { color: #6aabf1; text-decoration: none; }
+  a { color: #6fc3ff; text-decoration: none; }
 
-  /* Drawer */
-  .drawer { position: fixed; top: 0; right: 0; height: 100%; width: min(440px, 100%); background: var(--surface-1);
-            border-left: 1px solid var(--line); transform: translateX(105%); transition: transform .3s ease; z-index: 40;
-            padding: 22px; overflow: auto; box-shadow: -20px 0 60px rgba(0,0,0,.5); }
-  .drawer.open { transform: none; }
-  .drawer .close { position: absolute; top: 14px; right: 16px; background: none; border: 0; color: var(--text-secondary); font-size: 22px; cursor: pointer; }
-  .drawer .big { font-size: 54px; }
-  .drawer h3 { margin: 4px 0 2px; font-size: 20px; }
-  .drawer .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 14px 0; }
-  .drawer .stats div { background: var(--surface-2); border-radius: 10px; padding: 10px; }
-  .drawer .stats b { display: block; font-size: 20px; }
-  .drawer .stats span { font-size: 12px; color: var(--text-secondary); }
-  .btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 10px; background: var(--accent); color: #fff;
-         font-weight: 600; margin: 4px 6px 4px 0; }
-  .btn.ghost { background: var(--surface-2); color: var(--text-primary); border: 1px solid var(--line); }
-  .kv { font-size: 13px; color: var(--text-secondary); }
-  .kv b { color: var(--text-primary); font-weight: 500; }
-  .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.4); opacity: 0; pointer-events: none; transition: opacity .3s; z-index: 30; }
-  .scrim.open { opacity: 1; pointer-events: auto; }
+  /* Кабинет агента */
+  .cab { position: fixed; inset: 0; z-index: 60; background: rgba(3,6,12,.9); backdrop-filter: blur(6px); overflow: auto;
+         opacity: 0; pointer-events: none; transition: opacity .3s; }
+  .cab.open { opacity: 1; pointer-events: auto; }
+  .cab-in { max-width: 1280px; margin: 0 auto; padding: 20px 24px 40px; transform: scale(.97); transition: transform .35s; }
+  .cab.open .cab-in { transform: none; }
+  .cab-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .cab-top h2 { margin: 0; font-size: 20px; letter-spacing: .06em; }
+  .cab-top .role { color: var(--text-secondary); font-size: 13px; }
+  .iconbtn { background: transparent; border: 1px solid var(--line-hot); color: var(--text-primary); border-radius: 4px; padding: 6px 12px; cursor: pointer; font-size: 14px; }
+  .iconbtn:hover { box-shadow: var(--glow); }
+  .cab-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+  .cab-grid .scene-card { grid-row: span 2; }
+  @media (max-width: 1000px) { .cab-grid { grid-template-columns: minmax(0, 1fr); } .cab-grid .scene-card { grid-row: auto; } }
+  .scene { position: relative; height: 330px; border-radius: 4px; overflow: hidden; border: 1px solid var(--line);
+           background: linear-gradient(180deg, #0a1730 0%, #0b1426 62%, #0c1220 62%, #070b14 100%); }
+  .scene .sky { position: absolute; left: 8%; top: 8%; width: 46%; height: 42%; border: 2px solid #1d3350; border-radius: 4px; overflow: hidden;
+                background: linear-gradient(180deg, #0b2550, #12305e 70%, #2a3f6b); }
+  .scene .sky svg { position: absolute; bottom: 0; width: 100%; height: 70%; }
+  .scene .board { position: absolute; right: 7%; top: 9%; width: 30%; height: 40%; border: 2px solid #2b4466; background: #0e1b30; border-radius: 3px; padding: 8px;
+                  font: 10px/1.5 var(--mono); color: var(--text-secondary); overflow: hidden; }
+  .scene .board b { color: var(--cyan); }
+  .scene .big { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); width: 300px; height: 236px; }
+  .status-now { display: flex; gap: 10px; align-items: flex-start; margin-top: 12px; padding: 10px 12px; border: 1px solid var(--line-hot); border-radius: 4px;
+                background: rgba(73,198,255,.06); }
+  .status-now .dot { width: 9px; height: 9px; border-radius: 50%; margin-top: 5px; flex: none; background: var(--text-muted); }
+  .status-now.busy .dot { background: var(--cyan); box-shadow: var(--glow); animation: pulse 1.4s infinite; }
+  .status-now.wait .dot { background: var(--warning); }
+  .status-now b { display: block; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--text-secondary); }
+  .plan { list-style: none; margin: 0; padding: 0; }
+  .plan li { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; padding: 7px 0; border-bottom: 1px dashed var(--line); font-size: 13px; }
+  .plan li:last-child { border-bottom: 0; }
+  .plan .when { font: 12px var(--mono); color: var(--cyan); }
+  .chain { display: grid; grid-template-columns: minmax(0, 1fr) 30px minmax(0, 1fr) 30px minmax(0, 1fr); align-items: center; text-align: center; gap: 2px; font-size: 12px; }
+  .chain .c { border: 1px solid var(--line); border-radius: 4px; padding: 8px 4px; overflow-wrap: anywhere; }
+  .chain .c.me { border-color: var(--cyan); box-shadow: var(--glow); }
+  .chain .c i { display: block; font-style: normal; font-size: 22px; }
+  .chain .arr { color: var(--cyan); font-size: 18px; animation: nudge 1.2s ease-in-out infinite; }
+  @keyframes nudge { 50% { transform: translateX(3px); } }
+  .stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .stats div { border: 1px solid var(--line); border-radius: 4px; padding: 9px; min-width: 0; }
+  .stats b { display: block; font: 700 18px var(--mono); overflow-wrap: anywhere; }
+  .stats span { font-size: 11px; color: var(--text-secondary); }
+  .owner { display: flex; gap: 10px; align-items: center; padding: 6px 0; font-size: 13px; }
+  .owner i { font-style: normal; font-size: 24px; }
+  .btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 4px; background: var(--series-1); color: #fff;
+         font-weight: 600; margin: 4px 6px 4px 0; box-shadow: 0 0 16px rgba(51,140,237,.4); }
+  .btn.ghost { background: transparent; color: var(--text-primary); border: 1px solid var(--line-hot); box-shadow: none; }
 </style>
 </head>
 <body>
 <header>
-  <h1>🏭 Фабрика агентов</h1>
+  <h1><span>◆</span> Фабрика агентов</h1>
   <div class="tabs">
     <span class="tab on">📰 Новости UZ</span>
     <span class="tab">🎬 Сериалы <small>скоро</small></span>
     <span class="tab">📱 Приложения <small>скоро</small></span>
   </div>
-  <div class="live"><span class="pulse"></span><span id="updated">загрузка…</span></div>
+  <div class="live"><span class="pulse"></span><span id="updated">загрузка…</span><span class="clock" id="clock">--:--:--</span></div>
 </header>
 
 <main>
   <section class="grid g-kpi" id="kpis"></section>
 
-  <section class="grid g-2">
-    <div class="card">
-      <h2>Офис <small>нажмите на сотрудника — детали, настройки и чат</small></h2>
-      <div class="office" id="office"></div>
-    </div>
-    <div class="card">
-      <h2>Лента событий <small>кто что сделал</small></h2>
-      <div class="feed" id="feed"></div>
-    </div>
-  </section>
-
-  <section class="grid g-11">
-    <div class="card">
-      <h2>Подписчики <small>всего, по часам</small></h2>
-      <svg class="chart" id="ch-members"></svg>
-    </div>
-    <div class="card">
-      <h2>Подписки и отписки <small>по дням</small></h2>
-      <div class="legend"><span><i style="background:var(--series-1)"></i>подписались</span><span><i style="background:var(--series-neg)"></i>отписались</span></div>
-      <svg class="chart" id="ch-joins"></svg>
-    </div>
+  <section class="card">
+    <h2>Офис <small>нажмите на сотрудника — откроется его кабинет: что делает, что планирует, кому передаёт</small></h2>
+    <div class="office-wrap"><div class="office" id="office"></div></div>
   </section>
 
   <section class="grid g-3">
-    <div class="card">
-      <h2>Цели</h2>
-      <div id="goals"></div>
-    </div>
-    <div class="card">
-      <h2>Просмотры <small>за день</small></h2>
-      <svg class="chart" id="ch-views"></svg>
-    </div>
-    <div class="card">
-      <h2>Воронка за 7 дней <small>от новости до поста</small></h2>
-      <svg class="chart" id="ch-funnel"></svg>
-    </div>
+    <div class="card"><h2>Цели</h2><div id="goals"></div></div>
+    <div class="card"><h2>Лента событий <small>кто что сделал</small></h2><div class="feed" id="feed"></div></div>
+    <div class="card report" id="report"><h2>Итог дня от аналитика</h2></div>
   </section>
 
-  <section class="grid g-2">
-    <div class="card">
-      <h2>Просмотры по постам <small>последние 10 · пунктир — цель</small></h2>
-      <svg class="chart" id="ch-posts" style="height:300px"></svg>
+  <section class="toolbar">
+    <span class="title">Аналитика за период</span>
+    <div class="seg" id="period">
+      <button data-p="1">День</button><button data-p="7">7 дн</button><button data-p="14">14 дн</button>
+      <button data-p="30">30 дн</button><button data-p="90">90 дн</button><button data-p="0">Всё</button>
     </div>
+    <span class="range" id="range"></span>
+  </section>
+
+  <section class="grid g-kpi" id="pkpis"></section>
+
+  <section class="grid g-11">
+    <div class="card"><h2>Подписчики <small>всего</small></h2><svg class="chart" id="ch-members"></svg></div>
     <div class="card">
-      <h2>Взаимопиар</h2>
-      <div class="chips" id="growth-chips"></div>
-      <div id="partners" style="margin-top:10px"></div>
+      <h2>Подписки и отписки <small>по дням</small></h2>
+      <div class="legend"><span><i style="background:var(--series-1)"></i>подписались</span><span><i style="background:var(--series-neg)"></i>отписались</span></div>
+      <svg class="chart" id="ch-joins" style="height:200px"></svg>
     </div>
   </section>
 
   <section class="grid g-11">
-    <div class="card report" id="report"><h2>Итог дня от аналитика</h2></div>
-    <div class="card">
-      <h2>Черновики</h2>
-      <div id="drafts"></div>
-    </div>
+    <div class="card"><h2>Просмотры <small>по дням</small></h2><svg class="chart" id="ch-views"></svg></div>
+    <div class="card"><h2>Воронка <small>от новости до поста</small></h2><svg class="chart" id="ch-funnel"></svg></div>
   </section>
+
+  <section class="grid g-2">
+    <div class="card"><h2>Просмотры по постам <small>последние 10 за период · пунктир — цель</small></h2><svg class="chart" id="ch-posts" style="height:300px"></svg></div>
+    <div class="card"><h2>Взаимопиар</h2><div class="chips" id="growth-chips"></div><div id="partners" style="margin-top:10px"></div></div>
+  </section>
+
+  <section class="card"><h2>Черновики</h2><div id="drafts"></div></section>
 </main>
 
-<div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer"></aside>
+<div class="cab" id="cab"><div class="cab-in" id="cab-in"></div></div>
 <div class="tip" id="tip"></div>
 
 <script>
@@ -225,20 +270,29 @@ const CONFIG_EDIT = "https://github.com/Uyzo/agent-factory/edit/main/departments
 const ACTIONS = "https://github.com/Uyzo/agent-factory/actions";
 
 const AGENTS = {
-  manager:   { face: "👔", name: "Руководитель", role: "Координирует офис, отвечает на общие вопросы", x: 120, y: 330 },
-  collector: { face: "🛰️", name: "Сборщик", role: "Читает новостные сайты (RSS)", x: 95, y: 115 },
-  scorer:    { face: "🧐", name: "Отборщик", role: "Оценивает важность 1–10, убирает дубли", x: 265, y: 115 },
-  writer:    { face: "✍️", name: "Автор", role: "Пишет посты UZ+RU с цепляющей фразой, ведёт рубрики", x: 435, y: 115 },
-  artist:    { face: "🎨", name: "Художник", role: "Рисует иллюстрации FLUX.2", x: 605, y: 115 },
-  publisher: { face: "📣", name: "Публикатор", role: "Присылает черновики вам и публикует в канал", x: 775, y: 115 },
-  analyst:   { face: "📈", name: "Аналитик", role: "Подписчики, просмотры, цели, итоги дня и недели", x: 560, y: 330 },
-  growth:    { face: "🌱", name: "Агент роста", role: "Ищет каналы для взаимопиара, ведёт переписку", x: 345, y: 330 },
+  collector: { face: "🛰️", color: "#2f7fd6", name: "Сборщик", role: "Читает новостные сайты (RSS)", x: 90, y: 118 },
+  scorer:    { face: "🧐", color: "#7a5cd6", name: "Отборщик", role: "Оценивает важность 1–10, убирает дубли", x: 255, y: 118 },
+  writer:    { face: "✍️", color: "#d68a2f", name: "Автор", role: "Пишет посты UZ+RU с цепляющей фразой, ведёт рубрики", x: 420, y: 118 },
+  artist:    { face: "🎨", color: "#d6476f", name: "Художник", role: "Рисует иллюстрации к постам (FLUX.2)", x: 585, y: 118 },
+  publisher: { face: "📣", color: "#2fae8a", name: "Публикатор", role: "Присылает черновики вам и публикует в канал", x: 750, y: 118 },
+  analyst:   { face: "📈", color: "#3aa0c8", name: "Аналитик", role: "Подписчики, просмотры, цели, итоги дня и недели", x: 600, y: 322 },
+  growth:    { face: "🌱", color: "#5fae3a", name: "Агент роста", role: "Ищет каналы для взаимопиара, ведёт переписку", x: 395, y: 322 },
+  manager:   { face: "👔", color: "#8a96b0", name: "Руководитель", role: "Координирует офис, следит за целями, отвечает вам", x: 175, y: 322 },
 };
-const FLOWS = [["collector","scorer"],["scorer","writer"],["writer","artist"],["artist","publisher"],
-               ["publisher","channel"],["channel","analyst"],["growth","partners"],["manager","growth"],["analyst","manager"]];
-const NODES = { channel: { x: 920, y: 230, icon: "📢", label: "Канал" }, partners: { x: 790, y: 345, icon: "🤝", label: "Партнёры" } };
+const NODES = { you: { x: 905, y: 118, icon: "👤", label: "Вы" }, channel: { x: 905, y: 300, icon: "📢", label: "Канал" },
+                partners: { x: 790, y: 380, icon: "🤝", label: "Партнёры" } };
+const FLOWS = [["collector","scorer"],["scorer","writer"],["writer","artist"],["artist","publisher"],["publisher","you"],
+               ["you","channel"],["channel","analyst"],["analyst","manager"],["manager","growth"],["growth","partners"],["manager","you"]];
+// кто кому передаёт работу и кто отвечает
+const CHAIN = {
+  collector: ["🌐", "9 новостных сайтов", "scorer"], scorer: ["collector", null, "writer"], writer: ["scorer", null, "artist"],
+  artist: ["writer", null, "publisher"], publisher: ["artist", null, ["👤", "Вам на одобрение"]],
+  analyst: ["📢", "Канал: подписчики, просмотры", "manager"], growth: ["🔎", "Поиск каналов в Telegram", ["👤", "Вам — карточки"]],
+  manager: ["analyst", null, ["👤", "Вам — сводки и ответы"]],
+};
+const DAYS = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"], DAYS_RU = { mon: "пн", tue: "вт", wed: "ср", thu: "чт", fri: "пт", sat: "сб", sun: "вс" };
 
-let S = null, prevEvents = 0;
+let S = null, prevEvents = 0, PERIOD = (() => { try { return +(localStorage.period ?? 14); } catch { return 14; } })(), CAB = null;
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const nf = n => (n ?? 0).toLocaleString("ru-RU");
@@ -247,17 +301,26 @@ const ago = ts => { const m = Math.round((now() - ts) / 60);
   return m < 1 ? "только что" : m < 60 ? `${m} мин назад` : m < 1440 ? `${Math.round(m / 60)} ч назад` : `${Math.round(m / 1440)} дн назад`; };
 const tzDate = ts => new Date((ts + 5 * 3600) * 1000).toISOString().slice(0, 10);   // дата по Ташкенту
 const today = () => tzDate(now());
-const lastDays = n => [...Array(n)].map((_, i) => tzDate(now() - (n - 1 - i) * 86400));
+const daysBack = n => [...Array(n)].map((_, i) => tzDate(now() - (n - 1 - i) * 86400));
 const dd = d => d.slice(8) + "." + d.slice(5, 7);
+const hm = ts => new Date(ts * 1000).toLocaleTimeString("ru-RU", { hour: "2-digit", minute: "2-digit", timeZone: "Asia/Tashkent" });
+const when = ts => { if (ts <= now() + 60) return "скоро";
+  const d = tzDate(ts); if (d === today()) return hm(ts);
+  if (d === tzDate(now() + 86400)) return "завтра " + hm(ts);
+  return dd(d) + " " + hm(ts); };
+const sum = (a, f) => a.reduce((x, y) => x + (f(y) || 0), 0);
+
+/* ---------- часы ---------- */
+setInterval(() => $("clock").textContent = new Date().toLocaleTimeString("ru-RU", { timeZone: "Asia/Tashkent" }) + " TAS", 1000);
 
 /* ---------- tooltip ---------- */
 const tip = $("tip");
 function showTip(e, html) { tip.innerHTML = html; tip.style.opacity = 1;
-  const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8), y = e.clientY + 14;
+  const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8), y = Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8);
   tip.style.left = x + "px"; tip.style.top = y + "px"; }
 const hideTip = () => tip.style.opacity = 0;
 
-/* ---------- chart helpers (SVG, без библиотек) ---------- */
+/* ---------- графики (SVG, без библиотек) ---------- */
 function frame(svg) { const r = svg.getBoundingClientRect(); svg.setAttribute("viewBox", `0 0 ${r.width} ${r.height}`); return [r.width, r.height]; }
 function niceMax(v) { if (v <= 5) return 5; const p = 10 ** Math.floor(Math.log10(v)); return Math.ceil(v / p) * p; }
 function yGrid(h, pad, max, w, ticks = 4) {
@@ -266,7 +329,8 @@ function yGrid(h, pad, max, w, ticks = 4) {
     g += `<line x1="${pad.l}" x2="${w - pad.r}" y1="${y}" y2="${y}"/><text x="${pad.l - 6}" y="${y + 4}" text-anchor="end">${nf(Math.round(v))}</text>`; }
   return g + `</g>`;
 }
-function empty(svg, text) { const [w, h] = frame(svg); svg.innerHTML = `<text x="${w / 2}" y="${h / 2}" text-anchor="middle">${text}</text>`; }
+function empty(svg, text) { const [w, h] = frame(svg); svg.onmousemove = null;
+  svg.innerHTML = `<text x="${w / 2}" y="${h / 2}" text-anchor="middle">${text}</text>`; }
 
 function lineChart(svg, pts, { unit = "" } = {}) {
   if (pts.length < 2) return empty(svg, "Данные копятся — точки появляются раз в час");
@@ -276,293 +340,392 @@ function lineChart(svg, pts, { unit = "" } = {}) {
   const hi = lo + Math.max(4, Math.ceil((Math.max(...vals) + 1 - lo) / 4) * 4);
   const X = t => pad.l + (w - pad.l - pad.r) * (t - minT) / Math.max(1, maxT - minT);
   const Y = v => h - pad.b - (h - pad.t - pad.b) * (v - lo) / Math.max(1, hi - lo);
-  let s = `<g class="grid">`;
+  let s = `<defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#338ced" stop-opacity=".35"/><stop offset="1" stop-color="#338ced" stop-opacity="0"/></linearGradient></defs><g class="grid">`;
   for (let i = 0; i <= 4; i++) { const v = lo + (hi - lo) * i / 4, y = Y(v);
     s += `<line x1="${pad.l}" x2="${w - pad.r}" y1="${y}" y2="${y}"/><text x="${pad.l - 6}" y="${y + 4}" text-anchor="end">${nf(Math.round(v))}</text>`; }
   s += `</g>`;
-  const days = Math.max(1, (maxT - minT) / 86400), step = Math.ceil(days / 6) * 86400;
-  for (let t = minT; t <= maxT; t += step) s += `<text x="${X(t)}" y="${h - 6}" text-anchor="middle">${dd(tzDate(t))}</text>`;
+  const span = maxT - minT, step = span < 2 * 86400 ? Math.max(3600, Math.ceil(span / 6 / 3600) * 3600) : Math.ceil(span / 86400 / 6) * 86400;
+  for (let t = minT; t <= maxT; t += step) s += `<text x="${X(t)}" y="${h - 6}" text-anchor="middle">${span < 2 * 86400 ? hm(t) : dd(tzDate(t))}</text>`;
   const d = pts.map((p, i) => `${i ? "L" : "M"}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join("");
-  s += `<path d="${d} L${X(maxT)},${h - pad.b} L${X(minT)},${h - pad.b}Z" fill="var(--series-1)" opacity=".12"/>`;
-  s += `<path d="${d}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round"/>`;
-  const last = pts[pts.length - 1];
-  s += `<circle cx="${X(last[0])}" cy="${Y(last[1])}" r="5" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="2"/>`;
+  s += `<path d="${d} L${X(maxT)},${h - pad.b} L${X(minT)},${h - pad.b}Z" fill="url(#lg)"/>`;
+  s += `<path d="${d}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round" style="filter:drop-shadow(0 0 4px rgba(51,140,237,.8))"/>`;
+  const first = pts[0], last = pts[pts.length - 1];
+  s += `<text class="val" x="${X(first[0]) + 2}" y="${Y(first[1]) - 8}">${nf(first[1])}</text>`;
+  s += `<circle cx="${X(last[0])}" cy="${Y(last[1])}" r="5" fill="var(--series-1)" stroke="#05080f" stroke-width="2"><animate attributeName="r" values="5;7;5" dur="2s" repeatCount="indefinite"/></circle>`;
   s += `<text class="val" x="${X(last[0]) + 8}" y="${Y(last[1]) + 4}">${nf(last[1])}</text>`;
-  s += `<line id="xh" y1="${pad.t}" y2="${h - pad.b}" stroke="#555" stroke-dasharray="3 3" visibility="hidden"/>`;
+  s += `<line class="xh" y1="${pad.t}" y2="${h - pad.b}" stroke="#49c6ff" stroke-dasharray="3 3" visibility="hidden"/>`;
   s += `<rect x="${pad.l}" y="0" width="${w - pad.l - pad.r}" height="${h}" fill="transparent"/>`;
   svg.innerHTML = s;
-  const xh = svg.querySelector("#xh");
+  const xh = svg.querySelector(".xh");
   svg.onmousemove = e => { const r = svg.getBoundingClientRect(), mx = e.clientX - r.left;
     let best = pts[0]; for (const p of pts) if (Math.abs(X(p[0]) - mx) < Math.abs(X(best[0]) - mx)) best = p;
     xh.setAttribute("x1", X(best[0])); xh.setAttribute("x2", X(best[0])); xh.setAttribute("visibility", "visible");
-    const dt = new Date(best[0] * 1000).toLocaleString("ru-RU", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Tashkent" });
-    showTip(e, `<b>${nf(best[1])}</b> ${unit}<br>${dt}`); };
+    showTip(e, `<b class="num">${nf(best[1])}</b> ${unit}<br>${dd(tzDate(best[0]))} ${hm(best[0])}`); };
   svg.onmouseleave = () => { hideTip(); xh.setAttribute("visibility", "hidden"); };
 }
 
-function barChart(svg, items, { color = "var(--series-1)", unit = "", target = null } = {}) {
-  // items: [{label, value, tip}]
-  if (!items.some(i => i.value)) return empty(svg, "Пока нет данных — появятся с первыми просмотрами");
+function barChart(svg, items, { unit = "", target = null } = {}) {
+  if (!items.some(i => i.value)) return empty(svg, "Пока нет данных за этот период");
   const [w, h] = frame(svg), pad = { l: 34, r: 8, t: 18, b: 24 };
   const max = niceMax(Math.max(...items.map(i => i.value), target || 0));
-  const bw = (w - pad.l - pad.r) / items.length, Y = v => h - pad.b - (h - pad.t - pad.b) * v / max;
+  const bw = (w - pad.l - pad.r) / items.length, Y = v => h - pad.b - (h - pad.t - pad.b) * v / max, gap = bw > 10 ? 2 : 1;
   let s = yGrid(h, pad, max, w);
-  items.forEach((it, i) => { const x = pad.l + i * bw + 2, bh = h - pad.b - Y(it.value), wd = Math.max(2, bw - 4);
-    if (it.value) s += `<path d="M${x},${h - pad.b}V${Y(it.value) + 4}q0,-4 4,-4h${wd - 8}q4,0 4,4V${h - pad.b}Z" fill="${color}"/>`;
-    if (it.value && bw > 18) s += `<text class="val" x="${x + wd / 2}" y="${Y(it.value) - 5}" text-anchor="middle">${nf(it.value)}</text>`;
+  items.forEach((it, i) => { const x = pad.l + i * bw + gap, wd = Math.max(1, bw - 2 * gap), r = Math.min(4, wd / 2);
+    if (it.value) s += `<path d="M${x},${h - pad.b}V${Y(it.value) + r}q0,-${r} ${r},-${r}h${wd - 2 * r}q${r},0 ${r},${r}V${h - pad.b}Z" fill="var(--series-1)"/>`;
+    if (it.value && bw > 22) s += `<text class="val" x="${x + wd / 2}" y="${Y(it.value) - 5}" text-anchor="middle">${nf(it.value)}</text>`;
     if (i % Math.ceil(items.length / 8) === 0 || i === items.length - 1) s += `<text x="${x + wd / 2}" y="${h - 6}" text-anchor="middle">${it.label}</text>`;
     s += `<rect data-i="${i}" x="${pad.l + i * bw}" y="${pad.t}" width="${bw}" height="${h - pad.t - pad.b}" fill="transparent"/>`; });
   if (target) s += `<line x1="${pad.l}" x2="${w - pad.r}" y1="${Y(target)}" y2="${Y(target)}" stroke="var(--warning)" stroke-dasharray="5 4"/>
                     <text x="${w - pad.r}" y="${Y(target) - 4}" text-anchor="end" style="fill:var(--warning)">цель ${nf(target)}</text>`;
-  svg.innerHTML = s;
+  svg.innerHTML = s; svg.onmousemove = null;
   svg.querySelectorAll("rect[data-i]").forEach(r => { const it = items[+r.dataset.i];
-    r.onmousemove = e => showTip(e, it.tip || `<b>${nf(it.value)}</b> ${unit}<br>${it.label}`); r.onmouseleave = hideTip; });
+    r.onmousemove = e => showTip(e, it.tip || `<b class="num">${nf(it.value)}</b> ${unit}<br>${it.label}`); r.onmouseleave = hideTip; });
 }
 
 function divergingChart(svg, days) {
-  // days: [{date, up, down}]
-  if (!days.some(d => d.up || d.down)) return empty(svg, "Подписки/отписки начнут считаться с этого дня");
+  if (!days.some(d => d.up || d.down)) return empty(svg, "Подписки и отписки считаются с 14.12 — пока событий не было");
   const [w, h] = frame(svg), pad = { l: 34, r: 8, t: 16, b: 24 };
   const max = niceMax(Math.max(...days.map(d => Math.max(d.up, d.down)), 1));
   const mid = pad.t + (h - pad.t - pad.b) / 2, k = (h - pad.t - pad.b) / 2 / max, bw = (w - pad.l - pad.r) / days.length;
-  let s = `<g class="grid"><line x1="${pad.l}" x2="${w - pad.r}" y1="${mid}" y2="${mid}" style="stroke:#555"/>
+  let s = `<g class="grid"><line x1="${pad.l}" x2="${w - pad.r}" y1="${mid}" y2="${mid}" style="stroke:#2b4466"/>
            <text x="${pad.l - 6}" y="${pad.t + 4}" text-anchor="end">+${max}</text><text x="${pad.l - 6}" y="${mid + 4}" text-anchor="end">0</text>
            <text x="${pad.l - 6}" y="${h - pad.b + 4}" text-anchor="end">−${max}</text></g>`;
-  days.forEach((d, i) => { const x = pad.l + i * bw + 2, wd = Math.max(2, bw - 4);
-    if (d.up) s += `<path d="M${x},${mid - 1}V${mid - d.up * k + 3}q0,-3 3,-3h${wd - 6}q3,0 3,3V${mid - 1}Z" fill="var(--series-1)"/>
-                    <text class="val" x="${x + wd / 2}" y="${mid - d.up * k - 4}" text-anchor="middle">+${d.up}</text>`;
-    if (d.down) s += `<path d="M${x},${mid + 1}V${mid + d.down * k - 3}q0,3 3,3h${wd - 6}q3,0 3,-3V${mid + 1}Z" fill="var(--series-neg)"/>
-                      <text class="val" x="${x + wd / 2}" y="${mid + d.down * k + 13}" text-anchor="middle">−${d.down}</text>`;
-    if (i % 2 === 0 || i === days.length - 1) s += `<text x="${x + wd / 2}" y="${h - 6}" text-anchor="middle">${dd(d.date)}</text>`;
+  days.forEach((d, i) => { const gap = bw > 10 ? 2 : 1, x = pad.l + i * bw + gap, wd = Math.max(1, bw - 2 * gap), r = Math.min(3, wd / 2);
+    if (d.up) s += `<path d="M${x},${mid - 1}V${mid - d.up * k + r}q0,-${r} ${r},-${r}h${wd - 2 * r}q${r},0 ${r},${r}V${mid - 1}Z" fill="var(--series-1)"/>`
+                + (bw > 22 ? `<text class="val" x="${x + wd / 2}" y="${mid - d.up * k - 4}" text-anchor="middle">+${d.up}</text>` : "");
+    if (d.down) s += `<path d="M${x},${mid + 1}V${mid + d.down * k - r}q0,${r} ${r},${r}h${wd - 2 * r}q${r},0 ${r},-${r}V${mid + 1}Z" fill="var(--series-neg)"/>`
+                + (bw > 22 ? `<text class="val" x="${x + wd / 2}" y="${mid + d.down * k + 13}" text-anchor="middle">−${d.down}</text>` : "");
+    if (i % Math.ceil(days.length / 8) === 0 || i === days.length - 1) s += `<text x="${x + wd / 2}" y="${h - 6}" text-anchor="middle">${dd(d.date)}</text>`;
     s += `<rect data-i="${i}" x="${pad.l + i * bw}" y="${pad.t}" width="${bw}" height="${h - pad.t - pad.b}" fill="transparent"/>`; });
-  svg.innerHTML = s;
+  svg.innerHTML = s; svg.onmousemove = null;
   svg.querySelectorAll("rect[data-i]").forEach(r => { const d = days[+r.dataset.i];
-    r.onmousemove = e => showTip(e, `<b>${dd(d.date)}</b><br>подписались: +${d.up}<br>отписались: −${d.down}<br>итог: ${d.up - d.down >= 0 ? "+" : ""}${d.up - d.down}`);
+    r.onmousemove = e => showTip(e, `<b>${dd(d.date)}</b><br>подписались: +${d.up}${d.added ? ` (из них добавил админ: ${d.added})` : ""}<br>отписались: −${d.down}<br>итог: ${d.up - d.down >= 0 ? "+" : ""}${d.up - d.down}`);
     r.onmouseleave = hideTip; });
 }
 
 function hbarChart(svg, items, { target = null, colors = null } = {}) {
-  // items: [{label, value, tip}]
   if (!items.length) return empty(svg, "Пока пусто");
   const [w, h] = frame(svg), pad = { l: 8, r: 54, t: 6, b: 6 };
   const max = niceMax(Math.max(...items.map(i => i.value), target || 0, 1));
   const rh = (h - pad.t - pad.b) / items.length, X = v => pad.l + (w - pad.l - pad.r) * v / max;
+  const maxChars = Math.max(12, Math.floor((w - pad.l - pad.r) / 7));
   let s = "";
-  items.forEach((it, i) => { const y = pad.t + i * rh, bh = Math.min(22, rh * .5), by = y + rh - bh - 2;
-    s += `<text x="${pad.l}" y="${by - 4}" style="fill:var(--text-primary)">${esc(it.label)}</text>`;
-    s += `<rect x="${pad.l}" y="${by}" width="${w - pad.l - pad.r}" height="${bh}" rx="4" fill="var(--surface-2)"/>`;
-    if (it.value) s += `<rect x="${pad.l}" y="${by}" width="${Math.max(4, X(it.value) - pad.l)}" height="${bh}" rx="4" fill="${colors ? colors[i] : "var(--series-1)"}"/>`;
+  items.forEach((it, i) => { const y = pad.t + i * rh, bh = Math.min(20, rh * .45), by = y + rh - bh - 3;
+    const label = it.label.length > maxChars ? it.label.slice(0, maxChars - 1) + "…" : it.label;
+    s += `<text x="${pad.l}" y="${by - 4}" style="fill:var(--text-primary);font-family:inherit">${esc(label)}</text>`;
+    s += `<rect x="${pad.l}" y="${by}" width="${w - pad.l - pad.r}" height="${bh}" rx="3" fill="#0b1424"/>`;
+    if (it.value) s += `<rect x="${pad.l}" y="${by}" width="${Math.max(4, X(it.value) - pad.l)}" height="${bh}" rx="3" fill="${colors ? colors[i] : "var(--series-1)"}"/>`;
     s += `<text class="val" x="${Math.max(X(it.value), pad.l) + 6}" y="${by + bh - 5}">${nf(it.value)}</text>`;
     s += `<rect data-i="${i}" x="0" y="${y}" width="${w}" height="${rh}" fill="transparent"/>`; });
   if (target) s += `<line x1="${X(target)}" x2="${X(target)}" y1="${pad.t}" y2="${h - pad.b}" stroke="var(--warning)" stroke-dasharray="5 4"/>`;
-  svg.innerHTML = s;
+  svg.innerHTML = s; svg.onmousemove = null;
   svg.querySelectorAll("rect[data-i]").forEach(r => { const it = items[+r.dataset.i];
-    r.onmousemove = e => showTip(e, it.tip || `${esc(it.label)}<br><b>${nf(it.value)}</b>`); r.onmouseleave = hideTip; });
+    r.onmousemove = e => showTip(e, it.tip || `${esc(it.label)}<br><b class="num">${nf(it.value)}</b>`); r.onmouseleave = hideTip; });
 }
 
 function spark(vals) {
-  if (vals.length < 2) return "";
+  if (vals.length < 2) return `<svg class="spark"></svg>`;
   const w = 160, h = 28, max = Math.max(...vals), min = Math.min(...vals);
   const d = vals.map((v, i) => `${i ? "L" : "M"}${(w * i / (vals.length - 1)).toFixed(1)},${(h - 3 - (h - 6) * (v - min) / Math.max(1, max - min)).toFixed(1)}`).join("");
-  return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" width="100%"><path d="${d}" fill="none" stroke="var(--series-1)" stroke-width="2"/></svg>`;
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" width="100%"><path d="${d}" fill="none" stroke="var(--series-1)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
 }
 
 /* ---------- данные ---------- */
 function derive(s) {
   const members = s.members || [], daily = s.daily || {}, t = today();
   const membersNow = members.length ? members[members.length - 1][1] : null;
-  const days14 = lastDays(14).map(d => ({ date: d, ...(daily[d] || {}) }));
-  const dToday = daily[t] || {};
-  const startToday = members.find(m => tzDate(m[0]) === t);
   const posts = Object.entries(s.posts_stats || {}).map(([id, p]) => ({ id: +id, ...p })).sort((a, b) => b.id - a.id);
-  const week = now() - 7 * 86400;
-  const runs7 = (s.runs || []).filter(r => r.ts >= week);
-  const pub7 = (s.posts || []).filter(p => p.ts >= week).length
-            || Object.values(s.drafts || {}).filter(d => d.status === "published" && d.created >= week).length;
-  const lastEv = {};
-  (s.events || []).forEach(e => lastEv[e.agent] = e);
-  return { members, membersNow, days14, dToday, startToday, posts, runs7, pub7, lastEv,
+  const lastEv = {}; (s.events || []).forEach(e => lastEv[e.agent] = e);
+  return { s, members, membersNow, daily, dToday: daily[t] || {}, posts, lastEv,
            pending: Object.values(s.drafts || {}).filter(d => d.status === "pending").length,
            month: Object.values(s.costs || {}).pop() || {}, goals: s.goals || {}, cfg: s.cfg || {} };
 }
+// окно периода: дни и метка времени начала
+function windowOf(D) {
+  const first = Math.min(...Object.keys(D.daily).map(d => Date.parse(d) / 1000), D.members[0]?.[0] ?? now(), now());
+  const avail = Math.max(1, Math.ceil((now() - first) / 86400) + 1);
+  const n = PERIOD ? PERIOD : Math.max(7, avail);
+  const days = daysBack(n), from = Date.parse(days[0] + "T00:00:00+05:00") / 1000;
+  return { n, days, from };
+}
 
-function renderKpis(s, D) {
+function renderKpis(D) {
   const g = D.goals, joined = D.dToday.joined || 0, left = D.dToday.left || 0;
-  const views7 = D.days14.slice(-7).map(d => d.views || 0);
-  const avgViews = D.posts.slice(0, 10).reduce((a, p) => a + (p.views || 0), 0) / Math.max(1, Math.min(10, D.posts.length));
+  const avgViews = sum(D.posts.slice(0, 10), p => p.views) / Math.max(1, Math.min(10, D.posts.length));
   const tile = (label, value, sub, sp = "") => `<div class="card kpi"><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${sub}</div>${sp}</div>`;
   const pct = g.subscribers_target ? Math.round(100 * (D.membersNow || 0) / g.subscribers_target) : null;
   $("kpis").innerHTML =
-    tile("👥 Подписчики", nf(D.membersNow ?? "—"),
-         pct != null ? `${pct}% от цели ${nf(g.subscribers_target)}` : "", spark(D.members.slice(-48).map(m => m[1]))) +
+    tile("👥 Подписчики сейчас", nf(D.membersNow ?? "—"), pct != null ? `${pct}% от цели ${nf(g.subscribers_target)}` : "", spark(D.members.slice(-48).map(m => m[1]))) +
     tile("➕ Сегодня", `<span class="up">+${joined}</span> <span class="down" style="font-size:20px">−${left}</span>`,
          g.new_per_day ? `цель +${g.new_per_day}/день${g.need_per_day ? ` · нужно ≈${g.need_per_day}` : ""}` : "по событиям Telegram") +
-    tile("👁 Просмотры сегодня", nf(D.dToday.views || 0), `за 7 дней: ${nf(views7.reduce((a, b) => a + b, 0))}`, spark(views7)) +
-    tile("📊 Просмотров на пост", nf(Math.round(avgViews)), g.views_per_post ? `цель ${g.views_per_post} · последние 10` : "последние 10 постов") +
+    tile("👁 Просмотры сегодня", nf(D.dToday.views || 0), "все посты канала", spark(daysBack(7).map(d => D.daily[d]?.views || 0))) +
+    tile("📊 Просмотров на пост", nf(Math.round(avgViews)), g.views_per_post ? `цель ${g.views_per_post} · последние 10` : "последние 10") +
     tile("📰 Постов сегодня", nf(D.dToday.published || 0), `${g.posts_per_day ? `цель ${g.posts_per_day} · ` : ""}ждут вас: ${D.pending}`) +
     tile("💰 Расход за месяц", `$${(D.month.usd || 0).toFixed(3)}`, `${D.month.calls || 0} запросов к ИИ`);
 }
 
-/* ---------- офис ---------- */
-function agentState(key, D) {
-  const ev = D.lastEv[key];
-  if (key === "publisher" && D.pending) return ["wait", `ждёт вас: ${D.pending}`];
-  if (ev && now() - ev.ts < 30 * 60) return ["busy", "работает"];
-  return ["", ev ? `был ${ago(ev.ts)}` : "на месте"];
+function renderPeriodKpis(D, W) {
+  const dl = W.days.map(d => D.daily[d] || {});
+  const joined = sum(dl, d => d.joined), left = sum(dl, d => d.left), added = sum(dl, d => d.added);
+  const views = sum(dl, d => d.views), pub = sum(dl, d => d.published);
+  const m = D.members.filter(x => x[0] >= W.from), delta = m.length > 1 ? m[m.length - 1][1] - m[0][1] : 0;
+  const pp = D.posts.filter(p => !p.date || Date.parse(p.date) / 1000 >= W.from);
+  const t = (label, value, sub) => `<div class="card kpi"><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${sub}</div></div>`;
+  $("pkpis").innerHTML =
+    t("Δ подписчиков", `<span class="${delta >= 0 ? "up" : "down"}">${delta >= 0 ? "+" : ""}${delta}</span>`, `по замерам за ${W.n} дн`) +
+    t("Подписались", `+${joined}`, added ? `из них добавил админ: ${added}` : "по ссылке, поиску, репостам") +
+    t("Отписались", `−${left}`, joined ? `отток ${Math.round(100 * left / joined)}% от пришедших` : "—") +
+    t("Просмотров", nf(views), `≈${nf(Math.round(views / W.n))} в день`) +
+    t("Постов", nf(pub), `≈${(pub / W.n).toFixed(1)} в день`) +
+    t("Лучший пост", nf(Math.max(0, ...pp.map(p => p.views || 0))), "просмотров за период");
+  $("range").textContent = `${dd(W.days[0])} — ${dd(W.days[W.days.length - 1])}`;
 }
-const pos = k => AGENTS[k] || NODES[k];
 
+/* ---------- фигурка сотрудника ---------- */
+function figure(a, cls = "fig") {
+  return `<svg class="${cls}" viewBox="0 0 132 104" aria-hidden="true">
+    <ellipse cx="66" cy="96" rx="56" ry="6" fill="rgba(73,198,255,.08)"/>
+    <rect x="16" y="46" width="8" height="40" rx="3" fill="#1a2a42"/>
+    <g class="body"><rect x="22" y="54" width="32" height="30" rx="13" fill="${a.color}"/>
+      <rect x="22" y="54" width="32" height="30" rx="13" fill="url(#shine)"/></g>
+    <g class="head"><circle cx="38" cy="40" r="15" fill="#122038" stroke="${a.color}" stroke-width="2"/>
+      <text x="38" y="47" text-anchor="middle" font-size="19">${a.face}</text></g>
+    <line class="arm" x1="46" y1="62" x2="66" y2="70" stroke="${a.color}" stroke-width="7" stroke-linecap="round"/>
+    <rect x="8" y="76" width="116" height="7" rx="3" fill="#24364f"/><rect x="14" y="83" width="5" height="13" fill="#1a2a42"/><rect x="113" y="83" width="5" height="13" fill="#1a2a42"/>
+    <rect x="62" y="72" width="22" height="4" rx="2" fill="#3a5170"/>
+    <rect x="76" y="36" width="44" height="32" rx="3" fill="#081222" stroke="#2f6ea8" stroke-width="2"/>
+    <svg x="79" y="39" width="38" height="26"><g class="scr" fill="${a.color}" opacity=".85">
+      ${[0, 1, 2, 3, 4].map(i => `<rect x="2" y="${3 + i * 8}" width="${10 + (i * 13) % 24}" height="3" rx="1"/><rect x="${16 + (i * 7) % 12}" y="${3 + i * 8}" width="${6 + (i * 5) % 10}" height="3" rx="1" opacity=".5"/>`).join("")}
+    </g></svg>
+    <rect x="94" y="68" width="8" height="8" fill="#24364f"/>
+  </svg>`;
+}
+
+/* ---------- планы, эффективность ---------- */
+function plan(k, D) {
+  const s = D.s, c = D.cfg, out = [];
+  const nextCollect = (s.last_collect || now()) + (c.collect_every_hours || 3) * 3600;
+  const nextMetric = (s.metrics?.last || now()) + 3600;
+  const dh = c.daily_hour || 21, todayAt = Date.parse(today() + `T${String(dh).padStart(2, "0")}:00:00+05:00`) / 1000;
+  const nextDaily = s.analyst?.daily_last === today() ? todayAt + 86400 : todayAt;
+  const rubricNext = r => { for (let i = 0; i < 8; i++) { const ts = now() + i * 86400, d = tzDate(ts);
+      const wd = DAYS[new Date(d + "T12:00:00Z").getUTCDay()];
+      if (r.days.includes(wd) && !(i === 0 && s.rubrics?.[r.name]?.last === d)) return [d, wd]; } };
+  if (["collector", "scorer", "writer", "artist"].includes(k)) {
+    const what = { collector: `прочитать ${c.sources || ""} сайтов`, scorer: "оценить свежие новости", writer: `написать до ${c.max_drafts_per_run || 3} постов`, artist: "нарисовать иллюстрации" }[k];
+    out.push([when(nextCollect), `${what} (сбор раз в ${c.collect_every_hours || 3} ч)`]);
+    out.push([when(nextCollect + (c.collect_every_hours || 3) * 3600), "следующий цикл"]);
+  }
+  if (k === "writer") (c.rubrics || []).forEach(r => { const n = rubricNext(r);
+    if (n) out.push([n[0] === today() ? "сегодня" : `${DAYS_RU[n[1]]} ${dd(n[0])}`, `рубрика «${r.name}» — 1 пост (${r.days.map(x => DAYS_RU[x]).join("/")})`]); });
+  if (k === "publisher") { out.push(["сразу", D.pending ? `опубликовать ${D.pending} черновик(а) после вашего ✅` : "ждёт новые черновики от художника"]);
+    out.push([when(nextCollect), "прислать вам новые черновики"]); }
+  if (k === "analyst") { out.push([when(nextMetric), "замер подписчиков и просмотров (раз в час)"]);
+    out.push([when(nextDaily), "итог дня с планом на завтра"]);
+    if (s.analyst?.last_run) out.push([when(s.analyst.last_run + 7 * 86400), "недельный отчёт"]); }
+  if (k === "growth") { const g = s.growth || {}, every = c.growth?.every_days || 7;
+    out.push([g.last_run ? when(g.last_run + every * 86400) : "скоро", `найти ${c.growth?.per_week || 10} новых каналов для взаимопиара`]);
+    const sent = Object.values(g.contacts || {}).filter(x => x.status === "sent").length;
+    if (sent) out.push(["по ответу", `помочь с перепиской: ждём ответа от ${sent}`]);
+    out.push(["по команде", "/growth N — найти N каналов прямо сейчас"]); }
+  if (k === "manager") { out.push([when(nextDaily), "проверить, достигаем ли целей дня"]);
+    out.push(["всегда", "отвечать вам в чате бота (/agents)"]); }
+  return out;
+}
+function nowDoing(k, D) {
+  const ev = D.lastEv[k];
+  if (k === "publisher" && D.pending) return ["wait", `Жду вашего решения: ${D.pending} черновик(а) в боте`];
+  if (ev && now() - ev.ts < 30 * 60) return ["busy", ev.text];
+  const p = plan(k, D)[0];
+  return ["", p ? `Следующее в ${p[0]}: ${p[1]}` : "На месте"];
+}
+function efficiency(k, D) {
+  const s = D.s, wk = now() - 7 * 86400, runs = (s.runs || []).filter(r => r.ts >= wk), dr = Object.values(s.drafts || {}).filter(d => d.created >= wk);
+  const pubd = dr.filter(d => d.status === "published").length, rej = dr.filter(d => d.status === "rejected").length;
+  const r = (label, v, t, fmt = x => x) => ({ label, v, t, txt: `${fmt(v)}${t != null ? ` / ${fmt(t)}` : ""}` });
+  return {
+    collector: r("Сборов за сутки (по плану)", (s.runs || []).filter(x => x.ts >= now() - 86400).length, Math.floor(24 / (D.cfg.collect_every_hours || 3))),
+    scorer: r("Важных из прочитанного, %", Math.round(100 * sum(runs, x => x.candidates) / Math.max(1, sum(runs, x => x.fetched))), null, x => x + "%"),
+    writer: r("Одобряете черновиков, % (цель 70)", pubd + rej ? Math.round(100 * pubd / (pubd + rej)) : 0, 70, x => x + "%"),
+    artist: r("Постов с картинкой, %", Math.round(100 * sum(runs, x => x.images) / Math.max(1, sum(runs, x => x.written))), 100, x => x + "%"),
+    publisher: r("Постов сегодня", D.dToday.published || 0, D.goals.posts_per_day || 3),
+    analyst: r("Итогов дня за 7 дней", (s.analyst?.daily || []).filter(x => Date.parse(x.date) / 1000 >= wk).length, 7),
+    growth: r("Договорились из найденных", Object.values(s.growth?.contacts || {}).filter(x => x.status === "deal").length, Object.keys(s.growth?.contacts || {}).length || null),
+    manager: r("Новых подписчиков сегодня", D.dToday.joined || 0, D.goals.new_per_day || 10),
+  }[k];
+}
+const statusOf = p => p >= 100 ? ["var(--good)", "✓", "в норме"] : p >= 60 ? ["var(--warning)", "!", "близко"] : ["var(--critical)", "✕", "отстаёт"];
+
+/* ---------- офис ---------- */
+const pos = k => AGENTS[k] || NODES[k];
 function renderOffice(D) {
-  const office = $("office");
-  const hot = k => D.lastEv[k] && now() - D.lastEv[k].ts < 30 * 60;
-  let svg = `<svg viewBox="0 0 1000 430" preserveAspectRatio="none"><defs>`;
-  FLOWS.forEach(([a, b], i) => { const p = pos(a), q = pos(b), mx = (p.x + q.x) / 2, my = (p.y + q.y) / 2 - (p.y === q.y ? 26 : 0);
+  const office = $("office"), hot = k => D.lastEv[k] && now() - D.lastEv[k].ts < 30 * 60;
+  const X = x => x / 10 + "%", Y = y => y / 4.4 + "%";
+  let svg = `<svg class="links" viewBox="0 0 1000 440" preserveAspectRatio="none"><defs>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".25"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient>`;
+  FLOWS.forEach(([a, b], i) => { const p = pos(a), q = pos(b), mx = (p.x + q.x) / 2, my = (p.y + q.y) / 2 - (p.y === q.y ? 30 : 0);
     svg += `<path id="f${i}" d="M${p.x},${p.y} Q${mx},${my} ${q.x},${q.y}"/>`; });
   svg += `</defs>`;
-  FLOWS.forEach(([a], i) => svg += `<use href="#f${i}" class="flow ${hot(a) ? "hot" : ""}"/>`);
-  // «документы» бегают по связям постоянно; быстрее — у тех, кто сейчас работает
-  FLOWS.forEach(([a], i) => { const dur = hot(a) ? 2.2 : 6 + (i % 3) * 1.5;
-    svg += `<circle r="${hot(a) ? 5 : 3.5}" fill="${hot(a) ? "var(--series-1)" : "#4a5a78"}"><animateMotion dur="${dur}s" begin="${-i * 0.8}s" repeatCount="indefinite"><mpath href="#f${i}"/></animateMotion></circle>`; });
+  FLOWS.forEach(([a], i) => svg += `<use href="#f${i}" class="flow ${hot(a) || (a === "publisher" && D.pending) ? "hot" : ""}"/>`);
+  FLOWS.forEach(([a], i) => { const h = hot(a), dur = h ? 2 : 6 + (i % 3) * 1.6;
+    svg += `<g><rect x="-6" y="-4" width="12" height="8" rx="1.5" fill="${h ? "#49c6ff" : "#2b4466"}" ${h ? `style="filter:drop-shadow(0 0 5px #49c6ff)"` : ""}>
+      </rect><animateMotion dur="${dur}s" begin="${-i * 0.9}s" repeatCount="indefinite" rotate="auto"><mpath href="#f${i}"/></animateMotion></g>`; });
   svg += `</svg>`;
   let html = svg;
-  Object.entries(NODES).forEach(([k, n]) => html += `<div class="node" style="left:${n.x / 10}%;top:${n.y / 4.3}%"><b>${n.icon}</b>${n.label}</div>`);
-  Object.entries(AGENTS).forEach(([k, a]) => { const [cls, label] = agentState(k, D), ev = D.lastEv[k];
-    html += `<div class="agent ${cls}" data-k="${k}" style="left:${a.x / 10}%;top:${a.y / 4.3}%">
-      <div class="bubble">${ev ? esc(ev.text) : esc(a.role)}</div>
-      <div class="desk"><span class="face" style="animation-delay:${-(a.x % 7) * .4}s">${a.face}</span><span class="laptop">💻</span></div>
-      <div class="name">${a.name}</div><div class="state"><i></i>${label}</div></div>`; });
+  Object.values(NODES).forEach(n => html += `<div class="node" style="left:${X(n.x)};top:${Y(n.y)}"><b>${n.icon}</b>${n.label}</div>`);
+  Object.entries(AGENTS).forEach(([k, a]) => { const [cls, txt] = nowDoing(k, D);
+    html += `<div class="agent ${cls}" data-k="${k}" style="left:${X(a.x)};top:${Y(a.y)}" title="${esc(a.role)}">
+      <div class="halo"></div>${figure(a)}<div class="name">${a.name}</div><div class="task">${esc(txt)}</div></div>`; });
   office.innerHTML = html;
-  office.querySelectorAll(".agent").forEach(el => el.onclick = () => openAgent(el.dataset.k));
+  office.querySelectorAll(".agent").forEach(el => el.onclick = () => openCabinet(el.dataset.k));
 }
+// по очереди кто-то «оживает» — офис не стоит на месте
+setInterval(() => { const els = [...document.querySelectorAll(".agent")]; if (!els.length) return;
+  const el = els[Math.floor(Math.random() * els.length)]; el.classList.add("ping"); setTimeout(() => el.classList.remove("ping"), 900); }, 2200);
 
-// по очереди «говорят» — в облачке последнее действие
-let bubbleIdx = 0;
-setInterval(() => {
-  const els = [...document.querySelectorAll(".agent")]; if (!els.length) return;
-  els.forEach(e => e.querySelector(".bubble").classList.remove("show"));
-  const busy = els.filter(e => e.classList.contains("busy") || e.classList.contains("wait"));
-  const pool = busy.length && bubbleIdx % 2 === 0 ? busy : els;
-  pool[bubbleIdx++ % pool.length].querySelector(".bubble").classList.add("show");
-}, 3500);
-
-/* ---------- лента ---------- */
+/* ---------- лента, цели, отчёт ---------- */
 function renderFeed(s) {
-  const ev = (s.events || []).slice().reverse().slice(0, 60);
-  const fresh = Math.max(0, (s.events || []).length - prevEvents);
+  const ev = (s.events || []).slice().reverse().slice(0, 60), fresh = Math.max(0, (s.events || []).length - prevEvents);
   $("feed").innerHTML = ev.map((e, i) => { const a = AGENTS[e.agent] || { face: "⚙️", name: e.agent };
-    return `<div class="ev ${prevEvents && i < fresh ? "new" : ""}"><span>${a.face}</span>
-      <div>${esc(e.text)}<div class="who">${a.name}</div></div><span class="t">${ago(e.ts)}</span></div>`; }).join("")
+    return `<div class="ev ${prevEvents && i < fresh ? "new" : ""}"><span>${a.face}</span><div>${esc(e.text)}<div class="who">${a.name}</div></div><span class="t">${ago(e.ts)}</span></div>`; }).join("")
     || `<p class="muted">События появятся после следующего запуска фабрики.</p>`;
   prevEvents = (s.events || []).length;
 }
-
-/* ---------- цели ---------- */
 function renderGoals(D) {
-  const g = D.goals, items = [];
-  const avg = D.posts.slice(0, 10).reduce((a, p) => a + (p.views || 0), 0) / Math.max(1, Math.min(10, D.posts.length));
-  if (g.subscribers_target) items.push(["Подписчики", D.membersNow || 0, g.subscribers_target, `до ${(D.cfg.goals || {}).subscribers_by || "—"}${g.days_left ? ` · осталось ${g.days_left} дн` : ""}`]);
+  const g = D.goals, items = [], avg = sum(D.posts.slice(0, 10), p => p.views) / Math.max(1, Math.min(10, D.posts.length));
+  if (g.subscribers_target) items.push(["Подписчики", D.membersNow || 0, g.subscribers_target, `до ${(D.cfg.goals || {}).subscribers_by || "—"}${g.days_left ? ` · осталось ${g.days_left} дн · нужно ≈${g.need_per_day}/день` : ""}`]);
   if (g.new_per_day) items.push(["Новых сегодня", D.dToday.joined || 0, g.new_per_day, ""]);
   if (g.posts_per_day) items.push(["Постов сегодня", D.dToday.published || 0, g.posts_per_day, ""]);
   if (g.views_per_post) items.push(["Просмотров на пост", Math.round(avg), g.views_per_post, "среднее за последние 10"]);
-  $("goals").innerHTML = items.map(([name, v, t, note]) => {
-    const p = Math.min(100, Math.round(100 * v / t));
-    const [col, icon, word] = p >= 100 ? ["var(--good)", "✓", "достигнута"] : p >= 60 ? ["var(--warning)", "!", "близко"] : ["var(--critical)", "✕", "отстаём"];
-    return `<div class="goal"><div class="row"><span>${name}<span class="badge" style="color:${col}">${icon} ${word}</span></span>
-      <b>${nf(v)} / ${nf(t)}</b></div><div class="bar"><div style="width:${p}%;background:${col}"></div></div>
-      ${note ? `<div class="muted" style="font-size:12px;margin-top:3px">${note}</div>` : ""}</div>`; }).join("")
+  $("goals").innerHTML = items.map(([name, v, t, note]) => { const p = Math.min(100, Math.round(100 * v / t)), [col, icon, word] = statusOf(p);
+    return `<div class="goal"><div class="row"><span>${name}<span class="badge" style="color:${col}">${icon} ${word}</span></span><b>${nf(v)} / ${nf(t)}</b></div>
+      <div class="bar"><div style="width:${p}%;background:${col};color:${col}"></div></div>${note ? `<div class="muted" style="font-size:12px;margin-top:3px">${note}</div>` : ""}</div>`; }).join("")
     || `<p class="muted">Цели задаются в config.yaml → goals</p>`;
 }
-
-/* ---------- взаимопиар ---------- */
+function renderReport(s) {
+  const r = (s.analyst?.daily || []).slice(-1)[0], w = (s.analyst?.reports || []).slice(-1)[0], li = a => (a || []).map(x => `<li>${esc(x)}</li>`).join("");
+  if (r) $("report").innerHTML = `<h2>Итог дня от аналитика <small>${r.date}</small></h2><div class="sum">${esc(r.summary)}</div>
+    <h3>✅ Получилось</h3><ul>${li(r.worked)}</ul><h3>⚠️ Не получилось</h3><ul>${li(r.failed)}</ul>
+    <h3>➡️ Завтра</h3><ul>${li(r.tomorrow)}</ul><h3>🎯 Цель на завтра</h3><div>${esc(r.goal_tomorrow)}</div>`;
+  else $("report").innerHTML = `<h2>Итог дня от аналитика</h2>${w ? `<div class="sum">${esc(w.summary)}</div><h3>➡️ Что сделать</h3><ul>${li(w.actions)}</ul>` : ""}
+    <p class="muted">Первый итог дня придёт в ${(s.cfg || {}).daily_hour || 21}:00 по Ташкенту. Получить сейчас — команда /day в боте.</p>`;
+}
 function renderGrowth(s) {
   const contacts = Object.entries(s.growth?.contacts || {});
   const st = { new: "🆕 новые", sent: "✉️ написали", deal: "🤝 договорились", no: "🙅 отказ", skip: "🚫 не подходят" };
-  const cnt = k => contacts.filter(([, c]) => c.status === k).length;
-  $("growth-chips").innerHTML = Object.entries(st).map(([k, l]) => `<span class="chip">${l}: <b>${cnt(k)}</b></span>`).join("");
+  $("growth-chips").innerHTML = Object.entries(st).map(([k, l]) => `<span class="chip">${l}: <b class="num">${contacts.filter(([, c]) => c.status === k).length}</b></span>`).join("");
   $("partners").innerHTML = contacts.sort((a, b) => (b[1].updated || b[1].created) - (a[1].updated || a[1].created)).slice(0, 10)
-    .map(([u, c]) => `<div class="partner"><span><a href="https://t.me/${u}" target="_blank">${esc(c.title)}</a>
-      <span class="muted">· ${nf(c.members)}</span></span><span>${st[c.status] || c.status}</span></div>`).join("")
+    .map(([u, c]) => `<div class="row-item"><span><a href="https://t.me/${u}" target="_blank">${esc(c.title)}</a> <span class="muted">· ${nf(c.members)}</span></span><span>${st[c.status] || c.status}</span></div>`).join("")
     || `<p class="muted">Агент роста ещё не запускался. Команда /growth в боте.</p>`;
 }
-
-/* ---------- отчёт и черновики ---------- */
-function renderReport(s) {
-  const r = (s.analyst?.daily || []).slice(-1)[0], w = (s.analyst?.reports || []).slice(-1)[0];
-  const li = a => (a || []).map(x => `<li>${esc(x)}</li>`).join("");
-  if (r) $("report").innerHTML = `<h2>Итог дня от аналитика <small>${r.date}</small></h2>
-    <div class="sum">${esc(r.summary)}</div><h3>✅ Получилось</h3><ul>${li(r.worked)}</ul>
-    <h3>⚠️ Не получилось</h3><ul>${li(r.failed)}</ul><h3>➡️ Завтра</h3><ul>${li(r.tomorrow)}</ul>
-    <h3>🎯 Цель на завтра</h3><div>${esc(r.goal_tomorrow)}</div>`;
-  else if (w) $("report").innerHTML = `<h2>Отчёт аналитика <small>недельный · ${ago(w.ts)}</small></h2>
-    <div class="sum">${esc(w.summary)}</div><h3>➡️ Что сделать</h3><ul>${li(w.actions)}</ul>
-    <p class="muted">Итог дня придёт сегодня в ${(s.cfg || {}).daily_hour || 21}:00 по Ташкенту.</p>`;
-}
 function renderDrafts(s) {
-  const lab = { pending: ["⏳", "ждёт"], published: ["✅", "в канале"], rejected: ["❌", "отклонён"] };
-  const drafts = Object.values(s.drafts || {}).sort((a, b) => b.created - a.created).slice(0, 10);
-  $("drafts").innerHTML = drafts.map(d => `<div class="partner"><span><a href="${esc(d.link)}" target="_blank">${esc(d.title || "без заголовка")}</a>
-     <span class="muted">· ${ago(d.created)} · ${d.score}/10${d.rubric ? ` · ${esc(d.rubric)}` : ""}</span></span>
-     <span>${lab[d.status][0]} ${lab[d.status][1]}</span></div>`).join("") || `<p class="muted">Пока пусто</p>`;
+  const lab = { pending: "⏳ ждёт", published: "✅ в канале", rejected: "❌ отклонён" };
+  $("drafts").innerHTML = Object.values(s.drafts || {}).sort((a, b) => b.created - a.created).slice(0, 10)
+    .map(d => `<div class="row-item"><span><a href="${esc(d.link)}" target="_blank">${esc(d.title || "без заголовка")}</a>
+      <span class="muted">· ${ago(d.created)} · ${d.score}/10${d.rubric ? ` · ${esc(d.rubric)}` : ""}</span></span><span>${lab[d.status] || d.status}</span></div>`).join("")
+    || `<p class="muted">Пока пусто</p>`;
 }
 
-/* ---------- карточка агента ---------- */
-function openAgent(k) {
-  const a = AGENTS[k], s = S, D = derive(s), c = D.cfg, last = (s.runs || []).slice(-1)[0] || {};
-  const evs = (s.events || []).filter(e => e.agent === k).slice(-10).reverse();
-  const evToday = (s.events || []).filter(e => e.agent === k && tzDate(e.ts) === today()).length;
-  const m = c.models || {};
-  const details = {
-    manager: [["Агентов в офисе", Object.keys(AGENTS).length - 1], ["Ждут вас", D.pending], ["Расход/мес", `$${(D.month.usd || 0).toFixed(3)}`], ["Действий сегодня", (s.events || []).filter(e => tzDate(e.ts) === today()).length]],
-    collector: [["Источников", c.sources ?? "—"], ["Сбор раз в", `${c.collect_every_hours ?? "—"} ч`], ["Нашёл в последний раз", last.fetched ?? "—"], ["Сборов за 7 дней", D.runs7.length]],
-    scorer: [["Порог важности", `${c.min_score ?? "—"}/10`], ["Модель", (m.scorer_model || "—").replace("claude-", "")], ["Важных в последний раз", last.candidates ?? "—"], ["Найдено за 7 дней", D.runs7.reduce((x, r) => x + (r.candidates || 0), 0)]],
-    writer: [["Модель", (m.writer_model || "—").replace("claude-", "")], ["Постов за сбор, макс.", c.max_drafts_per_run ?? "—"], ["Написал за 7 дней", D.runs7.reduce((x, r) => x + (r.written || 0), 0)], ["Рубрики", (c.rubrics || []).map(r => r.name).join(", ") || "—"]],
-    artist: [["Модель", "FLUX.2 klein"], ["Нарисовал за 7 дней", D.runs7.reduce((x, r) => x + (r.images || 0), 0)], ["Стоимость", "бесплатно"], ["Формат", "1024×1024"]],
-    publisher: [["Ждут одобрения", D.pending], ["Опубликовано за 7 дней", D.pub7], ["Автопубликация", c.auto_publish ? "вкл" : "выкл"], ["Сегодня", D.dToday.published || 0]],
-    analyst: [["Подписчиков", nf(D.membersNow)], ["Итог дня в", `${c.daily_hour || 21}:00`], ["Просмотры сегодня", nf(D.dToday.views || 0)], ["Отчётов", (s.analyst?.daily || []).length + (s.analyst?.reports || []).length]],
-    growth: [["Каналов найдено", Object.keys(s.growth?.contacts || {}).length], ["Договорились", Object.values(s.growth?.contacts || {}).filter(x => x.status === "deal").length], ["За неделю ищет", c.growth?.per_week ?? "—"], ["Последний поиск", s.growth?.last_run ? ago(s.growth.last_run) : "—"]],
-  }[k] || [];
-  $("drawer").innerHTML = `<button class="close" onclick="closeAgent()">×</button>
-    <div class="big">${a.face}</div><h3>${a.name}</h3><div class="kv">${a.role}</div>
-    <div class="stats">${details.map(([l, v]) => `<div><b>${esc(v)}</b><span>${l}</span></div>`).join("")}</div>
-    <a class="btn" href="https://t.me/${BOT}?start=ag_${k}" target="_blank">💬 Поговорить в Telegram</a>
-    <a class="btn ghost" href="${CONFIG_EDIT}" target="_blank">⚙️ Настройки</a>
-    ${k === "growth" ? `<a class="btn ghost" href="https://t.me/${BOT}?start=growth" target="_blank">🔎 /growth</a>` : ""}
-    <h2 style="margin-top:18px;font-size:13px;color:var(--text-secondary)">ПОСЛЕДНИЕ ДЕЙСТВИЯ · сегодня ${evToday}</h2>
-    ${evs.map(e => `<div class="ev"><span>•</span><div>${esc(e.text)}</div><span class="t">${ago(e.ts)}</span></div>`).join("") || `<p class="muted">Пока ничего</p>`}
-    <p class="muted" style="font-size:12px;margin-top:16px">Чат: откроется бот, напишите вопрос — отвечает этот сотрудник (1–2 мин).
-    Настройки меняются в config.yaml — кнопка «Настройки», затем «Commit changes».</p>`;
-  $("drawer").classList.add("open"); $("scrim").classList.add("open");
+/* ---------- кабинет агента ---------- */
+function chainCell(x, me) {
+  if (Array.isArray(x)) return `<div class="c"><i>${x[0]}</i>${esc(x[1])}</div>`;
+  const a = AGENTS[x]; return `<div class="c ${me ? "me" : ""}" ${me ? "" : `style="cursor:pointer" onclick="openCabinet('${x}')"`}><i>${a.face}</i>${a.name}</div>`;
 }
-function closeAgent() { $("drawer").classList.remove("open"); $("scrim").classList.remove("open"); }
-$("scrim").onclick = closeAgent;
-addEventListener("keydown", e => e.key === "Escape" && closeAgent());
+function openCabinet(k) {
+  CAB = k; const a = AGENTS[k], D = derive(S), s = S, c = D.cfg, last = (s.runs || []).slice(-1)[0] || {}, m = c.models || {};
+  const wk = now() - 7 * 86400, runs7 = (s.runs || []).filter(r => r.ts >= wk);
+  const evs = (s.events || []).filter(e => e.agent === k).slice(-8).reverse();
+  const [cls, doing] = nowDoing(k, D), pl = plan(k, D), eff = efficiency(k, D);
+  const keys = Object.keys(AGENTS), i = keys.indexOf(k);
+  const stats = {
+    manager: [["Сотрудников", keys.length - 1], ["Ждут вас", D.pending], ["Расход/мес", `$${(D.month.usd || 0).toFixed(3)}`], ["Действий сегодня", (s.events || []).filter(e => tzDate(e.ts) === today()).length]],
+    collector: [["Источников", c.sources ?? "—"], ["Сбор раз в", `${c.collect_every_hours ?? "—"} ч`], ["Нашёл в прошлый раз", last.fetched ?? "—"], ["Сборов за 7 дней", runs7.length]],
+    scorer: [["Порог важности", `${c.min_score ?? "—"}/10`], ["Модель", (m.scorer_model || "—").replace("claude-", "")], ["Важных в прошлый раз", last.candidates ?? "—"], ["Важных за 7 дней", sum(runs7, r => r.candidates)]],
+    writer: [["Модель", (m.writer_model || "—").replace("claude-", "")], ["Постов за сбор, макс.", c.max_drafts_per_run ?? "—"], ["Написал за 7 дней", sum(runs7, r => r.written)], ["Рубрики", (c.rubrics || []).map(r => r.name).join(", ") || "—"]],
+    artist: [["Модель", "FLUX.2 klein"], ["Нарисовал за 7 дней", sum(runs7, r => r.images)], ["Стоимость", "бесплатно"], ["Формат", "1024×1024"]],
+    publisher: [["Ждут одобрения", D.pending], ["Опубликовано сегодня", D.dToday.published || 0], ["Автопубликация", c.auto_publish ? "вкл" : "выкл"], ["Всего в канале", (s.posts || []).length]],
+    analyst: [["Подписчиков", nf(D.membersNow)], ["Итог дня в", `${c.daily_hour || 21}:00`], ["Просмотры сегодня", nf(D.dToday.views || 0)], ["Отчётов", (s.analyst?.daily || []).length + (s.analyst?.reports || []).length]],
+    growth: [["Каналов найдено", Object.keys(s.growth?.contacts || {}).length], ["Договорились", Object.values(s.growth?.contacts || {}).filter(x => x.status === "deal").length], ["Ищет за неделю", c.growth?.per_week ?? "—"], ["Последний поиск", s.growth?.last_run ? ago(s.growth.last_run) : "—"]],
+  }[k];
+  const ch = CHAIN[k], from = typeof ch[0] === "string" && AGENTS[ch[0]] ? ch[0] : [ch[0], ch[1]], to = ch[2];
+  const effP = eff.t ? Math.min(100, Math.round(100 * eff.v / eff.t)) : null, [ecol, eicon, eword] = effP != null ? statusOf(effP) : ["var(--text-secondary)", "•", "наблюдаем"];
+  $("cab-in").innerHTML = `
+    <div class="cab-top">
+      <button class="iconbtn" onclick="closeCabinet()">← Офис</button>
+      <div style="min-width:0"><h2>${a.face} Кабинет: ${a.name}</h2><div class="role">${esc(a.role)}</div></div>
+      <span style="margin-left:auto"></span>
+      <button class="iconbtn" title="Предыдущий" onclick="openCabinet('${keys[(i + keys.length - 1) % keys.length]}')">‹</button>
+      <button class="iconbtn" title="Следующий" onclick="openCabinet('${keys[(i + 1) % keys.length]}')">›</button>
+    </div>
+    <div class="cab-grid">
+      <div class="card scene-card"><h2>Рабочее место</h2>
+        <div class="scene">
+          <div class="sky"><svg viewBox="0 0 200 60" preserveAspectRatio="none"><path fill="#0a1426" d="M0 60V38h12V28h8v10h10V20l6-6 6 6v18h12V30h14v30h6V8h4l2-6 2 6h4v52h8V34h16V24h10v36h12V40h10V30h8v30h14V36h10v24z"/>
+            ${[...Array(14)].map((_, j) => `<rect x="${8 + j * 13}" y="${40 + (j * 7) % 14}" width="2" height="2" fill="#fbb315" opacity=".7"><animate attributeName="opacity" values=".2;.9;.2" dur="${2 + j % 4}s" repeatCount="indefinite"/></rect>`).join("")}</svg></div>
+          <div class="board"><b>ПЛАН</b><br>${pl.slice(0, 4).map(p => `${esc(p[0])} — ${esc(p[1]).slice(0, 34)}`).join("<br>") || "—"}</div>
+          <div class="big">${figure(a, "fig")}</div>
+        </div>
+        <div class="status-now ${cls}"><span class="dot"></span><div><b>${cls === "busy" ? "Работаю над этим" : cls === "wait" ? "Жду" : "Сейчас"}</b>${esc(doing)}</div></div>
+        <div style="margin-top:12px">
+          <a class="btn" href="https://t.me/${BOT}?start=ag_${k}" target="_blank">💬 Поговорить</a>
+          <a class="btn ghost" href="${CONFIG_EDIT}" target="_blank">⚙️ Настройки</a>
+          ${k === "growth" ? `<a class="btn ghost" href="https://t.me/${BOT}?start=growth" target="_blank">🔎 Найти каналы</a>` : ""}
+        </div>
+      </div>
+      <div class="card"><h2>План</h2><ul class="plan">${pl.map(p => `<li><span class="when">${esc(p[0])}</span><span>${esc(p[1])}</span></li>`).join("") || "<li>—</li>"}</ul>
+        <p class="muted" style="font-size:11px;margin:8px 0 0">Время ориентировочное: фабрика проверяет расписание каждые 15 минут.</p></div>
+      <div class="card"><h2>Цепочка работы</h2>
+        <div class="chain">${chainCell(from)}<span class="arr">→</span>${chainCell(k, true)}<span class="arr">→</span>${chainCell(to)}</div>
+        <h2 style="margin-top:16px">Кто отвечает</h2>
+        <div class="owner"><i>👔</i><div><b>Руководитель</b> — следит за работой и эффективностью${k === "manager" ? " всего офиса" : ""}</div></div>
+        <div class="owner"><i>👤</i><div><b>Вы</b> — утверждаете посты и меняете настройки</div></div>
+      </div>
+      <div class="card"><h2>Эффективность</h2>
+        <div class="goal"><div class="row"><span>${eff.label}<span class="badge" style="color:${ecol}">${eicon} ${eword}</span></span><b>${eff.txt}</b></div>
+          <div class="bar"><div style="width:${effP ?? 0}%;background:${ecol};color:${ecol}"></div></div></div>
+        <div class="stats">${stats.map(([l, v]) => `<div><b>${esc(v)}</b><span>${l}</span></div>`).join("")}</div></div>
+      <div class="card"><h2>Последние действия</h2>
+        ${evs.map(e => `<div class="ev"><span>•</span><div>${esc(e.text)}</div><span class="t">${ago(e.ts)}</span></div>`).join("") || `<p class="muted">Пока ничего</p>`}</div>
+    </div>`;
+  $("cab").classList.add("open"); document.body.style.overflow = "hidden";
+}
+function closeCabinet() { CAB = null; $("cab").classList.remove("open"); document.body.style.overflow = ""; }
+$("cab").onclick = e => e.target.id === "cab" && closeCabinet();
+addEventListener("keydown", e => { if (!CAB) return; const keys = Object.keys(AGENTS), i = keys.indexOf(CAB);
+  if (e.key === "Escape") closeCabinet(); if (e.key === "ArrowRight") openCabinet(keys[(i + 1) % keys.length]); if (e.key === "ArrowLeft") openCabinet(keys[(i + keys.length - 1) % keys.length]); });
+
+/* ---------- период ---------- */
+document.querySelectorAll("#period button").forEach(b => b.onclick = () => { PERIOD = +b.dataset.p; try { localStorage.period = PERIOD; } catch {} S && renderCharts(derive(S)); });
+function renderCharts(D) {
+  document.querySelectorAll("#period button").forEach(b => b.classList.toggle("on", +b.dataset.p === PERIOD));
+  const W = windowOf(D), dl = W.days.map(d => ({ date: d, ...(D.daily[d] || {}) }));
+  renderPeriodKpis(D, W);
+  lineChart($("ch-members"), D.members.filter(m => m[0] >= W.from), { unit: "подписчиков" });
+  divergingChart($("ch-joins"), dl.map(d => ({ date: d.date, up: d.joined || 0, down: d.left || 0, added: d.added || 0 })));
+  barChart($("ch-views"), dl.map(d => ({ label: dd(d.date), value: d.views || 0 })), { unit: "просмотров" });
+  const runs = (D.s.runs || []).filter(r => r.ts >= W.from);
+  const pub = sum(dl, d => d.published) || (D.s.posts || []).filter(p => p.ts >= W.from).length;
+  hbarChart($("ch-funnel"), [
+    { label: "Новостей прочитано", value: sum(runs, r => r.fetched) }, { label: "Важных (отборщик)", value: sum(runs, r => r.candidates) },
+    { label: "Черновиков (автор)", value: sum(runs, r => r.written) }, { label: "Опубликовано (вы)", value: pub }],
+    { colors: ["var(--seq-250)", "var(--seq-400)", "var(--seq-550)", "var(--seq-600)"] });
+  const pp = D.posts.filter(p => !p.date || Date.parse(p.date) / 1000 >= W.from).slice(0, 10);
+  hbarChart($("ch-posts"), pp.map(p => ({ label: (p.text || `пост #${p.id}`).replace(/\s+/g, " "), value: p.views || 0,
+    tip: `${esc((p.text || "").slice(0, 140))}<br><b class="num">${nf(p.views)}</b> просмотров · #${p.id}` })), { target: D.goals.views_per_post });
+}
 
 /* ---------- сборка ---------- */
 function render(s) {
   S = s; const D = derive(s);
-  $("updated").innerHTML = `обновлено ${s.metrics?.last ? ago(s.metrics.last) : "—"} · <a href="${ACTIONS}" target="_blank">запуски</a>`;
-  renderKpis(s, D); renderOffice(D); renderFeed(s); renderGoals(D); renderGrowth(s); renderReport(s); renderDrafts(s);
-  lineChart($("ch-members"), D.members.slice(-24 * 30), { unit: "подписчиков" });
-  divergingChart($("ch-joins"), D.days14.map(d => ({ date: d.date, up: d.joined || 0, down: d.left || 0 })));
-  barChart($("ch-views"), D.days14.map(d => ({ label: dd(d.date), value: d.views || 0 })), { unit: "просмотров" });
-  const fetched = D.runs7.reduce((x, r) => x + (r.fetched || 0), 0), cand = D.runs7.reduce((x, r) => x + (r.candidates || 0), 0),
-        written = D.runs7.reduce((x, r) => x + (r.written || 0), 0);
-  hbarChart($("ch-funnel"), [
-    { label: "Новостей прочитано", value: fetched }, { label: "Важных (отборщик)", value: cand },
-    { label: "Черновиков (автор)", value: written }, { label: "Опубликовано (вы)", value: D.pub7 }],
-    { colors: ["var(--seq-250)", "var(--seq-400)", "var(--seq-550)", "var(--seq-600)"] });
-  hbarChart($("ch-posts"), D.posts.slice(0, 10).map(p => ({ label: (p.text || `пост #${p.id}`).slice(0, 48) + ((p.text || "").length > 48 ? "…" : ""),
-    value: p.views || 0, tip: `${esc(p.text || "")}<br><b>${nf(p.views)}</b> просмотров · <a>#${p.id}</a>` })),
-    { target: D.goals.views_per_post });
+  $("updated").innerHTML = `данные ${s.metrics?.last ? ago(s.metrics.last) : "—"} · <a href="${ACTIONS}" target="_blank">запуски</a>`;
+  renderKpis(D); renderOffice(D); renderFeed(s); renderGoals(D); renderReport(s); renderGrowth(s); renderDrafts(s); renderCharts(D);
+  if (CAB) openCabinet(CAB);
 }
-
 async function load() {
-  try {
-    const r = await fetch(`${STATE_URL}?t=${Date.now()}`, { cache: "no-store" });
-    render(await r.json());
-  } catch (e) { $("updated").textContent = "нет связи с данными — повторю через минуту"; }
+  try { const r = await fetch(`${STATE_URL}?t=${Date.now()}`, { cache: "no-store" }); render(await r.json()); }
+  catch (e) { $("updated").textContent = "нет связи с данными — повторю через минуту"; }
 }
-addEventListener("resize", () => S && render(S));
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => S && renderCharts(derive(S)), 150); });
 load(); setInterval(load, 60000);
 </script>
 </body>
