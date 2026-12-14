@@ -25,6 +25,7 @@ HELP = ("🏭 <b>Фабрика агентов</b>\n"
         "/stats — расходы и черновики\n"
         "/growth — найти 5 каналов для взаимопиара, /growth 10 — десять\n"
         "/report — недельный отчёт аналитика, /day — итог дня сейчас\n"
+        "/rubric — пост рубрики (например, «Авиация») прямо сейчас\n"
         "Ответ (reply) на черновик текстом или фото — заменю пост.\n"
         "Ответ (reply) на карточку партнёра его сообщением — подготовлю, что ответить.")
 
@@ -175,6 +176,9 @@ def handle_update(upd, bot, states, cfgs):
         n = re.search(r"\d+", text)
         FORCED["growth"] = max(1, min(20, int(n.group()) if n else cfgs[dept]["growth"].get("per_request", 5)))
         tg.send(ADMIN, f"🌱 Ищу {FORCED['growth']} каналов для взаимопиара — пришлю через 2–5 минут.")
+    elif cmd == "/rubric":
+        FORCED["rubric"] = True
+        tg.send(ADMIN, "🗂 Готовлю пост рубрики — пришлю черновик через 1–3 минуты.")
     elif cmd in ("/report", "/day"):
         FORCED[cmd[1:]] = True
         tg.send(ADMIN, "📈 Готовлю отчёт — 1–2 минуты.")
@@ -234,16 +238,23 @@ def run_growth(dept, cfg, s, cost, want):
 def run_department(dept, cfg, s, force):
     metrics.track(cfg, s)
     due = time.time() - s.get("last_collect", 0) >= cfg["collect_every_hours"] * 3600
-    if not (due or force):
-        return
-    s["last_collect"] = time.time()
     pipeline = importlib.import_module(f"departments.{dept}.pipeline")
+    drafts = []
     try:
-        drafts = pipeline.collect(cfg, s, st.month_cost(s))
+        if due or force:
+            s["last_collect"] = time.time()
+            drafts = pipeline.collect(cfg, s, st.month_cost(s))
+        if FORCED.get("rubric") and not any(d.get("rubric") for d in drafts):
+            # /rubric — пост рубрики прямо сейчас, в любой день
+            d = pipeline.rubric_draft(cfg, s, st.month_cost(s), {"skipped": 0, "images": 0},
+                                      {x["id"] for x in drafts}, force=True)
+            if d:
+                drafts.append(d)
+            else:
+                tg.send(ADMIN, "🗂 Подходящих новостей для рубрики за 3 дня в источниках нет — попробую позже.")
     except Exception as e:
         print(f"[error] {dept}: {e}")
         tg.send(ADMIN, f"⚠️ {cfg['name']}: ошибка при сборе — {tg.esc(str(e)[:500])}")
-        return
     for draft in drafts:
         draft.update(status="pending", created=time.time())
         s.setdefault("drafts", {})[draft["id"]] = draft

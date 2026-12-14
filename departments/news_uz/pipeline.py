@@ -148,17 +148,22 @@ def remember_for_rubrics(cfg, state, fresh, score_of):
         pool[r["name"]] = [x for x in items if now - x["ts"] < 3 * 86400][-30:]
 
 
-def rubric_draft(cfg, state, cost, stats, taken):
-    """В дни рубрики — один пост на её тему из запаса (если подходящая новость есть)."""
+def rubric_draft(cfg, state, cost, stats, taken, force=False):
+    """В дни рубрики — один пост на её тему из запаса (если подходящая новость есть).
+    force=True — по команде /rubric: в любой день, даже если сегодня уже был."""
     today = st.today()
     weekday = DAYS[time.gmtime(time.time() + st.TZ_OFFSET).tm_wday]
     done = state.setdefault("rubrics", {})
     for r in cfg.get("rubrics", []):
-        if weekday not in r["days"] or done.get(r["name"], {}).get("last") == today:
+        if not force and (weekday not in r["days"] or done.get(r["name"], {}).get("last") == today):
             continue
-        pool = sorted((x for x in state.get("rubric_pool", {}).get(r["name"], [])
-                       if x["id"] not in taken and x["id"] not in state.get("drafts", {})),
-                      key=lambda x: -x["score"])
+        ok = lambda x: x["id"] not in taken and x["id"] not in state.get("drafts", {})
+        pool = [x for x in state.get("rubric_pool", {}).get(r["name"], []) if ok(x)]
+        if not pool:  # запас пуст — ещё раз просматриваем источники за 3 дня по ключевым словам
+            pool = [{**{k: i[k] for k in ("id", "title", "summary", "link", "source")}, "score": 6}
+                    for i in sources.fetch_feeds(cfg["sources"], 72) if _matches(r, i) and ok(i)]
+            state.setdefault("rubric_pool", {})[r["name"]] = [{**x, "ts": time.time()} for x in pool][-30:]
+        pool.sort(key=lambda x: -x["score"])
         for item in pool[:3]:
             state["rubric_pool"][r["name"]] = [x for x in state["rubric_pool"][r["name"]]
                                                if x["id"] != item["id"]]

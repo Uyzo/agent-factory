@@ -82,7 +82,10 @@ def on_chat_member(upd, states, cfgs):
         s = states[dept]
         if new in ACTIVE and old not in ACTIVE:
             st.bump(s, "joined")
-            st.event(s, "analyst", "➕ новый подписчик")
+            by_admin = upd.get("from", {}).get("id") != upd["new_chat_member"]["user"]["id"]
+            if by_admin:  # админ добавил человека сам (не по ссылке/поиску)
+                st.bump(s, "added")
+            st.event(s, "analyst", "➕ подписчик добавлен админом" if by_admin else "➕ новый подписчик")
         elif old in ACTIVE and new not in ACTIVE:
             st.bump(s, "left")
             st.event(s, "analyst", "➖ отписка")
