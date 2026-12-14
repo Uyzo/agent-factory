@@ -356,7 +356,8 @@ def main():
                                                  "auto_publish", "models", "goals")},
                         "growth": {k: c.get("growth", {}).get(k) for k in ("every_days", "per_week", "per_request")},
                         "rubrics": [{k: r.get(k) for k in ("name", "days", "credit")} for r in c.get("rubrics", [])],
-                        "daily_hour": c.get("analyst", {}).get("daily_hour", 21)}
+                        "daily_hour": c.get("analyst", {}).get("daily_hour", 21),
+                        "schedule": c.get("schedule", {})}
             st.save(dept, s)
 
 

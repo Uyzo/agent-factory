@@ -518,6 +518,11 @@ function plan(k, D) {
   }
   if (k === "writer") (c.rubrics || []).forEach(r => { const n = rubricNext(r);
     if (n) out.push([n[0] === today() ? "сегодня" : `${DAYS_RU[n[1]]} ${dd(n[0])}`, `рубрика «${r.name}» — 1 пост (${r.days.map(x => DAYS_RU[x]).join("/")})`]); });
+  if (k === "writer") { const sc = c.schedule || {}, at = (h, dayOff = 0) => Date.parse(tzDate(now() + dayOff * 86400) + `T${String(h).padStart(2, "0")}:00:00+05:00`) / 1000;
+    const nxt = (n, h) => (s.specials?.[n] === today() || at(h) + 3 * 3600 < now()) ? at(h, 1) : at(h);
+    if (sc.morning?.enabled) out.push([when(nxt("morning", sc.morning.hour)), "☀️ утренняя сводка: погода, курс, отключения"]);
+    if (sc.evening?.enabled) out.push([when(nxt("evening", sc.evening.hour)), "🌙 «Главное за день» — 5 лучших постов"]);
+    if (sc.weekend?.enabled) out.push([DAYS_RU[sc.weekend.day] + " " + sc.weekend.hour + ":00", "🎉 «Выходные»: куда сходить и скидки"]); }
   if (k === "publisher") { out.push(["сразу", D.pending ? `опубликовать ${D.pending} черновик(а) после вашего ✅` : "ждёт новые черновики от художника"]);
     out.push([when(nextCollect), "прислать вам новые черновики"]); }
   if (k === "analyst") { out.push([when(nextMetric), "замер подписчиков и просмотров (раз в час)"]);
