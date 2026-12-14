@@ -13,7 +13,7 @@ import time
 import requests
 import yaml
 
-from factory import analyst, growth, hosting, images, llm, metrics, office
+from factory import analyst, growth, hosting, images, instagram, llm, metrics, office
 from factory import state as st
 from factory import telegram as tg
 
@@ -62,6 +62,14 @@ def buttons(dept, draft_id):
 
 def status_button(text):
     return [[{"text": text, "callback_data": "noop"}]]
+
+
+def published_buttons(dept, cfg, draft):
+    """После публикации в Telegram — кнопка «в Instagram», если он подключён и есть картинка."""
+    rows = status_button("✅ Опубликовано")
+    if instagram.available(cfg) and draft.get("photo") and not draft.get("ig"):
+        rows.append([{"text": "📸 Ещё и в Instagram", "callback_data": f"ig:{dept}:{draft['id']}"}])
+    return rows
 
 
 def send_draft(dept, cfg, draft):
@@ -139,6 +147,22 @@ def handle_update(upd, bot, states, cfgs):
         elif data.startswith("grw:"):
             _, d, username, action = data.split(":")
             growth.on_button(ADMIN, cb, d, username, action, states[d])
+        elif data.startswith("ig:"):
+            _, d, draft_id = data.split(":")
+            draft = states[d].get("drafts", {}).get(draft_id)
+            if not draft or draft.get("ig"):
+                tg.answer(cb["id"], "Уже в Instagram")
+                return
+            tg.answer(cb["id"], "Публикую в Instagram…")
+            tg.set_buttons(ADMIN, draft["admin_msg_id"], status_button("⏳ Публикую в Instagram…"))
+            try:
+                link = instagram.publish(cfgs[d], states[d], draft, draft["photo"])
+                tg.set_buttons(ADMIN, draft["admin_msg_id"],
+                               status_button("✅ Опубликовано") + [[{"text": "📸 В Instagram — открыть", "url": link}]]
+                               if link else status_button("✅ Опубликовано · 📸 в Instagram"))
+            except Exception as e:
+                tg.set_buttons(ADMIN, draft["admin_msg_id"], published_buttons(d, cfgs[d], draft))
+                tg.send(ADMIN, f"📸 Instagram не принял пост: {tg.esc(redact(str(e))[:300])}")
         elif data.startswith("ag:"):
             bot["agent"] = data[3:]
             face, name, role = office.AGENTS[bot["agent"]]
@@ -152,7 +176,7 @@ def handle_update(upd, bot, states, cfgs):
             elif action == "pub":
                 tg.answer(cb["id"], "Публикую…")
                 publish(d, cfgs[d], states[d], draft)
-                tg.set_buttons(ADMIN, draft["admin_msg_id"], status_button("✅ Опубликовано"))
+                tg.set_buttons(ADMIN, draft["admin_msg_id"], published_buttons(d, cfgs[d], draft))
             else:
                 draft["status"] = "rejected"
                 st.bump(states[d], "rejected")
@@ -284,6 +308,16 @@ def run_department(dept, cfg, s, force):
         metrics.track(cfg, s)
     except Exception as e:  # статистика подождёт до следующего часа
         print(f"[warn] метрики: {e}")
+    try:
+        first = instagram.available(cfg) and not s.get("ig", {}).get("checked")
+        instagram.track(cfg, s)
+        if first:
+            ig = s["ig"]
+            tg.send(ADMIN, f"📸 Instagram подключён: @{ig['username']} · подписчиков {ig['followers']} · "
+                           f"постов {ig['media']}.\nПосле публикации в канал под черновиком появится "
+                           f"кнопка «📸 Ещё и в Instagram».")
+    except Exception as e:
+        report_error(s, e)
     due = time.time() - s.get("last_collect", 0) >= cfg["collect_every_hours"] * 3600
     pipeline = importlib.import_module(f"departments.{dept}.pipeline")
     drafts = []
@@ -318,7 +352,7 @@ def run_department(dept, cfg, s, force):
 
 def redact(text):
     """Убираем секреты из текста ошибки (в URL Telegram есть токен бота)."""
-    for k in ("TELEGRAM_BOT_TOKEN", "ANTHROPIC_API_KEY", "CLOUDFLARE_API_TOKEN", "GITHUB_TOKEN"):
+    for k in ("TELEGRAM_BOT_TOKEN", "ANTHROPIC_API_KEY", "CLOUDFLARE_API_TOKEN", "GITHUB_TOKEN", "INSTAGRAM_TOKEN"):
         if os.environ.get(k):
             text = text.replace(os.environ[k], "***")
     return re.sub(r"bot\d+:[\w-]+", "bot***", text)
@@ -377,7 +411,8 @@ def main():
                         "growth": {k: c.get("growth", {}).get(k) for k in ("every_days", "per_week", "per_request")},
                         "rubrics": [{k: r.get(k) for k in ("name", "days", "credit")} for r in c.get("rubrics", [])],
                         "daily_hour": c.get("analyst", {}).get("daily_hour", 21),
-                        "schedule": c.get("schedule", {})}
+                        "schedule": c.get("schedule", {}),
+                        "instagram": bool(instagram.available(c))}
             st.save(dept, s)
 
 
