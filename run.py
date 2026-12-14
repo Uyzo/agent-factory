@@ -26,6 +26,8 @@ HELP = ("🏭 <b>Фабрика агентов</b>\n"
         "/growth — найти 5 каналов для взаимопиара, /growth 10 — десять\n"
         "/report — недельный отчёт аналитика, /day — итог дня сейчас\n"
         "/rubric — пост рубрики (например, «Авиация») прямо сейчас\n"
+        "/morning, /evening, /weekend — утренняя сводка, дайджест дня, «Выходные» сейчас\n"
+        "/welcome — приветственный пост (после публикации закрепится)\n"
         "Ответ на черновик: /img описание — перерисовать картинку\n"
         "Ответ (reply) на черновик текстом или фото — заменю пост.\n"
         "Ответ (reply) на карточку партнёра его сообщением — подготовлю, что ответить.")
@@ -71,6 +73,11 @@ def publish(dept, cfg, s, draft):
     posts.append({"id": draft["id"], "title": draft.get("title", ""), "ts": time.time(),
                   "msg_id": msg_id, "rubric": draft.get("rubric"), "score": draft.get("score")})
     del posts[:-500]
+    if draft.get("pin") and msg_id:  # приветственный пост — закрепляем
+        try:
+            tg.call("pinChatMessage", chat_id=cfg["channel"], message_id=msg_id, disable_notification=True)
+        except Exception as e:
+            tg.send(ADMIN, f"📌 Не смог закрепить (дайте боту право «Закреплять сообщения»): {tg.esc(str(e)[:200])}")
     st.bump(s, "published")
     st.event(s, "publisher", f"опубликовал: {draft.get('title', '')}")
 
@@ -193,6 +200,9 @@ def handle_update(upd, bot, states, cfgs):
         n = re.search(r"\d+", text)
         FORCED["growth"] = max(1, min(20, int(n.group()) if n else cfgs[dept]["growth"].get("per_request", 5)))
         tg.send(ADMIN, f"🌱 Ищу {FORCED['growth']} каналов для взаимопиара — пришлю через 2–5 минут.")
+    elif cmd in ("/morning", "/evening", "/weekend", "/welcome"):
+        FORCED.setdefault("specials", []).append(cmd[1:])
+        tg.send(ADMIN, "🗂 Готовлю — черновик придёт через 1–3 минуты.")
     elif cmd == "/rubric":
         FORCED["rubric"] = True
         tg.send(ADMIN, "🗂 Готовлю пост рубрики — пришлю черновик через 1–3 минуты.")
@@ -258,9 +268,13 @@ def run_department(dept, cfg, s, force):
     pipeline = importlib.import_module(f"departments.{dept}.pipeline")
     drafts = []
     try:
-        if due or force:
+        q = cfg.get("schedule", {}).get("quiet_hours")  # ночью новости не собираем — копятся до утра
+        quiet = q and (st.local_hour() >= q[0] or st.local_hour() < q[1])
+        if (due and not quiet) or force:
             s["last_collect"] = time.time()
             drafts = pipeline.collect(cfg, s, st.month_cost(s))
+        specials = importlib.import_module(f"departments.{dept}.specials")
+        drafts += specials.due(cfg, s, st.month_cost(s), forced=FORCED.get("specials", ()))
         if FORCED.get("rubric") and not any(d.get("rubric") for d in drafts):
             # /rubric — пост рубрики прямо сейчас, в любой день
             d = pipeline.rubric_draft(cfg, s, st.month_cost(s), {"skipped": 0, "images": 0},
