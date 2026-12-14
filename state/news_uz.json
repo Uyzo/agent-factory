@@ -71,7 +71,8 @@
  "daily": {
   "2026-12-14": {
    "members": 10,
-   "published": 4
+   "published": 4,
+   "views": 12
   }
  },
  "drafts": {
@@ -366,10 +367,14 @@
   [
    1797258277,
    10
+  ],
+  [
+   1797262233,
+   10
   ]
  ],
  "metrics": {
-  "last": 1797258276.866368
+  "last": 1797262232.6112015
  },
  "posts": [
   {
@@ -482,12 +487,22 @@
   "30": {
    "date": "2026-12-14T14:24:35",
    "text": "🇺🇿 ⚡ Vazir elektr bo'yicha rejali cheklovlar borligini tan oldi Energetika vaziri Sherzod ",
-   "views": 1
+   "views": 3
   },
   "31": {
    "date": "2026-12-14T14:24:36",
    "text": "🇺🇿 🗓 Yangi yilda kimlar 4 kun dam oladi? 5 kunlik ish haftasidagilar yangi yilda 4 kun dam",
-   "views": 1
+   "views": 4
+  },
+  "32": {
+   "date": "2026-12-14T14:30:36",
+   "text": "🇺🇿 💵 Dollar kursi 12 200 so'mga yaqinlashdi — apreldan beri birinchi marta Amerika dollari",
+   "views": 4
+  },
+  "33": {
+   "date": "2026-12-14T15:05:35",
+   "text": "🇺🇿 ✈️ Uzbekistan Airways va My Freighter Boeing samolyotlarini buyurtma qildi Boeing o'zbe",
+   "views": 3
   }
  },
  "recent_stories": [
@@ -1035,6 +1050,10 @@
   [
    1797258279,
    182
+  ],
+  [
+   1797262234,
+   194
   ]
  ]
 }
