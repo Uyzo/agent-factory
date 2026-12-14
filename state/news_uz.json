@@ -122,7 +122,7 @@
    "drafts": 3,
    "members": 10,
    "published": 5,
-   "views": 12
+   "views": 16
   }
  },
  "drafts": {
@@ -559,10 +559,14 @@
   [
    1797262233,
    10
+  ],
+  [
+   1797266747,
+   10
   ]
  ],
  "metrics": {
-  "last": 1797262232.6112015
+  "last": 1797266746.0098774
  },
  "posts": [
   {
@@ -620,12 +624,12 @@
   "14": {
    "date": "2026-02-25T18:17:45",
    "text": "✨ “Хочешь начинать день красиво и вкусно? Тогда Socials Minor — то, что нужно! 🥑 ☕ Большой",
-   "views": 21
+   "views": 22
   },
   "16": {
    "date": "2026-03-02T18:05:26",
    "text": "🔥 Лайфхак: как найти лучшее кафе за 30 секунд Не нужно спрашивать друзей и листать Instagr",
-   "views": 20
+   "views": 21
   },
   "17": {
    "date": "2026-03-10T11:08:47",
@@ -683,7 +687,7 @@
   "30": {
    "date": "2026-12-14T14:24:35",
    "text": "🇺🇿 ⚡ Vazir elektr bo'yicha rejali cheklovlar borligini tan oldi Energetika vaziri Sherzod ",
-   "views": 3
+   "views": 4
   },
   "31": {
    "date": "2026-12-14T14:24:36",
@@ -699,6 +703,11 @@
    "date": "2026-12-14T15:05:35",
    "text": "🇺🇿 ✈️ Uzbekistan Airways va My Freighter Boeing samolyotlarini buyurtma qildi Boeing o'zbe",
    "views": 3
+  },
+  "34": {
+   "date": "2026-12-14T16:15:40",
+   "text": "🇺🇿 🌙 Kun yangiliklari 🗓 Yangi yil bayramlarida kim 4 kun dam oladi? 💵 Dollar kursi 12 200 ",
+   "views": 1
   }
  },
  "recent_stories": [
@@ -1304,6 +1313,10 @@
   [
    1797262234,
    194
+  ],
+  [
+   1797266748,
+   198
   ]
  ]
 }
