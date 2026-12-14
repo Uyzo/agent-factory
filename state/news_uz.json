@@ -69,6 +69,7 @@
    "per_request": 5,
    "per_week": 10
   },
+  "instagram": true,
   "max_drafts_per_run": 3,
   "min_score": 7,
   "models": {
@@ -123,6 +124,9 @@
    "members": 10,
    "published": 5,
    "views": 16
+  },
+  "2026-12-15": {
+   "members": 10
   }
  },
  "drafts": {
@@ -559,6 +563,15 @@
    "47": "Tashkent_SkyNews"
   }
  },
+ "ig": {
+  "checked": 1797274842.5767446,
+  "followers": 81,
+  "history": {
+   "2026-12-15": 81
+  },
+  "media": 1,
+  "username": "tashkent_life_today"
+ },
  "last_collect": 1797264941.4329064,
  "members": [
   [
@@ -588,10 +601,14 @@
   [
    1797266747,
    10
+  ],
+  [
+   1797274841,
+   10
   ]
  ],
  "metrics": {
-  "last": 1797271234.5356085
+  "last": 1797274840.6013968
  },
  "posts": [
   {
@@ -1341,6 +1358,10 @@
   ],
   [
    1797266748,
+   198
+  ],
+  [
+   1797274842,
    198
   ]
  ]
