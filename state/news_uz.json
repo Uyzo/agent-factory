@@ -60,12 +60,33 @@
     "name": "Авиация"
    }
   ],
+  "schedule": {
+   "evening": {
+    "enabled": true,
+    "hour": 20
+   },
+   "morning": {
+    "enabled": true,
+    "hour": 7,
+    "publish": "8:00"
+   },
+   "quiet_hours": [
+    23,
+    7
+   ],
+   "weekend": {
+    "day": "thu",
+    "enabled": true,
+    "hour": 16,
+    "max_searches": 5
+   }
+  },
   "sources": 9
  },
  "costs": {
   "2026-12": {
-   "calls": 35,
-   "usd": 0.09006
+   "calls": 36,
+   "usd": 0.090993
   }
  },
  "daily": {
@@ -285,6 +306,18 @@
    "status": "published",
    "text": "🇺🇿 <b>⛽ Benzin eksporti to‘xtatiladi, importi osonlashadi</b>\nHukumat 2027-yil 1-aprelgacha avtomobil benzinini eksport qilishni to‘liq taqiqladi. Shu bilan birga import tartiboti soddalashtiriladi va benzin hamda suyultirilgan gazni yoqilg‘i quyish shoxobchalarida naqd pulga sotishga ruxsat beriladi.\n💬 <i>Endi benzinni naqd pulga olish osonroq bo‘ladi. Siz bu qarorni qanday baholaysiz? 🙂</i>\n\n🇷🇺 <b>⛽ Экспорт бензина запрещен, импорт упрощен</b>\nПравительство ввело полный запрет на экспорт автомобильного бензина до 1 апреля 2027 года. Одновременно упрощаются процедуры импорта, а на АЗС разрешена розничная продажа бензина и сжиженного газа за наличные.\n💬 <i>Теперь заправиться за наличные станет проще. Как думаете, почувствуем ли мы это на ценах? 🤔</i>\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/13/uzbekistan-ogranichivaet-eksport-benzina-i-uproshchaet-import-64621\">Manba / Источник: Kun.uz</a>\n📲 @tashkent_life_today",
    "title": "⛽ Экспорт бензина запрещен, импорт упрощен"
+  },
+  "Вечер-2026-12-14": {
+   "admin_msg_id": 49,
+   "created": 1797263152.1549616,
+   "id": "Вечер-2026-12-14",
+   "link": "#",
+   "photo": "AgACAgIAAxkDAAMwayAPMXc2IhMlV8uuXpN55D4gbe4AArEoaxsGXQFJFzCteUsBKGIBAAMCAAN5AAM9BA",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n🗓 <a href=\"https://t.me/tashkent_life_today/31\">Yangi yil bayramlarida kim 4 kun dam oladi?</a>\n💵 <a href=\"https://t.me/tashkent_life_today/32\">Dollar kursi 12 200 so'mga yaqinlashdi — apreldan beri birinchi marta</a>\n⚡ <a href=\"https://t.me/tashkent_life_today/30\">Vazir qish uchun rejali elektr cheklovlari borligini tan oldi</a>\n✈️ <a href=\"https://t.me/tashkent_life_today/33\">Uzbekistan Airways va My Freighter 52 ta Boeing samolyoti buyurtma qildi</a>\n\nQaysi yangilik bugun sizni ko'proq qiziqtirdi? 👇\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n🗓 <a href=\"https://t.me/tashkent_life_today/31\">Кто отдохнёт четыре дня на новогодних праздниках</a>\n💵 <a href=\"https://t.me/tashkent_life_today/32\">Курс доллара приблизился к 12 200 сумов впервые с апреля</a>\n⚡ <a href=\"https://t.me/tashkent_life_today/30\">Министр признал плановые ограничения электроэнергии этой зимой</a>\n✈️ <a href=\"https://t.me/tashkent_life_today/33\">Uzbekistan Airways и My Freighter заказали 52 самолета Boeing</a>\n\nКакая новость дня зацепила вас больше всего? 👇\n\n📲 @tashkent_life_today",
+   "title": "🌙 Главное за день"
   }
  },
  "events": [
@@ -332,6 +365,16 @@
    "agent": "growth",
    "text": "подготовил ответ партнёру @Tashkent_SkyNews",
    "ts": 1797262539
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1797263152
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1797263154
   }
  ],
  "goals": {
@@ -1081,6 +1124,9 @@
   "fe48dac5c1cc": 1797197444.608864,
   "febe221a694b": 1797185317.2094572,
   "ffd97b1cee32": 1797231653.5531917
+ },
+ "specials": {
+  "evening": "2026-12-14"
  },
  "views_hist": [
   [
