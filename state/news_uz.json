@@ -130,7 +130,7 @@
    "ig_posts": 2,
    "members": 10,
    "published": 2,
-   "views": 1
+   "views": 12
   }
  },
  "drafts": {
@@ -692,12 +692,12 @@
   }
  },
  "ig": {
-  "checked": 1797303643.3527634,
+  "checked": 1797308135.0604544,
   "followers": 81,
   "history": {
    "2026-12-15": 81
   },
-  "media": 1,
+  "media": 3,
   "posts": 2,
   "username": "tashkent_life_today"
  },
@@ -762,10 +762,14 @@
   [
    1797303642,
    10
+  ],
+  [
+   1797308134,
+   10
   ]
  ],
  "metrics": {
-  "last": 1797303642.0152733
+  "last": 1797308133.4830518
  },
  "posts": [
   {
@@ -892,12 +896,12 @@
   },
   "28": {
    "date": "2026-12-14T10:03:36",
-   "views": 5
+   "views": 6
   },
   "29": {
    "date": "2026-12-14T10:03:39",
    "text": "🇺🇿 🏫 Ustozlarga 30 million so'mgacha mukofot va ustamalar joriy etiladi Har bir tumanda va",
-   "views": 5
+   "views": 6
   },
   "30": {
    "date": "2026-12-14T14:24:35",
@@ -907,21 +911,31 @@
   "31": {
    "date": "2026-12-14T14:24:36",
    "text": "🇺🇿 🗓 Yangi yilda kimlar 4 kun dam oladi? 5 kunlik ish haftasidagilar yangi yilda 4 kun dam",
-   "views": 4
+   "views": 5
   },
   "32": {
    "date": "2026-12-14T14:30:36",
    "text": "🇺🇿 💵 Dollar kursi 12 200 so'mga yaqinlashdi — apreldan beri birinchi marta Amerika dollari",
-   "views": 4
+   "views": 5
   },
   "33": {
    "date": "2026-12-14T15:05:35",
    "text": "🇺🇿 ✈️ Uzbekistan Airways va My Freighter Boeing samolyotlarini buyurtma qildi Boeing o'zbe",
-   "views": 3
+   "views": 4
   },
   "34": {
    "date": "2026-12-14T16:15:40",
    "text": "🇺🇿 🌙 Kun yangiliklari 🗓 Yangi yil bayramlarida kim 4 kun dam oladi? 💵 Dollar kursi 12 200 ",
+   "views": 3
+  },
+  "35": {
+   "date": "2026-12-15T03:18:30",
+   "text": "🇺🇿 ☀️ Xayrli tong, Toshkent! 🌡 Hozir -4.6°C, kunduzi 4.1°C gacha, tunda -4.9°C gacha. Bulu",
+   "views": 3
+  },
+  "36": {
+   "date": "2026-12-15T03:50:35",
+   "text": "🇺🇿 🚧 Toshkent markazida 3 ko'chada harakat deyarli oy davomida cheklanadi 14-dekabrdan 12-",
    "views": 2
   }
  },
@@ -1632,6 +1646,10 @@
   [
    1797303643,
    199
+  ],
+  [
+   1797308135,
+   210
   ]
  ]
 }
