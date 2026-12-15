@@ -83,6 +83,7 @@
    "wish": ""
   },
   "3852508f": {
+   "admin_msg_id": 32,
    "char": {
     "age": "55 лет",
     "character": "Сладко-ядовитая, всё знает, всегда «просто переживает». Побеждает заботой и пловом, но иногда сдаётся, когда внук-мечта рядом.",
@@ -94,10 +95,12 @@
     "visual_dna": "Plump Uzbek woman, 55 years old, round full face with soft double chin, narrow sly squinting dark brown eyes, thin arched penciled eyebrows, olive-tan skin with laugh lines, bright red atlas-pattern silk headscarf covering hair, large gold drop earrings, wearing a floral emerald-green quilted house robe over a cream blouse, gold ring on every hand, sturdy broad build",
     "voice": "Тёплое грудное контральто, медленный сладкий тон с ядовитыми паузами, лёгкий узбекский акцент, растягивает «доченька»."
    },
+   "chat": "-1005770689976:26",
    "created": 1797358125.6256747,
    "id": "3852508f",
    "kind": "char",
-   "photo": null,
+   "photo": "AgACAgIAAyEGAAMBV_W9uAADIGshh12jmiEpHHZNeXxmPn9ZdeA3AAK-KGsbkesISR30SAxkNWxqAQADAgADdwADPQQ",
+   "photo_msg": null,
    "series": "Свекровь на связи",
    "status": "pending"
   },
