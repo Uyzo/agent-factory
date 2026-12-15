@@ -1,5 +1,90 @@
 {
- "drafts": {},
+ "costs": {
+  "2026-12": {
+   "calls": 1,
+   "usd": 0.020292
+  }
+ },
+ "daily": {
+  "2026-12-15": {
+   "drafts": 3
+  }
+ },
+ "drafts": {
+  "36ec1008": {
+   "admin_msg_id": 18,
+   "concept": {
+    "format": "Серии по 50–70 сек, 1 квартира, 2 героя: девушка и призрак",
+    "genre": "Мистика-комедия",
+    "hero_character": "Педантичный, занудный и добрый. Паникует от долгов, учит жить по средствам, тайно скучает по людям.",
+    "hero_look": "Прозрачный призрак 60 лет, круглые очки, серый костюм 80-х, галстук набок, счёты в руках",
+    "hero_name": "Рустам-ака",
+    "hook_ep1": "Мадина тратит стипендию на кофе, а из холодильника раздаётся: «Это пятый стакан за неделю!»",
+    "logline": "Студентка Мадина снимает квартиру в старом доме и находит в стене дух бывшего бухгалтера, который не может уйти, пока не наведёт порядок в её бюджете.",
+    "money": "Банки, финтех-приложения, кэшбэк, маркетплейсы, онлайн-курсы; призрак «проверяет» чеки и скидки прямо в сюжете.",
+    "portrait_prompt": "Cinematic close-up portrait of a translucent ghost of a 60-year-old Central Asian accountant, round glasses, gray 1980s suit with crooked tie, slightly worried expression, faint blue glow. Dim old apartment with a kitchen wall and a floating abacus behind him, moody cool light. Face in the upper two thirds of the frame, no text.",
+    "title": "Сосед из 13-й",
+    "why_viral": "Смех и польза: лайфхаки по деньгам, мистическая загадка, почему он остался, держит интригу на десятки серий."
+   },
+   "created": 1797356995.931433,
+   "id": "36ec1008",
+   "photo": "AgACAgIAAyEGAAMBV_W9uAADEmshfcf-K9oyQMUjKDyjlKbviV_cAAJsKGsbkesIST6HVJPO8VscAQADAgADeQADPQQ",
+   "photo_msg": null,
+   "status": "pending",
+   "wish": ""
+  },
+  "482838f1": {
+   "admin_msg_id": 17,
+   "concept": {
+    "format": "Серии по 60 сек, 1 квартира, 3 героя: невестка, свекровь, муж-растяжка между ними",
+    "genre": "Семейная комедия",
+    "hero_character": "Сладко-ядовитая, всё знает, всегда «просто переживает». Побеждает заботой и пловом, но иногда сдаётся.",
+    "hero_look": "Пышная дама 55 лет, ярко-красный платок с узором атлас, большие золотые серьги, хитрый прищур",
+    "hero_name": "Гулсум-опа",
+    "hook_ep1": "Колонка в пустой кухне вдруг говорит голосом свекрови: «Дильноза, лук режешь неправильно».",
+    "logline": "Новая невестка Дильноза обнаруживает, что свекровь Гулсум-опа общается с ней через умную колонку и знает каждый её шаг. Война хитростей на кухне начинается.",
+    "money": "Бытовая техника и умные колонки, масло, мука, приправы, доставка еды, банки с рассрочкой; продукты встраиваются в сцены готовки.",
+    "portrait_prompt": "Cinematic close-up portrait of a 55-year-old Uzbek woman with a sly knowing smile, bright red atlas-pattern headscarf, large gold earrings, one eyebrow raised. Warm cozy Uzbek apartment kitchen in the background with a smart speaker glowing on the shelf, soft golden window light. Face in the upper two thirds of the frame, no text.",
+    "title": "Свекровь на связи",
+    "why_viral": "Свекровь и невестка — вечная тема, каждая семья узнает себя; цитаты свекрови легко превращаются в мемы и тренды."
+   },
+   "created": 1797356992.3107147,
+   "id": "482838f1",
+   "photo": "AgACAgIAAyEGAAMBV_W9uAADEWshfcPczRdAhsQ7jv2SRcCX-YczAAJrKGsbkesISQPKdELtgb5xAQADAgADeQADPQQ",
+   "photo_msg": null,
+   "status": "pending",
+   "wish": ""
+  },
+  "81f130c7": {
+   "admin_msg_id": 19,
+   "concept": {
+    "format": "Серии по 60–90 сек, обратный отсчёт дней, 3 героя: Зарина, бывший Тимур, невеста Лола",
+    "genre": "Романтическая драма с юмором",
+    "hero_character": "Собранная и остроумная, держит лицо при любом хаосе. Скрывает чувства, но в стрессе шутит невпопад.",
+    "hero_look": "Девушка 28 лет, густые чёрные волосы в высоком хвосте, изумрудное платье, планшет с папкой в руках",
+    "hero_name": "Зарина",
+    "hook_ep1": "Зарина открывает список гостей и видит имя жениха: Тимур. Тот самый, который ушёл от неё.",
+    "logline": "Организатор свадеб Зарина должна провести идеальную свадьбу за неделю, но жених оказывается её бывшим, а невеста даже не знает об этом.",
+    "money": "Свадебные салоны, рестораны, ювелирные бренды, фотографы, цветы, платья, банки с кредитами на свадьбу; всё естественно входит в подготовку.",
+    "portrait_prompt": "Cinematic close-up portrait of a 28-year-old Uzbek woman with thick black hair in a high ponytail, emerald green dress, holding a tablet, composed face with a hint of hidden panic. Elegant banquet hall being decorated with flowers and white drapes in the background, warm soft evening light. Face in the upper two thirds of the frame, no text.",
+    "title": "Свадьба через 7 дней",
+    "why_viral": "Свадьбы — главная тема СНГ, отсчёт дней держит интригу, каждая серия заканчивается новым поворотом и спорами в комментариях: кого выбрать?"
+   },
+   "created": 1797356999.280481,
+   "id": "81f130c7",
+   "photo": "AgACAgIAAyEGAAMBV_W9uAADE2shfcuyfi7uC0rquXy5hSSvoxipAAJtKGsbkesISbEHWAkDhpNmAQADAgADeQADPQQ",
+   "photo_msg": null,
+   "status": "pending",
+   "wish": ""
+  }
+ },
+ "events": [
+  {
+   "agent": "showrunner",
+   "text": "предложил концептов: 3",
+   "ts": 1797357003
+  }
+ ],
  "hub": {
   "chat": "-1005770689976",
   "topics": {
