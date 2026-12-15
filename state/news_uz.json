@@ -127,7 +127,9 @@
   },
   "2026-12-15": {
    "drafts": 3,
+   "ig_posts": 1,
    "members": 10,
+   "published": 1,
    "views": 1
   }
  },
@@ -437,13 +439,20 @@
   },
   "Утро-2026-12-15": {
    "admin_msg_id": 66,
+   "channel_msg_id": 35,
    "created": 1797300127.6639128,
    "id": "Утро-2026-12-15",
+   "ig": {
+    "id": "18421233307083456",
+    "link": "https://www.instagram.com/p/Dg9C7dBmOPD/",
+    "ts": 1797304724.2265098
+   },
    "link": "#",
    "photo": "AgACAgIAAxkDAANBayCfoOro92Nh52goUenOskMNn8gAAv0caxsGXQlJXW-nEOfRb1YBAAMCAAN5AAM9BA",
+   "published": 1797304710.2052324,
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>☀️ Xayrli tong, Toshkent!</b>\n🌡 Hozir -4.6°C, kunduzi 4.1°C gacha, tunda -4.9°C gacha. Bulutli, yog'in kutilmaydi. Issiqroq kiyining, ayniqsa kechqurun! 🧥\n💱 Markaziy bank kursi: 🇺🇸 USD 12 198.58 so'm ▲12.81 | 🇪🇺 EUR 13 120.79 so'm ▼20.34 | 🇷🇺 RUB 146.69 so'm ▼0.53\n⚡️ Rejali elektr uzilishlari bo'lishi mumkin, ayniqsa kech va ertalabki soatlarda. <a href=\"https://www.spot.uz/ru/2026/12/14/electricity-limits/\">batafsil</a>\nBugun o'zingizga yaxshi kayfiyat tilang, bu kun sizniki! ✨\n\n🇷🇺 <b>☀️ Доброе утро, Ташкент!</b>\n🌡 Сейчас -4.6°C, днём до 4.1°C, ночью до -4.9°C. Пасмурно, осадков не ждём. Одевайтесь теплее, особенно вечером! 🧥\n💱 Курс ЦБ: 🇺🇸 USD 12 198.58 сум ▲12.81 | 🇪🇺 EUR 13 120.79 сум ▼20.34 | 🇷🇺 RUB 146.69 сум ▼0.53\n⚡️ Возможны плановые отключения электричества, особенно в вечерние и утренние часы пик. <a href=\"https://www.spot.uz/ru/2026/12/14/electricity-limits/\">подробнее</a>\nПусть сегодня всё получится, а в душе будет тепло! ✨\n\n📲 @tashkent_life_today",
    "title": "☀️ Доброе утро, Ташкент!"
   }
@@ -605,6 +614,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ☀️ Доброе утро, Ташкент!",
    "ts": 1797300132
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ☀️ Доброе утро, Ташкент!",
+   "ts": 1797304710
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram: ☀️ Доброе утро, Ташкент!",
+   "ts": 1797304724
   }
  ],
  "goals": {
@@ -662,6 +681,7 @@
    "2026-12-15": 81
   },
   "media": 1,
+  "posts": 1,
   "username": "tashkent_life_today"
  },
  "last_collect": 1797300038.8002355,
@@ -770,6 +790,14 @@
    "score": 9,
    "title": "🌙 Главное за день",
    "ts": 1797264940.8852162
+  },
+  {
+   "id": "Утро-2026-12-15",
+   "msg_id": 35,
+   "rubric": "Утро",
+   "score": 9,
+   "title": "☀️ Доброе утро, Ташкент!",
+   "ts": 1797304710.205235
   }
  ],
  "posts_stats": {
