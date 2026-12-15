@@ -114,8 +114,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 67,
-   "usd": 0.12599
+   "calls": 68,
+   "usd": 0.127432
   }
  },
  "daily": {
@@ -615,6 +615,21 @@
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n🗓 <a href=\"https://t.me/tashkent_life_today/31\">Yangi yil bayramlarida kim 4 kun dam oladi?</a>\n💵 <a href=\"https://t.me/tashkent_life_today/32\">Dollar kursi 12 200 so'mga yaqinlashdi — apreldan beri birinchi marta</a>\n⚡ <a href=\"https://t.me/tashkent_life_today/30\">Vazir qish uchun rejali elektr cheklovlari borligini tan oldi</a>\n✈️ <a href=\"https://t.me/tashkent_life_today/33\">Uzbekistan Airways va My Freighter 52 ta Boeing samolyoti buyurtma qildi</a>\n\nQaysi yangilik bugun sizni ko'proq qiziqtirdi? 👇\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n🗓 <a href=\"https://t.me/tashkent_life_today/31\">Кто отдохнёт четыре дня на новогодних праздниках</a>\n💵 <a href=\"https://t.me/tashkent_life_today/32\">Курс доллара приблизился к 12 200 сумов впервые с апреля</a>\n⚡ <a href=\"https://t.me/tashkent_life_today/30\">Министр признал плановые ограничения электроэнергии этой зимой</a>\n✈️ <a href=\"https://t.me/tashkent_life_today/33\">Uzbekistan Airways и My Freighter заказали 52 самолета Boeing</a>\n\nКакая новость дня зацепила вас больше всего? 👇\n\n📲 @tashkent_life_today",
    "title": "🌙 Главное за день"
   },
+  "Вечер-2026-12-15": {
+   "admin_msg_id": 82,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1797346855.3067665,
+   "id": "Вечер-2026-12-15",
+   "link": "#",
+   "photo": "AgACAgIAAxkDAANRayFWKPGTrXtmYL3qTMi7x2bWbL4AAt8naxsGXQlJZiswS0SN_vUBAAMCAAN5AAM9BA",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n🚧 <a href=\"https://t.me/tashkent_life_today/36\">Markazda uchta ko'chada deyarli oy davomida harakat cheklanadi</a>\n🏷 <a href=\"https://t.me/tashkent_life_today/37\">Toshkentda 24 ta AZS narxlari tekshirildi sun'iy oshirish uchun</a>\n💸 <a href=\"https://t.me/tashkent_life_today/38\">Ba'zi tadbirkorlar uchun soliq stavkasi 1% gacha tushadi</a>\n🚦 <a href=\"https://t.me/tashkent_life_today/39\">Markazda uchta ko'chada 12-yanvargacha avto harakati cheklanadi</a>\n⛽ <a href=\"https://t.me/tashkent_life_today/40\">Hukumat viloyatlar bo'yicha gaz iste'moli chegaralarini joriy etdi</a>\n\n<i>Qaysi yangilik sizni eng ko'p qiziqtirdi? 👇</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n🚧 <a href=\"https://t.me/tashkent_life_today/36\">В центре на три улицы почти на месяц ограничат движение</a>\n🏷 <a href=\"https://t.me/tashkent_life_today/37\">В Ташкенте проверили 24 АЗС на завышение цен</a>\n💸 <a href=\"https://t.me/tashkent_life_today/38\">Для части предпринимателей ставка налога снизится до 1%</a>\n🚦 <a href=\"https://t.me/tashkent_life_today/39\">На трёх улицах центра до 12 января ограничат движение</a>\n⛽ <a href=\"https://t.me/tashkent_life_today/40\">Власти ввели лимиты на потребление газа по регионам</a>\n\n<i>Какая новость дня зацепила вас больше всего? 👇</i>\n\n📲 @tashkent_life_today",
+   "title": "🌙 Главное за день"
+  },
   "Утро-2026-12-15": {
    "admin_msg_id": 66,
    "channel_msg_id": 35,
@@ -1022,6 +1037,16 @@
    "agent": "publisher",
    "text": "опубликовал: 🏠 Каждое третье обращение о насилии над детьми связано с семьёй",
    "ts": 1797345579
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1797346855
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1797346857
   }
  ],
  "goals": {
@@ -2490,7 +2515,7 @@
   "ffe619a17088": 1797322565.1366267
  },
  "specials": {
-  "evening": "2026-12-14",
+  "evening": "2026-12-15",
   "morning": "2026-12-15"
  },
  "views_hist": [
