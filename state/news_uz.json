@@ -127,9 +127,9 @@
   },
   "2026-12-15": {
    "drafts": 3,
-   "ig_posts": 1,
+   "ig_posts": 2,
    "members": 10,
-   "published": 1,
+   "published": 2,
    "views": 1
   }
  },
@@ -319,12 +319,19 @@
   },
   "a966e0f5747a": {
    "admin_msg_id": 63,
+   "channel_msg_id": 36,
    "created": 1797300124.8726268,
    "id": "a966e0f5747a",
+   "ig": {
+    "id": "18082583018773055",
+    "link": "https://www.instagram.com/p/Dg9GmeEF1Ts/",
+    "ts": 1797306649.8763523
+   },
    "link": "https://podrobno.uz/cat/obchestvo/v-tsentre-tashkenta-pochti-na-mesyats-ogranichili-dvizhenie-na-trekh-ulitsakh/",
    "photo": "AgACAgIAAxkDAAM-ayCfnbr9KqNxe6iGU4SwAz3iU6sAAvscaxsGXQlJn67pbdOfFOYBAAMCAAN5AAM9BA",
+   "published": 1797306635.7617154,
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🚧 Toshkent markazida 3 ko'chada harakat deyarli oy davomida cheklanadi</b>\n14-dekabrdan 12-yanvargacha Milliy kutubxona atrofidagi Zarafshon, Istiklol va Buyuk Turon ko'chalarining ayrim qismlarida transport harakati cheklanadi. Sabab — Yangi yil tadbirlari; haydovchilar yo'lni oldindan rejalashtirishni so'rashmoqda.\n💬 <i>Yangi yilgacha markazga borish yana sabrni sinaydi 😅 Qaysi yo'lni tanlaysiz?</i>\n\n🇷🇺 <b>🚧 В центре Ташкента на три улицы почти на месяц ограничат движение</b>\nС 14 декабря по 12 января движение транспорта ограничат на участках улиц Зарафшан, Истиклол и Буюк Турон у Национальной библиотеки. Причина — подготовка к новогодним мероприятиям; водителям советуют заранее планировать маршрут.\n💬 <i>Центр и до праздников не самый простой для проезда, а теперь ещё объезды 😅 Какой маршрут вы обычно выбираете?</i>\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-tsentre-tashkenta-pochti-na-mesyats-ogranichili-dvizhenie-na-trekh-ulitsakh/\">Manba / Источник: Podrobno.uz</a>\n📲 @tashkent_life_today",
    "title": "🚧 В центре Ташкента на три улицы почти на месяц ограничат движение"
   },
@@ -624,6 +631,16 @@
    "agent": "publisher",
    "text": "опубликовал в Instagram: ☀️ Доброе утро, Ташкент!",
    "ts": 1797304724
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚧 В центре Ташкента на три улицы почти на месяц ограничат движение",
+   "ts": 1797306636
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram: 🚧 В центре Ташкента на три улицы почти на месяц ограничат движение",
+   "ts": 1797306650
   }
  ],
  "goals": {
@@ -681,7 +698,7 @@
    "2026-12-15": 81
   },
   "media": 1,
-  "posts": 1,
+  "posts": 2,
   "username": "tashkent_life_today"
  },
  "last_collect": 1797300038.8002355,
@@ -798,6 +815,14 @@
    "score": 9,
    "title": "☀️ Доброе утро, Ташкент!",
    "ts": 1797304710.205235
+  },
+  {
+   "id": "a966e0f5747a",
+   "msg_id": 36,
+   "rubric": null,
+   "score": 8,
+   "title": "🚧 В центре Ташкента на три улицы почти на месяц ограничат движение",
+   "ts": 1797306635.761718
   }
  ],
  "posts_stats": {
