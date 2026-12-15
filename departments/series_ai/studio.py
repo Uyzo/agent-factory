@@ -26,6 +26,7 @@ TOPICS = [  # ключ, название темы, цвет значка (пал
     ("rejected", "❌ Отклонено", 0xFF93B2),
     ("showrunner", "🎭 Шоураннер", 0xCB86DB),
     ("cast", "🎭 Персонажи на проверку", 0x6FB9F0),
+    ("episodes", "🎬 Серии на проверку", 0xFB6F5F),
 ]
 INTRO = {
     "ideas": "Сюда шоураннер присылает концепты сериалов. ✅ — берём, ❌ — нет.\n"
@@ -34,10 +35,12 @@ INTRO = {
     "rejected": "Отклонённые идеи — коротко, чтобы не повторяться.",
     "cast": "Сюда приходят персонажи сериалов: описание и картинки (портрет и во весь рост). "
             "✅ — утвердить, 🔄 — другой вариант. Ответьте (reply) пожеланием — переделаю; /img в ответе — новые картинки.",
+    "episodes": "Сюда приходят серии: альбом кадров и сценарий. ✅ — снимаем, 🔄 — написать заново. "
+                "Ответьте (reply) на сценарий пожеланием — перепишу; /img в ответе — перерисую кадры.",
     "showrunner": "Команды студии:\n/series — 3 новых концепта\n/series комедия про свекровь — с пожеланием\n"
-                  "/bible — что уже в библии (и кнопки «Сделать персонажей»)\n/cast — сделать персонажей сериала\n/id — узнать свой id (для секрета EDITOR_IDS)",
+                  "/bible — что уже в библии (и кнопки «Сделать персонажей»)\n/cast — сделать персонажей сериала\n/episode — написать следующую серию\n/id — узнать свой id (для секрета EDITOR_IDS)",
 }
-COMMANDS = ("/studio", "/series", "/bible", "/cast")
+COMMANDS = ("/studio", "/series", "/bible", "/cast", "/episode")
 
 FIELDS = ("title", "genre", "logline", "format", "hero_name", "hero_look", "hero_character",
           "hook_ep1", "why_viral", "money", "portrait_prompt")
@@ -200,11 +203,17 @@ def on_update(upd, admin):
             new_round(wish)
         elif cmd in ("/bible", "/cast"):
             show_bible(here)
+        elif cmd == "/episode":
+            from departments.series_ai import episodes
+            episodes.menu(here)
         elif msg and in_hub:
             replied = (msg.get("reply_to_message") or {}).get("message_id")
             card = next((c for c in s.get("drafts", {}).values()
                          if c["status"] == "pending" and c.get("admin_msg_id") == replied), None)
-            if card and replied != thread:
+            if card and replied != thread and card.get("kind") == "episode":
+                from departments.series_ai import episodes
+                episodes.rework(card, text, here)
+            elif card and replied != thread:
                 rework(card, text, here)
             elif text and not cmd:
                 tg.send(here, "🎭 Чтобы получить идеи — /series (можно с пожеланием: /series комедия про соседей). "
@@ -279,8 +288,8 @@ def new_round(wish):
 def _portrait(card, c, wish=""):
     """Картинка карточки: портрет героя концепта или лист персонажа (2 кадра)."""
     img_cfg = c.get("images", {})
-    if not (img_cfg.get("enabled") and images.available()):
-        return
+    if card.get("kind") == "episode" or not (img_cfg.get("enabled") and images.available()):
+        return  # кадры серии рисует episodes.send
     if card.get("kind") == "char":
         card["image"] = char_sheet(card["char"], img_cfg, wish)
     else:
@@ -312,6 +321,10 @@ def render_char(ch, series):
 
 
 def send_card(card):
+    if card.get("kind") == "episode":
+        from departments.series_ai import episodes
+        episodes.send(card)
+        return
     if card.get("kind") == "char":
         where = topic("cast")
         text = render_char(card["char"], card["series"])
@@ -339,6 +352,10 @@ def send_card(card):
 
 
 def _drop(card):
+    if card.get("kind") == "episode":
+        from departments.series_ai import episodes
+        episodes.drop(card)
+        return
     where = card.get("chat") or room("ideas")
     tg.delete(where, card["admin_msg_id"])
     if card.get("photo_msg"):
@@ -354,11 +371,19 @@ def decide(action, cid, here):
     if action == "cast":
         make_cast(int(cid), here)
         return
+    if action == "ep":
+        from departments.series_ai import episodes
+        episodes.make(int(cid), here)
+        return
     card = s.get("drafts", {}).get(cid)
     if not card or card["status"] != "pending":
         return
     if card.get("kind") == "char":
         decide_char(action, card, here)
+        return
+    if card.get("kind") == "episode":
+        from departments.series_ai import episodes
+        episodes.decide(action, card, here)
         return
     k = card["concept"]
     _drop(card)
@@ -492,8 +517,11 @@ def decide_char(action, card, here):
     left = [d for d in s.get("drafts", {}).values()
             if d.get("kind") == "char" and d["series"] == card["series"] and d["status"] == "pending"]
     if not left:
-        say(room("showrunner"), f"🎉 Все персонажи «{tg.esc(card['series'])}» утверждены: "
-                                f"{tg.esc(', '.join(x['name'] for x in cast))}.\nСледующий шаг — серии.")
+        from departments.series_ai import episodes
+        i = next((n for n, b in enumerate(s.get("bible", [])) if b["title"] == card["series"]), 0)
+        _retry(tg.send, room("showrunner"), f"🎉 Все персонажи «{tg.esc(card['series'])}» утверждены: "
+               f"{tg.esc(', '.join(x['name'] for x in cast))}.\nСледующий шаг — серии:",
+               episodes.ep_button(i, card["series"], episodes.next_number(card["series"])))
 
 
 def char_sheet(ch, img_cfg, wish=""):
