@@ -129,7 +129,7 @@
    "drafts": 15,
    "ig_posts": 6,
    "members": 10,
-   "published": 11,
+   "published": 12,
    "rejected": 1,
    "views": 58
   }
@@ -617,6 +617,7 @@
   },
   "Вечер-2026-12-15": {
    "admin_msg_id": 82,
+   "channel_msg_id": 46,
    "cover": [
     "Главное за день"
    ],
@@ -624,9 +625,10 @@
    "id": "Вечер-2026-12-15",
    "link": "#",
    "photo": "AgACAgIAAxkDAANRayFWKPGTrXtmYL3qTMi7x2bWbL4AAt8naxsGXQlJZiswS0SN_vUBAAMCAAN5AAM9BA",
+   "published": 1797348277.7683225,
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n🚧 <a href=\"https://t.me/tashkent_life_today/36\">Markazda uchta ko'chada deyarli oy davomida harakat cheklanadi</a>\n🏷 <a href=\"https://t.me/tashkent_life_today/37\">Toshkentda 24 ta AZS narxlari tekshirildi sun'iy oshirish uchun</a>\n💸 <a href=\"https://t.me/tashkent_life_today/38\">Ba'zi tadbirkorlar uchun soliq stavkasi 1% gacha tushadi</a>\n🚦 <a href=\"https://t.me/tashkent_life_today/39\">Markazda uchta ko'chada 12-yanvargacha avto harakati cheklanadi</a>\n⛽ <a href=\"https://t.me/tashkent_life_today/40\">Hukumat viloyatlar bo'yicha gaz iste'moli chegaralarini joriy etdi</a>\n\n<i>Qaysi yangilik sizni eng ko'p qiziqtirdi? 👇</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n🚧 <a href=\"https://t.me/tashkent_life_today/36\">В центре на три улицы почти на месяц ограничат движение</a>\n🏷 <a href=\"https://t.me/tashkent_life_today/37\">В Ташкенте проверили 24 АЗС на завышение цен</a>\n💸 <a href=\"https://t.me/tashkent_life_today/38\">Для части предпринимателей ставка налога снизится до 1%</a>\n🚦 <a href=\"https://t.me/tashkent_life_today/39\">На трёх улицах центра до 12 января ограничат движение</a>\n⛽ <a href=\"https://t.me/tashkent_life_today/40\">Власти ввели лимиты на потребление газа по регионам</a>\n\n<i>Какая новость дня зацепила вас больше всего? 👇</i>\n\n📲 @tashkent_life_today",
    "title": "🌙 Главное за день"
   },
@@ -1047,6 +1049,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🌙 Главное за день",
    "ts": 1797346857
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🌙 Главное за день",
+   "ts": 1797348278
   }
  ],
  "goals": {
@@ -1341,6 +1348,14 @@
    "score": 7,
    "title": "🏠 Каждое третье обращение о насилии над детьми связано с семьёй",
    "ts": 1797345578.7965808
+  },
+  {
+   "id": "Вечер-2026-12-15",
+   "msg_id": 46,
+   "rubric": "Вечер",
+   "score": 9,
+   "title": "🌙 Главное за день",
+   "ts": 1797348277.7683253
   }
  ],
  "posts_stats": {
