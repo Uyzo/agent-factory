@@ -127,9 +127,9 @@
   },
   "2026-12-15": {
    "drafts": 9,
-   "ig_posts": 4,
+   "ig_posts": 6,
    "members": 10,
-   "published": 4,
+   "published": 6,
    "rejected": 1,
    "views": 42
   }
@@ -356,12 +356,19 @@
   },
   "922fc8b8e261": {
    "admin_msg_id": 73,
+   "channel_msg_id": 40,
    "created": 1797322611.818408,
    "id": "922fc8b8e261",
+   "ig": {
+    "id": "17915240406578191",
+    "link": "https://www.instagram.com/p/Dg9lTK3Du05/",
+    "ts": 1797322748.6774948
+   },
    "link": "https://kun.uz/news/2026/12/15/hududlarga-gaz-istemoli-limitlari-belgilandi-vazir-buning-sabablarini-tushuntirdi-64715",
    "photo": "AgACAgIAAxkDAANJayD3dEktGtmEe2F2V1pA4DPlLg8AAvEfaxsGXQlJIpFwSQwHdtsBAAMCAAN5AAM9BA",
+   "published": 1797322731.0051858,
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>⛽ Hududlarga gaz iste'moli limitlari belgilandi</b>\nBu yil ilk bor hududlar kesimida gaz iste'moli limitlari joriy etildi. Vazir ichki iste'mol uchun gaz hajmi o'tgan yilga nisbatan 12 foizga kamayganini aytdi.\n💬 <i>Qishda gaz limiti bilan isinib yashash qanday bo'ladi, fikringiz qanday? 🤔</i>\n\n🇷🇺 <b>⛽ Власти ввели лимиты на потребление газа по регионам</b>\nВ этом году впервые утверждены лимиты потребления газа по регионам. Министр энергетики Шерзод Ходжаев сообщил, что ресурсов для внутреннего рынка стало на 12% меньше, чем годом ранее.\n💬 <i>А у вас в доме с газом всё стабильно или уже приходится экономить? Пишите 👇</i>\n\n🔗 <a href=\"https://kun.uz/news/2026/12/15/hududlarga-gaz-istemoli-limitlari-belgilandi-vazir-buning-sabablarini-tushuntirdi-64715\">Manba / Источник: Kun.uz (uz)</a>\n📲 @tashkent_life_today",
    "title": "⛽ Власти ввели лимиты на потребление газа по регионам"
   },
@@ -405,12 +412,19 @@
   },
   "bbd1c4cba80b": {
    "admin_msg_id": 72,
+   "channel_msg_id": 39,
    "created": 1797322610.1743734,
    "id": "bbd1c4cba80b",
+   "ig": {
+    "id": "18027213182950987",
+    "link": "https://www.instagram.com/p/Dg9lROeDhJo/",
+    "ts": 1797322729.747445
+   },
    "link": "https://daryo.uz/ru/2026/12/15/na-tryox-tsentralnix-ulitsax-tashkenta-do-12-yanvarya-ogranichili-dvijenie-avto/",
    "photo": "AgACAgIAAxkDAANHayD3czTuxot_VLqLRnC-uQfkmpMAAvAfaxsGXQlJzOCRoEb0byMBAAMCAAN5AAM9BA",
+   "published": 1797322715.7662294,
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🚦 Toshkentda 3 ta markaziy ko‘chada 12 yanvargacha avtomobil harakati cheklanadi</b>\n14 dekabr 2026 yildan 12 yanvar 2027 yilgacha Milliy kutubxona atrofidagi uchta ko‘cha qismida transport harakati vaqtincha cheklanadi. Sabab — Yangi yil tadbirlari va xavfsizlikni ta’minlash; haydovchilarga marshrutni oldindan rejalashtirish tavsiya etiladi.\n💬 <i>Yangi yil bayramida markazga borsangiz, yo‘lni oldindan rejalashtiring. Siz qaysi yo‘ldan yurasiz? 🤔</i>\n\n🇷🇺 <b>🚦 В центре Ташкента на трёх улицах до 12 января ограничат движение авто</b>\nС 14 декабря 2026 по 12 января 2027 года на трёх участках улиц у Национальной библиотеки временно ограничат движение транспорта. Причина — подготовка новогодних мероприятий и обеспечение безопасности; водителям советуют заранее планировать маршруты.\n💬 <i>Если в новогодние праздники едете в центр, лучше заложить запас времени. Какой маршрут обычно выбираете? 🤔</i>\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/15/na-tryox-tsentralnix-ulitsax-tashkenta-do-12-yanvarya-ogranichili-dvijenie-avto/\">Manba / Источник: Daryo</a>\n📲 @tashkent_life_today",
    "title": "🚦 В центре Ташкента на трёх улицах до 12 января ограничат движение авто"
   },
@@ -817,6 +831,26 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ⛽ Власти ввели лимиты на потребление газа по регионам",
    "ts": 1797322613
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚦 В центре Ташкента на трёх улицах до 12 января ограничат движение авто",
+   "ts": 1797322716
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram: 🚦 В центре Ташкента на трёх улицах до 12 января ограничат движение авто",
+   "ts": 1797322730
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⛽ Власти ввели лимиты на потребление газа по регионам",
+   "ts": 1797322731
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram: ⛽ Власти ввели лимиты на потребление газа по регионам",
+   "ts": 1797322749
   }
  ],
  "goals": {
@@ -874,7 +908,7 @@
    "2026-12-15": 81
   },
   "media": 5,
-  "posts": 4,
+  "posts": 6,
   "username": "tashkent_life_today"
  },
  "last_collect": 1797322535.3791847,
@@ -1031,6 +1065,22 @@
    "score": 8,
    "title": "💸 Для части предпринимателей ставка налога снизится до 1%",
    "ts": 1797312955.4610593
+  },
+  {
+   "id": "bbd1c4cba80b",
+   "msg_id": 39,
+   "rubric": null,
+   "score": 9,
+   "title": "🚦 В центре Ташкента на трёх улицах до 12 января ограничат движение авто",
+   "ts": 1797322715.766237
+  },
+  {
+   "id": "922fc8b8e261",
+   "msg_id": 40,
+   "rubric": null,
+   "score": 8,
+   "title": "⛽ Власти ввели лимиты на потребление газа по регионам",
+   "ts": 1797322731.0051916
   }
  ],
  "posts_stats": {
