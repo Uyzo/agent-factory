@@ -75,13 +75,13 @@ def morning(cfg, state, cost):
     if len(facts) < 3:
         return None
     post = _write(cfg, cost,
-        "Задача: утренняя сводка «Доброе утро, Ташкент!» на 8:00. В каждой языковой части: заголовок "
-        "«☀️ Доброе утро, Ташкент!» (uz: «☀️ Xayrli tong, Toshkent!»), затем 3 короткие строки с эмодзи: "
-        "погода (сейчас, днём, ночью, осадки + короткий совет, как одеться), курс ЦБ доллар/евро/рубль "
+        "Задача: утренняя сводка «Доброе утро, Узбекистан!» на 8:00. В каждой языковой части: заголовок "
+        "«☀️ Доброе утро, Узбекистан!» (uz: «☀️ Xayrli tong, O'zbekiston!»), затем 3 короткие строки с эмодзи: "
+        "погода в Ташкенте (сейчас, днём, ночью, осадки + короткий совет, как одеться), курс ЦБ доллар/евро/рубль "
         "с изменением (▲/▼), отключения света/газа/воды — только если есть в данных, со ссылкой "
         "<a href=...>подробнее</a>; если нет — строку про отключения не пиши. В конце одна тёплая фраза на день.",
         f"Данные:\n{facts}")
-    return _draft(cfg, "Утро", "☀️ Доброе утро, Ташкент!", post["uz"], post["ru"], post["image_prompt"], score=9)
+    return _draft(cfg, "Утро", "☀️ Доброе утро, Узбекистан!", post["uz"], post["ru"], post["image_prompt"], score=9)
 
 
 # ---------- 🌙 Вечерний дайджест ----------
@@ -132,25 +132,25 @@ def welcome(cfg, state, cost):
     days = {"mon": "пн", "tue": "вт", "wed": "ср", "thu": "чт", "fri": "пт", "sat": "сб", "sun": "вс"}
     days_uz = {"mon": "dush", "tue": "sesh", "wed": "chor", "thu": "pay", "fri": "jum", "sat": "shan", "sun": "yak"}
     av = next((r for r in cfg.get("rubrics", []) if r["name"] == "Авиация"), None)
-    ru = ("🇷🇺 <b>👋 Добро пожаловать в Tashkent Life Today!</b>\n"
-          "Всё важное о Ташкенте — коротко, каждый день:\n"
+    ru = ("🇷🇺 <b>👋 Добро пожаловать в UZ Life Today!</b>\n"
+          "Всё важное об Узбекистане — коротко, каждый день:\n"
           f"☀️ <b>{m.get('publish', '8:00')}</b> — утренняя сводка: погода, курс, отключения\n"
-          "⚡ <b>днём</b> — главные новости города\n"
+          "⚡ <b>днём</b> — главные новости страны\n"
           + (f"✈️ <b>{'/'.join(days[d] for d in av['days'])}</b> — авиация и путешествия\n" if av else "")
           + f"🎉 <b>{days.get(w.get('day', 'thu'), 'чт')}</b> — куда сходить на выходных и где скидки\n"
           f"🌙 <b>{e.get('hour', 20)}:00</b> — главное за день\n"
           "💬 Обсуждаем в комментариях. Включите уведомления 🔔")
-    uz = ("🇺🇿 <b>👋 Tashkent Life Today'ga xush kelibsiz!</b>\n"
-          "Toshkent haqida eng muhimi — qisqa, har kuni:\n"
+    uz = ("🇺🇿 <b>👋 UZ Life Today'ga xush kelibsiz!</b>\n"
+          "O'zbekiston haqida eng muhimi — qisqa, har kuni:\n"
           f"☀️ <b>{m.get('publish', '8:00')}</b> — tonggi xabarlar: ob-havo, kurs, o'chirishlar\n"
-          "⚡ <b>kun davomida</b> — shahar yangiliklari\n"
+          "⚡ <b>kun davomida</b> — mamlakat yangiliklari\n"
           + (f"✈️ <b>{'/'.join(days_uz[d] for d in av['days'])}</b> — aviatsiya va sayohat\n" if av else "")
           + f"🎉 <b>{days_uz.get(w.get('day', 'thu'), 'pay')}</b> — dam olish kunlari qayerga borish va chegirmalar\n"
           f"🌙 <b>{e.get('hour', 20)}:00</b> — kun yangiliklari\n"
           "💬 Izohlarda muhokama qilamiz. Bildirishnomalarni yoqing 🔔")
     d = _draft(cfg, "Приветствие", "📌 Приветственный пост", uz, ru,
-               "A warm welcoming view of Tashkent at golden hour: TV tower and modern city skyline, "
-               "people walking in a green park in the foreground", score=10)
+               "A warm welcoming collage-like view of Uzbekistan at golden hour: Registan in Samarkand and "
+               "modern Tashkent skyline, people walking in a green park in the foreground", score=10)
     d["id"], d["pin"] = f"welcome-{int(time.time())}", True
     return d
 
