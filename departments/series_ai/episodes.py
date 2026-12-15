@@ -6,6 +6,7 @@
 """
 import io
 import json
+import re
 import time
 import uuid
 
@@ -95,13 +96,18 @@ def frame(scene, cast, img_cfg):
     looks = {c["name"]: c["visual_dna"] for c in cast}
     who = "; ".join(f"{n}: {looks[n]}" for n in scene["characters"] if n in looks)
     prompt = (f"{scene['image_prompt']}. Characters — {who}. " if who else f"{scene['image_prompt']}. ") + \
-             f"Vertical 9:16 frame from an animated series. {img_cfg.get('style', '')}"
+             f"Vertical 9:16 frame from an animated series. {img_cfg.get('frame_style', '')} " \
+             f"{img_cfg.get('style', '')}"
     try:
-        try:
-            img = images._run(images.MODEL, files={"prompt": (None, prompt), "width": (None, "768"),
-                                                   "height": (None, "1344")})
-        except Exception as e:
-            print(f"[warn] кадр 9:16 не вышел ({e}) — квадратный")
+        img = None
+        for model in img_cfg.get("frame_models") or [images.MODEL]:  # лучшая модель, при отказе — проще
+            try:
+                img = images._run(model, files={"prompt": (None, prompt), "width": (None, "768"),
+                                                "height": (None, "1344")})
+                break
+            except Exception as e:
+                print(f"[warn] кадр: {model} не справилась ({e})")
+        if img is None:
             img = images.generate(prompt)
         buf = io.BytesIO()
         img.convert("RGB").save(buf, "JPEG", quality=88)
@@ -111,13 +117,18 @@ def frame(scene, cast, img_cfg):
         return None
 
 
-def draw_frames(card):
+def draw_frames(card, only=None):
+    """Кадры по сценам: уже готовые (file_id) оставляем, недостающие и номера из only — рисуем."""
     s, c = studio.state(), studio.cfg()
     cast = s.get("cast", {}).get(card["series"], [])
     img_cfg = c.get("images", {})
-    if not images.available():
-        return []
-    return [frame(sc, cast, img_cfg) for sc in card["ep"]["scenes"][:10]]
+    scenes = card["ep"]["scenes"][:10]
+    old = list(card.get("frames") or []) + [None] * len(scenes)
+    out = []
+    for n, sc in enumerate(scenes):
+        keep = old[n] if only is None or n + 1 not in only else None
+        out.append(keep or (frame(sc, cast, img_cfg) if images.available() else None))
+    return out
 
 
 def send_album(where, pics, captions):
@@ -156,13 +167,18 @@ def render(card):
 
 def send(card):
     where = studio.topic("episodes")
-    pics = card.get("frames") or []
-    if not pics:
-        pics = [p for p in draw_frames(card) if p]
-    if pics:
-        caps = [f"{n}. {sc['shot']}" for n, sc in enumerate(card["ep"]["scenes"][:len(pics)], 1)]
-        card["album"], card["frames"] = studio._retry(send_album, where, pics, caps)
-    note = "\n\n<i>Ответьте (reply) на сценарий пожеланием — перепишу · /img в ответе — перерисую кадры</i>"
+    frames = draw_frames(card, card.pop("redraw", None))
+    have = [n for n, p in enumerate(frames) if p]
+    card["album"] = []
+    if have:
+        scenes = card["ep"]["scenes"]
+        caps = [f"Кадр {n + 1}. {scenes[n]['shot']}" for n in have]
+        card["album"], ids = studio._retry(send_album, where, [frames[n] for n in have], caps)
+        for n, fid in zip(have, ids):
+            frames[n] = fid
+    card["frames"] = frames
+    note = ("\n\n<i>Ответьте (reply) на сценарий пожеланием — перепишу · /img 3 — перерисую кадр 3 "
+            "(можно несколько: /img 2 5) · /img — все кадры</i>")
     buttons = [[{"text": "✅ Снимаем", "callback_data": f"st:eok:{card['id']}"},
                 {"text": "🔄 Переписать", "callback_data": f"st:ere:{card['id']}"}]]
     card["admin_msg_id"] = studio._retry(tg.send, where, render(card) + note, buttons)["message_id"]
@@ -190,8 +206,13 @@ def rewrite(card, ask):
 
 def rework(card, text, here):
     if text.lower().startswith(("/img", "/pic")):
-        studio.say(here, "🎨 Перерисовываю кадры — 2–3 минуты.")
-        card["frames"] = None
+        nums = {int(x) for x in re.findall(r"\d+", text)}
+        if nums:
+            card["redraw"] = sorted(nums)
+            studio.say(here, f"🎨 Перерисовываю кадр(ы) {', '.join(map(str, sorted(nums)))} — 1–2 минуты.")
+        else:
+            card["frames"] = None
+            studio.say(here, "🎨 Перерисовываю все кадры — 3–5 минут.")
     elif text:
         studio.say(here, "🎬 Переписываю серию — 3–5 минут.")
         rewrite(card, f"Продюсер просит изменить: {text}\nПерепиши серию с учётом пожелания; "
