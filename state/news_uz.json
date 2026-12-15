@@ -127,9 +127,10 @@
   },
   "2026-12-15": {
    "drafts": 6,
-   "ig_posts": 2,
+   "ig_posts": 4,
    "members": 10,
-   "published": 2,
+   "published": 4,
+   "rejected": 1,
    "views": 12
   }
  },
@@ -172,12 +173,19 @@
   },
   "1d5b4b9299cd": {
    "admin_msg_id": 68,
+   "channel_msg_id": 37,
    "created": 1797310912.4212682,
    "id": "1d5b4b9299cd",
+   "ig": {
+    "id": "17920005510513187",
+    "link": "https://www.instagram.com/p/Dg9SoLwjUft/",
+    "ts": 1797312953.8426464
+   },
    "link": "https://upl.uz/obshestvo/69073-news.html",
    "photo": "AgACAgIAAxkDAANEayDJwbF4o2MdR_ySHNJM7VRuHQwAAkAdaxsGXQlJYuuOG8ZQHT0BAAMCAAN5AAM9BA",
+   "published": 1797312940.8963733,
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🏷 Toshkentda 24 ta yoqilg'i quyish shoxobchasi narxlari tekshirildi</b>\nToshkentda 24 ta yoqilg'i quyish shoxobchasida narxlarni sun'iy oshirish holatlari tekshirildi. Natijalar haqida batafsil ma'lumot materialda ko'rsatilmagan.\n💬 <i>Benzin narxi bir shoxobchadan ikkinchisiga keskin farq qilganini sezganmisiz? Izohlarda yozing 👇</i>\n\n🇷🇺 <b>🏷 В Ташкенте проверили 24 АЗС на искусственное завышение цен</b>\nВ Ташкенте проверили 24 автозаправочные станции на предмет искусственного завышения цен. Подробности о результатах в исходном материале не указаны.\n💬 <i>Замечали, что цены на соседних АЗС заметно отличаются? Делитесь в комментариях 👇</i>\n\n🔗 <a href=\"https://upl.uz/obshestvo/69073-news.html\">Manba / Источник: UPL</a>\n📲 @tashkent_life_today",
    "title": "🏷 В Ташкенте проверили 24 АЗС на искусственное завышение цен"
   },
@@ -284,12 +292,19 @@
   },
   "76886e4e42e2": {
    "admin_msg_id": 69,
+   "channel_msg_id": 38,
    "created": 1797310913.2726135,
    "id": "76886e4e42e2",
+   "ig": {
+    "id": "18118297889175379",
+    "link": "https://www.instagram.com/p/Dg9Sp4AlvGl/",
+    "ts": 1797312968.1373003
+   },
    "link": "https://kun.uz/news/2026/12/15/ayrim-tadbirkorlar-uchun-soliq-stavkasi-1-foizga-tushiriladi-64893",
    "photo": "AgACAgIAAxkDAANFayDJwdmDuxyI8X5Zq-2UH8rNYSwAAkEdaxsGXQlJJoc0lgFezcIBAAMCAAN5AAM9BA",
+   "published": 1797312955.4610567,
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>💸 Ayrim tadbirkorlar uchun soliq stavkasi 1 foizga tushiriladi</b>\nTexnikum o‘quvchisini ishga olgan tadbirkor 2027–2030-yillarda ijtimoiy soliqni 1 foiz to‘laydi. 5-toifadagi tumanlarda 2026–2028-yillarda foyda, aylanma va ijtimoiy soliq 1 foiz.\n💬 <i>Talabaga ish bersangiz, soliq ham yengil 😉 Siz nima deysiz?</i>\n\n🇷🇺 <b>💸 Для части предпринимателей ставка налога снизится до 1%</b>\nРаботодатели, принявшие студентов техникумов до 30 лет, с 2027 по 2030 год платят соцналог 1%. В районах 5-й категории в 2026–2028 годах налог на прибыль, с оборота и соцналог — 1%.\n💬 <i>Студента на работу взять — и налог меньше 😉 А вы бы взяли студента?</i>\n\n🔗 <a href=\"https://kun.uz/news/2026/12/15/ayrim-tadbirkorlar-uchun-soliq-stavkasi-1-foizga-tushiriladi-64893\">Manba / Источник: Kun.uz (uz)</a>\n📲 @tashkent_life_today",
    "title": "💸 Для части предпринимателей ставка налога снизится до 1%"
   },
@@ -300,7 +315,7 @@
    "link": "https://nuz.uz/2026/12/15/moroznaya-noch-i-tyoplyj-den-kakoj-budet-pogoda-v-uzbekistane-15-dekabrya/",
    "photo": "AgACAgIAAxkDAANDayDJwLakST-ud_vTLQJMmfNqEyMAAj8daxsGXQlJ4m5kGlNbdlcBAAMCAAN5AAM9BA",
    "score": 9,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>🌨 Tungi sovuq, kunduzi iliq: 15 dekabrda O‘zbekistonda ob-havo</b>\n15 dekabrda O‘zbekistonda yog‘insiz, o‘zgaruvchan bulutli ob-havo kutilmoqda. Toshkentda tunda 3–5 daraja sovuq, kunduzi 5–7 daraja iliq; ba’zi joylarda tuman bo‘ladi.\n💬 <i>Ertalab kurtkada, tushda ko‘ylakda yurasizmi? 😅 Bugun qanday kiyinasiz?</i>\n\n🇷🇺 <b>🌨 Морозная ночь и тёплый день: погода в Узбекистане 15 декабря</b>\n15 декабря в Узбекистане ожидается переменная облачность без осадков, местами туман и гололедица. В Ташкенте ночью 3–5 градусов мороза, днём 5–7 градусов тепла.\n💬 <i>Утром куртка, днём футболка — Ташкент снова удивляет 😅 Как одеваться?</i>\n\n🔗 <a href=\"https://nuz.uz/2026/12/15/moroznaya-noch-i-tyoplyj-den-kakoj-budet-pogoda-v-uzbekistane-15-dekabrya/\">Manba / Источник: Nuz.uz</a>\n📲 @tashkent_life_today",
    "title": "🌨 Морозная ночь и тёплый день: погода в Узбекистане 15 декабря"
   },
@@ -709,6 +724,31 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 💸 Для части предпринимателей ставка налога снизится до 1%",
    "ts": 1797310914
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🌨 Морозная ночь и тёплый день: погода в Узбекистане 15 декабря",
+   "ts": 1797312939
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏷 В Ташкенте проверили 24 АЗС на искусственное завышение цен",
+   "ts": 1797312941
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram: 🏷 В Ташкенте проверили 24 АЗС на искусственное завышение цен",
+   "ts": 1797312954
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 💸 Для части предпринимателей ставка налога снизится до 1%",
+   "ts": 1797312955
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram: 💸 Для части предпринимателей ставка налога снизится до 1%",
+   "ts": 1797312968
   }
  ],
  "goals": {
@@ -766,7 +806,7 @@
    "2026-12-15": 81
   },
   "media": 3,
-  "posts": 2,
+  "posts": 4,
   "username": "tashkent_life_today"
  },
  "last_collect": 1797310849.734018,
@@ -899,6 +939,22 @@
    "score": 8,
    "title": "🚧 В центре Ташкента на три улицы почти на месяц ограничат движение",
    "ts": 1797306635.761718
+  },
+  {
+   "id": "1d5b4b9299cd",
+   "msg_id": 37,
+   "rubric": null,
+   "score": 8,
+   "title": "🏷 В Ташкенте проверили 24 АЗС на искусственное завышение цен",
+   "ts": 1797312940.896377
+  },
+  {
+   "id": "76886e4e42e2",
+   "msg_id": 38,
+   "rubric": null,
+   "score": 8,
+   "title": "💸 Для части предпринимателей ставка налога снизится до 1%",
+   "ts": 1797312955.4610593
   }
  ],
  "posts_stats": {
