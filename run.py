@@ -105,7 +105,7 @@ def setup_hub(bot, states, cfgs, msg):
                 tg.call("deleteForumTopic", chat_id=chat["id"], message_thread_id=tid)
             except Exception:
                 pass
-            time.sleep(0.05)
+            time.sleep(0.3)
         HUB.clear()
     same = HUB.get("chat") == str(chat["id"])
     if same and all(k in HUB.get("topics", {}) for k, _, _ in TOPICS):

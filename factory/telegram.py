@@ -31,6 +31,10 @@ def call(method, **params):
         time.sleep(3)
         r = requests.post(url, json=params, timeout=30)
     data = r.json()
+    wait = (data.get("parameters") or {}).get("retry_after")
+    if not data.get("ok") and wait and wait <= 60:  # «Too Many Requests» — ждём и повторяем один раз
+        time.sleep(wait + 1)
+        data = requests.post(url, json=params, timeout=30).json()
     if not data.get("ok"):
         raise RuntimeError(f"Telegram {method}: {data.get('description')}")
     return data["result"]
