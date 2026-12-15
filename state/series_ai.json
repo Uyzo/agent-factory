@@ -62,8 +62,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 7,
-   "usd": 0.099542
+   "calls": 8,
+   "usd": 0.143046
   }
  },
  "daily": {
@@ -140,177 +140,183 @@
    "wish": ""
   },
   "5c204cc5": {
-   "admin_msg_id": 57,
+   "admin_msg_id": 67,
    "album": [
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
    ],
    "chat": "-1005770689976:46",
    "created": 1797360285.3854601,
    "ep": {
-    "caption": "Свекровь знает всё через колонку! А вы бы как перехитрили Гулсум-опу? Пишите свои уловки 👇",
-    "cliffhanger": "Дильноза замечает на холодильнике вторую колонку — и понимает, что в квартире их может быть больше.",
-    "hashtags": "#свекровь #невестка #семейнаякомедия #юмор #сериал #колонка #reels #shorts",
-    "hook": "Пустая кухня. Колонка вдруг оживает голосом свекрови: «Дильноза, лук режешь неправильно».",
+    "caption": "Колонка в микроволновке, запись голоса вместо ответа — Дильноза старается! А как бы вы перехитрили свекровь? 👇",
+    "cliffhanger": "Звонок в дверь: Гулсум-опа давно стоит на площадке, а колонка была лишь разогревом.",
+    "hashtags": "#свекровь #невестка #семейнаякомедия #юмор #сериал #умнаяколонка #reels #shorts",
+    "hook": "Дильноза ещё не взяла нож, а колонка уже кричит голосом свекрови: «Лук режешь неправильно!»",
     "scenes": [
      {
       "characters": [
        "Дильноза"
       ],
-      "image_prompt": "Medium shot of Dilnoza frozen with a knife over an onion in a bright apartment kitchen, a smart speaker glowing on the counter, shocked expression, warm morning light.",
+      "image_prompt": "Medium shot of Dilnoza standing over a whole onion on a cutting board in a bright apartment kitchen, hands raised in disbelief, a smart speaker glowing on the counter, warm morning light.",
       "lines": [
        {
         "text": "Дильноза, лук режешь неправильно.",
         "who": "Гулсум-опа"
-       }
-      ],
-      "seconds": 5,
-      "shot": "Пустая кухня, на столе умная колонка мигает. Дильноза замерла с ножом над луком."
-     },
-     {
-      "characters": [],
-      "image_prompt": "Close-up of a smart speaker with a pulsing light on a kitchen counter, a blurred onion in the foreground, soft light, slightly ominous mood.",
-      "lines": [
+       },
        {
-        "text": "Дильнозочка, я же просто переживаю. Кольцами надо, кольцами.",
+        "text": "Я его даже не трогала!",
+        "who": "Дильноза"
+       },
+       {
+        "text": "Вот я и вижу, милая.",
         "who": "Гулсум-опа"
        }
       ],
       "seconds": 7,
-      "shot": "Крупный план колонки с мигающим огоньком."
+      "shot": "Дильноза стоит над целой луковицей, нож лежит рядом. Колонка на столе мигает."
      },
      {
       "characters": [
        "Дильноза"
       ],
-      "image_prompt": "Close-up of Dilnoza with a forced sweet smile, eyes narrowed, looking at a smart speaker, kitchen background, warm light.",
+      "image_prompt": "Close-up of Dilnoza triumphantly shutting a microwave door with a smart speaker inside, a glowing light visible through the glass, kitchen background, comedic mood.",
       "lines": [
-       {
-        "text": "Конечно, Гулсум-опа, как скажете…",
-        "who": "Дильноза"
-       },
        {
         "text": "Колонка, ты на чьей стороне?",
         "who": "Дильноза"
+       },
+       {
+        "text": "Милая, в микроволновке я звучу как в бане.",
+        "who": "Гулсум-опа"
        }
       ],
-      "seconds": 8,
-      "shot": "Дильноза натянуто улыбается колонке, сквозь зубы."
+      "seconds": 7,
+      "shot": "Дильноза запихивает колонку в микроволновку и захлопывает дверцу."
      },
      {
       "characters": [
        "Фаррух"
       ],
-      "image_prompt": "Medium shot of Farrukh entering the kitchen doorway, chewing guiltily with a hand behind his back, confused expression, warm indoor light.",
+      "image_prompt": "Medium shot of Farrukh tiptoeing into the kitchen doorway with one hand hidden behind his back and cheeks full, guilty and nervous expression, warm indoor light.",
       "lines": [
        {
-        "text": "Э-э, у вас тут всё хорошо?",
+        "text": "Э-э, я только воды попить?",
         "who": "Фаррух"
        },
        {
-        "text": "Сынок, ты уже поел у меня, а теперь у неё будешь?",
+        "text": "Сынок, водичка с моими самсами?",
         "who": "Гулсум-опа"
-       }
-      ],
-      "seconds": 9,
-      "shot": "Входит Фаррух с телефоном и жуёт, пытаясь спрятать кусок."
-     },
-     {
-      "characters": [
-       "Фаррух",
-       "Дильноза"
-      ],
-      "image_prompt": "Medium two-shot of Farrukh looking panicked and Dilnoza with crossed arms glaring at him, kitchen, a smart speaker on the counter between them, tense comedic mood.",
-      "lines": [
+       },
        {
         "text": "Мам, ну не по колонке же!",
         "who": "Фаррух"
-       },
-       {
-        "text": "Так ты у мамы уже ел? Интересно.",
-        "who": "Дильноза"
        }
       ],
       "seconds": 8,
-      "shot": "Фаррух в панике, Дильноза скрестила руки и смотрит на него."
-     },
-     {
-      "characters": [
-       "Дильноза"
-      ],
-      "image_prompt": "Close-up of Dilnoza whispering conspiratorially, covering a smart speaker with a kitchen towel, mischievous smile, dim warm light.",
-      "lines": [
-       {
-        "text": "Это не лук, это стратегия.",
-        "who": "Дильноза"
-       }
-      ],
-      "seconds": 6,
-      "shot": "Дильноза шёпотом замышляет, накрывает колонку полотенцем."
-     },
-     {
-      "characters": [],
-      "image_prompt": "Close-up of a smart speaker covered by a floral kitchen towel on the counter, a sliced onion beside it, soft light, comedic mood.",
-      "lines": [
-       {
-        "text": "Милая, полотенце жёлтое? Оно тебе не идёт к колонке.",
-        "who": "Гулсум-опа"
-       }
-      ],
-      "seconds": 6,
-      "shot": "Колонка под полотенцем, приглушённый голос."
+      "shot": "Фаррух крадётся на кухню и жуёт самсу, прячет её за спиной."
      },
      {
       "characters": [
        "Дильноза",
        "Фаррух"
       ],
-      "image_prompt": "Medium two-shot of Dilnoza stepping back in shock and Farrukh backing toward the door with a nervous smile, kitchen, bright light.",
+      "image_prompt": "Two-shot of Dilnoza whispering conspiratorially into Farrukh's ear while he looks lost, a microwave glowing in the background, dim warm kitchen light.",
       "lines": [
        {
-        "text": "Я в ванную, там связи нет.",
-        "who": "Фаррух"
+        "text": "Это не лук, это стратегия. Ты меня хвалишь.",
+        "who": "Дильноза"
        },
        {
-        "text": "Она видит полотенце?! Откуда?",
-        "who": "Дильноза"
+        "text": "Э-э, а если мама спросит?",
+        "who": "Фаррух"
        }
       ],
       "seconds": 7,
-      "shot": "Дильноза в шоке отступает, Фаррух пятится к двери."
+      "shot": "Дильноза тащит Фарруха в угол и шепчет план, глядя на микроволновку."
      },
      {
-      "characters": [],
-      "image_prompt": "Close-up of a second small smart speaker with a glowing light on top of a refrigerator, dramatic low angle, kitchen, suspenseful light.",
+      "characters": [
+       "Дильноза"
+      ],
+      "image_prompt": "Medium shot of Dilnoza silently stirring a large cauldron on the stove with a finger over her lips, steam rising, microwave with a faint glow behind her, warm light.",
       "lines": [
        {
-        "text": "Я не слежу, милая. Колонка сама мне всё рассказывает.",
+        "text": "Что-то тихо. Когда невестка тихо, плов горит.",
         "who": "Гулсум-опа"
        }
       ],
       "seconds": 6,
-      "shot": "На холодильнике мигает вторая маленькая камера-колонка."
+      "shot": "Дильноза молча колдует над казаном. Микроволновка тихо гудит."
+     },
+     {
+      "characters": [
+       "Дильноза"
+      ],
+      "image_prompt": "Close-up of Dilnoza smirking, placing a phone next to a microwave while she stirs a pot in the background, sly expression, warm kitchen light.",
+      "lines": [
+       {
+        "text": "Конечно, Гулсум-опа, как скажете…",
+        "who": "Дильноза"
+       },
+       {
+        "text": "Пятый раз одно и то же. Ты что, записалась?",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 8,
+      "shot": "Дильноза кладёт телефон у микроволновки. Из него звучит её запись."
+     },
+     {
+      "characters": [
+       "Фаррух",
+       "Дильноза"
+      ],
+      "image_prompt": "Medium two-shot of Farrukh tasting a spoonful of plov with blissful eyes closed while Dilnoza watches anxiously, steaming pot between them, warm light.",
+      "lines": [
+       {
+        "text": "Ну вы обе правы… Это очень вкусно!",
+        "who": "Фаррух"
+       },
+       {
+        "text": "Соли мало. Но вкусно, Дильнозочка. Никому не говори.",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 9,
+      "shot": "Фаррух пробует плов и закатывает глаза от счастья. Дильноза ждёт вердикта."
+     },
+     {
+      "characters": [
+       "Дильноза"
+      ],
+      "image_prompt": "Close-up of Dilnoza frozen with a spoon in hand, eyes wide, looking toward a front door in the background, dramatic low light, comedic suspense.",
+      "lines": [
+       {
+        "text": "Открой, милая. Я давно за дверью. Колонка просто для разогрева.",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 8,
+      "shot": "В дверь звонят. Дильноза медленно оборачивается к микроволновке."
      }
     ],
-    "title": "Серия 1. Колонка знает всё"
+    "title": "Серия 1. Лук, которого ещё нет"
    },
    "frames": [
-    "AgACAgIAAxUHayGKvkQwLTL7wVdZ6giOHe82IOEAAtUoaxuR6whJs6Vpc7MnGWMBAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGKvvfT04a4v8asMA8T9fK_qn0AAtQoaxuR6whJiZFHEmwQwP8BAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGKvsBJLjh1H-0rWTyq-C6k330AAtwoaxuR6whJRZVSRKOveZYBAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGKvmSbRQQXQRGvMXfcblEnwY0AAtYoaxuR6whJsfnqIL6R1noBAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGKvruVjRvofESxNTT66mEmzCoAAtgoaxuR6whJtyot09984ywBAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGKvr1e33Q2Ch8xOy9a6BAoOvgAAtooaxuR6whJ7MWn0R98sFwBAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGKvnqp-AGjKk3gv9QlEN1zVOYAAtsoaxuR6whJ1GS-gr3vWckBAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGKvjaXrhcBK9RgraIy7MIxHXgAAtkoaxuR6whJ9M6qP2DHk70BAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGKviEnfI2aSj1O_iPxBmffOB0AAtcoaxuR6whJXacbTjmua0QBAAMCAAN3AAM9BA"
+    "AgACAgIAAxUHayGLUvem8RwXSNrw0ro9YSVl9oEAAuMoaxuR6whJHR_4DifJXD8BAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGLUucR4dFC1wnLhgYXHMKvWOYAAuIoaxuR6whJ2OZdxXL6KUQBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGLUkvQqU54AAE9RSf2YfBmFrCwAALfKGsbkesISbNymm6NTjANAQADAgADdwADPQQ",
+    "AgACAgIAAxUHayGLUrx3GM3pKt7-5uT_ifFh188AAuEoaxuR6whJ-KShpstKX7sBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGLUi5d8s98ZP4ztUIrv7YfWg0AAuAoaxuR6whJbz4B8PrpQ5sBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGLUozP-NPyxv42L51LsB3_sRAAAuQoaxuR6whJYgI-kO1sKUEBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGLUsS26p0S5inW5iDfFvbnpYcAAuUoaxuR6whJJervLFN_GgMBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGLUiyHy85_flEmjxECh1P-kIYAAuYoaxuR6whJY__kEb3y54sBAAMCAAN3AAM9BA"
    ],
    "id": "5c204cc5",
    "kind": "episode",
