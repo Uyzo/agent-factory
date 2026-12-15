@@ -130,6 +130,7 @@
    "drafts": 15,
    "ig_posts": 6,
    "joined": 26,
+   "left": 1,
    "members": 36,
    "published": 12,
    "rejected": 1,
@@ -1191,6 +1192,11 @@
    "agent": "growth",
    "text": "напомнил о задачах: не отправлено 0, молчат 0",
    "ts": 1797349354
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797349474
   }
  ],
  "goals": {
