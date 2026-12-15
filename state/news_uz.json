@@ -139,6 +139,7 @@
   },
   "sources": 9
  },
+ "channel_id": "-1002557441427",
  "costs": {
   "2026-12": {
    "calls": 69,
@@ -157,7 +158,7 @@
    "drafts": 15,
    "ig_posts": 6,
    "joined": 28,
-   "left": 1,
+   "left": 2,
    "members": 36,
    "published": 12,
    "rejected": 1,
@@ -1244,6 +1245,11 @@
    "agent": "analyst",
    "text": "➕ новый подписчик",
    "ts": 1797350677
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797350972
   }
  ],
  "goals": {
