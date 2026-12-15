@@ -131,7 +131,7 @@
    "members": 10,
    "published": 6,
    "rejected": 1,
-   "views": 42
+   "views": 46
   }
  },
  "drafts": {
@@ -902,12 +902,12 @@
   }
  },
  "ig": {
-  "checked": 1797320733.4222267,
+  "checked": 1797324345.657314,
   "followers": 81,
   "history": {
    "2026-12-15": 81
   },
-  "media": 5,
+  "media": 7,
   "posts": 6,
   "username": "tashkent_life_today"
  },
@@ -988,10 +988,14 @@
   [
    1797320731,
    10
+  ],
+  [
+   1797324344,
+   10
   ]
  ],
  "metrics": {
-  "last": 1797320731.0603178
+  "last": 1797324343.4508624
  },
  "posts": [
   {
@@ -1201,6 +1205,16 @@
    "date": "2026-12-15T05:35:55",
    "text": "🇺🇿 💸 Ayrim tadbirkorlar uchun soliq stavkasi 1 foizga tushiriladi Texnikum o‘quvchisini is",
    "views": 4
+  },
+  "39": {
+   "date": "2026-12-15T08:18:35",
+   "text": "🇺🇿 🚦 Toshkentda 3 ta markaziy ko‘chada 12 yanvargacha avtomobil harakati cheklanadi 14 dek",
+   "views": 2
+  },
+  "40": {
+   "date": "2026-12-15T08:18:50",
+   "text": "🇺🇿 ⛽ Hududlarga gaz iste'moli limitlari belgilandi Bu yil ilk bor hududlar kesimida gaz is",
+   "views": 2
   }
  },
  "recent_stories": [
@@ -2112,6 +2126,10 @@
   [
    1797320732,
    240
+  ],
+  [
+   1797324345,
+   244
   ]
  ]
 }
