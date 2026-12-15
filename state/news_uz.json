@@ -129,7 +129,7 @@
    "added": 26,
    "drafts": 15,
    "ig_posts": 6,
-   "joined": 26,
+   "joined": 27,
    "left": 1,
    "members": 36,
    "published": 12,
@@ -1202,6 +1202,11 @@
    "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797349474
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ новый подписчик",
+   "ts": 1797350200
   }
  ],
  "goals": {
@@ -1758,6 +1763,7 @@
   "fuel_prices_check",
   "gold-price-drop"
  ],
+ "reminders_sent": [],
  "rubric_pool": {
   "Авиация": [
    {
