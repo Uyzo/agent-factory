@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>UZ Life Today — аватарка</title>
+<style>body{margin:0;background:#222;display:flex;gap:24px;padding:24px;align-items:center}
+canvas{width:540px;height:540px}#round{border-radius:50%}
+a{position:fixed;top:12px;left:24px;background:#00B5E2;color:#fff;font:600 18px Arial;padding:10px 18px;border-radius:8px;text-decoration:none}</style></head>
+<body>
+<a id="dl" download="uz-life-today-avatar.png" href="#">⬇️ Скачать аватарку (PNG 1080×1080)</a>
+<canvas id="c" width="1080" height="1080"></canvas>
+<canvas id="round" width="1080" height="1080"></canvas>
+<script>
+// Аватарка канала: тёмно-синий фон, крупно «UZ», под ним «LIFE TODAY», полоса цветов флага.
+// Всё важное — внутри центрального круга (Telegram и Instagram обрезают по кругу).
+function draw(ctx) {
+  const W = 1080, cx = W / 2;
+  const g = ctx.createRadialGradient(cx, 430, 60, cx, cx, 760);
+  g.addColorStop(0, "#16306b"); g.addColorStop(1, "#060c1f");
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, W);
+  // мягкое свечение за буквами
+  const glow = ctx.createRadialGradient(cx, 470, 10, cx, 470, 420);
+  glow.addColorStop(0, "rgba(0,181,226,0.28)"); glow.addColorStop(1, "rgba(0,181,226,0)");
+  ctx.fillStyle = glow; ctx.fillRect(0, 0, W, W);
+  ctx.textAlign = "center"; ctx.textBaseline = "alphabetic";
+  ctx.fillStyle = "#ffffff";
+  ctx.font = "900 400px 'Arial Black', 'Segoe UI Black', Arial, sans-serif";
+  ctx.fillText("UZ", cx, 600);
+  // полоса флага: голубой · белый · зелёный с тонкими красными линиями
+  const x0 = 300, w = 480, y = 660, h = 20, gap = 5;
+  const bands = [["#0099B5", h], ["#CE1126", gap], ["#ffffff", h], ["#CE1126", gap], ["#1EB53A", h]];
+  let yy = y;
+  for (const [c, hh] of bands) { ctx.fillStyle = c; ctx.fillRect(x0, yy, w, hh); yy += hh; }
+  ctx.fillStyle = "#00B5E2";
+  ctx.font = "800 92px 'Segoe UI', Arial, sans-serif";
+  ctx.fillText("LIFE TODAY", cx, 830);
+}
+draw(document.getElementById("c").getContext("2d"));
+draw(document.getElementById("round").getContext("2d"));
+document.getElementById("dl").href = document.getElementById("c").toDataURL("image/png");
+</script></body></html>
