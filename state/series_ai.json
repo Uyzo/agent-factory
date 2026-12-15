@@ -19,8 +19,8 @@
  ],
  "costs": {
   "2026-12": {
-   "calls": 1,
-   "usd": 0.020292
+   "calls": 2,
+   "usd": 0.03809
   }
  },
  "daily": {
@@ -51,6 +51,25 @@
    "photo_msg": null,
    "status": "pending",
    "wish": ""
+  },
+  "3852508f": {
+   "char": {
+    "age": "55 лет",
+    "character": "Сладко-ядовитая, всё знает, всегда «просто переживает». Побеждает заботой и пловом, но иногда сдаётся, когда внук-мечта рядом.",
+    "look": "Пышная дама с круглым лицом, хитрый прищур, ярко-красный платок с узором атлас, крупные золотые серьги, домашний халат в цветах.",
+    "name": "Гулсум-опа",
+    "phrases": "Я же просто переживаю, доченька · Лук режешь неправильно, мать его так не учила · Колонка сломалась? Нет, это я",
+    "portrait_prompt": "Smug knowing smile with one eyebrow raised, holding a ladle like a scepter, warm cozy Uzbek kitchen with hanging copper pots in the background.",
+    "role": "свекровь, главная героиня и «голос из колонки»",
+    "visual_dna": "Plump Uzbek woman, 55 years old, round full face with soft double chin, narrow sly squinting dark brown eyes, thin arched penciled eyebrows, olive-tan skin with laugh lines, bright red atlas-pattern silk headscarf covering hair, large gold drop earrings, wearing a floral emerald-green quilted house robe over a cream blouse, gold ring on every hand, sturdy broad build",
+    "voice": "Тёплое грудное контральто, медленный сладкий тон с ядовитыми паузами, лёгкий узбекский акцент, растягивает «доченька»."
+   },
+   "created": 1797358125.6256747,
+   "id": "3852508f",
+   "kind": "char",
+   "photo": null,
+   "series": "Свекровь на связи",
+   "status": "pending"
   },
   "482838f1": {
    "admin_msg_id": 17,
@@ -95,6 +114,50 @@
    "photo_msg": null,
    "status": "pending",
    "wish": ""
+  },
+  "9a5c2cbc": {
+   "admin_msg_id": 28,
+   "char": {
+    "age": "29 лет",
+    "character": "Добрый миротворец, боится обеих и пытается всех помирить. Тайно ест и у мамы, и у жены, чтобы никого не обидеть.",
+    "look": "Высокий, слегка неуклюжий, мягкое круглое лицо, короткие чёрные волосы, очки в тонкой оправе, клетчатая рубашка, вечно растерянный взгляд.",
+    "name": "Фаррух",
+    "phrases": "Ну вы обе правы… · Мам, ну не по колонке же! · Я в ванную, там связи нет",
+    "portrait_prompt": "Sweating nervous smile caught between two invisible sides, hands raised in surrender, cozy living room with a sofa and family photos in the background.",
+    "role": "муж Дильнозы, сын Гулсум, растяжка между ними",
+    "visual_dna": "Tall lanky Uzbek man, 29 years old, soft round face with slight stubble, round thin-rimmed black glasses, tired warm brown eyes, thick short black eyebrows, short messy black hair, light tan skin, wearing a blue-and-grey checkered shirt with rolled sleeves over a white undershirt, beige chinos, brown leather watch strap, slightly hunched posture",
+    "voice": "Мягкий средний баритон, неуверенный, частые «э-э», растерянно повышает тон в конце фраз."
+   },
+   "chat": "-1005770689976:26",
+   "created": 1797358142.1189506,
+   "id": "9a5c2cbc",
+   "kind": "char",
+   "photo": "AgACAgIAAyEGAAMBV_W9uAADHGshgkR-Qm_uilI5yid-Le2_rM4GAAKYKGsbkesISXmIPvLkxf8aAQADAgADdwADPQQ",
+   "photo_msg": null,
+   "series": "Свекровь на связи",
+   "status": "pending"
+  },
+  "cba86219": {
+   "admin_msg_id": 27,
+   "char": {
+    "age": "26 лет",
+    "character": "Находчивая, самолюбивая, делает вид, что покорна. Хочет доказать, что сама хозяйка кухни, и придумывает трюки против всезнающей колонки.",
+    "look": "Стройная, острые скулы, большие карие глаза, тёмные волосы в высоком хвосте, джинсовый комбинезон поверх белой футболки, жёлтый фартук с лимонами.",
+    "name": "Дильноза",
+    "phrases": "Конечно, Гулсум-опа, как скажете… · Колонка, ты на чьей стороне? · Это не лук, это стратегия",
+    "portrait_prompt": "Narrowed determined eyes with a mischievous half-smile, holding a smart speaker under a dish towel like a hostage, bright modern apartment kitchen behind.",
+    "role": "невестка, главная героиня, мастер уловок",
+    "visual_dna": "Slim Uzbek young woman, 26 years old, oval face with high cheekbones, large dark brown expressive eyes, straight thick dark eyebrows, long straight black hair in a high ponytail with a few loose strands, light warm olive skin, wearing a blue denim overalls over a white t-shirt, yellow apron with lemon print, small silver stud earrings, tiny red wireless earbud in one ear",
+    "voice": "Звонкий быстрый сопрано, сарказм сквозь вежливость, срывается на шёпот, когда замышляет."
+   },
+   "chat": "-1005770689976:26",
+   "created": 1797358133.6012003,
+   "id": "cba86219",
+   "kind": "char",
+   "photo": "AgACAgIAAyEGAAMBV_W9uAADG2shgj0uR9nfz3A8S5Jp-NyqTeeAAAKXKGsbkesISdVMaQKrkDz-AQADAgADdwADPQQ",
+   "photo_msg": null,
+   "series": "Свекровь на связи",
+   "status": "pending"
   }
  },
  "events": [
@@ -107,12 +170,18 @@
    "agent": "showrunner",
    "text": "в библии: Свекровь на связи",
    "ts": 1797357516
+  },
+  {
+   "agent": "showrunner",
+   "text": "персонажи «Свекровь на связи»: Гулсум-опа, Дильноза, Фаррух",
+   "ts": 1797358149
   }
  ],
  "hub": {
   "chat": "-1005770689976",
   "topics": {
    "bible": 6,
+   "cast": 26,
    "ideas": 4,
    "rejected": 8,
    "showrunner": 10
