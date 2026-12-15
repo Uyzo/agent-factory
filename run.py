@@ -227,7 +227,7 @@ def handle_update(upd, bot, states, cfgs):
                         {"type": "object", "properties": {"prompt": {"type": "string"}},
                          "required": ["prompt"], "additionalProperties": False},
                         st.month_cost(s))["prompt"]
-                    img = images.make(prompt, cfgs[d].get("images", {}))
+                    img = images.make(prompt, cfgs[d].get("images", {}), *draft.get("cover", []))
                     if not img:
                         tg.send(ADMIN, "⚠️ Картинка не получилась — попробуйте ещё раз или пришлите своё фото.")
                         return

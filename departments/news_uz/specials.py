@@ -28,7 +28,9 @@ def _draft(cfg, name, title, text_uz, text_ru, image_prompt, score=8, link="#"):
     d = {"id": f"{name}-{st.today()}", "text": text, "title": title, "score": score, "link": link, "rubric": name}
     img = cfg.get("images", {})
     if image_prompt and img.get("enabled") and images.available():
-        d["image"] = images.make(image_prompt, img)
+        cover = title.split(" ", 1)[-1] if title and not title[0].isalnum() else title  # без эмодзи
+        d["cover"] = [cover]
+        d["image"] = images.make(image_prompt, img, cover)
     return d
 
 

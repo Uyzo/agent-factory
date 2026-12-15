@@ -67,10 +67,61 @@ def brand(img, brand_text, label):
     return img.convert("RGB")
 
 
-def make(prompt, cfg):
-    """Готовая JPEG-картинка (bytes) или None, если не получилось — пост уйдёт без неё."""
+def _wrap(d, text, font, max_w):
+    lines, cur = [], ""
+    for word in text.split():
+        test = f"{cur} {word}".strip()
+        if d.textlength(test, font=font) <= max_w or not cur:
+            cur = test
+        else:
+            lines.append(cur)
+            cur = word
+    return lines + ([cur] if cur else [])
+
+
+def headline(img, main, sub=""):
+    """Крупный «кричащий» заголовок на картинке (как у новостных пабликов): тёмный градиент
+    снизу, главная строка белыми заглавными, вторая (другой язык) — жёлтым помельче."""
+    main, sub = (main or "").strip().upper(), (sub or "").strip().upper()
+    if not main:
+        return img
+    w, h = img.size
+    pad = int(w * 0.06)
+    d = ImageDraw.Draw(img)
+    f_main, f_sub = _font(FONT_BOLD, int(h * 0.068)), _font(FONT_BOLD, int(h * 0.036))
+    main_lines = _wrap(d, main, f_main, w - 2 * pad)[:3]
+    sub_lines = _wrap(d, sub, f_sub, w - 2 * pad)[:2] if sub else []
+    lh_main, lh_sub = int(h * 0.08), int(h * 0.045)
+    block = len(main_lines) * lh_main + len(sub_lines) * lh_sub + (int(h * 0.015) if sub_lines else 0)
+    bottom = h - int(h * 0.085) - int(h * 0.03)   # над брендовой плашкой
+    top = bottom - block
+    overlay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    od = ImageDraw.Draw(overlay)
+    grad = int(h * 0.22)
+    for y in range(max(0, top - grad), h):
+        alpha = int(215 * min(1, (y - (top - grad)) / grad))
+        od.line([(0, y), (w, y)], fill=(8, 10, 20, alpha))
+    img = Image.alpha_composite(img.convert("RGBA"), overlay)
+    d = ImageDraw.Draw(img)
+    y = top
+    for line in main_lines:
+        d.text((pad, y), line, font=f_main, fill="white")
+        y += lh_main
+    if sub_lines:
+        y += int(h * 0.015)
+        for line in sub_lines:
+            d.text((pad, y), line, font=f_sub, fill=(255, 205, 40))
+            y += lh_sub
+    return img.convert("RGB")
+
+
+def make(prompt, cfg, title="", subtitle=""):
+    """Готовая JPEG-картинка (bytes) или None, если не получилось — пост уйдёт без неё.
+    title/subtitle — заголовок прямо на картинке (если в конфиге headline не выключен)."""
     try:
         img = generate(f"{prompt}. {cfg.get('style', '')}")
+        if cfg.get("headline", True) and title:
+            img = headline(img, title, subtitle)
         img = brand(img, cfg.get("brand", ""), cfg.get("label", ""))
         buf = io.BytesIO()
         img.save(buf, "JPEG", quality=90)

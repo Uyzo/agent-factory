@@ -16,7 +16,7 @@ SCORE_SCHEMA = {
     "required": ["items"], "additionalProperties": False,
 }
 
-POST_FIELDS = ("uz_title", "uz_text", "uz_hook", "ru_title", "ru_text", "ru_hook", "image_prompt")
+POST_FIELDS = ("uz_title", "uz_text", "uz_cover", "ru_title", "ru_text", "ru_cover", "image_prompt")
 POST_SCHEMA = {
     "type": "object",
     "properties": {"skip": {"type": "boolean"},
@@ -27,11 +27,9 @@ POST_SCHEMA = {
 
 def render(post, item, cfg, credit=""):
     def part(flag, lang):
-        hook = post[f"{lang}_hook"].strip()
-        return (f"{flag} <b>{esc(post[f'{lang}_title'])}</b>\n{esc(post[f'{lang}_text'])}"
-                + (f"\n💬 <i>{esc(hook)}</i>" if hook else ""))
+        return f"{flag} <b>{esc(post[f'{lang}_title'])}</b>\n{esc(post[f'{lang}_text'])}"
     return (f"{part('🇺🇿', 'uz')}\n\n{part('🇷🇺', 'ru')}\n\n"
-            f"🔗 <a href=\"{esc(item['link'])}\">Manba / Источник: {esc(item['source'])}</a>\n"
+            f"🔗 <a href=\"{esc(item['link'])}\">{esc(item['source'])}</a>\n"
             + (f"{esc(credit)}\n" if credit else "")
             + f"{esc(cfg['footer'])}")
 
@@ -117,10 +115,11 @@ def write(cfg, item, score, cost, stats, extra="", credit=""):
         print(f"[info] автор пропустил (мало фактов): {item['title']}")
         return None
     draft = {"id": item["id"], "text": render(post, item, cfg, credit), "score": score,
-             "link": item["link"], "title": post["ru_title"]}
+             "link": item["link"], "title": post["ru_title"], "cover": [post["uz_cover"], post["ru_cover"]]}
     img_cfg = cfg.get("images", {})
     if img_cfg.get("enabled") and images.available():
-        draft["image"] = images.make(post["image_prompt"], img_cfg)  # bytes или None
+        draft["image"] = images.make(post["image_prompt"], img_cfg,  # bytes или None
+                                     post["uz_cover"], post["ru_cover"])
         stats["images"] += bool(draft["image"])
     return draft
 
