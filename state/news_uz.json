@@ -131,7 +131,7 @@
    "members": 10,
    "published": 8,
    "rejected": 1,
-   "views": 46
+   "views": 54
   }
  },
  "drafts": {
@@ -984,7 +984,7 @@
   }
  },
  "ig": {
-  "checked": 1797333339.6007643,
+  "checked": 1797337831.8554757,
   "followers": 81,
   "history": {
    "2026-12-15": 81
@@ -1082,10 +1082,14 @@
   [
    1797333337,
    10
+  ],
+  [
+   1797337830,
+   10
   ]
  ],
  "metrics": {
-  "last": 1797333336.769514
+  "last": 1797337829.3426797
  },
  "posts": [
   {
@@ -1315,12 +1319,22 @@
   "39": {
    "date": "2026-12-15T08:18:35",
    "text": "🇺🇿 🚦 Toshkentda 3 ta markaziy ko‘chada 12 yanvargacha avtomobil harakati cheklanadi 14 dek",
-   "views": 2
+   "views": 3
   },
   "40": {
    "date": "2026-12-15T08:18:50",
    "text": "🇺🇿 ⛽ Hududlarga gaz iste'moli limitlari belgilandi Bu yil ilk bor hududlar kesimida gaz is",
-   "views": 2
+   "views": 3
+  },
+  "41": {
+   "date": "2026-12-15T11:17:32",
+   "text": "🇺🇿 🛂 AQŞ sudi grin-karta lotereyasi ro'yxatini ochishni buyurdi AQŞ federal sudi Davlat de",
+   "views": 3
+  },
+  "42": {
+   "date": "2026-12-15T11:17:33",
+   "text": "🇺🇿 🛂 Ummon: o'zbekistonliklar uchun 30 kungacha vizasiz rejim Ummon va O'zbekiston bitim i",
+   "views": 3
   }
  },
  "recent_stories": [
@@ -2332,6 +2346,10 @@
   [
    1797333339,
    244
+  ],
+  [
+   1797337832,
+   252
   ]
  ]
 }
