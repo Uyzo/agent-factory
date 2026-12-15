@@ -158,7 +158,7 @@
    "drafts": 15,
    "ig_posts": 6,
    "joined": 30,
-   "left": 7,
+   "left": 8,
    "members": 33,
    "published": 13,
    "rejected": 3,
@@ -1353,6 +1353,11 @@
    "agent": "publisher",
    "text": "опубликовал: 📌 Приветственный пост",
    "ts": 1797353321
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797353495
   }
  ],
  "goals": {
