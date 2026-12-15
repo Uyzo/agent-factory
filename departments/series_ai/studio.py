@@ -210,7 +210,15 @@ def on_update(upd, admin):
             replied = (msg.get("reply_to_message") or {}).get("message_id")
             card = next((c for c in s.get("drafts", {}).values()
                          if c["status"] == "pending" and c.get("admin_msg_id") == replied), None)
-            if card and replied != thread and card.get("kind") == "episode":
+            for c in s.get("drafts", {}).values():  # старые серии: альбом шёл по порядку сцен
+                if c.get("album") and "album_map" not in c:
+                    c["album_map"] = {str(mid): n for n, mid in enumerate(c["album"])}
+            shot = None if card else next(((c, c["album_map"][str(replied)]) for c in s.get("drafts", {}).values()
+                                           if c["status"] == "pending" and str(replied) in c.get("album_map", {})), None)
+            if shot and replied != thread:  # ответ на кадр серии — перерисовать этот кадр
+                from departments.series_ai import episodes
+                episodes.fix_frame(shot[0], shot[1], text, here)
+            elif card and replied != thread and card.get("kind") == "episode":
                 from departments.series_ai import episodes
                 episodes.rework(card, text, here)
             elif card and replied != thread:

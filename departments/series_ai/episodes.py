@@ -176,9 +176,10 @@ def send(card):
         card["album"], ids = studio._retry(send_album, where, [frames[n] for n in have], caps)
         for n, fid in zip(have, ids):
             frames[n] = fid
+    card["album_map"] = {str(mid): n for mid, n in zip(card["album"], have)}  # сообщение → номер сцены
     card["frames"] = frames
     note = ("\n\n<i>Ответьте (reply) на сценарий пожеланием — перепишу · /img 3 — перерисую кадр 3 "
-            "(можно несколько: /img 2 5) · /img — все кадры</i>")
+            "(можно несколько: /img 2 5) · /img — все кадры · или ответьте прямо на картинку, что исправить</i>")
     buttons = [[{"text": "✅ Снимаем", "callback_data": f"st:eok:{card['id']}"},
                 {"text": "🔄 Переписать", "callback_data": f"st:ere:{card['id']}"}]]
     card["admin_msg_id"] = studio._retry(tg.send, where, render(card) + note, buttons)["message_id"]
@@ -242,3 +243,26 @@ def decide(action, card, here):
                   f"🎉 Серия {card['number']} «{tg.esc(card['ep']['title'])}» утверждена.\n"
                   f"Скоро научусь собирать из кадров видео с голосами (шаг 3б). А пока можно писать следующую:",
                   ep_button(i, card["series"], card["number"] + 1))
+
+
+FIX = {"type": "object", "properties": {"image_prompt": {"type": "string"}},
+       "required": ["image_prompt"], "additionalProperties": False}
+
+
+def fix_frame(card, n, text, here):
+    """Ответ (reply) на картинку альбома: перерисовать этот кадр с пожеланием владелицы."""
+    sc = card["ep"]["scenes"][n]
+    wish = re.sub(r"^/(img|pic)\S*", "", text, flags=re.I).strip()
+    studio.say(here, f"🎨 Перерисовываю кадр {n + 1} — 1–2 минуты.")
+    if wish:  # пожелание по-русски → новое описание кадра по-английски для художника
+        s, c = studio.state(), studio.cfg()
+        sc["image_prompt"] = llm.ask_json(
+            c["models"].get("helper_model", "claude-haiku-5-5"),
+            "You rewrite a prompt for an AI image generator. Apply the producer's wish exactly; keep everything "
+            "else. Mention characters only by name (their look is added automatically). Prefer simple poses, "
+            "faces over hands, no food or cutlery near the mouth, no text. Answer in English, 1-2 sentences.",
+            f"Scene (Russian): {sc['shot']}\nCurrent prompt: {sc['image_prompt']}\nProducer's wish (Russian): {wish}",
+            FIX, st.month_cost(s))["image_prompt"]
+    card["redraw"] = [n + 1]
+    drop(card)
+    send(card)
