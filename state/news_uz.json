@@ -81,7 +81,7 @@
  },
  "cfg": {
   "auto_publish": false,
-  "channel": "@tashkent_life_today",
+  "channel": "@uz_life_today",
   "collect_every_hours": 3,
   "daily_hour": 21,
   "goals": {
@@ -157,7 +157,7 @@
    "added": 26,
    "drafts": 15,
    "ig_posts": 6,
-   "joined": 28,
+   "joined": 29,
    "left": 2,
    "members": 36,
    "published": 12,
@@ -1250,6 +1250,11 @@
    "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797350972
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ новый подписчик",
+   "ts": 1797351336
   }
  ],
  "goals": {
