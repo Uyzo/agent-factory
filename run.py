@@ -92,7 +92,21 @@ def setup_hub(bot, states, cfgs, msg):
     if not chat.get("is_forum"):
         tg.send(chat["id"], "Включите в настройках группы «Темы» (Topics) и пришлите /hub ещё раз.")
         return
-    topics = (HUB.get("topics", {}) if HUB.get("chat") == str(chat["id"]) else {})
+    reset = "reset" in (msg.get("text") or "").lower()
+    if reset:  # удаляем все темы группы (id тем — это id сообщений, перебираем подряд)
+        tg.send(chat["id"], "🧹 Удаляю все темы — около минуты…")
+        for tid in range(2, msg["message_id"]):
+            try:
+                tg.call("deleteForumTopic", chat_id=chat["id"], message_thread_id=tid)
+            except Exception:
+                pass
+            time.sleep(0.05)
+        HUB.clear()
+    same = HUB.get("chat") == str(chat["id"])
+    if same and all(k in HUB.get("topics", {}) for k, _, _ in TOPICS):
+        tg.send(chat["id"], "✅ Редакция уже настроена — темы на месте. Чтобы удалить все темы и создать заново: /hub reset")
+        return
+    topics = dict(HUB.get("topics", {})) if same else {}
     for key, name, color in TOPICS:
         if key not in topics:
             try:
@@ -102,6 +116,8 @@ def setup_hub(bot, states, cfgs, msg):
                 tg.send(chat["id"], f"Не смог создать тему «{name}»: {tg.esc(str(e)[:200])}\n"
                                     f"Сделайте бота администратором с правом «Управление темами» и пришлите /hub.")
                 return
+            bot["hub"] = {"chat": str(chat["id"]), "topics": dict(topics)}
+            st.save("_bot", bot)  # сохраняем сразу: повторный /hub не создаст дубли
             tg.send(f"{chat['id']}:{topics[key]}", f"<b>{name}</b>\n{TOPIC_INTRO[key]}")
     HUB.clear()
     HUB.update(chat=str(chat["id"]), topics=topics)
@@ -272,13 +288,18 @@ def handle_updates(states, cfgs):
           f"ADMIN_CHAT_ID {'задан' if ADMIN else 'не задан'}")
     for upd in batch:
         bot["offset"] = upd["update_id"] + 1
+        st.save("_bot", bot)  # сразу: даже если дальше упадём, это событие не обработаем дважды
         try:
             handle_update(upd, bot, states, cfgs)
         except Exception as e:  # одно сломанное событие не должно стопорить остальные
             print(f"[error] событие {upd['update_id']}: {e}")
-            if ADMIN:
-                tg.send(room("errors"), f"⚠️ Не смог обработать действие: {tg.esc(str(e)[:400])}")
-    st.save("_bot", bot)
+            for chat in dict.fromkeys([room("errors"), ADMIN]):
+                try:
+                    tg.send(chat, f"⚠️ Не смог обработать действие: {tg.esc(redact(str(e))[:400])}")
+                    break
+                except Exception as e2:
+                    print(f"[error] не смог сообщить об ошибке: {e2}")
+        st.save("_bot", bot)
 
 
 def handle_update(upd, bot, states, cfgs):
@@ -299,7 +320,7 @@ def handle_update(upd, bot, states, cfgs):
     chat_id = str(m.get("chat", {}).get("id", ADMIN))
     thread = m.get("message_thread_id") if m.get("is_topic_message") else None
     here = f"{chat_id}:{thread}" if thread else chat_id  # отвечаем туда, откуда написали
-    if msg and (msg.get("text") or "").split("@")[0].strip().lower() == "/hub" and chat_id != ADMIN:
+    if msg and (msg.get("text") or "").lower().startswith("/hub") and chat_id != ADMIN:
         setup_hub(bot, states, cfgs, msg)
         return
     if chat_id not in (ADMIN, HUB.get("chat")):
