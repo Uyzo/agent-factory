@@ -158,7 +158,7 @@
    "drafts": 15,
    "ig_posts": 6,
    "joined": 30,
-   "left": 6,
+   "left": 7,
    "members": 36,
    "published": 12,
    "rejected": 1,
@@ -1286,6 +1286,11 @@
    "agent": "analyst",
    "text": "➕ новый подписчик",
    "ts": 1797352034
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797352411
   }
  ],
  "goals": {
