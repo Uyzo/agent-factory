@@ -62,8 +62,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 6,
-   "usd": 0.078012
+   "calls": 7,
+   "usd": 0.099542
   }
  },
  "daily": {
@@ -138,6 +138,186 @@
    "photo_msg": null,
    "status": "approved",
    "wish": ""
+  },
+  "5c204cc5": {
+   "admin_msg_id": 57,
+   "album": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+   ],
+   "chat": "-1005770689976:46",
+   "created": 1797360285.3854601,
+   "ep": {
+    "caption": "Свекровь знает всё через колонку! А вы бы как перехитрили Гулсум-опу? Пишите свои уловки 👇",
+    "cliffhanger": "Дильноза замечает на холодильнике вторую колонку — и понимает, что в квартире их может быть больше.",
+    "hashtags": "#свекровь #невестка #семейнаякомедия #юмор #сериал #колонка #reels #shorts",
+    "hook": "Пустая кухня. Колонка вдруг оживает голосом свекрови: «Дильноза, лук режешь неправильно».",
+    "scenes": [
+     {
+      "characters": [
+       "Дильноза"
+      ],
+      "image_prompt": "Medium shot of Dilnoza frozen with a knife over an onion in a bright apartment kitchen, a smart speaker glowing on the counter, shocked expression, warm morning light.",
+      "lines": [
+       {
+        "text": "Дильноза, лук режешь неправильно.",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 5,
+      "shot": "Пустая кухня, на столе умная колонка мигает. Дильноза замерла с ножом над луком."
+     },
+     {
+      "characters": [],
+      "image_prompt": "Close-up of a smart speaker with a pulsing light on a kitchen counter, a blurred onion in the foreground, soft light, slightly ominous mood.",
+      "lines": [
+       {
+        "text": "Дильнозочка, я же просто переживаю. Кольцами надо, кольцами.",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 7,
+      "shot": "Крупный план колонки с мигающим огоньком."
+     },
+     {
+      "characters": [
+       "Дильноза"
+      ],
+      "image_prompt": "Close-up of Dilnoza with a forced sweet smile, eyes narrowed, looking at a smart speaker, kitchen background, warm light.",
+      "lines": [
+       {
+        "text": "Конечно, Гулсум-опа, как скажете…",
+        "who": "Дильноза"
+       },
+       {
+        "text": "Колонка, ты на чьей стороне?",
+        "who": "Дильноза"
+       }
+      ],
+      "seconds": 8,
+      "shot": "Дильноза натянуто улыбается колонке, сквозь зубы."
+     },
+     {
+      "characters": [
+       "Фаррух"
+      ],
+      "image_prompt": "Medium shot of Farrukh entering the kitchen doorway, chewing guiltily with a hand behind his back, confused expression, warm indoor light.",
+      "lines": [
+       {
+        "text": "Э-э, у вас тут всё хорошо?",
+        "who": "Фаррух"
+       },
+       {
+        "text": "Сынок, ты уже поел у меня, а теперь у неё будешь?",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 9,
+      "shot": "Входит Фаррух с телефоном и жуёт, пытаясь спрятать кусок."
+     },
+     {
+      "characters": [
+       "Фаррух",
+       "Дильноза"
+      ],
+      "image_prompt": "Medium two-shot of Farrukh looking panicked and Dilnoza with crossed arms glaring at him, kitchen, a smart speaker on the counter between them, tense comedic mood.",
+      "lines": [
+       {
+        "text": "Мам, ну не по колонке же!",
+        "who": "Фаррух"
+       },
+       {
+        "text": "Так ты у мамы уже ел? Интересно.",
+        "who": "Дильноза"
+       }
+      ],
+      "seconds": 8,
+      "shot": "Фаррух в панике, Дильноза скрестила руки и смотрит на него."
+     },
+     {
+      "characters": [
+       "Дильноза"
+      ],
+      "image_prompt": "Close-up of Dilnoza whispering conspiratorially, covering a smart speaker with a kitchen towel, mischievous smile, dim warm light.",
+      "lines": [
+       {
+        "text": "Это не лук, это стратегия.",
+        "who": "Дильноза"
+       }
+      ],
+      "seconds": 6,
+      "shot": "Дильноза шёпотом замышляет, накрывает колонку полотенцем."
+     },
+     {
+      "characters": [],
+      "image_prompt": "Close-up of a smart speaker covered by a floral kitchen towel on the counter, a sliced onion beside it, soft light, comedic mood.",
+      "lines": [
+       {
+        "text": "Милая, полотенце жёлтое? Оно тебе не идёт к колонке.",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 6,
+      "shot": "Колонка под полотенцем, приглушённый голос."
+     },
+     {
+      "characters": [
+       "Дильноза",
+       "Фаррух"
+      ],
+      "image_prompt": "Medium two-shot of Dilnoza stepping back in shock and Farrukh backing toward the door with a nervous smile, kitchen, bright light.",
+      "lines": [
+       {
+        "text": "Я в ванную, там связи нет.",
+        "who": "Фаррух"
+       },
+       {
+        "text": "Она видит полотенце?! Откуда?",
+        "who": "Дильноза"
+       }
+      ],
+      "seconds": 7,
+      "shot": "Дильноза в шоке отступает, Фаррух пятится к двери."
+     },
+     {
+      "characters": [],
+      "image_prompt": "Close-up of a second small smart speaker with a glowing light on top of a refrigerator, dramatic low angle, kitchen, suspenseful light.",
+      "lines": [
+       {
+        "text": "Я не слежу, милая. Колонка сама мне всё рассказывает.",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 6,
+      "shot": "На холодильнике мигает вторая маленькая камера-колонка."
+     }
+    ],
+    "title": "Серия 1. Колонка знает всё"
+   },
+   "frames": [
+    "AgACAgIAAxUHayGKvkQwLTL7wVdZ6giOHe82IOEAAtUoaxuR6whJs6Vpc7MnGWMBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGKvvfT04a4v8asMA8T9fK_qn0AAtQoaxuR6whJiZFHEmwQwP8BAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGKvsBJLjh1H-0rWTyq-C6k330AAtwoaxuR6whJRZVSRKOveZYBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGKvmSbRQQXQRGvMXfcblEnwY0AAtYoaxuR6whJsfnqIL6R1noBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGKvruVjRvofESxNTT66mEmzCoAAtgoaxuR6whJtyot09984ywBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGKvr1e33Q2Ch8xOy9a6BAoOvgAAtooaxuR6whJ7MWn0R98sFwBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGKvnqp-AGjKk3gv9QlEN1zVOYAAtsoaxuR6whJ1GS-gr3vWckBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGKvjaXrhcBK9RgraIy7MIxHXgAAtkoaxuR6whJ9M6qP2DHk70BAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayGKviEnfI2aSj1O_iPxBmffOB0AAtcoaxuR6whJXacbTjmua0QBAAMCAAN3AAM9BA"
+   ],
+   "id": "5c204cc5",
+   "kind": "episode",
+   "number": 1,
+   "photo_msg": null,
+   "series": "Свекровь на связи",
+   "status": "pending"
   },
   "81f130c7": {
    "admin_msg_id": 19,
@@ -236,6 +416,11 @@
    "agent": "showrunner",
    "text": "утверждён персонаж: Гулсум-опа («Свекровь на связи»)",
    "ts": 1797359913
+  },
+  {
+   "agent": "showrunner",
+   "text": "серия 1 «Свекровь на связи»: Серия 1. Колонка знает всё",
+   "ts": 1797360325
   }
  ],
  "hub": {
@@ -243,6 +428,7 @@
   "topics": {
    "bible": 6,
    "cast": 26,
+   "episodes": 46,
    "ideas": 4,
    "rejected": 8,
    "showrunner": 10
