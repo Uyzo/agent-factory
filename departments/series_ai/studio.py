@@ -10,6 +10,7 @@ import re
 import time
 import uuid
 
+import requests
 import yaml
 
 from factory import images, llm
@@ -76,6 +77,35 @@ def _cmd(text):
     return text.split()[0].split("@")[0].lower() if text.startswith("/") else ""
 
 
+def _retry(fn, *args, **kwargs):
+    """Связь GitHub ↔ Telegram иногда рвётся: в группу студии повторяем до 3 раз."""
+    for attempt in range(3):
+        try:
+            return fn(*args, **kwargs)
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt == 2:
+                raise
+            time.sleep(3 * (attempt + 1))
+
+
+def say(chat, text):
+    """Служебное сообщение («думаю…»): если не ушло — не страшно, работу не прерываем."""
+    try:
+        _retry(tg.send, chat, text)
+    except Exception as e:
+        print(f"[warn] студия: не отправил «{text[:40]}»: {e}")
+
+
+def resend_lost():
+    """Концепты, которые не дошли из-за сбоя связи, — присылаем ещё раз."""
+    c = cfg()
+    for card in state().get("drafts", {}).values():
+        if card["status"] == "pending" and not card.get("admin_msg_id"):
+            if not card.get("photo"):
+                _portrait(card, c)
+            send_card(card)
+
+
 def handles(upd):
     """Событие для студии? (её кнопки, её команды или любое сообщение из её группы)"""
     cb, msg = upd.get("callback_query"), upd.get("message")
@@ -116,7 +146,8 @@ def on_update(upd, admin):
                           "и пришлите там /studio.")
         elif cmd == "/series":
             wish = text.split(maxsplit=1)[1] if len(text.split()) > 1 else ""
-            tg.send(here, "🎭 Шоураннер придумывает сериалы — 2–4 минуты.")
+            say(here, "🎭 Шоураннер придумывает сериалы — 2–4 минуты.")
+            resend_lost()
             new_round(wish)
         elif cmd == "/bible":
             show_bible(here)
@@ -190,7 +221,13 @@ def new_round(wish):
                 "concept": concept, "wish": wish}
         _portrait(card, c)
         s.setdefault("drafts", {})[card["id"]] = card
-        send_card(card)
+        try:
+            send_card(card)
+        except Exception as e:  # не теряем остальные концепты; этот перешлём при следующем /series
+            print(f"[warn] концепт «{concept['title']}» не отправился: {e}")
+            card.pop("image", None)
+            say(room("showrunner"), f"⚠️ Концепт «{tg.esc(concept['title'])}» не дошёл из-за сбоя связи — "
+                                    f"пришлю его при следующем /series.")
     st.bump(s, "drafts", len(concepts))
     st.event(s, "showrunner", f"предложил концептов: {len(concepts)}" + (f" · {wish[:80]}" if wish else ""))
 
@@ -222,7 +259,7 @@ def send_card(card):
                 {"text": "❌ Нет", "callback_data": f"st:no:{card['id']}"}]]
     photo = card.pop("image", None) or card.get("photo")  # bytes не храним в state
     meta = {}
-    mid, file_id = tg.send_post(room("ideas"), render(card["concept"]) + note, photo, buttons, meta)
+    mid, file_id = _retry(tg.send_post, room("ideas"), render(card["concept"]) + note, photo, buttons, meta)
     card["admin_msg_id"], card["photo"] = mid, file_id
     card["photo_msg"] = meta.get("photo_msg")
 
@@ -242,7 +279,7 @@ def decide(action, cid):
     _drop(card)
     if action == "ok":
         card["status"] = "approved"
-        mid, _ = tg.send_post(room("bible"), render(k), card.get("photo"))
+        mid, _ = _retry(tg.send_post, room("bible"), render(k), card.get("photo"))
         s.setdefault("bible", []).append({**k, "photo": card.get("photo"), "approved": time.time(),
                                           "msg_id": mid})
         st.bump(s, "approved")
@@ -259,13 +296,13 @@ def rework(card, text, here):
     s, c = state(), cfg()
     if text.lower().startswith(("/img", "/pic")):
         wish = text.split(maxsplit=1)[1] if len(text.split()) > 1 else ""
-        tg.send(here, "🎨 Рисую новый портрет — около минуты.")
+        say(here, "🎨 Рисую новый портрет — около минуты.")
         _portrait(card, c, wish)
         if not card.get("image"):
             tg.send(here, "⚠️ Портрет не получился — попробуйте ещё раз.")
             return
     elif text:
-        tg.send(here, "🎭 Шоураннер переделывает концепт — 1–2 минуты.")
+        say(here, "🎭 Шоураннер переделывает концепт — 1–2 минуты.")
         m = c["models"]
         old = card["concept"]
         card["concept"] = llm.ask_json(
