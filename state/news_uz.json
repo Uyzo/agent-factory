@@ -131,7 +131,7 @@
    "members": 10,
    "published": 4,
    "rejected": 1,
-   "views": 12
+   "views": 22
   }
  },
  "drafts": {
@@ -800,12 +800,12 @@
   }
  },
  "ig": {
-  "checked": 1797311738.0803194,
+  "checked": 1797316243.7412353,
   "followers": 81,
   "history": {
    "2026-12-15": 81
   },
-  "media": 3,
+  "media": 5,
   "posts": 4,
   "username": "tashkent_life_today"
  },
@@ -878,10 +878,14 @@
   [
    1797311736,
    10
+  ],
+  [
+   1797316242,
+   10
   ]
  ],
  "metrics": {
-  "last": 1797311735.7055204
+  "last": 1797316240.9015477
  },
  "posts": [
   {
@@ -1039,22 +1043,22 @@
   "31": {
    "date": "2026-12-14T14:24:36",
    "text": "🇺🇿 🗓 Yangi yilda kimlar 4 kun dam oladi? 5 kunlik ish haftasidagilar yangi yilda 4 kun dam",
-   "views": 5
+   "views": 6
   },
   "32": {
    "date": "2026-12-14T14:30:36",
    "text": "🇺🇿 💵 Dollar kursi 12 200 so'mga yaqinlashdi — apreldan beri birinchi marta Amerika dollari",
-   "views": 5
+   "views": 6
   },
   "33": {
    "date": "2026-12-14T15:05:35",
    "text": "🇺🇿 ✈️ Uzbekistan Airways va My Freighter Boeing samolyotlarini buyurtma qildi Boeing o'zbe",
-   "views": 4
+   "views": 5
   },
   "34": {
    "date": "2026-12-14T16:15:40",
    "text": "🇺🇿 🌙 Kun yangiliklari 🗓 Yangi yil bayramlarida kim 4 kun dam oladi? 💵 Dollar kursi 12 200 ",
-   "views": 3
+   "views": 4
   },
   "35": {
    "date": "2026-12-15T03:18:30",
@@ -1065,6 +1069,16 @@
    "date": "2026-12-15T03:50:35",
    "text": "🇺🇿 🚧 Toshkent markazida 3 ko'chada harakat deyarli oy davomida cheklanadi 14-dekabrdan 12-",
    "views": 2
+  },
+  "37": {
+   "date": "2026-12-15T05:35:40",
+   "text": "🇺🇿 🏷 Toshkentda 24 ta yoqilg'i quyish shoxobchasi narxlari tekshirildi Toshkentda 24 ta yo",
+   "views": 3
+  },
+  "38": {
+   "date": "2026-12-15T05:35:55",
+   "text": "🇺🇿 💸 Ayrim tadbirkorlar uchun soliq stavkasi 1 foizga tushiriladi Texnikum o‘quvchisini is",
+   "views": 3
   }
  },
  "recent_stories": [
@@ -1835,6 +1849,10 @@
   [
    1797311738,
    210
+  ],
+  [
+   1797316243,
+   220
   ]
  ]
 }
