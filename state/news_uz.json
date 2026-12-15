@@ -162,7 +162,7 @@
    "members": 32,
    "published": 13,
    "rejected": 3,
-   "views": 177
+   "views": 189
   }
  },
  "drafts": {
@@ -1493,7 +1493,7 @@
   "nudge_day": "2026-12-15"
  },
  "ig": {
-  "checked": 1797356559.6549256,
+  "checked": 1797360214.859936,
   "followers": 81,
   "history": {
    "2026-12-15": 81
@@ -1615,10 +1615,14 @@
   [
    1797356557,
    32
+  ],
+  [
+   1797360212,
+   32
   ]
  ],
  "metrics": {
-  "last": 1797356556.6275563
+  "last": 1797360211.9335616
  },
  "posts": [
   {
@@ -1848,7 +1852,7 @@
   "31": {
    "date": "2026-12-14T14:24:36",
    "text": "🇺🇿 🗓 Yangi yilda kimlar 4 kun dam oladi? 5 kunlik ish haftasidagilar yangi yilda 4 kun dam",
-   "views": 8
+   "views": 9
   },
   "32": {
    "date": "2026-12-14T14:30:36",
@@ -1873,7 +1877,7 @@
   "36": {
    "date": "2026-12-15T03:50:35",
    "text": "🇺🇿 🚧 Toshkent markazida 3 ko'chada harakat deyarli oy davomida cheklanadi 14-dekabrdan 12-",
-   "views": 6
+   "views": 7
   },
   "37": {
    "date": "2026-12-15T05:35:40",
@@ -1893,7 +1897,7 @@
   "40": {
    "date": "2026-12-15T08:18:50",
    "text": "🇺🇿 ⛽ Hududlarga gaz iste'moli limitlari belgilandi Bu yil ilk bor hududlar kesimida gaz is",
-   "views": 7
+   "views": 8
   },
   "41": {
    "date": "2026-12-15T11:17:32",
@@ -1913,7 +1917,7 @@
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 30
+   "views": 35
   },
   "45": {
    "date": "2026-12-15T14:39:38",
@@ -1928,7 +1932,7 @@
   "50": {
    "date": "2026-12-15T16:48:40",
    "text": "🇺🇿 👋 UZ Life Today'ga xush kelibsiz! O'zbekistondagi eng muhim yangiliklar — qisqa va tush",
-   "views": 11
+   "views": 15
   },
   "51": {
    "date": "2026-12-15T16:48:40",
@@ -3132,6 +3136,10 @@
   [
    1797356559,
    375
+  ],
+  [
+   1797360214,
+   387
   ]
  ]
 }
