@@ -129,9 +129,9 @@
    "drafts": 15,
    "ig_posts": 6,
    "members": 10,
-   "published": 8,
+   "published": 11,
    "rejected": 1,
-   "views": 55
+   "views": 58
   }
  },
  "drafts": {
@@ -246,12 +246,14 @@
   },
   "505e185eb8e7": {
    "admin_msg_id": 79,
+   "channel_msg_id": 44,
    "created": 1797344203.2968752,
    "id": "505e185eb8e7",
    "link": "https://www.spot.uz/ru/2026/12/15/debt-notaries/",
    "photo": "AgACAgIAAxkDAANOayFLz5Qa_bxohjqW3wH8GGk_jF8AAponaxsGXQlJZGPeGhM8afMBAAMCAAN5AAM9BA",
+   "published": 1797345577.453102,
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan summalar notariusga o'tadi</b>\nPrezident Shavkat Mirziyoyev bahsiz talablar bo'yicha sud jarayonini soddalashtiruvchi qonunni imzoladi. Endi KTT va aloqa qarzlari bo'yicha 440 mln so'mgacha bo'lgan da'volar notariuslar orqali hal etilishi mumkin, ijro hujjatlarini ham notariuslar tayyorlaydi.\n💬 <i>Kommunal to'lovlar bo'yicha qarzi bor qo'shnilar endi sudgacha bormasdan hal qilinadimi? Fikringizni yozing 👇</i>\n\n🇷🇺 <b>⚖️ Иски по бесспорным долгам упрощены: до 440 млн сумов их будут рассматривать нотариусы</b>\nШавкат Мирзиёев подписал закон, упрощающий судебное производство по бесспорным требованиям. Иски по долгам за ЖКХ и связь до 440 млн сумов теперь не требуют судебного приказа, а исполнительные письма смогут выдавать нотариусы.\n💬 <i>Долги за квартплату теперь быстрее решат без суда? Как думаете, сработает ли это на практике? 🤔</i>\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/15/debt-notaries/\">Manba / Источник: Spot.uz</a>\n📲 @tashkent_life_today",
    "title": "⚖️ Иски по бесспорным долгам упрощены: до 440 млн сумов их будут рассматривать нотариусы"
   },
@@ -396,23 +398,27 @@
   },
   "9cf293c59c18": {
    "admin_msg_id": 80,
+   "channel_msg_id": 45,
    "created": 1797344207.8153636,
    "id": "9cf293c59c18",
    "link": "https://podrobno.uz/cat/obchestvo/kazhdoe-trete-obrashchenie-o-nasilii-nad-detmi-v-uzbekistane-svyazano-s-izdevatelstvami-v-seme/",
    "photo": "AgACAgIAAxkDAANQayFL0Npb7XXMoM_2fe2N1nFoBI4AApsnaxsGXQlJYFUbeftMsAoBAAMCAAN5AAM9BA",
+   "published": 1797345578.796578,
    "score": 7,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🏠 Bolalarga zo'ravonlik: murojaatlarning har uchinchisi oilada</b>\nBolalarga zo'ravonlik bo'yicha murojaatlarning taxminan 35 foizi oila ichidagi zo'ravonlikka oid. Xabar berish: 102 yoki 1246 issiq liniyasi.\n💬 <i>Atrofingizda shubhali holat bo'lsa, sukut saqlamang.</i>\n\n🇷🇺 <b>🏠 Каждое третье обращение о насилии над детьми связано с семьёй</b>\nПо данным омбудсмена Сурайё Рахмоновой, около 35% обращений о насилии над детьми касаются семьи. Сообщить можно по номеру 102 или на горячую линию 1246.\n💬 <i>Если видите, что ребёнку плохо дома, не проходите мимо.</i>\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/kazhdoe-trete-obrashchenie-o-nasilii-nad-detmi-v-uzbekistane-svyazano-s-izdevatelstvami-v-seme/\">Manba / Источник: Podrobno.uz</a>\n📲 @tashkent_life_today",
    "title": "🏠 Каждое третье обращение о насилии над детьми связано с семьёй"
   },
   "9eff602cdb93": {
    "admin_msg_id": 77,
+   "channel_msg_id": 43,
    "created": 1797344202.4483042,
    "id": "9eff602cdb93",
    "link": "https://www.gazeta.uz/ru/2026/12/15/tariffs/",
    "photo": "AgACAgIAAxkDAANNayFLy2ibjF6Or-5pe-GOMcqZXKsAApknaxsGXQlJmiuhtyqREj4BAAMCAAN5AAM9BA",
+   "published": 1797345572.5498965,
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🏷 Toshkentda chiqindi olib ketish tarifi 2027 yil 1 yanvardan oshadi</b>\nToshkent shahar Kengashi 15 dekabrda yangi tariflarni tasdiqladi. Aholi uchun oylik to‘lov QQS bilan 8400 dan 11 200 so‘mga oshadi, 2027 yil 1 yanvardan.\n💬 <i>Yana bir oylik xarajat tayyor 😅 Sizningcha, bu narx adolatlimi?</i>\n\n🇷🇺 <b>🏷 Вывоз мусора в Ташкенте подорожает с 1 января 2027 года</b>\nТашкентский городской кенгаш 15 декабря утвердил новые тарифы «Махсустранс». Для населения плата за вывоз мусора с НДС вырастет с 8400 до 11 200 сумов в месяц.\n💬 <i>Ещё одна статья расходов в новом году 😅 Как вам такой подарок?</i>\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/15/tariffs/\">Manba / Источник: Gazeta.uz</a>\n📲 @tashkent_life_today",
    "title": "🏷 Вывоз мусора в Ташкенте подорожает с 1 января 2027 года"
   },
@@ -1001,6 +1007,21 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏠 Каждое третье обращение о насилии над детьми связано с семьёй",
    "ts": 1797344209
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏷 Вывоз мусора в Ташкенте подорожает с 1 января 2027 года",
+   "ts": 1797345573
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⚖️ Иски по бесспорным долгам упрощены: до 440 млн сумов их будут рассматривать нотариусы",
+   "ts": 1797345577
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏠 Каждое третье обращение о насилии над детьми связано с семьёй",
+   "ts": 1797345579
   }
  ],
  "goals": {
@@ -1052,7 +1073,7 @@
   }
  },
  "ig": {
-  "checked": 1797341443.1765509,
+  "checked": 1797345581.9211435,
   "followers": 81,
   "history": {
    "2026-12-15": 81
@@ -1158,10 +1179,14 @@
   [
    1797341441,
    10
+  ],
+  [
+   1797345579,
+   10
   ]
  ],
  "metrics": {
-  "last": 1797341440.5740688
+  "last": 1797345579.122741
  },
  "posts": [
   {
@@ -1267,6 +1292,30 @@
    "score": 8,
    "title": "🛂 Оман: безвиз для узбекистанцев до 30 дней за поездку",
    "ts": 1797333453.808109
+  },
+  {
+   "id": "9eff602cdb93",
+   "msg_id": 43,
+   "rubric": null,
+   "score": 9,
+   "title": "🏷 Вывоз мусора в Ташкенте подорожает с 1 января 2027 года",
+   "ts": 1797345572.5498993
+  },
+  {
+   "id": "505e185eb8e7",
+   "msg_id": 44,
+   "rubric": null,
+   "score": 8,
+   "title": "⚖️ Иски по бесспорным долгам упрощены: до 440 млн сумов их будут рассматривать нотариусы",
+   "ts": 1797345577.453106
+  },
+  {
+   "id": "9cf293c59c18",
+   "msg_id": 45,
+   "rubric": null,
+   "score": 7,
+   "title": "🏠 Каждое третье обращение о насилии над детьми связано с семьёй",
+   "ts": 1797345578.7965808
   }
  ],
  "posts_stats": {
@@ -1407,6 +1456,21 @@
    "date": "2026-12-15T11:17:33",
    "text": "🇺🇿 🛂 Ummon: o'zbekistonliklar uchun 30 kungacha vizasiz rejim Ummon va O'zbekiston bitim i",
    "views": 3
+  },
+  "43": {
+   "date": "2026-12-15T14:39:32",
+   "text": "🇺🇿 🏷 Toshkentda chiqindi olib ketish tarifi 2027 yil 1 yanvardan oshadi Toshkent shahar Ke",
+   "views": 1
+  },
+  "44": {
+   "date": "2026-12-15T14:39:37",
+   "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
+   "views": 1
+  },
+  "45": {
+   "date": "2026-12-15T14:39:38",
+   "text": "🇺🇿 🏠 Bolalarga zo'ravonlik: murojaatlarning har uchinchisi oilada Bolalarga zo'ravonlik bo",
+   "views": 1
   }
  },
  "recent_stories": [
@@ -2509,6 +2573,10 @@
   [
    1797341443,
    253
+  ],
+  [
+   1797345582,
+   256
   ]
  ]
 }
