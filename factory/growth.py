@@ -149,7 +149,9 @@ def send_cards(admin, dept, cfg, s, cards, want):
                    f"1) «Открыть канал» → контакт админа. 2) «Текст RU/UZ» копирует готовое сообщение. "
                    f"3) Отправьте сами → «Написал».\n"
                    f"💬 Когда админ ответит — перешлите или вставьте его ответ <b>ответом (reply) на карточку</b>, "
-                   f"и я подготовлю, что ему написать.", preview=False)
+                   f"и я подготовлю, что ему написать.\n"
+                   f"⏰ <b>Дедлайн отправки: {fmt(_deadline(time.time()))}</b> — напомню, если не успеете.",
+           preview=False)
     for c in cards:
         text = (f"🤝 <b>{tg.esc(c['title'])}</b> · @{c['username']}\n"
                 f"👥 {c['members']:,} подписчиков".replace(",", " ") +
@@ -176,6 +178,48 @@ def on_button(admin, cb, dept, username, action, s):
         tg.set_buttons(admin, msg_id, [[{"text": STATUS_TEXT[action], "callback_data": "noop"}]])
     tg.answer(cb["id"], STATUS_TEXT[action])
     st.event(s, "growth", f"@{username}: {STATUS_TEXT[action]}")
+
+
+def _deadline(ts):
+    """Дедлайн для «отправить»: сегодня 19:00 по Ташкенту, а если уже позже — завтра 19:00."""
+    local = time.gmtime(ts + st.TZ_OFFSET)
+    end = ts - (local.tm_hour * 3600 + local.tm_min * 60 + local.tm_sec) + 19 * 3600
+    return end if end - ts > 3 * 3600 else end + 86400
+
+
+def fmt(ts):
+    return time.strftime("%d.%m %H:%M", time.gmtime(ts + st.TZ_OFFSET))
+
+
+def nudge(chat, cfg, s, extra=()):
+    """Ежедневный пинок владельцу: что по росту не сделано и к какому сроку.
+    extra — дополнительные строки (цели аналитика и т.п.)."""
+    g = s.setdefault("growth", {})
+    now = time.time()
+    contacts = g.get("contacts", {})
+    todo = [(u, c) for u, c in contacts.items() if c.get("status") == "new"]
+    waiting = [(u, c) for u, c in contacts.items()
+               if c.get("status") == "sent" and now - c.get("updated", c.get("created", now)) > 3 * 86400]
+    deals = sum(c.get("status") == "deal" for c in contacts.values())
+    lines = [f"⏰ <b>Задачи по росту · {cfg['name']}</b>"]
+    if todo:
+        dl = _deadline(now)
+        lines.append(f"\n📤 Не отправлено карточек: <b>{len(todo)}</b> — дедлайн <b>{fmt(dl)}</b>.\n"
+                     "Откройте канал → скопируйте текст → отправьте → нажмите «✅ Написал»:")
+        lines += [f"• @{u} · {c.get('members', 0):,}".replace(",", " ") for u, c in todo[:10]]
+        for _, c in todo:
+            c.setdefault("deadline", dl)
+    if waiting:
+        lines.append(f"\n🔁 Молчат больше 3 дней: {len(waiting)} — напишите короткое напоминание "
+                     "или отметьте «🙅 Отказ / молчат» (сегодня):")
+        lines += [f"• @{u}" for u, _ in waiting[:10]]
+    lines.append(f"\n🤝 Договорённостей всего: <b>{deals}</b>. Цель — 3 в неделю.")
+    lines += list(extra)
+    if not todo and not waiting:
+        lines.append("\nПо карточкам всё сделано 👍 Новые пришлю по расписанию или по /growth.")
+    tg.send(chat, "\n".join(lines), preview=False)
+    g["nudge_day"] = st.today()
+    st.event(s, "growth", f"напомнил о задачах: не отправлено {len(todo)}, молчат {len(waiting)}")
 
 
 def contact_for_message(s, msg_id):

@@ -45,6 +45,7 @@ HELP = ("🏭 <b>Фабрика агентов</b>\n"
         "/rubric — пост рубрики (например, «Авиация») прямо сейчас\n"
         "/morning, /evening, /weekend — утренняя сводка, дайджест дня, «Выходные» сейчас\n"
         "/welcome — приветственный пост (после публикации закрепится)\n"
+        "/tasks — задачи по росту с дедлайнами (сами приходят каждый день в 11:00)\n"
         "/hub — (в группе с темами) сделать её редакцией: черновики, вышедшие, агенты — по темам\n"
         "Ответ на черновик: /img описание — перерисовать картинку\n"
         "Ответ (reply) на черновик текстом или фото — заменю пост.\n"
@@ -200,7 +201,45 @@ def publish(dept, cfg, s, draft):
             tg.send(room("errors"), f"📌 Не смог закрепить (дайте боту право «Закреплять сообщения»): {tg.esc(str(e)[:200])}")
     st.bump(s, "published")
     st.event(s, "publisher", f"опубликовал: {draft.get('title', '')}")
+    try:
+        community_tip(cfg, s, draft, msg_id)
+    except Exception as e:
+        print(f"[warn] подсказка для чатов: {e}")
     auto_instagram(cfg, s, draft, draft.get("photo") or photo)
+
+
+def goal_lines(cfg, s):
+    g = analyst.goal_status(cfg, s)
+    if not g.get("subscribers_target"):
+        return []
+    today = st.day(s)
+    return [f"\n📈 Подписчиков {g['subscribers_now']} из {g['subscribers_target']} "
+            f"(осталось {g.get('days_left', '?')} дн.) — нужно <b>+{g.get('need_per_day', '?')} в день</b>, "
+            f"сегодня пришло +{today.get('joined', 0)}."]
+
+
+def community_tip(cfg, s, draft, msg_id):
+    """Полезный пост (отключения, цены, дороги…) — просим переслать его в районные чаты, со сроком."""
+    c = cfg.get("community", {})
+    text = f"{draft.get('title', '')} {draft.get('text', '')}".lower()
+    if not (c.get("enabled") and msg_id and not draft.get("pin")) or draft.get("rubric") in ("Вечер", "Приветствие"):
+        return
+    if draft.get("score", 0) < c.get("min_score", 8) and not any(k in text for k in c.get("keywords", [])):
+        return
+    if st.day(s).get("community_tips", 0) >= c.get("max_per_day", 2):
+        return
+    link = f"https://t.me/{cfg['channel'].lstrip('@')}/{msg_id}"
+    until = time.strftime("%H:%M", time.gmtime(time.time() + 2 * 3600 + st.TZ_OFFSET))
+    chats = c.get("chats", [])
+    where = ("\nВаши чаты: " + ", ".join(tg.esc(x) for x in chats)) if chats else \
+            "\nСписок ваших чатов можно вписать в config.yaml → community.chats, буду подсказывать, куда именно."
+    tg.send(room("growth"),
+            f"📣 <b>Полезно для местных чатов</b> — перешлите до <b>{until}</b> в 1–2 районных чата "
+            f"(пока новость свежая). Пересылайте сам пост, не ссылку — так видно название канала.{where}\n\n"
+            f"«{tg.esc(draft.get('title', ''))}»",
+            [[{"text": "↗️ Открыть пост", "url": link}]], preview=False)
+    st.bump(s, "community_tips")
+    st.event(s, "growth", f"предложил переслать в чаты: {draft.get('title', '')}")
 
 
 def auto_instagram(cfg, s, draft, photo):
@@ -381,6 +420,9 @@ def handle_update(upd, bot, states, cfgs):
     elif cmd == "/rubric":
         FORCED["rubric"] = True
         tg.send(here, "🗂 Готовлю пост рубрики — пришлю черновик через 1–3 минуты.")
+    elif cmd == "/tasks":
+        FORCED["tasks"] = True
+        tg.send(here, "⏰ Собираю задачи — пришлю в тему «🌱 Рост» через минуту.")
     elif cmd in ("/report", "/day"):
         FORCED[cmd[1:]] = True
         tg.send(here, "📈 Готовлю отчёт — 1–2 минуты.")
@@ -409,6 +451,9 @@ def run_agents(dept, cfg, s):
         due = time.time() - s.setdefault("growth", {}).get("last_run", 0) >= g.get("every_days", 7) * 86400
         if "growth" in FORCED or due:
             jobs.append(("growth", lambda: run_growth(dept, cfg, s, cost, FORCED.get("growth") or g.get("per_week", 10))))
+    if g.get("enabled") and ("tasks" in FORCED or (
+            st.local_hour() >= g.get("nudge_hour", 11) and s["growth"].get("nudge_day") != st.today())):
+        jobs.append(("growth", lambda: growth.nudge(room("growth"), cfg, s, goal_lines(cfg, s))))
     a = cfg.get("analyst", {})
     if a.get("enabled"):
         sa = s.setdefault("analyst", {})
