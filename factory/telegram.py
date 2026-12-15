@@ -26,7 +26,7 @@ def call(method, **params):
         r = requests.post(url, json=params, timeout=30)
     except requests.ConnectionError:
         # повторяем один раз; публикацию в канал не повторяем, чтобы не было дублей
-        if method.startswith("send") and str(params.get("chat_id", "")).startswith("@"):
+        if method.startswith("send") and str(params.get("chat_id", "")).startswith(("@", "-100")):
             raise
         time.sleep(3)
         r = requests.post(url, json=params, timeout=30)

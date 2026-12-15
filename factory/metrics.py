@@ -30,7 +30,7 @@ def track(cfg, s):
         return
     m["last"] = time.time()
     try:
-        count = tg.call("getChatMemberCount", chat_id=cfg["channel"])
+        count = tg.call("getChatMemberCount", chat_id=cfg.get("channel_id") or cfg["channel"])
         hist = s.setdefault("members", [])
         hist.append([round(time.time()), count])
         s["members"] = hist[-3000:]
@@ -76,7 +76,8 @@ def on_chat_member(upd, states, cfgs):
     """Событие Telegram «кто-то подписался/отписался» (бот должен быть админом канала)."""
     chat = upd["chat"]
     for dept, cfg in cfgs.items():
-        if (chat.get("username") or "").lower() != cfg["channel"].lstrip("@").lower():
+        if (str(chat.get("id")) != str(cfg.get("channel_id"))
+                and (chat.get("username") or "").lower() != cfg["channel"].lstrip("@").lower()):
             continue
         old, new = upd["old_chat_member"]["status"], upd["new_chat_member"]["status"]
         s = states[dept]

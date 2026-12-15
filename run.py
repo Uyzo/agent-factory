@@ -83,6 +83,11 @@ def room(key):
     return f"{HUB['chat']}:{t}" if t else ADMIN
 
 
+def chan(cfg):
+    """Канал по числовому id (не ломается при смене @username), иначе по @username."""
+    return cfg.get("channel_id") or cfg["channel"]
+
+
 def dchat(draft):
     return draft.get("admin_chat") or ADMIN
 
@@ -200,9 +205,9 @@ def publish(dept, cfg, s, draft):
     if photo and len(text) > tg.CAPTION_LIMIT:
         url = hosting.publish_image(photo)
         if url:
-            msg_id = tg.send(cfg["channel"], text, image_url=url)["message_id"]
+            msg_id = tg.send(chan(cfg), text, image_url=url)["message_id"]
     if msg_id is None:  # короткий текст — фото с подписью; или запасной вариант
-        msg_id, file_id = tg.send_post(cfg["channel"], text, photo)
+        msg_id, file_id = tg.send_post(chan(cfg), text, photo)
         draft["photo"] = draft.get("photo") or file_id
     draft.pop("image", None)
     draft["status"], draft["published"], draft["channel_msg_id"] = "published", time.time(), msg_id
@@ -212,7 +217,7 @@ def publish(dept, cfg, s, draft):
     del posts[:-500]
     if draft.get("pin") and msg_id:  # приветственный пост — закрепляем
         try:
-            tg.call("pinChatMessage", chat_id=cfg["channel"], message_id=msg_id, disable_notification=True)
+            tg.call("pinChatMessage", chat_id=chan(cfg), message_id=msg_id, disable_notification=True)
         except Exception as e:
             tg.send(room("errors"), f"📌 Не смог закрепить (дайте боту право «Закреплять сообщения»): {tg.esc(str(e)[:200])}")
     st.bump(s, "published")
@@ -511,6 +516,13 @@ def run_growth(dept, cfg, s, cost, want):
 
 
 def run_department(dept, cfg, s, force):
+    if not s.get("channel_id"):  # запоминаем числовой id канала один раз
+        try:
+            s["channel_id"] = str(tg.call("getChat", chat_id=cfg["channel"])["id"])
+        except Exception as e:
+            print(f"[warn] id канала: {e}")
+    if s.get("channel_id"):
+        cfg["channel_id"] = s["channel_id"]
     try:
         metrics.track(cfg, s)
     except Exception as e:  # статистика подождёт до следующего часа
@@ -592,6 +604,9 @@ def main():
 
     cfgs = {d: load_cfg(d) for d in DEPARTMENTS}
     states = {d: st.load(d) for d in DEPARTMENTS}
+    for d in DEPARTMENTS:
+        if states[d].get("channel_id"):
+            cfgs[d]["channel_id"] = states[d]["channel_id"]
 
     try:
         handle_updates(states, cfgs)
