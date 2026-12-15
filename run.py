@@ -537,6 +537,16 @@ def run_department(dept, cfg, s, force):
                            f"кнопка «📸 Ещё и в Instagram».")
     except Exception as e:
         report_error(s, e)
+    if HUB:  # черновики «не в той комнате»: свежие переносим в «На проверку», старые (>24 ч) закрываем
+        for draft in s.get("drafts", {}).values():
+            if draft["status"] != "pending" or dchat(draft) == room("queue"):
+                continue
+            if time.time() - draft.get("created", 0) > 86400:
+                draft["status"] = "expired"
+                tg.set_buttons(dchat(draft), draft.get("admin_msg_id"), status_button("⌛ Устарело"))
+            else:
+                tg.set_buttons(dchat(draft), draft.get("admin_msg_id"), status_button("➡️ Перенесено в редакцию"))
+                send_draft(dept, cfg, draft)
     due = time.time() - s.get("last_collect", 0) >= cfg["collect_every_hours"] * 3600
     pipeline = importlib.import_module(f"departments.{dept}.pipeline")
     drafts = []
