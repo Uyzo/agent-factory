@@ -129,7 +129,7 @@
    "drafts": 12,
    "ig_posts": 6,
    "members": 10,
-   "published": 6,
+   "published": 8,
    "rejected": 1,
    "views": 46
   }
@@ -403,12 +403,14 @@
   },
   "aae0b026c058": {
    "admin_msg_id": 76,
+   "channel_msg_id": 41,
    "created": 1797333408.8420458,
    "id": "aae0b026c058",
    "link": "https://kun.uz/news/2026/12/15/aqsh-sudi-grin-kartani-31-dekabrgacha-boshlashni-buyurdi-64952",
    "photo": "AgACAgIAAxkDAANMayEhoZ97QHE2a64UYND6LecYTpcAAikjaxsGXQlJF_nytB-ZhscBAAMCAAN5AAM9BA",
+   "published": 1797333452.5426598,
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🛂 AQŞ sudi grin-karta lotereyasi ro'yxatini ochishni buyurdi</b>\nAQŞ federal sudi Davlat departamentini DV-2027 lotereyasi ro'yxatini 31-dekabrdan kechiktirmay ochishga majbur qildi. Ro'yxatdan o'tish 30 kun davom etadi.\n💬 <i>Grin-karta orzusi borlar, tayyor turing! Bu yil omad sinab ko'rasizmi? 🍀</i>\n\n🇷🇺 <b>🛂 Суд США обязал открыть регистрацию на грин-карту DV-2027</b>\nСуд Калифорнии обязал Госдепартамент США открыть регистрацию в лотерее грин-карт DV-2027 до 31 декабря. Регистрация продлится 30 дней.\n💬 <i>Кто в этом году пробует лотерею грин-карт? Делитесь в комментариях 🍀</i>\n\n🔗 <a href=\"https://kun.uz/news/2026/12/15/aqsh-sudi-grin-kartani-31-dekabrgacha-boshlashni-buyurdi-64952\">Manba / Источник: Kun.uz (uz)</a>\n📲 @tashkent_life_today",
    "title": "🛂 Суд США обязал открыть регистрацию на грин-карту DV-2027"
   },
@@ -423,12 +425,14 @@
   },
   "b715a91f37a4": {
    "admin_msg_id": 75,
+   "channel_msg_id": 42,
    "created": 1797333407.9048734,
    "id": "b715a91f37a4",
    "link": "https://www.spot.uz/ru/2026/12/15/new-oman/",
    "photo": "AgACAgIAAxkDAANLayEhoISqMMlelXYhipxgAAF630F-AAIoI2sbBl0JSbKSR7WqRIoaAQADAgADeQADPQQ",
+   "published": 1797333453.8081062,
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🛂 Ummon: o'zbekistonliklar uchun 30 kungacha vizasiz rejim</b>\nUmmon va O'zbekiston bitim imzoladi: o'zbekistonliklar bir safarda 30 kungacha, yiliga esa 180 kungacha vizasiz bo'lishi mumkin. Kuchga kirish sanasi hali aniq emas.\n💬 <i>Bir oy vizasiz Ummonda — qishki reja tuzish vaqti 😅 Siz qayerga borardingiz?</i>\n\n🇷🇺 <b>🛂 Оман: безвиз для узбекистанцев до 30 дней за поездку</b>\nСоглашение Омана и Узбекистана позволит быть в султанате без визы до 30 дней за поездку и до 180 дней в год. Вступит в силу через 30 дней после уведомлений сторон; точной даты пока нет.\n💬 <i>Месяц без визы в Омане — отличный повод для плана на зиму 😅 Вы бы поехали?</i>\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/15/new-oman/\">Manba / Источник: Spot.uz</a>\n📲 @tashkent_life_today",
    "title": "🛂 Оман: безвиз для узбекистанцев до 30 дней за поездку"
   },
@@ -919,6 +923,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🛂 Суд США обязал открыть регистрацию на грин-карту DV-2027",
    "ts": 1797333410
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🛂 Суд США обязал открыть регистрацию на грин-карту DV-2027",
+   "ts": 1797333453
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🛂 Оман: безвиз для узбекистанцев до 30 дней за поездку",
+   "ts": 1797333454
   }
  ],
  "goals": {
@@ -1161,6 +1175,22 @@
    "score": 8,
    "title": "⛽ Власти ввели лимиты на потребление газа по регионам",
    "ts": 1797322731.0051916
+  },
+  {
+   "id": "aae0b026c058",
+   "msg_id": 41,
+   "rubric": null,
+   "score": 8,
+   "title": "🛂 Суд США обязал открыть регистрацию на грин-карту DV-2027",
+   "ts": 1797333452.5426629
+  },
+  {
+   "id": "b715a91f37a4",
+   "msg_id": 42,
+   "rubric": null,
+   "score": 8,
+   "title": "🛂 Оман: безвиз для узбекистанцев до 30 дней за поездку",
+   "ts": 1797333453.808109
   }
  ],
  "posts_stats": {
