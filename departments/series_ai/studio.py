@@ -120,14 +120,27 @@ def say(chat, text):
         print(f"[warn] студия: не отправил «{text[:40]}»: {e}")
 
 
+def deliver(card):
+    """Отправить карточку; если не вышло — сказать об этом и повторить при следующем действии в студии."""
+    try:
+        send_card(card)
+    except Exception as e:
+        card.pop("image", None)
+        card["tries"] = card.get("tries", 0) + 1
+        name = (card.get("char") or {}).get("name") or (card.get("concept") or {}).get("title", "")
+        print(f"[warn] карточка «{name}» не отправилась: {e}")
+        say(room("showrunner"), f"⚠️ «{tg.esc(name)}» не дошёл ({tg.esc(str(e)[:150])}). "
+                                f"Пришлю снова при следующем вашем действии в студии.")
+
+
 def resend_lost():
-    """Концепты, которые не дошли из-за сбоя связи, — присылаем ещё раз."""
+    """Карточки, которые не дошли (сбой связи и т.п.), — присылаем ещё раз (до 5 попыток)."""
     c = cfg()
-    for card in state().get("drafts", {}).values():
-        if card["status"] == "pending" and not card.get("admin_msg_id"):
+    for card in list(state().get("drafts", {}).values()):
+        if card["status"] == "pending" and not card.get("admin_msg_id") and card.get("tries", 0) < 5:
             if not card.get("photo"):
                 _portrait(card, c)
-            send_card(card)
+            deliver(card)
 
 
 def handles(upd):
@@ -159,6 +172,8 @@ def on_update(upd, admin):
     if not (sender == admin or (in_hub and sender in editors())):
         return  # чужим бот не подчиняется
     try:
+        if s.get("hub"):
+            resend_lost()
         if cb:
             tg.answer(cb["id"])
             _, action, cid = cb["data"].split(":")
@@ -171,7 +186,6 @@ def on_update(upd, admin):
         elif cmd == "/series":
             wish = text.split(maxsplit=1)[1] if len(text.split()) > 1 else ""
             say(here, "🎭 Шоураннер придумывает сериалы — 2–4 минуты.")
-            resend_lost()
             new_round(wish)
         elif cmd in ("/bible", "/cast"):
             show_bible(here)
@@ -246,13 +260,7 @@ def new_round(wish):
                 "concept": concept, "wish": wish}
         _portrait(card, c)
         s.setdefault("drafts", {})[card["id"]] = card
-        try:
-            send_card(card)
-        except Exception as e:  # не теряем остальные концепты; этот перешлём при следующем /series
-            print(f"[warn] концепт «{concept['title']}» не отправился: {e}")
-            card.pop("image", None)
-            say(room("showrunner"), f"⚠️ Концепт «{tg.esc(concept['title'])}» не дошёл из-за сбоя связи — "
-                                    f"пришлю его при следующем /series.")
+        deliver(card)
     st.bump(s, "drafts", len(concepts))
     st.event(s, "showrunner", f"предложил концептов: {len(concepts)}" + (f" · {wish[:80]}" if wish else ""))
 
@@ -307,7 +315,14 @@ def send_card(card):
                     {"text": "❌ Нет", "callback_data": f"st:no:{card['id']}"}]]
     photo = card.pop("image", None) or card.get("photo")  # bytes не храним в state
     meta = {}
-    mid, file_id = _retry(tg.send_post, where, text + note, photo, buttons, meta)
+    try:
+        mid, file_id = _retry(tg.send_post, where, text + note, photo, buttons, meta)
+    except RuntimeError as e:  # Telegram не принял картинку — шлём хотя бы текст, картинку можно /img
+        if not photo:
+            raise
+        print(f"[warn] картинка не ушла: {e}")
+        note += f"\n⚠️ Картинка не загрузилась ({tg.esc(str(e)[:120])}) — ответьте /img, нарисую заново."
+        mid, file_id = _retry(tg.send_post, where, text + note, None, buttons, meta)
     card["admin_msg_id"], card["photo"], card["chat"] = mid, file_id, where
     card["photo_msg"] = meta.get("photo_msg")
 
@@ -429,11 +444,7 @@ def make_cast(i, here):
                 "series": k["title"], "char": ch}
         _portrait(card, c)
         s.setdefault("drafts", {})[card["id"]] = card
-        try:
-            send_card(card)
-        except Exception as e:
-            print(f"[warn] персонаж «{ch['name']}» не отправился: {e}")
-            card.pop("image", None)
+        deliver(card)
     st.event(s, "showrunner", f"персонажи «{k['title']}»: {', '.join(ch['name'] for ch in chars)}")
     say(room("showrunner"), f"🎭 Персонажи «{tg.esc(k['title'])}» — в теме «🎭 Персонажи на проверку».")
 
