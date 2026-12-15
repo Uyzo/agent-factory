@@ -131,7 +131,7 @@
    "members": 10,
    "published": 8,
    "rejected": 1,
-   "views": 54
+   "views": 55
   }
  },
  "drafts": {
@@ -984,7 +984,7 @@
   }
  },
  "ig": {
-  "checked": 1797337831.8554757,
+  "checked": 1797341443.1765509,
   "followers": 81,
   "history": {
    "2026-12-15": 81
@@ -1086,10 +1086,14 @@
   [
    1797337830,
    10
+  ],
+  [
+   1797341441,
+   10
   ]
  ],
  "metrics": {
-  "last": 1797337829.3426797
+  "last": 1797341440.5740688
  },
  "posts": [
   {
@@ -1304,7 +1308,7 @@
   "36": {
    "date": "2026-12-15T03:50:35",
    "text": "🇺🇿 🚧 Toshkent markazida 3 ko'chada harakat deyarli oy davomida cheklanadi 14-dekabrdan 12-",
-   "views": 3
+   "views": 4
   },
   "37": {
    "date": "2026-12-15T05:35:40",
@@ -2350,6 +2354,10 @@
   [
    1797337832,
    252
+  ],
+  [
+   1797341443,
+   253
   ]
  ]
 }
