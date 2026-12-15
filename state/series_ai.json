@@ -49,8 +49,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 5,
-   "usd": 0.067908
+   "calls": 6,
+   "usd": 0.078012
   }
  },
  "daily": {
@@ -83,23 +83,23 @@
    "wish": ""
   },
   "3852508f": {
-   "admin_msg_id": 38,
+   "admin_msg_id": 40,
    "char": {
-    "age": "58 лет",
-    "character": "Холодная «генеральша» с графиками и протоколами: контролирует всё по расписанию и называет это порядком. Тайно мечтает, чтобы невестка признала её хозяйкой дома и обняла.",
-    "look": "Высокая сухощавая строгая дама с острым лицом, седое каре, очки на цепочке, тёмно-синее платье с брошью. Фирменная деталь — блокнот «Донесения» и карандаш за ухом.",
-    "name": "Хуршида-хола",
-    "phrases": "Дильноза, по протоколу соль кладут после лука · Я не контролирую, я веду статистику · Колонка записала. Я не злопамятная, я просто помню всё",
-    "portrait_prompt": "Stern expressionless gaze over the top of her glasses with one pen-tapping finger raised, as if issuing a verdict, tidy bright kitchen with a glowing smart speaker and a wall calendar full of marked notes behind her.",
+    "age": "55 лет",
+    "character": "Сладко-ядовитая, всё знает и всегда «просто переживает». Побеждает заботой и пловом, но иногда сдаётся и тайно гордится невесткой.",
+    "look": "Пышная румяная дама с круглым лицом, хитрым прищуром и ямочками, ярко-красный платок с узором атлас, крупные золотые серьги, цветастый халат. Фирменная деталь — половник как указка.",
+    "name": "Гулсум-опа",
+    "phrases": "Дильнозочка, я же просто переживаю · Лук режешь неправильно, но я молчу · Я не слежу, милая, колонка сама мне всё рассказывает",
+    "portrait_prompt": "Sweetly smiling with a knowing sly squint and one raised eyebrow, leaning toward the camera as if sharing a secret, cozy warm kitchen with a steaming plov cauldron and a glowing smart speaker on the counter behind her.",
     "role": "свекровь, «голос из колонки»",
-    "visual_dna": "Tall thin Uzbek woman, 58 years old, narrow angular face with high cheekbones and sharp chin, pale olive skin with fine wrinkles, wide-set light hazel eyes behind round gold-rimmed glasses on a beaded chain, thin straight gray eyebrows, silver-gray chin-length bob haircut with straight bangs, wearing a navy blue long-sleeved midi dress with white lace collar, large silver peacock brooch on the chest, small black notebook in the breast pocket",
-    "voice": "Низкий сухой голос, медленный чеканный темп, паузы как у диктора, вежливо-ледяная интонация, лёгкий ташкентский акцент."
+    "visual_dna": "Plump Uzbek woman, 55 years old, round full face with dimpled cheeks, warm tan skin with laugh lines, narrow dark brown eyes with a sly squint, thick arched black eyebrows, black hair with gray streaks tucked under a bright red atlas-pattern silk headscarf, large round gold earrings, wearing a floral emerald and orange quilted robe over a cream blouse, gold bangles on both wrists, carrying a wooden ladle.",
+    "voice": "Тёплый грудной голос, певучий и неторопливый, сахарная интонация с ядовитым подтекстом, мягкий узбекский акцент, любит ласковые обращения."
    },
    "chat": "-1005770689976:26",
    "created": 1797358125.6256747,
    "id": "3852508f",
    "kind": "char",
-   "photo": "AgACAgIAAyEGAAMBV_W9uAADJmshiAojQBCJuEeKiXKHaBZz_85LAALHKGsbkesISc3X_TF8Zz74AQADAgADdwADPQQ",
+   "photo": "AgACAgIAAyEGAAMBV_W9uAADKGshiIyGeCbsq9txJQcnwrsu8GCGAALNKGsbkesISUIWh2JJrfjeAQADAgADdwADPQQ",
    "photo_msg": null,
    "series": "Свекровь на связи",
    "status": "pending"
