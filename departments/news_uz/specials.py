@@ -23,14 +23,15 @@ POST_SCHEMA = {"type": "object", "properties": {k: {"type": "string"} for k in (
                "required": ["uz", "ru", "image_prompt"], "additionalProperties": False}
 
 
-def _draft(cfg, name, title, text_uz, text_ru, image_prompt, score=8, link="#"):
+def _draft(cfg, name, title, text_uz, text_ru, image_prompt, score=8, link="#", cover=None):
     text = f"{text_uz.strip()}\n\n{text_ru.strip()}\n\n{esc(cfg['footer'])}"
     d = {"id": f"{name}-{st.today()}", "text": text, "title": title, "score": score, "link": link, "rubric": name}
     img = cfg.get("images", {})
     if image_prompt and img.get("enabled") and images.available():
-        cover = title.split(" ", 1)[-1] if title and not title[0].isalnum() else title  # без эмодзи
-        d["cover"] = [cover]
-        d["image"] = images.make(image_prompt, img, cover)
+        if not cover:  # надпись на картинке = заголовок без эмодзи
+            cover = [title.split(" ", 1)[-1] if title and not title[0].isalnum() else title]
+        d["cover"] = cover
+        d["image"] = images.make(image_prompt, img, *cover)
     return d
 
 
@@ -127,30 +128,29 @@ def weekend(cfg, state, cost):
 # ---------- 📌 Приветственный пост (закрепляется) ----------
 
 def welcome(cfg, state, cost):
-    sch = cfg.get("schedule", {})
-    m, e, w = sch.get("morning", {}), sch.get("evening", {}), sch.get("weekend", {})
-    days = {"mon": "пн", "tue": "вт", "wed": "ср", "thu": "чт", "fri": "пт", "sat": "сб", "sun": "вс"}
-    days_uz = {"mon": "dush", "tue": "sesh", "wed": "chor", "thu": "pay", "fri": "jum", "sat": "shan", "sun": "yak"}
-    av = next((r for r in cfg.get("rubrics", []) if r["name"] == "Авиация"), None)
+    """Приветственный пост (закрепляется): о чём канал — тезисами, без расписания."""
     ru = ("🇷🇺 <b>👋 Добро пожаловать в UZ Life Today!</b>\n"
-          "Всё важное об Узбекистане — коротко, каждый день:\n"
-          f"☀️ <b>{m.get('publish', '8:00')}</b> — утренняя сводка: погода, курс, отключения\n"
-          "⚡ <b>днём</b> — главные новости страны\n"
-          + (f"✈️ <b>{'/'.join(days[d] for d in av['days'])}</b> — авиация и путешествия\n" if av else "")
-          + f"🎉 <b>{days.get(w.get('day', 'thu'), 'чт')}</b> — куда сходить на выходных и где скидки\n"
-          f"🌙 <b>{e.get('hour', 20)}:00</b> — главное за день\n"
+          "Всё важное в Узбекистане — коротко и понятно:\n"
+          "⚡ Главные новости страны: Ташкент и регионы\n"
+          "💸 Цены, тарифы и курс валют\n"
+          "🚇 Транспорт, дороги и авиарейсы\n"
+          "⚖️ Законы и штрафы, которые касаются каждого\n"
+          "🌤 Погода и отключения\n"
+          "🎉 Куда сходить и где скидки\n"
           "💬 Обсуждаем в комментариях. Включите уведомления 🔔")
     uz = ("🇺🇿 <b>👋 UZ Life Today'ga xush kelibsiz!</b>\n"
-          "O'zbekiston haqida eng muhimi — qisqa, har kuni:\n"
-          f"☀️ <b>{m.get('publish', '8:00')}</b> — tonggi xabarlar: ob-havo, kurs, o'chirishlar\n"
-          "⚡ <b>kun davomida</b> — mamlakat yangiliklari\n"
-          + (f"✈️ <b>{'/'.join(days_uz[d] for d in av['days'])}</b> — aviatsiya va sayohat\n" if av else "")
-          + f"🎉 <b>{days_uz.get(w.get('day', 'thu'), 'pay')}</b> — dam olish kunlari qayerga borish va chegirmalar\n"
-          f"🌙 <b>{e.get('hour', 20)}:00</b> — kun yangiliklari\n"
+          "O'zbekistondagi eng muhim yangiliklar — qisqa va tushunarli:\n"
+          "⚡ Mamlakatning asosiy yangiliklari: Toshkent va viloyatlar\n"
+          "💸 Narxlar, tariflar va valyuta kursi\n"
+          "🚇 Transport, yo'llar va aviareyslar\n"
+          "⚖️ Har kimga tegishli qonunlar va jarimalar\n"
+          "🌤 Ob-havo va o'chirishlar\n"
+          "🎉 Qayerga borish va chegirmalar\n"
           "💬 Izohlarda muhokama qilamiz. Bildirishnomalarni yoqing 🔔")
     d = _draft(cfg, "Приветствие", "📌 Приветственный пост", uz, ru,
                "A warm welcoming collage-like view of Uzbekistan at golden hour: Registan in Samarkand and "
-               "modern Tashkent skyline, people walking in a green park in the foreground", score=10)
+               "modern Tashkent skyline, people walking in a green park in the foreground", score=10,
+               cover=["O'zbekiston haqida eng muhimi", "Всё важное об Узбекистане"])
     d["id"], d["pin"] = f"welcome-{int(time.time())}", True
     return d
 
