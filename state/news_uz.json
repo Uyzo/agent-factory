@@ -159,10 +159,10 @@
    "ig_posts": 6,
    "joined": 30,
    "left": 7,
-   "members": 36,
+   "members": 33,
    "published": 12,
    "rejected": 1,
-   "views": 70
+   "views": 130
   }
  },
  "drafts": {
@@ -641,6 +641,23 @@
    "score": 10,
    "status": "pending",
    "text": "🇺🇿 <b>👋 Tashkent Life Today'ga xush kelibsiz!</b>\nToshkent haqida eng muhimi — qisqa, har kuni:\n☀️ <b>8:00</b> — tonggi xabarlar: ob-havo, kurs, o'chirishlar\n⚡ <b>kun davomida</b> — shahar yangiliklari\n✈️ <b>dush/chor/jum</b> — aviatsiya va sayohat\n🎉 <b>pay</b> — dam olish kunlari qayerga borish va chegirmalar\n🌙 <b>20:00</b> — kun yangiliklari\n💬 Izohlarda muhokama qilamiz. Bildirishnomalarni yoqing 🔔\n\n🇷🇺 <b>👋 Добро пожаловать в Tashkent Life Today!</b>\nВсё важное о Ташкенте — коротко, каждый день:\n☀️ <b>8:00</b> — утренняя сводка: погода, курс, отключения\n⚡ <b>днём</b> — главные новости города\n✈️ <b>пн/ср/пт</b> — авиация и путешествия\n🎉 <b>чт</b> — куда сходить на выходных и где скидки\n🌙 <b>20:00</b> — главное за день\n💬 Обсуждаем в комментариях. Включите уведомления 🔔\n\n📲 @tashkent_life_today",
+   "title": "📌 Приветственный пост"
+  },
+  "welcome-1797352958": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 134,
+   "cover": [
+    "Приветственный пост"
+   ],
+   "created": 1797352958.4592683,
+   "id": "welcome-1797352958",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgADhmshbf-jshivF1WNGie7jp8n7K0GAAJyKWsbFP8RSTBQvg7JC3DhAQADAgADeQADPQQ",
+   "pin": true,
+   "rubric": "Приветствие",
+   "score": 10,
+   "status": "pending",
+   "text": "🇺🇿 <b>👋 UZ Life Today'ga xush kelibsiz!</b>\nO'zbekiston haqida eng muhimi — qisqa, har kuni:\n☀️ <b>8:00</b> — tonggi xabarlar: ob-havo, kurs, o'chirishlar\n⚡ <b>kun davomida</b> — mamlakat yangiliklari\n✈️ <b>dush/chor/jum</b> — aviatsiya va sayohat\n🎉 <b>pay</b> — dam olish kunlari qayerga borish va chegirmalar\n🌙 <b>20:00</b> — kun yangiliklari\n💬 Izohlarda muhokama qilamiz. Bildirishnomalarni yoqing 🔔\n\n🇷🇺 <b>👋 Добро пожаловать в UZ Life Today!</b>\nВсё важное об Узбекистане — коротко, каждый день:\n☀️ <b>8:00</b> — утренняя сводка: погода, курс, отключения\n⚡ <b>днём</b> — главные новости страны\n✈️ <b>пн/ср/пт</b> — авиация и путешествия\n🎉 <b>чт</b> — куда сходить на выходных и где скидки\n🌙 <b>20:00</b> — главное за день\n💬 Обсуждаем в комментариях. Включите уведомления 🔔\n\n📲 @uz_life_today",
    "title": "📌 Приветственный пост"
   },
   "Вечер-2026-12-14": {
@@ -1291,6 +1308,11 @@
    "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797352411
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 📌 Приветственный пост",
+   "ts": 1797352959
   }
  ],
  "goals": {
@@ -1298,7 +1320,7 @@
   "need_per_day": 9.2,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 36,
+  "subscribers_now": 33,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -1343,14 +1365,14 @@
   "nudge_day": "2026-12-15"
  },
  "ig": {
-  "checked": 1797349352.9108837,
+  "checked": 1797352955.6952393,
   "followers": 81,
   "history": {
    "2026-12-15": 81
   },
   "media": 7,
   "posts": 6,
-  "username": "tashkent_life_today"
+  "username": "uz_life_today"
  },
  "last_collect": 1797344140.6520915,
  "members": [
@@ -1457,10 +1479,14 @@
   [
    1797349351,
    36
+  ],
+  [
+   1797352953,
+   33
   ]
  ],
  "metrics": {
-  "last": 1797349350.204956
+  "last": 1797352952.2460108
  },
  "posts": [
   {
@@ -1663,7 +1689,7 @@
   "27": {
    "date": "2026-12-14T07:09:48",
    "text": "🇺🇿 🎓 Maktablar uchun yagona baholash va imtihon tizimi joriy etiladi Yagona baholash va im",
-   "views": 9
+   "views": 12
   },
   "28": {
    "date": "2026-12-14T10:03:36",
@@ -1682,12 +1708,12 @@
   "31": {
    "date": "2026-12-14T14:24:36",
    "text": "🇺🇿 🗓 Yangi yilda kimlar 4 kun dam oladi? 5 kunlik ish haftasidagilar yangi yilda 4 kun dam",
-   "views": 7
+   "views": 8
   },
   "32": {
    "date": "2026-12-14T14:30:36",
    "text": "🇺🇿 💵 Dollar kursi 12 200 so'mga yaqinlashdi — apreldan beri birinchi marta Amerika dollari",
-   "views": 7
+   "views": 8
   },
   "33": {
    "date": "2026-12-14T15:05:35",
@@ -1707,12 +1733,12 @@
   "36": {
    "date": "2026-12-15T03:50:35",
    "text": "🇺🇿 🚧 Toshkent markazida 3 ko'chada harakat deyarli oy davomida cheklanadi 14-dekabrdan 12-",
-   "views": 4
+   "views": 5
   },
   "37": {
    "date": "2026-12-15T05:35:40",
    "text": "🇺🇿 🏷 Toshkentda 24 ta yoqilg'i quyish shoxobchasi narxlari tekshirildi Toshkentda 24 ta yo",
-   "views": 4
+   "views": 5
   },
   "38": {
    "date": "2026-12-15T05:35:55",
@@ -1732,32 +1758,32 @@
   "41": {
    "date": "2026-12-15T11:17:32",
    "text": "🇺🇿 🛂 AQŞ sudi grin-karta lotereyasi ro'yxatini ochishni buyurdi AQŞ federal sudi Davlat de",
-   "views": 4
+   "views": 6
   },
   "42": {
    "date": "2026-12-15T11:17:33",
    "text": "🇺🇿 🛂 Ummon: o'zbekistonliklar uchun 30 kungacha vizasiz rejim Ummon va O'zbekiston bitim i",
-   "views": 4
+   "views": 7
   },
   "43": {
    "date": "2026-12-15T14:39:32",
    "text": "🇺🇿 🏷 Toshkentda chiqindi olib ketish tarifi 2027 yil 1 yanvardan oshadi Toshkent shahar Ke",
-   "views": 3
+   "views": 8
   },
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 2
+   "views": 15
   },
   "45": {
    "date": "2026-12-15T14:39:38",
    "text": "🇺🇿 🏠 Bolalarga zo'ravonlik: murojaatlarning har uchinchisi oilada Bolalarga zo'ravonlik bo",
-   "views": 2
+   "views": 16
   },
   "46": {
    "date": "2026-12-15T15:24:37",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚧 Markazda uchta ko'chada deyarli oy davomida harakat cheklanadi 🏷 T",
-   "views": 3
+   "views": 19
   }
  },
  "recent_stories": [
@@ -2869,6 +2895,10 @@
   [
    1797349352,
    268
+  ],
+  [
+   1797352955,
+   328
   ]
  ]
 }
