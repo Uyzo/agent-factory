@@ -454,6 +454,12 @@ def run_agents(dept, cfg, s):
     if g.get("enabled") and ("tasks" in FORCED or (
             st.local_hour() >= g.get("nudge_hour", 11) and s["growth"].get("nudge_day") != st.today())):
         jobs.append(("growth", lambda: growth.nudge(room("growth"), cfg, s, goal_lines(cfg, s))))
+    for r in cfg.get("reminders", []):  # разовые напоминания из config.yaml (время — Ташкент)
+        sent = s.setdefault("reminders_sent", [])
+        at = time.mktime(time.strptime(r["at"], "%Y-%m-%d %H:%M")) - time.timezone - st.TZ_OFFSET
+        if r["id"] not in sent and time.time() >= at:
+            sent.append(r["id"])
+            jobs.append(("reminder", lambda r=r: tg.send(room(r.get("topic", "manager")), f"🔔 {r['text']}")))
     a = cfg.get("analyst", {})
     if a.get("enabled"):
         sa = s.setdefault("analyst", {})
