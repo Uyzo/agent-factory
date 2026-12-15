@@ -62,8 +62,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 8,
-   "usd": 0.143046
+   "calls": 9,
+   "usd": 0.143318
   }
  },
  "daily": {
@@ -140,17 +140,27 @@
    "wish": ""
   },
   "5c204cc5": {
-   "admin_msg_id": 67,
+   "admin_msg_id": 85,
    "album": [
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
    ],
+   "album_map": {
+    "77": 0,
+    "78": 1,
+    "79": 2,
+    "80": 3,
+    "81": 4,
+    "82": 5,
+    "83": 6,
+    "84": 7
+   },
    "chat": "-1005770689976:46",
    "created": 1797360285.3854601,
    "ep": {
@@ -203,7 +213,7 @@
       "characters": [
        "Фаррух"
       ],
-      "image_prompt": "Medium shot of Farrukh tiptoeing into the kitchen doorway with one hand hidden behind his back and cheeks full, guilty and nervous expression, warm indoor light.",
+      "image_prompt": "Medium shot of Farrukh tiptoeing into the kitchen doorway with exactly two natural human hands, one hidden behind his back and the other relaxed at his side, cheeks full, guilty and nervous expression, warm indoor light.",
       "lines": [
        {
         "text": "Э-э, я только воды попить?",
@@ -311,7 +321,7 @@
    "frames": [
     "AgACAgIAAxUHayGLUvem8RwXSNrw0ro9YSVl9oEAAuMoaxuR6whJHR_4DifJXD8BAAMCAAN3AAM9BA",
     "AgACAgIAAxUHayGLUucR4dFC1wnLhgYXHMKvWOYAAuIoaxuR6whJ2OZdxXL6KUQBAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGLUkvQqU54AAE9RSf2YfBmFrCwAALfKGsbkesISbNymm6NTjANAQADAgADdwADPQQ",
+    "AgACAgIAAxUHayGRoiXKatO0nc-aPpgiFRSUk9gAAh8paxuR6whJnKEtA7DU44cBAAMCAAN3AAM9BA",
     "AgACAgIAAxUHayGLUrx3GM3pKt7-5uT_ifFh188AAuEoaxuR6whJ-KShpstKX7sBAAMCAAN3AAM9BA",
     "AgACAgIAAxUHayGLUi5d8s98ZP4ztUIrv7YfWg0AAuAoaxuR6whJbz4B8PrpQ5sBAAMCAAN3AAM9BA",
     "AgACAgIAAxUHayGLUozP-NPyxv42L51LsB3_sRAAAuQoaxuR6whJYgI-kO1sKUEBAAMCAAN3AAM9BA",
