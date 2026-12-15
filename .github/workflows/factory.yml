@@ -36,6 +36,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          EDITOR_IDS: ${{ secrets.EDITOR_IDS }}
         run: python run.py ${{ inputs.force && '--force' || '' }}
       - name: Save state
         if: always()

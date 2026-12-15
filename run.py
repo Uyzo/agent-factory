@@ -16,6 +16,11 @@ import yaml
 from factory import analyst, growth, hosting, images, instagram, llm, metrics, office
 from factory import state as st
 from factory import telegram as tg
+try:  # 🎬 Студия сериалов; её поломка не должна останавливать новости
+    from departments.series_ai import studio
+except Exception as _e:
+    print(f"[error] студия сериалов не загрузилась: {_e}")
+    studio = None
 
 _get = requests.get
 
@@ -47,6 +52,7 @@ HELP = ("🏭 <b>Фабрика агентов</b>\n"
         "/welcome — приветственный пост (после публикации закрепится)\n"
         "/tasks — задачи по росту с дедлайнами (сами приходят каждый день в 11:00)\n"
         "/hub — (в группе с темами) сделать её редакцией: черновики, вышедшие, агенты — по темам\n"
+        "/studio — (в другой группе с темами) сделать её «🎬 Студией сериалов»; /series — идеи сериалов\n"
         "Ответ на черновик: /img описание — перерисовать картинку\n"
         "Ответ (reply) на черновик текстом или фото — заменю пост.\n"
         "Ответ (reply) на карточку партнёра его сообщением — подготовлю, что ответить.")
@@ -310,6 +316,9 @@ def handle_updates(states, cfgs):
 def handle_update(upd, bot, states, cfgs):
     if upd.get("chat_member"):
         metrics.on_chat_member(upd["chat_member"], states, cfgs)
+        return
+    if studio and studio.handles(upd):  # 🎬 Студия сериалов: своя группа, свои редакторы (EDITOR_IDS)
+        studio.on_update(upd, ADMIN)
         return
     cb, msg = upd.get("callback_query"), upd.get("message")
     if msg and not ADMIN:
