@@ -1,4 +1,22 @@
 {
+ "bible": [
+  {
+   "approved": 1797357516.36601,
+   "format": "Серии по 60 сек, 1 квартира, 3 героя: невестка, свекровь, муж-растяжка между ними",
+   "genre": "Семейная комедия",
+   "hero_character": "Сладко-ядовитая, всё знает, всегда «просто переживает». Побеждает заботой и пловом, но иногда сдаётся.",
+   "hero_look": "Пышная дама 55 лет, ярко-красный платок с узором атлас, большие золотые серьги, хитрый прищур",
+   "hero_name": "Гулсум-опа",
+   "hook_ep1": "Колонка в пустой кухне вдруг говорит голосом свекрови: «Дильноза, лук режешь неправильно».",
+   "logline": "Новая невестка Дильноза обнаруживает, что свекровь Гулсум-опа общается с ней через умную колонку и знает каждый её шаг. Война хитростей на кухне начинается.",
+   "money": "Бытовая техника и умные колонки, масло, мука, приправы, доставка еды, банки с рассрочкой; продукты встраиваются в сцены готовки.",
+   "msg_id": 22,
+   "photo": "AgACAgIAAyEGAAMBV_W9uAADEWshfcPczRdAhsQ7jv2SRcCX-YczAAJrKGsbkesISQPKdELtgb5xAQADAgADeQADPQQ",
+   "portrait_prompt": "Cinematic close-up portrait of a 55-year-old Uzbek woman with a sly knowing smile, bright red atlas-pattern headscarf, large gold earrings, one eyebrow raised. Warm cozy Uzbek apartment kitchen in the background with a smart speaker glowing on the shelf, soft golden window light. Face in the upper two thirds of the frame, no text.",
+   "title": "Свекровь на связи",
+   "why_viral": "Свекровь и невестка — вечная тема, каждая семья узнает себя; цитаты свекрови легко превращаются в мемы и тренды."
+  }
+ ],
  "costs": {
   "2026-12": {
    "calls": 1,
@@ -7,6 +25,7 @@
  },
  "daily": {
   "2026-12-15": {
+   "approved": 1,
    "drafts": 3
   }
  },
@@ -52,7 +71,7 @@
    "id": "482838f1",
    "photo": "AgACAgIAAyEGAAMBV_W9uAADEWshfcPczRdAhsQ7jv2SRcCX-YczAAJrKGsbkesISQPKdELtgb5xAQADAgADeQADPQQ",
    "photo_msg": null,
-   "status": "pending",
+   "status": "approved",
    "wish": ""
   },
   "81f130c7": {
@@ -83,6 +102,11 @@
    "agent": "showrunner",
    "text": "предложил концептов: 3",
    "ts": 1797357003
+  },
+  {
+   "agent": "showrunner",
+   "text": "в библии: Свекровь на связи",
+   "ts": 1797357516
   }
  ],
  "hub": {
