@@ -49,8 +49,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 2,
-   "usd": 0.03809
+   "calls": 3,
+   "usd": 0.047694
   }
  },
  "daily": {
@@ -83,23 +83,23 @@
    "wish": ""
   },
   "3852508f": {
-   "admin_msg_id": 32,
+   "admin_msg_id": 34,
    "char": {
-    "age": "55 лет",
-    "character": "Сладко-ядовитая, всё знает, всегда «просто переживает». Побеждает заботой и пловом, но иногда сдаётся, когда внук-мечта рядом.",
-    "look": "Пышная дама с круглым лицом, хитрый прищур, ярко-красный платок с узором атлас, крупные золотые серьги, домашний халат в цветах.",
-    "name": "Гулсум-опа",
-    "phrases": "Я же просто переживаю, доченька · Лук режешь неправильно, мать его так не учила · Колонка сломалась? Нет, это я",
-    "portrait_prompt": "Smug knowing smile with one eyebrow raised, holding a ladle like a scepter, warm cozy Uzbek kitchen with hanging copper pots in the background.",
-    "role": "свекровь, главная героиня и «голос из колонки»",
-    "visual_dna": "Plump Uzbek woman, 55 years old, round full face with soft double chin, narrow sly squinting dark brown eyes, thin arched penciled eyebrows, olive-tan skin with laugh lines, bright red atlas-pattern silk headscarf covering hair, large gold drop earrings, wearing a floral emerald-green quilted house robe over a cream blouse, gold ring on every hand, sturdy broad build",
-    "voice": "Тёплое грудное контральто, медленный сладкий тон с ядовитыми паузами, лёгкий узбекский акцент, растягивает «доченька»."
+    "age": "52 года",
+    "character": "Холодная педантичная «ревизор» семьи: ведёт блокнот с уликами и тихо контролирует всё. Прячет за строгостью страх потерять сына. Сдаётся, только когда её хвалят.",
+    "look": "Сухопарая строгая женщина с острым подбородком, седая стрижка каре, очки на цепочке, тёмно-синее платье с брошью-цикадой, в руке всегда блокнот с «уликами».",
+    "name": "Хилола-хола",
+    "phrases": "Записываю: суп недосолен · Я не слежу, я веду учёт · Колонка не шпионит. Колонка — мой сотрудник",
+    "portrait_prompt": "Stern evaluating look with pursed lips and a slightly raised chin, holding a small notebook and pen, tidy minimalist kitchen with a smart speaker glowing on the counter behind her.",
+    "role": "свекровь, «голос из колонки»",
+    "visual_dna": "Slim tall Uzbek woman, 52 years old, angular narrow face with sharp chin and high cheekbones, pale olive skin with fine wrinkles, light grey-brown eyes behind thin round gold-rimmed glasses on a beaded chain, straight dark eyebrows, short silver-grey bob haircut with blunt fringe, wearing a navy-blue knee-length dress with white collar, silver cicada brooch on the chest, small pearl studs",
+    "voice": "Низкий сухой голос, чёткая дикция, ровный диктторский темп, вежливо-ледяные паузы, еле заметный узбекский акцент."
    },
    "chat": "-1005770689976:26",
    "created": 1797358125.6256747,
    "id": "3852508f",
    "kind": "char",
-   "photo": "AgACAgIAAyEGAAMBV_W9uAADIGshh12jmiEpHHZNeXxmPn9ZdeA3AAK-KGsbkesISR30SAxkNWxqAQADAgADdwADPQQ",
+   "photo": "AgACAgIAAyEGAAMBV_W9uAADImshh5SqTB6QrZmq7BskDpEa608pAALBKGsbkesISW1Vsl4AAbJytwEAAwIAA3cAAz0E",
    "photo_msg": null,
    "series": "Свекровь на связи",
    "status": "pending"
