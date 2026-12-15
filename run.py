@@ -629,6 +629,8 @@ def main():
 
     try:
         handle_updates(states, cfgs)
+        if studio:
+            studio.tick()  # 🎬 недошедшие карточки студии присылаем сами, без действий владелицы
         if ADMIN:
             for dept in DEPARTMENTS:
                 for step in (lambda: run_department(dept, cfgs[dept], states[dept], args.force),

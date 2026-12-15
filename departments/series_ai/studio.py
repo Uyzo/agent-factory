@@ -143,6 +143,17 @@ def resend_lost():
             deliver(card)
 
 
+def tick():
+    """Каждый запуск фабрики: дослать карточки, которые не дошли. Ошибки студии новости не роняют."""
+    try:
+        if state().get("hub") and any(c["status"] == "pending" and not c.get("admin_msg_id")
+                                      and c.get("tries", 0) < 5 for c in state().get("drafts", {}).values()):
+            resend_lost()
+            save()
+    except Exception as e:
+        print(f"[error] студия, досылка: {e}")
+
+
 def handles(upd):
     """Событие для студии? (её кнопки, её команды или любое сообщение из её группы)"""
     cb, msg = upd.get("callback_query"), upd.get("message")
