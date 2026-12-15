@@ -65,9 +65,9 @@
    "views_per_post": 150
   },
   "growth": {
-   "every_days": 7,
+   "every_days": 3,
    "per_request": 5,
-   "per_week": 10
+   "per_week": 5
   },
   "instagram": true,
   "max_drafts_per_run": 3,
@@ -126,12 +126,14 @@
    "views": 16
   },
   "2026-12-15": {
+   "added": 26,
    "drafts": 15,
    "ig_posts": 6,
-   "members": 10,
+   "joined": 26,
+   "members": 36,
    "published": 12,
    "rejected": 1,
-   "views": 58
+   "views": 70
   }
  },
  "drafts": {
@@ -1054,14 +1056,149 @@
    "agent": "publisher",
    "text": "опубликовал: 🌙 Главное за день",
    "ts": 1797348278
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797349350
+  },
+  {
+   "agent": "growth",
+   "text": "напомнил о задачах: не отправлено 0, молчат 0",
+   "ts": 1797349354
   }
  ],
  "goals": {
   "days_left": 105,
-  "need_per_day": 9.4,
+  "need_per_day": 9.2,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 10,
+  "subscribers_now": 36,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -1102,10 +1239,11 @@
   "msg_map": {
    "45": "Tashkent_SkyNews",
    "47": "Tashkent_SkyNews"
-  }
+  },
+  "nudge_day": "2026-12-15"
  },
  "ig": {
-  "checked": 1797345581.9211435,
+  "checked": 1797349352.9108837,
   "followers": 81,
   "history": {
    "2026-12-15": 81
@@ -1215,10 +1353,14 @@
   [
    1797345579,
    10
+  ],
+  [
+   1797349351,
+   36
   ]
  ],
  "metrics": {
-  "last": 1797345579.122741
+  "last": 1797349350.204956
  },
  "posts": [
   {
@@ -1450,12 +1592,12 @@
   "33": {
    "date": "2026-12-14T15:05:35",
    "text": "🇺🇿 ✈️ Uzbekistan Airways va My Freighter Boeing samolyotlarini buyurtma qildi Boeing o'zbe",
-   "views": 6
+   "views": 7
   },
   "34": {
    "date": "2026-12-14T16:15:40",
    "text": "🇺🇿 🌙 Kun yangiliklari 🗓 Yangi yil bayramlarida kim 4 kun dam oladi? 💵 Dollar kursi 12 200 ",
-   "views": 5
+   "views": 6
   },
   "35": {
    "date": "2026-12-15T03:18:30",
@@ -1485,32 +1627,37 @@
   "40": {
    "date": "2026-12-15T08:18:50",
    "text": "🇺🇿 ⛽ Hududlarga gaz iste'moli limitlari belgilandi Bu yil ilk bor hududlar kesimida gaz is",
-   "views": 3
+   "views": 4
   },
   "41": {
    "date": "2026-12-15T11:17:32",
    "text": "🇺🇿 🛂 AQŞ sudi grin-karta lotereyasi ro'yxatini ochishni buyurdi AQŞ federal sudi Davlat de",
-   "views": 3
+   "views": 4
   },
   "42": {
    "date": "2026-12-15T11:17:33",
    "text": "🇺🇿 🛂 Ummon: o'zbekistonliklar uchun 30 kungacha vizasiz rejim Ummon va O'zbekiston bitim i",
-   "views": 3
+   "views": 4
   },
   "43": {
    "date": "2026-12-15T14:39:32",
    "text": "🇺🇿 🏷 Toshkentda chiqindi olib ketish tarifi 2027 yil 1 yanvardan oshadi Toshkent shahar Ke",
-   "views": 1
+   "views": 3
   },
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 1
+   "views": 2
   },
   "45": {
    "date": "2026-12-15T14:39:38",
    "text": "🇺🇿 🏠 Bolalarga zo'ravonlik: murojaatlarning har uchinchisi oilada Bolalarga zo'ravonlik bo",
-   "views": 1
+   "views": 2
+  },
+  "46": {
+   "date": "2026-12-15T15:24:37",
+   "text": "🇺🇿 🌙 Kun yangiliklari 🚧 Markazda uchta ko'chada deyarli oy davomida harakat cheklanadi 🏷 T",
+   "views": 3
   }
  },
  "recent_stories": [
@@ -2617,6 +2764,10 @@
   [
    1797345582,
    256
+  ],
+  [
+   1797349352,
+   268
   ]
  ]
 }
