@@ -159,10 +159,10 @@
    "ig_posts": 6,
    "joined": 30,
    "left": 8,
-   "members": 33,
+   "members": 32,
    "published": 13,
    "rejected": 3,
-   "views": 130
+   "views": 177
   }
  },
  "drafts": {
@@ -1448,7 +1448,7 @@
   "need_per_day": 9.2,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 33,
+  "subscribers_now": 32,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -1493,7 +1493,7 @@
   "nudge_day": "2026-12-15"
  },
  "ig": {
-  "checked": 1797352955.6952393,
+  "checked": 1797356559.6549256,
   "followers": 81,
   "history": {
    "2026-12-15": 81
@@ -1611,10 +1611,14 @@
   [
    1797352953,
    33
+  ],
+  [
+   1797356557,
+   32
   ]
  ],
  "metrics": {
-  "last": 1797352952.2460108
+  "last": 1797356556.6275563
  },
  "posts": [
   {
@@ -1869,7 +1873,7 @@
   "36": {
    "date": "2026-12-15T03:50:35",
    "text": "🇺🇿 🚧 Toshkent markazida 3 ko'chada harakat deyarli oy davomida cheklanadi 14-dekabrdan 12-",
-   "views": 5
+   "views": 6
   },
   "37": {
    "date": "2026-12-15T05:35:40",
@@ -1884,42 +1888,52 @@
   "39": {
    "date": "2026-12-15T08:18:35",
    "text": "🇺🇿 🚦 Toshkentda 3 ta markaziy ko‘chada 12 yanvargacha avtomobil harakati cheklanadi 14 dek",
-   "views": 3
+   "views": 4
   },
   "40": {
    "date": "2026-12-15T08:18:50",
    "text": "🇺🇿 ⛽ Hududlarga gaz iste'moli limitlari belgilandi Bu yil ilk bor hududlar kesimida gaz is",
-   "views": 4
+   "views": 7
   },
   "41": {
    "date": "2026-12-15T11:17:32",
    "text": "🇺🇿 🛂 AQŞ sudi grin-karta lotereyasi ro'yxatini ochishni buyurdi AQŞ federal sudi Davlat de",
-   "views": 6
+   "views": 7
   },
   "42": {
    "date": "2026-12-15T11:17:33",
    "text": "🇺🇿 🛂 Ummon: o'zbekistonliklar uchun 30 kungacha vizasiz rejim Ummon va O'zbekiston bitim i",
-   "views": 7
+   "views": 9
   },
   "43": {
    "date": "2026-12-15T14:39:32",
    "text": "🇺🇿 🏷 Toshkentda chiqindi olib ketish tarifi 2027 yil 1 yanvardan oshadi Toshkent shahar Ke",
-   "views": 8
+   "views": 11
   },
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 15
+   "views": 30
   },
   "45": {
    "date": "2026-12-15T14:39:38",
    "text": "🇺🇿 🏠 Bolalarga zo'ravonlik: murojaatlarning har uchinchisi oilada Bolalarga zo'ravonlik bo",
-   "views": 16
+   "views": 21
   },
   "46": {
    "date": "2026-12-15T15:24:37",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚧 Markazda uchta ko'chada deyarli oy davomida harakat cheklanadi 🏷 T",
-   "views": 19
+   "views": 24
+  },
+  "50": {
+   "date": "2026-12-15T16:48:40",
+   "text": "🇺🇿 👋 UZ Life Today'ga xush kelibsiz! O'zbekistondagi eng muhim yangiliklar — qisqa va tush",
+   "views": 11
+  },
+  "51": {
+   "date": "2026-12-15T16:48:40",
+   "text": "UZ Life Today · Новости Узбекистана pinned a photo",
+   "views": 0
   }
  },
  "recent_stories": [
@@ -3114,6 +3128,10 @@
   [
    1797352955,
    328
+  ],
+  [
+   1797356559,
+   375
   ]
  ]
 }
