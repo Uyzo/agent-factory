@@ -160,7 +160,7 @@
    "joined": 30,
    "left": 7,
    "members": 33,
-   "published": 12,
+   "published": 13,
    "rejected": 3,
    "views": 130
   }
@@ -661,8 +661,9 @@
    "title": "📌 Приветственный пост"
   },
   "welcome-1797353260": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 139,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 140,
+   "channel_msg_id": 50,
    "cover": [
     "O'zbekiston haqida eng muhimi",
     "Всё важное об Узбекистане"
@@ -672,9 +673,10 @@
    "link": "#",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADi2shbyy0GrSAvuLPHzfCpxyl9x7WAAJ0KWsbFP8RSZDZOMOq0dXlAQADAgADeQADPQQ",
    "pin": true,
+   "published": 1797353320.2608218,
    "rubric": "Приветствие",
    "score": 10,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>👋 UZ Life Today'ga xush kelibsiz!</b>\nO'zbekistondagi eng muhim yangiliklar — qisqa va tushunarli:\n⚡ Mamlakatning asosiy yangiliklari: Toshkent va viloyatlar\n💸 Narxlar, tariflar va valyuta kursi\n🚇 Transport, yo'llar va aviareyslar\n⚖️ Har kimga tegishli qonunlar va jarimalar\n🌤 Ob-havo va o'chirishlar\n🎉 Qayerga borish va chegirmalar\n💬 Izohlarda muhokama qilamiz. Bildirishnomalarni yoqing 🔔\n\n🇷🇺 <b>👋 Добро пожаловать в UZ Life Today!</b>\nВсё важное в Узбекистане — коротко и понятно:\n⚡ Главные новости страны: Ташкент и регионы\n💸 Цены, тарифы и курс валют\n🚇 Транспорт, дороги и авиарейсы\n⚖️ Законы и штрафы, которые касаются каждого\n🌤 Погода и отключения\n🎉 Куда сходить и где скидки\n💬 Обсуждаем в комментариях. Включите уведомления 🔔\n\n📲 @uz_life_today",
    "title": "📌 Приветственный пост"
   },
@@ -1346,6 +1348,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 📌 Приветственный пост",
    "ts": 1797353261
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 📌 Приветственный пост",
+   "ts": 1797353321
   }
  ],
  "goals": {
@@ -1657,6 +1664,14 @@
    "score": 9,
    "title": "🌙 Главное за день",
    "ts": 1797348277.7683253
+  },
+  {
+   "id": "welcome-1797353260",
+   "msg_id": 50,
+   "rubric": "Приветствие",
+   "score": 10,
+   "title": "📌 Приветственный пост",
+   "ts": 1797353320.2608242
   }
  ],
  "posts_stats": {
