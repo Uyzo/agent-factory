@@ -45,9 +45,100 @@ HELP = ("🏭 <b>Фабрика агентов</b>\n"
         "/rubric — пост рубрики (например, «Авиация») прямо сейчас\n"
         "/morning, /evening, /weekend — утренняя сводка, дайджест дня, «Выходные» сейчас\n"
         "/welcome — приветственный пост (после публикации закрепится)\n"
+        "/hub — (в группе с темами) сделать её редакцией: черновики, вышедшие, агенты — по темам\n"
         "Ответ на черновик: /img описание — перерисовать картинку\n"
         "Ответ (reply) на черновик текстом или фото — заменю пост.\n"
         "Ответ (reply) на карточку партнёра его сообщением — подготовлю, что ответить.")
+
+
+# ---------- Редакция: группа с темами (вместо одной переписки) ----------
+# Настраивается командой /hub в группе с включёнными темами; хранится в state/_bot.json.
+HUB = {}
+TOPICS = [  # ключ, название темы, цвет значка (из палитры Telegram)
+    ("queue", "📝 На проверку", 0xFFD67E), ("done", "✅ Вышло", 0x8EEE98),
+    ("rejected", "❌ Отклонено", 0xFF93B2), ("manager", "🧑‍💼 Руководитель", 0x6FB9F0),
+    ("writer", "✍️ Автор и художник", 0xCB86DB), ("analyst", "📈 Аналитик", 0x6FB9F0),
+    ("growth", "🌱 Рост", 0x8EEE98), ("errors", "⚠️ Ошибки", 0xFB6F5F),
+]
+TOPIC_INTRO = {
+    "queue": "Сюда приходят черновики. Решили — пост уезжает в «✅ Вышло» или «❌ Отклонено», "
+             "здесь остаётся только то, что ждёт решения.\nОтветьте (reply) на черновик текстом или фото — "
+             "заменю; /img описание — перерисую картинку.",
+    "done": "Опубликованные посты (и кнопка «📸 Ещё и в Instagram», если он не ушёл автоматически).",
+    "rejected": "Отклонённые посты — коротко, для истории.",
+    "manager": "Руководитель офиса: общие вопросы и команды (/stats, /morning, /rubric, /agents — "
+               "поговорить с любым сотрудником).",
+    "writer": "Автор и художник: обсуждайте стиль постов и картинок.",
+    "analyst": "Аналитик: итоги дня и недели. Спрашивайте про цифры (/day, /report).",
+    "growth": "Агент роста: карточки каналов для взаимопиара (/growth). Ответ партнёра — reply на карточку.",
+    "errors": "Сюда фабрика сообщает о сбоях.",
+}
+AGENT_TOPIC = {"writer": "writer", "analyst": "analyst", "growth": "growth"}  # тема → кто отвечает
+
+
+def room(key):
+    """Куда писать: тема группы-редакции или (если её нет) личка владельца."""
+    t = HUB.get("topics", {}).get(key)
+    return f"{HUB['chat']}:{t}" if t else ADMIN
+
+
+def dchat(draft):
+    return draft.get("admin_chat") or ADMIN
+
+
+def setup_hub(bot, states, cfgs, msg):
+    chat = msg["chat"]
+    if not chat.get("is_forum"):
+        tg.send(chat["id"], "Включите в настройках группы «Темы» (Topics) и пришлите /hub ещё раз.")
+        return
+    topics = (HUB.get("topics", {}) if HUB.get("chat") == str(chat["id"]) else {})
+    for key, name, color in TOPICS:
+        if key not in topics:
+            try:
+                topics[key] = tg.call("createForumTopic", chat_id=chat["id"], name=name,
+                                      icon_color=color)["message_thread_id"]
+            except RuntimeError as e:
+                tg.send(chat["id"], f"Не смог создать тему «{name}»: {tg.esc(str(e)[:200])}\n"
+                                    f"Сделайте бота администратором с правом «Управление темами» и пришлите /hub.")
+                return
+            tg.send(f"{chat['id']}:{topics[key]}", f"<b>{name}</b>\n{TOPIC_INTRO[key]}")
+    HUB.clear()
+    HUB.update(chat=str(chat["id"]), topics=topics)
+    bot["hub"] = dict(HUB)
+    # черновики, ждущие решения, переносим в «На проверку»
+    moved = 0
+    for d, s in states.items():
+        for draft in s.get("drafts", {}).values():
+            if draft["status"] == "pending" and dchat(draft) != room("queue"):
+                tg.set_buttons(dchat(draft), draft.get("admin_msg_id"), status_button("➡️ Перенесено в редакцию"))
+                send_draft(d, cfgs[d], draft)
+                moved += 1
+    tg.send(room("manager"), f"🏢 Редакция готова. Перенёс в «📝 На проверку» черновиков: {moved}.\n"
+                             f"В личке бота теперь тихо — всё здесь, по темам.")
+
+
+def archive(dept, cfg, draft, where):
+    """Убираем решённый пост из «На проверку» и кладём в «Вышло»/«Отклонено»."""
+    old_chat = dchat(draft)
+    if not HUB or old_chat == room(where):
+        return False
+    tg.delete(old_chat, draft["admin_msg_id"])
+    if draft.get("admin_photo_msg"):
+        tg.delete(old_chat, draft.pop("admin_photo_msg"))
+    if where == "rejected":
+        mid = tg.send(room(where), f"❌ <b>{tg.esc(draft.get('title', ''))}</b>\n"
+                                   f"<a href=\"{tg.esc(draft.get('link', '#'))}\">источник</a>",
+                      preview=False)["message_id"]
+    else:
+        ig = draft.get("ig", {}).get("link")
+        rows = (status_button("✅ Опубликовано") + [[{"text": "📸 В Instagram — открыть", "url": ig}]]
+                if ig else published_buttons(dept, cfg, draft))
+        meta = {}
+        mid, _ = tg.send_post(room(where), draft["text"], draft.get("photo"), rows, meta)
+        if meta.get("photo_msg"):
+            draft["admin_photo_msg"] = meta["photo_msg"]
+    draft["admin_msg_id"], draft["admin_chat"] = mid, room(where)
+    return True
 
 
 def load_cfg(dept):
@@ -77,8 +168,12 @@ def send_draft(dept, cfg, draft):
     note = f"\n\n<i>📝 {cfg['name']} · важность {draft['score']}/10{rubric} · " \
            f"ответьте текстом или фото, чтобы заменить</i>"
     photo = draft.pop("image", None) or draft.get("photo")  # bytes не храним в state
-    msg_id, file_id = tg.send_post(ADMIN, draft["text"] + note, photo, buttons(dept, draft["id"]))
-    draft["admin_msg_id"], draft["photo"] = msg_id, file_id
+    meta = {}
+    msg_id, file_id = tg.send_post(room("queue"), draft["text"] + note, photo, buttons(dept, draft["id"]), meta)
+    draft["admin_msg_id"], draft["photo"], draft["admin_chat"] = msg_id, file_id, room("queue")
+    draft.pop("admin_photo_msg", None)
+    if meta.get("photo_msg"):
+        draft["admin_photo_msg"] = meta["photo_msg"]
 
 
 def publish(dept, cfg, s, draft):
@@ -102,7 +197,7 @@ def publish(dept, cfg, s, draft):
         try:
             tg.call("pinChatMessage", chat_id=cfg["channel"], message_id=msg_id, disable_notification=True)
         except Exception as e:
-            tg.send(ADMIN, f"📌 Не смог закрепить (дайте боту право «Закреплять сообщения»): {tg.esc(str(e)[:200])}")
+            tg.send(room("errors"), f"📌 Не смог закрепить (дайте боту право «Закреплять сообщения»): {tg.esc(str(e)[:200])}")
     st.bump(s, "published")
     st.event(s, "publisher", f"опубликовал: {draft.get('title', '')}")
     auto_instagram(cfg, s, draft, draft.get("photo") or photo)
@@ -120,7 +215,7 @@ def auto_instagram(cfg, s, draft, photo):
         link = instagram.publish(cfg, s, draft, photo)
         st.bump(s, "ig_posts")
         if draft.get("admin_msg_id"):
-            tg.set_buttons(ADMIN, draft["admin_msg_id"],
+            tg.set_buttons(dchat(draft), draft["admin_msg_id"],
                            status_button("✅ Опубликовано") + [[{"text": "📸 В Instagram — открыть", "url": link}]]
                            if link else status_button("✅ Опубликовано · 📸 в Instagram"))
     except Exception as e:
@@ -130,6 +225,8 @@ def auto_instagram(cfg, s, draft, photo):
 def handle_updates(states, cfgs):
     """Кнопки, правки ответом, переписка с партнёрами, чат с агентами, команды."""
     bot = st.load("_bot")
+    HUB.clear()
+    HUB.update(bot.get("hub") or {})
     me = tg.call("getMe")
     batch = tg.updates(bot.get("offset", 0))
     print(f"[info] бот @{me['username']}: новых событий {len(batch)}, "
@@ -141,7 +238,7 @@ def handle_updates(states, cfgs):
         except Exception as e:  # одно сломанное событие не должно стопорить остальные
             print(f"[error] событие {upd['update_id']}: {e}")
             if ADMIN:
-                tg.send(ADMIN, f"⚠️ Не смог обработать действие: {tg.esc(str(e)[:400])}")
+                tg.send(room("errors"), f"⚠️ Не смог обработать действие: {tg.esc(str(e)[:400])}")
     st.save("_bot", bot)
 
 
@@ -159,6 +256,16 @@ def handle_update(upd, bot, states, cfgs):
     if sender != ADMIN:
         return  # чужим людям бот не подчиняется
     dept = DEPARTMENTS[0]  # пока один отдел; агенты и команды работают с ним
+    m = (cb or {}).get("message") or msg or {}
+    chat_id = str(m.get("chat", {}).get("id", ADMIN))
+    thread = m.get("message_thread_id") if m.get("is_topic_message") else None
+    here = f"{chat_id}:{thread}" if thread else chat_id  # отвечаем туда, откуда написали
+    if msg and (msg.get("text") or "").split("@")[0].strip().lower() == "/hub" and chat_id != ADMIN:
+        setup_hub(bot, states, cfgs, msg)
+        return
+    if chat_id not in (ADMIN, HUB.get("chat")):
+        return  # посторонние группы игнорируем
+    topic = {v: k for k, v in HUB.get("topics", {}).items()}.get(thread) if chat_id == HUB.get("chat") else None
 
     if cb:
         data = cb["data"]
@@ -166,7 +273,7 @@ def handle_update(upd, bot, states, cfgs):
             tg.answer(cb["id"])
         elif data.startswith("grw:"):
             _, d, username, action = data.split(":")
-            growth.on_button(ADMIN, cb, d, username, action, states[d])
+            growth.on_button(here, cb, d, username, action, states[d])
         elif data.startswith("ig:"):
             _, d, draft_id = data.split(":")
             draft = states[d].get("drafts", {}).get(draft_id)
@@ -174,20 +281,20 @@ def handle_update(upd, bot, states, cfgs):
                 tg.answer(cb["id"], "Уже в Instagram")
                 return
             tg.answer(cb["id"], "Публикую в Instagram…")
-            tg.set_buttons(ADMIN, draft["admin_msg_id"], status_button("⏳ Публикую в Instagram…"))
+            tg.set_buttons(dchat(draft), draft["admin_msg_id"], status_button("⏳ Публикую в Instagram…"))
             try:
                 link = instagram.publish(cfgs[d], states[d], draft, draft["photo"])
-                tg.set_buttons(ADMIN, draft["admin_msg_id"],
+                tg.set_buttons(dchat(draft), draft["admin_msg_id"],
                                status_button("✅ Опубликовано") + [[{"text": "📸 В Instagram — открыть", "url": link}]]
                                if link else status_button("✅ Опубликовано · 📸 в Instagram"))
             except Exception as e:
-                tg.set_buttons(ADMIN, draft["admin_msg_id"], published_buttons(d, cfgs[d], draft))
-                tg.send(ADMIN, f"📸 Instagram не принял пост: {tg.esc(redact(str(e))[:300])}")
+                tg.set_buttons(dchat(draft), draft["admin_msg_id"], published_buttons(d, cfgs[d], draft))
+                tg.send(here, f"📸 Instagram не принял пост: {tg.esc(redact(str(e))[:300])}")
         elif data.startswith("ag:"):
             bot["agent"] = data[3:]
             face, name, role = office.AGENTS[bot["agent"]]
             tg.answer(cb["id"], name)
-            tg.send(ADMIN, f"{face} <b>{name}</b> на связи — {role}.\nПишите вопрос или задачу.")
+            tg.send(here, f"{face} <b>{name}</b> на связи — {role}.\nПишите вопрос или задачу.")
         else:
             action, d, draft_id = data.split(":")
             draft = states.get(d, {}).get("drafts", {}).get(draft_id)
@@ -195,15 +302,16 @@ def handle_update(upd, bot, states, cfgs):
                 tg.answer(cb["id"], "Уже обработано")
             elif action == "pub":
                 tg.answer(cb["id"], "Публикую…")
-                tg.set_buttons(ADMIN, draft["admin_msg_id"], status_button("⏳ Публикую…"))
+                tg.set_buttons(dchat(draft), draft["admin_msg_id"], status_button("⏳ Публикую…"))
                 publish(d, cfgs[d], states[d], draft)
-                if not draft.get("ig"):
-                    tg.set_buttons(ADMIN, draft["admin_msg_id"], published_buttons(d, cfgs[d], draft))
+                if not archive(d, cfgs[d], draft, "done") and not draft.get("ig"):
+                    tg.set_buttons(dchat(draft), draft["admin_msg_id"], published_buttons(d, cfgs[d], draft))
             else:
                 draft["status"] = "rejected"
                 st.bump(states[d], "rejected")
                 st.event(states[d], "publisher", f"отклонено: {draft.get('title', '')}")
-                tg.set_buttons(ADMIN, draft["admin_msg_id"], status_button("❌ Отклонено"))
+                if not archive(d, cfgs[d], draft, "rejected"):
+                    tg.set_buttons(dchat(draft), draft["admin_msg_id"], status_button("❌ Отклонено"))
                 tg.answer(cb["id"], "Отклонено")
         return
 
@@ -211,15 +319,16 @@ def handle_update(upd, bot, states, cfgs):
         return
     text = msg.get("text") or msg.get("caption") or ""
 
-    if msg.get("reply_to_message"):
-        replied = msg["reply_to_message"]["message_id"]
+    replied = (msg.get("reply_to_message") or {}).get("message_id")
+    if replied and replied != thread:  # в теме любое сообщение — «ответ» на её начало; это не reply
         for d, s in states.items():
             for draft in s.get("drafts", {}).values():
-                if draft.get("admin_msg_id") != replied or draft["status"] != "pending":
+                if (draft.get("admin_msg_id") != replied or draft["status"] != "pending"
+                        or dchat(draft).split(":")[0] != chat_id):
                     continue
                 if text.lower().startswith(("/img", "/pic")):  # перерисовать картинку по описанию
                     wish = text.split(maxsplit=1)[1] if len(text.split()) > 1 else "точнее по смыслу поста"
-                    tg.send(ADMIN, "🎨 Художник перерисовывает — 1–2 минуты.")
+                    tg.send(here, "🎨 Художник перерисовывает — 1–2 минуты.")
                     prompt = llm.ask_json("claude-haiku-5-5",
                         "Write one English prompt for an image generator: a realistic editorial illustration "
                         "for this news post, following the editor's wish exactly. Concrete objects, no text.",
@@ -229,7 +338,7 @@ def handle_update(upd, bot, states, cfgs):
                         st.month_cost(s))["prompt"]
                     img = images.make(prompt, cfgs[d].get("images", {}), *draft.get("cover", []))
                     if not img:
-                        tg.send(ADMIN, "⚠️ Картинка не получилась — попробуйте ещё раз или пришлите своё фото.")
+                        tg.send(here, "⚠️ Картинка не получилась — попробуйте ещё раз или пришлите своё фото.")
                         return
                     draft["image"], draft["photo"] = img, None
                     st.event(s, "artist", f"перерисовал: {wish[:60]}")
@@ -239,12 +348,15 @@ def handle_update(upd, bot, states, cfgs):
                         draft["text"] = tg.esc(msg["caption"])
                 elif msg.get("text"):
                     draft["text"] = tg.esc(msg["text"])
-                tg.set_buttons(ADMIN, replied, status_button("✏️ Заменено — новая версия ниже"))
+                if not (HUB and tg.delete(chat_id, replied)):
+                    tg.set_buttons(chat_id, replied, status_button("✏️ Заменено — новая версия ниже"))
+                if draft.get("admin_photo_msg"):
+                    tg.delete(chat_id, draft["admin_photo_msg"])
                 send_draft(d, cfgs[d], draft)
                 return
             username = growth.contact_for_message(s, replied)
             if username and text:
-                growth.on_reply(ADMIN, d, cfgs[d], s, username, text, st.month_cost(s))
+                growth.on_reply(here, d, cfgs[d], s, username, text, st.month_cost(s))
                 return
         # ответ на другое сообщение — считаем обычным вопросом агенту
 
@@ -258,32 +370,33 @@ def handle_update(upd, bot, states, cfgs):
                          f"({c.get('calls', 0)} запросов к ИИ)\n"
                          f"ждут одобрения: {sum(x['status'] == 'pending' for x in dr)}, "
                          f"опубликовано за 7 дней: {sum(x['status'] == 'published' for x in dr)}")
-        tg.send(ADMIN, "\n".join(lines))
+        tg.send(here, "\n".join(lines))
     elif cmd == "/growth" or (cmd == "/start" and text.endswith("growth")):
         n = re.search(r"\d+", text)
         FORCED["growth"] = max(1, min(20, int(n.group()) if n else cfgs[dept]["growth"].get("per_request", 5)))
-        tg.send(ADMIN, f"🌱 Ищу {FORCED['growth']} каналов для взаимопиара — пришлю через 2–5 минут.")
+        tg.send(here, f"🌱 Ищу {FORCED['growth']} каналов для взаимопиара — пришлю через 2–5 минут.")
     elif cmd in ("/morning", "/evening", "/weekend", "/welcome"):
         FORCED.setdefault("specials", []).append(cmd[1:])
-        tg.send(ADMIN, "🗂 Готовлю — черновик придёт через 1–3 минуты.")
+        tg.send(here, "🗂 Готовлю — черновик придёт через 1–3 минуты.")
     elif cmd == "/rubric":
         FORCED["rubric"] = True
-        tg.send(ADMIN, "🗂 Готовлю пост рубрики — пришлю черновик через 1–3 минуты.")
+        tg.send(here, "🗂 Готовлю пост рубрики — пришлю черновик через 1–3 минуты.")
     elif cmd in ("/report", "/day"):
         FORCED[cmd[1:]] = True
-        tg.send(ADMIN, "📈 Готовлю отчёт — 1–2 минуты.")
+        tg.send(here, "📈 Готовлю отчёт — 1–2 минуты.")
     elif cmd == "/agents" or (cmd == "/start" and "ag_" in text):
         m = re.search(r"ag_(\w+)", text)
         if m and m.group(1) in office.AGENTS:
             bot["agent"] = m.group(1)
             face, name, role = office.AGENTS[bot["agent"]]
-            tg.send(ADMIN, f"{face} <b>{name}</b> на связи — {role}.\nПишите вопрос или задачу.")
+            tg.send(here, f"{face} <b>{name}</b> на связи — {role}.\nПишите вопрос или задачу.")
         else:
-            tg.send(ADMIN, "С кем поговорить?", office.picker())
+            tg.send(here, "С кем поговорить?", office.picker())
     elif cmd in ("/start", "/help"):
-        tg.send(ADMIN, HELP)
+        tg.send(here, HELP)
     elif text and not cmd:
-        office.chat(ADMIN, bot, bot.get("agent", "manager"), text, cfgs[dept], states[dept],
+        agent = AGENT_TOPIC.get(topic) or bot.get("agent", "manager")
+        office.chat(here, bot, agent, text, cfgs[dept], states[dept],
                     st.month_cost(states[dept]))
 
 
@@ -301,17 +414,17 @@ def run_agents(dept, cfg, s):
         sa = s.setdefault("analyst", {})
         if "report" in FORCED or time.time() - sa.get("last_run", 0) >= a.get("every_days", 7) * 86400:
             jobs.append(("analyst", lambda: (sa.__setitem__("last_run", time.time()),
-                                             analyst.report(ADMIN, cfg, s, cost))))
+                                             analyst.report(room("analyst"), cfg, s, cost))))
         daily_due = (st.local_hour() >= a.get("daily_hour", 21) and sa.get("daily_last") != st.today())
         if "day" in FORCED or daily_due:
             jobs.append(("analyst", lambda: (sa.__setitem__("daily_last", st.today()),
-                                             analyst.daily(ADMIN, cfg, s, cost))))
+                                             analyst.daily(room("analyst"), cfg, s, cost))))
     for name, job in jobs:
         try:
             job()
         except Exception as e:
             print(f"[error] {dept}/{name}: {e}")
-            tg.send(ADMIN, f"⚠️ {cfg['name']}: ошибка агента «{name}» — {tg.esc(str(e)[:500])}")
+            tg.send(room("errors"), f"⚠️ {cfg['name']}: ошибка агента «{name}» — {tg.esc(str(e)[:500])}")
 
 
 def run_growth(dept, cfg, s, cost, want):
@@ -319,9 +432,9 @@ def run_growth(dept, cfg, s, cost, want):
     members = s.get("members", [])
     cards = growth.find(cfg, s, cost, members[-1][1] if members else None, want)
     if cards:
-        growth.send_cards(ADMIN, dept, cfg, s, cards, want)
+        growth.send_cards(room("growth"), dept, cfg, s, cards, want)
     else:
-        tg.send(ADMIN, f"🌱 Агент роста ({cfg['name']}): новых подходящих каналов не нашёл. "
+        tg.send(room("growth"), f"🌱 Агент роста ({cfg['name']}): новых подходящих каналов не нашёл. "
                        f"Попробуйте /growth позже или расширьте targets в config.yaml.")
 
 
@@ -335,7 +448,7 @@ def run_department(dept, cfg, s, force):
         instagram.track(cfg, s)
         if first:
             ig = s["ig"]
-            tg.send(ADMIN, f"📸 Instagram подключён: @{ig['username']} · подписчиков {ig['followers']} · "
+            tg.send(room("manager"), f"📸 Instagram подключён: @{ig['username']} · подписчиков {ig['followers']} · "
                            f"постов {ig['media']}.\nПосле публикации в канал под черновиком появится "
                            f"кнопка «📸 Ещё и в Instagram».")
     except Exception as e:
@@ -358,10 +471,10 @@ def run_department(dept, cfg, s, force):
             if d:
                 drafts.append(d)
             else:
-                tg.send(ADMIN, "🗂 Подходящих новостей для рубрики за 3 дня в источниках нет — попробую позже.")
+                tg.send(room("queue"), "🗂 Подходящих новостей для рубрики за 3 дня в источниках нет — попробую позже.")
     except Exception as e:
         print(f"[error] {dept}: {e}")
-        tg.send(ADMIN, f"⚠️ {cfg['name']}: ошибка при сборе — {tg.esc(str(e)[:500])}")
+        tg.send(room("errors"), f"⚠️ {cfg['name']}: ошибка при сборе — {tg.esc(str(e)[:500])}")
     for draft in drafts:
         draft.update(status="pending", created=time.time())
         s.setdefault("drafts", {})[draft["id"]] = draft
@@ -388,7 +501,7 @@ def report_error(s, e):
     print(f"[error] {place} {msg}")
     s["errors"] = (s.get("errors", []) + [{"ts": time.time(), "where": place, "text": msg}])[-20:]
     try:
-        tg.send(ADMIN, f"⚠️ Ошибка в фабрике ({place}): {tg.esc(msg)}")
+        tg.send(room("errors"), f"⚠️ Ошибка в фабрике ({place}): {tg.esc(msg)}")
     except Exception:
         pass
 

@@ -2,6 +2,7 @@
 import html
 import json
 import os
+import re
 import time
 
 import requests
@@ -9,8 +10,18 @@ import requests
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 
 
+def split(chat_id):
+    """Адрес «чат:тема» (тема в группе-редакции) → (чат, id темы или None)."""
+    m = re.fullmatch(r"(-?\d+):(\d+)", str(chat_id))
+    return (m.group(1), int(m.group(2))) if m else (chat_id, None)
+
+
 def call(method, **params):
     url = f"https://api.telegram.org/bot{TOKEN}/{method}"
+    if "chat_id" in params:
+        params["chat_id"], thread = split(params["chat_id"])
+        if thread and (method.startswith("send") or method == "copyMessage"):
+            params["message_thread_id"] = thread
     try:
         r = requests.post(url, json=params, timeout=30)
     except requests.ConnectionError:
@@ -42,13 +53,17 @@ def send(chat_id, text, buttons=None, preview=True, image_url=None):
 CAPTION_LIMIT = 1024  # лимит подписи к фото у ботов
 
 
-def send_post(chat_id, text, photo=None, buttons=None):
+def send_post(chat_id, text, photo=None, buttons=None, meta=None):
     """Пост с картинкой (bytes или file_id) или без.
-    Возвращает (id сообщения с кнопками, file_id картинки)."""
+    Возвращает (id сообщения с кнопками, file_id картинки).
+    meta (dict): сюда кладём photo_msg — id отдельного сообщения с картинкой у длинных постов."""
     if not photo:
         return send(chat_id, text, buttons)["message_id"], None
     fits = len(text) <= CAPTION_LIMIT
-    data = {"chat_id": chat_id, "parse_mode": "HTML"}
+    chat, thread = split(chat_id)
+    data = {"chat_id": chat, "parse_mode": "HTML"}
+    if thread:
+        data["message_thread_id"] = thread
     if fits:
         data["caption"] = text
         if buttons:
@@ -66,6 +81,8 @@ def send_post(chat_id, text, photo=None, buttons=None):
     if fits:
         return msg["message_id"], file_id
     # длинный текст: картинка отдельно, текст с кнопками следом
+    if meta is not None:
+        meta["photo_msg"] = msg["message_id"]
     return send(chat_id, text, buttons, preview=False)["message_id"], file_id
 
 
@@ -75,6 +92,14 @@ def set_buttons(chat_id, message_id, buttons):
              reply_markup={"inline_keyboard": buttons})
     except RuntimeError:
         pass
+
+
+def delete(chat_id, message_id):
+    try:
+        call("deleteMessage", chat_id=chat_id, message_id=message_id)
+        return True
+    except RuntimeError:
+        return False  # старше 48 часов или уже удалено
 
 
 def edit(chat_id, message_id, text):
