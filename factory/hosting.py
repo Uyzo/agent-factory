@@ -36,8 +36,16 @@ def _git(*args, check=True):
 def publish_image(photo):
     """Кладёт картинку в репозиторий и возвращает её публичный URL (или None при ошибке)."""
     try:
-        data = _bytes(photo)
-        name = hashlib.sha1(data).hexdigest()[:16] + ".jpg"
+        return publish_file(_bytes(photo), "jpg")
+    except Exception as e:
+        print(f"[warn] хостинг картинки: {e}")
+        return None
+
+
+def publish_file(data, ext):
+    """Файл (картинка .jpg или ролик .mp4) → публичный URL в репозитории (или None)."""
+    try:
+        name = hashlib.sha1(data).hexdigest()[:16] + "." + ext
         rel = f"docs/img/{name}"
         os.makedirs(os.path.join(ROOT, "docs/img"), exist_ok=True)
         with open(os.path.join(ROOT, rel), "wb") as f:
@@ -47,7 +55,11 @@ def publish_image(photo):
         _git("pull", "--rebase", "--autostash", "-q")
         _git("push", "-q")
         url = f"https://raw.githubusercontent.com/{REPO}/main/{rel}"
-        for _ in range(20):  # ждём, пока файл станет доступен по ссылке
+        tries = 20
+        if ext == "mp4":  # видео — через GitHub Pages: там правильный тип video/mp4 для Instagram
+            owner, repo = REPO.split("/")
+            url, tries = f"https://{owner.lower()}.github.io/{repo}/img/{name}", 90
+        for _ in range(tries):  # ждём, пока файл станет доступен по ссылке
             if requests.head(url, timeout=10).status_code == 200:
                 return url
             time.sleep(2)

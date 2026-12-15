@@ -267,7 +267,7 @@ def auto_instagram(cfg, s, draft, photo):
     """Автопостинг: сразу после Telegram — в Instagram (не больше max_per_day в сутки)."""
     ig = cfg.get("instagram", {})
     if not (ig.get("auto") and instagram.available(cfg) and photo) or draft.get("pin") \
-            or draft.get("rubric") in ig.get("skip_rubrics", []):
+            or draft.get("rubric") in ig.get("skip_rubrics", []) or draft.get("score", 10) < ig.get("min_score", 0):
         return
     if st.day(s).get("ig_posts", 0) >= ig.get("max_per_day", 6):
         return  # лимит на сегодня — остальное можно отправить кнопкой
