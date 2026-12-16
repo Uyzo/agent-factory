@@ -38,9 +38,9 @@ INTRO = {
     "episodes": "Сюда приходят серии: альбом кадров и сценарий. ✅ — снимаем, 🔄 — написать заново. "
                 "Ответьте (reply) на сценарий пожеланием — перепишу; /img в ответе — перерисую кадры.",
     "showrunner": "Команды студии:\n/series — 3 новых концепта\n/series комедия про свекровь — с пожеланием\n"
-                  "/bible — что уже в библии (и кнопки «Сделать персонажей»)\n/cast — сделать персонажей сериала\n/episode — написать следующую серию\n/id — узнать свой id (для секрета EDITOR_IDS)",
+                  "/bible — что уже в библии (и кнопки «Сделать персонажей»)\n/cast — сделать персонажей сериала\n/season — план сезона (5 серий, развязка в финале)\n/episode — написать следующую серию\n/id — узнать свой id (для секрета EDITOR_IDS)",
 }
-COMMANDS = ("/studio", "/series", "/bible", "/cast", "/episode")
+COMMANDS = ("/studio", "/series", "/bible", "/cast", "/episode", "/season")
 
 FIELDS = ("title", "genre", "logline", "format", "hero_name", "hero_look", "hero_character",
           "hook_ep1", "why_viral", "money", "portrait_prompt")
@@ -249,6 +249,9 @@ def on_update(upd, admin):
             new_round(wish)
         elif cmd in ("/bible", "/cast"):
             show_bible(here)
+        elif cmd == "/season":
+            from departments.series_ai import episodes
+            episodes.season_menu(here)
         elif cmd == "/episode":
             from departments.series_ai import episodes
             episodes.menu(here)
@@ -264,6 +267,10 @@ def on_update(upd, admin):
             if shot and replied != thread:  # ответ на кадр серии — перерисовать этот кадр
                 from departments.series_ai import episodes
                 episodes.fix_frame(shot[0], shot[1], text, here)
+            elif card and replied != thread and card.get("kind") == "season":
+                from departments.series_ai import episodes
+                episodes.rework_season(card, f"Продюсер просит изменить: {text}\nИзмени план с учётом пожелания; "
+                                             f"что не просили менять — сохрани.", here)
             elif card and replied != thread and card.get("kind") == "episode":
                 from departments.series_ai import episodes
                 episodes.rework(card, text, here)
@@ -342,7 +349,7 @@ def new_round(wish):
 def _portrait(card, c, wish=""):
     """Картинка карточки: портрет героя концепта или лист персонажа (2 кадра)."""
     img_cfg = c.get("images", {})
-    if card.get("kind") == "episode" or not (img_cfg.get("enabled") and images.available()):
+    if card.get("kind") in ("episode", "season") or not (img_cfg.get("enabled") and images.available()):
         return  # кадры серии рисует episodes.send
     if card.get("kind") == "char":
         card["image"] = char_sheet(card["char"], img_cfg, wish)
@@ -375,6 +382,10 @@ def render_char(ch, series):
 
 
 def send_card(card):
+    if card.get("kind") == "season":
+        from departments.series_ai import episodes
+        episodes.send_season(card)
+        return
     if card.get("kind") == "episode":
         from departments.series_ai import episodes
         episodes.send(card)
@@ -425,6 +436,10 @@ def decide(action, cid, here):
     if action == "cast":
         make_cast(int(cid), here)
         return
+    if action == "season":
+        from departments.series_ai import episodes
+        episodes.make_season(int(cid), here)
+        return
     if action == "ep":
         from departments.series_ai import episodes
         episodes.make(int(cid), here)
@@ -438,6 +453,10 @@ def decide(action, cid, here):
     if card.get("kind") == "episode":
         from departments.series_ai import episodes
         episodes.decide(action, card, here)
+        return
+    if card.get("kind") == "season":
+        from departments.series_ai import episodes
+        episodes.decide_season(action, card, here)
         return
     k = card["concept"]
     _drop(card)

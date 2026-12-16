@@ -64,9 +64,18 @@ def _brief(k, cast, done):
                        f"Фразы: {c['phrases']}" for c in cast)
     prev = "\n".join(f"Серия {n}: {e['title']} — {e['hook']} … {e['cliffhanger']}"
                      for n, e in enumerate(done, 1)) or "это первая серия"
+    plan = season_of(k.get("title", "")) or {}
+    arc = ""
+    if plan:
+        n_eps = len(plan["episodes"])
+        arc = (f"\n\nПЛАН СЕЗОНА ({n_eps} серий) — пиши строго по нему. Главная тайна: {plan['mystery']}. "
+               f"Развязка (раскрыть ТОЛЬКО в серии {n_eps}, раньше — ни намёком прямо): {plan['reveal']}\n" +
+               "\n".join(f"Серия {n}: {x['title']} — {x['plot']} Конец: {x['cliffhanger']}"
+                         for n, x in enumerate(plan["episodes"], 1)) +
+               f"\nКаждая серия кроме последней заканчивается неожиданным клиффхэнгером из плана.")
     return (f"Сериал: {k['title']} ({k['genre']})\n{k['logline']}\nФормат: {k['format']}\n"
             f"Крючок первой серии из концепта: {k['hook_ep1']}\n\nГерои (имена пиши точно так):\n{heroes}\n\n"
-            f"Прошлые серии:\n{prev}")
+            f"Прошлые серии:\n{prev}{arc}")
 
 
 def make(i, here, wish=""):
@@ -77,6 +86,11 @@ def make(i, here, wish=""):
         return
     done = s.get("episodes", {}).get(k["title"], [])
     n = len(done) + 1
+    plan = season_of(k["title"])
+    if plan and n > len(plan["episodes"]):
+        studio.say(here, f"🎬 Сезон «{k['title']}» из {len(plan['episodes'])} серий уже написан. "
+                         f"Новый сезон — /season.")
+        return
     studio.say(here, f"🎬 Пишу серию {n} «{k['title']}» и рисую кадры — 3–6 минут.")
     m = c["models"]
     ep = llm.ask_json(m["showrunner_model"], c["episode_prompt"],
@@ -305,3 +319,116 @@ def redraw_in_place(card, nums, here):
     elif done:
         studio.say(here, f"✅ Кадр {', '.join(map(str, done))} перерисован — смотрите в альбоме выше, "
                          f"остальные кадры не менялись.")
+
+
+# ---------- План сезона: N серий, интрига в каждой, развязка — в последней ----------
+
+ARC = {"type": "object", "properties": {"title": {"type": "string"}, "plot": {"type": "string"},
+                                        "cliffhanger": {"type": "string"}},
+       "required": ["title", "plot", "cliffhanger"], "additionalProperties": False}
+SEASON = {"type": "object", "properties": {
+    "mystery": {"type": "string"}, "reveal": {"type": "string"}, "episodes": {"type": "array", "items": ARC}},
+    "required": ["mystery", "reveal", "episodes"], "additionalProperties": False}
+SEASON_RULES = (
+    "Ты — шоураннер вертикального сериала. Составь план сезона: одна большая тайна/интрига тянется через все серии, "
+    "каждая серия добавляет новый неожиданный поворот и заканчивается НЕПРЕДСКАЗУЕМЫМ клиффхэнгером (не «всё хорошо», "
+    "а то, чего зритель не ждал), главная развязка — ТОЛЬКО в последней серии, до неё тайну не раскрывать. "
+    "Подсказки к разгадке аккуратно разбросаны по сериям, чтобы финал было интересно пересматривать. "
+    "Серии 45–90 секунд: в каждой одна ясная ситуация. mystery — главная тайна (как её видит зритель), reveal — "
+    "развязка в финале. plot — что происходит в серии, до 250 символов; cliffhanger — чем обрывается, до 150. "
+    "Без пошлости, жестокости, политики и религии. Всё по-русски.")
+
+
+def season_of(title):
+    return studio.state().get("seasons", {}).get(title)
+
+
+def season_button(i, title):
+    return [[{"text": f"📜 План сезона: {title}"[:60], "callback_data": f"st:season:{i}"}]]
+
+
+def season_menu(here):
+    s = studio.state()
+    rows = [row for i, k in enumerate(s.get("bible", [])) if s.get("cast", {}).get(k["title"])
+            for row in season_button(i, k["title"])]
+    tg.send(here, "📜 Для какого сериала составить план сезона?" if rows else
+            "📜 Сначала утвердите персонажей: /bible → «🎭 Сделать персонажей».", rows or None)
+
+
+def _season_ask(k, cast, n, extra=""):
+    return (_brief(k, cast, []).split("\n\nПрошлые серии:")[0] +
+            f"\n\nСоставь план сезона из {n} серий.{extra}")
+
+
+def make_season(i, here, n=None):
+    s, c = studio.state(), studio.cfg()
+    k, cast = _series(i)
+    if not k or not cast:
+        studio.say(here, "📜 Сначала утвердите персонажей этого сериала.")
+        return
+    n = n or c.get("season_episodes", 5)
+    studio.say(here, f"📜 Составляю план сезона «{k['title']}» из {n} серий — 1–3 минуты.")
+    plan = llm.ask_json(c["models"]["showrunner_model"], SEASON_RULES, _season_ask(k, cast, n), SEASON,
+                        st.month_cost(s), effort=c["models"].get("showrunner_effort"))
+    plan["episodes"] = plan["episodes"][:n]
+    card = {"id": uuid.uuid4().hex[:8], "kind": "season", "status": "pending", "created": time.time(),
+            "series": k["title"], "plan": plan}
+    s.setdefault("drafts", {})[card["id"]] = card
+    studio.deliver(card)
+    st.event(s, "showrunner", f"план сезона «{k['title']}»: {len(plan['episodes'])} серий")
+
+
+def render_season(card):
+    e, p = tg.esc, card["plan"]
+    out = [f"📜 <b>План сезона «{e(card['series'])}»</b> · серий: {len(p['episodes'])}",
+           f"🔒 <b>Главная тайна:</b> {e(p['mystery'])}", ""]
+    for n, x in enumerate(p["episodes"], 1):
+        out += [f"<b>{n}. {e(x['title'])}</b>", f"{e(x['plot'])}", f"🔚 <i>{e(x['cliffhanger'])}</i>", ""]
+    out.append(f"🔓 <b>Развязка в финале:</b> <tg-spoiler>{e(p['reveal'])}</tg-spoiler>")
+    text = "\n".join(out)
+    return text if len(text) < 3900 else text[:3880] + "…"
+
+
+def send_season(card):
+    where = studio.topic("episodes")
+    note = "\n\n<i>Ответьте (reply) пожеланием — переделаю план</i>"
+    buttons = [[{"text": "✅ Утвердить план", "callback_data": f"st:sok:{card['id']}"},
+                {"text": "🔄 Другой план", "callback_data": f"st:sre:{card['id']}"}]]
+    card["admin_msg_id"] = studio._retry(tg.send, where, render_season(card) + note, buttons)["message_id"]
+    card["chat"], card["photo_msg"] = where, None
+
+
+def rework_season(card, ask, here):
+    s, c = studio.state(), studio.cfg()
+    i = next((n for n, b in enumerate(s.get("bible", [])) if b["title"] == card["series"]), 0)
+    k, cast = _series(i)
+    studio.say(here, "📜 Переделываю план сезона — 1–3 минуты.")
+    card["plan"] = llm.ask_json(c["models"]["showrunner_model"], SEASON_RULES,
+                                _season_ask(k, cast, len(card["plan"]["episodes"]),
+                                            f"\n\nВот текущий план:\n{json.dumps(card['plan'], ensure_ascii=False)}\n\n{ask}"),
+                                SEASON, st.month_cost(s), effort=c["models"].get("showrunner_effort"))
+    tg.delete(card["chat"], card["admin_msg_id"])
+    send_season(card)
+
+
+def decide_season(action, card, here):
+    s = studio.state()
+    if action == "sre":
+        rework_season(card, "Продюсеру не понравилось: придумай СОВСЕМ другую тайну и другие повороты.", here)
+        return
+    tg.set_buttons(card["chat"], card["admin_msg_id"], [[{"text": "✅ План утверждён", "callback_data": "st:noop:0"}]])
+    card["status"] = "approved"
+    s.setdefault("seasons", {})[card["series"]] = {**card["plan"], "approved": time.time()}
+    st.event(s, "showrunner", f"утверждён план сезона «{card['series']}»")
+    # серия, написанная до плана, — переписываем под план
+    for d in list(s.get("drafts", {}).values()):
+        if d.get("kind") == "episode" and d["status"] == "pending" and d["series"] == card["series"]:
+            studio.say(here, f"🎬 Переписываю серию {d['number']} под план сезона — 3–6 минут.")
+            rewrite(d, "Утверждён план сезона — перепиши серию строго по плану этой серии (см. выше), "
+                       "с её клиффхэнгером. Героев и удачные шутки сохрани.")
+            drop(d)
+            send(d)
+    i = next((n for n, b in enumerate(s.get("bible", [])) if b["title"] == card["series"]), 0)
+    studio._retry(tg.send, studio.room("showrunner"),
+                  f"📜 План сезона «{tg.esc(card['series'])}» утверждён. Серии пишутся по нему:",
+                  ep_button(i, card["series"], next_number(card["series"])))
