@@ -66,8 +66,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 11,
-   "usd": 0.143684
+   "calls": 12,
+   "usd": 0.166116
   }
  },
  "daily": {
@@ -404,6 +404,201 @@
    "photo_msg": null,
    "series": "Свекровь на связи",
    "status": "approved"
+  },
+  "e36085b8": {
+   "admin_msg_id": 119,
+   "album": [
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118
+   ],
+   "album_map": {
+    "110": 0,
+    "111": 1,
+    "112": 2,
+    "113": 3,
+    "114": 4,
+    "115": 5,
+    "116": 6,
+    "117": 7,
+    "118": 8
+   },
+   "chat": "-1005770689976:46",
+   "created": 1797447228.655439,
+   "ep": {
+    "caption": "Дильноза накрыла колонку полотенцем, но свекровь нашла выход. А вы бы как перехитрили всезнающую колонку? 😄",
+    "cliffhanger": "В ванной тоже стоит колонка — и теперь Фаррух понимает, что связи нет только у него в голове.",
+    "hashtags": "#свекровьнасвязи #семейнаякомедия #невестка #свекровь #умнаяколонка #юмор #сериал",
+    "hook": "Дильноза шепчет в пустой кухне, а колонка шепчет ей в ответ.",
+    "scenes": [
+     {
+      "characters": [
+       "Дильноза"
+      ],
+      "image_prompt": "Medium close-up of Dilnoza whispering conspiratorially in a bright apartment kitchen, glancing sideways at a small smart speaker on a shelf, warm morning light.",
+      "lines": [
+       {
+        "text": "Тс-с... Колонка, ты на чьей стороне?",
+        "who": "Дильноза"
+       },
+       {
+        "text": "На стороне плова, милая. Громче не шепчи, я слышу.",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 6,
+      "shot": "Дильноза на кухне шепчет, оглядываясь на колонку на полке"
+     },
+     {
+      "characters": [
+       "Дильноза"
+      ],
+      "image_prompt": "Close-up of Dilnoza with wide shocked eyes and a forced polite smile, smart speaker blurred in the foreground, kitchen background.",
+      "lines": [
+       {
+        "text": "Конечно, Гулсум-опа, как скажете…",
+        "who": "Дильноза"
+       }
+      ],
+      "seconds": 5,
+      "shot": "Крупно: Дильноза в ужасе от ответа колонки"
+     },
+     {
+      "characters": [
+       "Дильноза"
+      ],
+      "image_prompt": "Medium shot of Dilnoza with a sly triumphant grin standing next to a smart speaker covered with a kitchen towel, bright kitchen, soft daylight.",
+      "lines": [
+       {
+        "text": "Это не полотенце, это стратегия.",
+        "who": "Дильноза"
+       },
+       {
+        "text": "Через минуту: в кухне стало подозрительно тихо.",
+        "who": "Голос за кадром"
+       }
+      ],
+      "seconds": 7,
+      "shot": "Дильноза тайком накрывает колонку полотенцем"
+     },
+     {
+      "characters": [
+       "Фаррух"
+      ],
+      "image_prompt": "Medium close-up of Farrukh in the kitchen doorway looking puzzled and nervous, glancing at a towel-covered speaker, warm kitchen light.",
+      "lines": [
+       {
+        "text": "Э-э... а почему колонка в платочке?",
+        "who": "Фаррух"
+       },
+       {
+        "text": "Ей холодно. Не спрашивай.",
+        "who": "Дильноза"
+       }
+      ],
+      "seconds": 7,
+      "shot": "Фаррух заходит на кухню, растерянный"
+     },
+     {
+      "characters": [],
+      "image_prompt": "Close-up of a smart speaker covered by a kitchen towel on a shelf, a faint glowing light pulsing through the fabric, dim moody kitchen.",
+      "lines": [
+       {
+        "text": "Дильнозочка, я же просто переживаю. Ей там дышать нечем.",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 6,
+      "shot": "Колонка под полотенцем, лёгкий наезд камеры"
+     },
+     {
+      "characters": [
+       "Дильноза",
+       "Фаррух"
+      ],
+      "image_prompt": "Two-shot of Dilnoza gritting her teeth in a fake smile and Farrukh beside her looking anxious, kitchen interior, warm light.",
+      "lines": [
+       {
+        "text": "Мам, ну не по колонке же!",
+        "who": "Фаррух"
+       },
+       {
+        "text": "А как, сынок? Вы же трубку не берёте.",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 8,
+      "shot": "Дильноза раздражённо замирает, Фаррух рядом мнётся"
+     },
+     {
+      "characters": [
+       "Фаррух",
+       "Дильноза"
+      ],
+      "image_prompt": "Medium shot of Farrukh backing toward the doorway with a nervous smile while Dilnoza glares at him with crossed arms, kitchen background.",
+      "lines": [
+       {
+        "text": "Ну вы обе правы… Я в ванную, там связи нет.",
+        "who": "Фаррух"
+       }
+      ],
+      "seconds": 6,
+      "shot": "Фаррух пятится к двери, Дильноза смотрит с укором"
+     },
+     {
+      "characters": [
+       "Дильноза"
+      ],
+      "image_prompt": "Close-up of Dilnoza smiling smugly, arms crossed, leaning on the kitchen counter, a covered smart speaker softly out of focus behind her, golden light.",
+      "lines": [
+       {
+        "text": "Один ноль в мою пользу.",
+        "who": "Дильноза"
+       }
+      ],
+      "seconds": 5,
+      "shot": "Дильноза одна, довольно улыбается, думает, что выиграла"
+     },
+     {
+      "characters": [
+       "Фаррух"
+      ],
+      "image_prompt": "Close-up of Farrukh in a bathroom, eyes wide with panic, looking at a smart speaker on the bathroom shelf glowing softly, cool tiled light.",
+      "lines": [
+       {
+        "text": "Сынок, а в ванной у вас тоже колонка. Я не слежу, милый, она сама рассказывает.",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 8,
+      "shot": "Из ванной слышен голос свекрови; Фаррух в ужасе смотрит на телефон"
+     }
+    ],
+    "title": "Серия 2. Колонка, ты на чьей стороне?"
+   },
+   "frames": [
+    "AgACAgIAAxUHayLeXUy5gmMqGDsdGOOusvIII7EAApIlaxuGeBlJpYZenqiSvaQBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayLeXc9H_kECFRLLYqYDsrmNyKoAApMlaxuGeBlJEi4sgzRIHiIBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayLeXbX4YckOK1YZCG9BqTXmM8AAApglaxuGeBlJfsEfCryGLEUBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayLeXbQO63uzL5Fibs-rm3J6lFUAApUlaxuGeBlJKvxSmPzr8voBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayLeXfzDX3oqmyme-2dsUop7qioAApclaxuGeBlJPGGQeLQJfwQBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayLeXfOBJYXgH1tbHBy-9MUmc7AAApklaxuGeBlJbLxefcppuHcBAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayLeXYtLnaZ1wnI0eF2W4AABNrD0AAKaJWsbhngZSYGJVE8j_1u-AQADAgADdwADPQQ",
+    "AgACAgIAAxUHayLeXQamuZ1kXfQfYpDGlP6HAa8AApQlaxuGeBlJqiGh44uIRJ0BAAMCAAN3AAM9BA",
+    "AgACAgIAAxUHayLeXQEoY8UhLm0RGM1mQR0h2WMAApYlaxuGeBlJ19Lufo-Iz3cBAAMCAAN3AAM9BA"
+   ],
+   "id": "e36085b8",
+   "kind": "episode",
+   "number": 2,
+   "photo_msg": null,
+   "series": "Свекровь на связи",
+   "status": "pending"
   }
  },
  "episodes": {
@@ -627,6 +822,11 @@
    "agent": "showrunner",
    "text": "утверждена серия 1 «Свекровь на связи»",
    "ts": 1797446975
+  },
+  {
+   "agent": "showrunner",
+   "text": "серия 2 «Свекровь на связи»: Серия 2. Колонка, ты на чьей стороне?",
+   "ts": 1797447268
   }
  ],
  "hub": {
