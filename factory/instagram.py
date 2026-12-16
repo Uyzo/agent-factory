@@ -27,6 +27,7 @@ from factory import state as st
 
 TOKEN = os.environ.get("INSTAGRAM_TOKEN", "")
 API = "https://graph.facebook.com/v23.0"
+PROBE_VIDEO = "https://uyzo.github.io/agent-factory/img/df6056da708a20b9.mp4"  # уже выложенный ролик
 
 
 def available(cfg):
@@ -199,6 +200,24 @@ def track(cfg, s):
     hist[st.today()] = ig["followers"]
     for k in sorted(hist)[:-120]:
         del hist[k]
+
+    # разовая проверка пробных Reels: создаём контейнеры (НЕ публикуем — неопубликованные
+    # Instagram сам удаляет через сутки) в двух вариантах и записываем ответ как есть
+    if not ig.get("trial_probe"):
+        url = next((m["ig"].get("video_url") for m in s.get("drafts", {}).values()
+                    if (m.get("ig") or {}).get("video_url")), None) or PROBE_VIDEO
+        res = {}
+        for name, extra in (("feed_true", {"share_to_feed": "true"}), ("feed_false", {"share_to_feed": "false"}),
+                            ("manual", {"share_to_feed": "false", "grad": "MANUAL"})):
+            grad = extra.pop("grad", "SS_PERFORMANCE")
+            try:
+                box = _call("POST", f"{cfg['instagram']['account_id']}/media", media_type="REELS", video_url=url,
+                            caption="test", trial_params=json.dumps({"graduation_strategy": grad}), **extra)
+                res[name] = "ok " + box.get("id", "")
+            except Exception as e:
+                res[name] = str(e)[:300]
+        ig["trial_probe"] = res
+        st.event(s, "publisher", f"проверка пробных Reels: {res}")
 
     # просмотры и охват роликов за последние 7 дней — чтобы сравнивать форматы цифрами
     for d in s.get("drafts", {}).values():
