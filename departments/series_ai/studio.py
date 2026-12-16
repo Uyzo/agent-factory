@@ -43,7 +43,7 @@ INTRO = {
     "showrunner": "Команды студии:\n/series — 3 новых концепта\n/series комедия про свекровь — с пожеланием\n"
                   "/bible — что уже в библии (и кнопки «Сделать персонажей»)\n/cast — сделать персонажей сериала\n/season — план сезона (5 серий, развязка в финале)\n/episode — написать следующую серию\n/video — собрать видео утверждённой серии\n/id — узнать свой id (для секрета EDITOR_IDS)",
 }
-COMMANDS = ("/studio", "/series", "/bible", "/cast", "/episode", "/season", "/video")
+COMMANDS = ("/studio", "/series", "/bible", "/cast", "/episode", "/season", "/video", "/restyle")
 
 FIELDS = ("title", "genre", "logline", "format", "hero_name", "hero_look", "hero_character",
           "hook_ep1", "why_viral", "money", "portrait_prompt")
@@ -259,6 +259,8 @@ def on_update(upd, admin):
             new_round(wish)
         elif cmd in ("/bible", "/cast"):
             show_bible(here)
+        elif cmd == "/restyle":
+            restyle(here)
         elif cmd == "/video":
             from departments.series_ai import video
             video.menu(here)
@@ -614,6 +616,35 @@ def decide_char(action, card, here):
                episodes.ep_button(i, card["series"], episodes.next_number(card["series"])))
 
 
+def _best_image(prompt, img_cfg):
+    """Картинка 1024×1024 лучшей доступной моделью (как кадры серий), при отказе — простой."""
+    for model in img_cfg.get("frame_models") or []:
+        try:
+            return images._run(model, files={"prompt": (None, prompt), "width": (None, "1024"),
+                                             "height": (None, "1024")})
+        except Exception as e:
+            print(f"[warn] портрет: {model} не справилась ({e})")
+    return images.generate(prompt)
+
+
+def restyle(here):
+    """/restyle — перерисовать утверждённых героев в текущем стиле (на утверждение заново)."""
+    s, c = state(), cfg()
+    cast = [(t, ch) for t, chars in s.get("cast", {}).items() for ch in chars]
+    if not cast:
+        say(here, "🎭 Утверждённых героев пока нет.")
+        return
+    say(here, f"🎨 Перерисовываю героев ({len(cast)}) в реалистичном стиле — 3–6 минут. "
+              f"Придут в «🎭 Персонажи на проверку»: ✅ — заменить портрет, 🔄 — другой вариант.")
+    for t, ch in cast:
+        old = {k: v for k, v in ch.items() if k in CHAR_FIELDS}
+        card = {"id": uuid.uuid4().hex[:8], "kind": "char", "status": "pending", "created": time.time(),
+                "series": t, "char": old}
+        _portrait(card, c)
+        s.setdefault("drafts", {})[card["id"]] = card
+        deliver(card)
+
+
 def char_sheet(ch, img_cfg, wish=""):
     """Лист персонажа: крупный портрет + во весь рост, в одном стиле (bytes JPEG или None)."""
     try:
@@ -622,7 +653,7 @@ def char_sheet(ch, img_cfg, wish=""):
         shots = [f"{dna}. Close-up portrait: {ch['portrait_prompt']}. {style}",
                  f"{dna}. Full body shot, the whole figure visible from head to toe, standing, natural pose, "
                  f"plain soft light-grey studio background. {style}"]
-        pics = [images.generate(p) for p in shots]
+        pics = [_best_image(p, img_cfg) for p in shots]
         w = 1024
         sheet = Image.new("RGB", (2 * w, w), (20, 20, 30))
         for n, p in enumerate(pics):

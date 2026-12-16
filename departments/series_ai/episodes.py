@@ -110,7 +110,7 @@ def frame(scene, cast, img_cfg):
     looks = {c["name"]: c["visual_dna"] for c in cast}
     who = "; ".join(f"{n}: {looks[n]}" for n in scene["characters"] if n in looks)
     prompt = (f"{scene['image_prompt']}. Characters — {who}. " if who else f"{scene['image_prompt']}. ") + \
-             f"Vertical 9:16 frame from an animated series. {img_cfg.get('frame_style', '')} " \
+             f"Vertical 9:16 frame from a live-action TV series. {img_cfg.get('frame_style', '')} " \
              f"{img_cfg.get('style', '')}"
     try:
         img = None

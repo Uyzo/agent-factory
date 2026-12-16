@@ -102,10 +102,12 @@ episode_prompt: |
 # Портреты героев (бесплатно через Cloudflare Workers AI, те же секреты CLOUDFLARE_*).
 images:
   enabled: true
+  # Реалистичный стиль, как кадр из настоящего сериала (не мультфильм) — выбор владелицы 17.12.2026
   style: >-
-    cinematic character portrait for a vertical TV series poster, expressive face, detailed,
-    consistent stylized semi-realistic 3D animation look, soft studio rim light, vibrant colors,
-    shallow depth of field, no text, no letters, no watermark
+    photorealistic cinematic still from a modern TV drama series, real people, natural skin texture,
+    realistic faces and proportions, shot on ARRI Alexa, 35mm lens, soft natural light, shallow depth
+    of field, subtle film grain, true-to-life colors, not a cartoon, not 3D animation, not illustration,
+    no text, no letters, no watermark
   brand: "СТУДИЯ СЕРИАЛОВ"
   label: "AI-персонаж"
   # Кадры серий: сначала модель качественнее (FLUX.2 klein 9B, ≈ $0.015 за кадр сверх бесплатного
