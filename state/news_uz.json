@@ -166,7 +166,7 @@
   },
   "2026-12-16": {
    "members": 32,
-   "views": 5
+   "views": 6
   }
  },
  "drafts": {
@@ -1448,7 +1448,7 @@
   }
  ],
  "goals": {
-  "days_left": 105,
+  "days_left": 104,
   "need_per_day": 9.2,
   "new_per_day": 10,
   "posts_per_day": 3,
@@ -1497,7 +1497,7 @@
   "nudge_day": "2026-12-15"
  },
  "ig": {
-  "checked": 1797375638.373789,
+  "checked": 1797379245.2572386,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -1640,10 +1640,14 @@
   [
    1797375636,
    32
+  ],
+  [
+   1797379244,
+   32
   ]
  ],
  "metrics": {
-  "last": 1797375635.9893298
+  "last": 1797379243.24413
  },
  "posts": [
   {
@@ -1938,7 +1942,7 @@
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 40
+   "views": 41
   },
   "45": {
    "date": "2026-12-15T14:39:38",
@@ -3177,6 +3181,10 @@
   [
    1797375637,
    392
+  ],
+  [
+   1797379245,
+   393
   ]
  ]
 }
