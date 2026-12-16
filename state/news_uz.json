@@ -198,10 +198,10 @@
    "ig_posts": 3,
    "joined": 1,
    "left": 3,
-   "members": 29,
+   "members": 30,
    "published": 13,
    "rejected": 2,
-   "views": 193
+   "views": 199
   }
  },
  "drafts": {
@@ -2210,7 +2210,7 @@
   "need_per_day": 9.3,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 29,
+  "subscribers_now": 30,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -2471,10 +2471,14 @@
   [
    1797443136,
    29
+  ],
+  [
+   1797446822,
+   30
   ]
  ],
  "metrics": {
-  "last": 1797443135.8666856
+  "last": 1797446821.1336064
  },
  "posts": [
   {
@@ -2933,32 +2937,32 @@
   "59": {
    "date": "2026-12-16T08:24:31",
    "text": "🇺🇿 🌫 15–17 dekabrda Toshkentda havo iflos bo'lishi mumkin Sovuq va harorat inversiyasi sab",
-   "views": 7
+   "views": 8
   },
   "60": {
    "date": "2026-12-16T12:42:33",
    "text": "🇺🇿 🏜 Surxondaryoda Qizil kanyon: Marsga o'xshash manzara Baysun yaqinidagi Qizil kanyon Ma",
-   "views": 9
+   "views": 10
   },
   "61": {
    "date": "2026-12-16T12:42:39",
    "text": "🇺🇿 ⛽ Samarqandda yashirin bunkerda 27 tonna gaz o'g'irlandi Guruh aholiga mo'ljallangan ba",
-   "views": 8
+   "views": 9
   },
   "62": {
    "date": "2026-12-16T12:42:41",
    "text": "🇺🇿 🗑 Toshkentda chiqindi tashish narxi 11 200 so'mga oshadi 2027-yil 1-yanvardan Toshkentd",
-   "views": 8
+   "views": 9
   },
   "63": {
    "date": "2026-12-16T15:21:42",
    "text": "🇺🇿 📱 Raqamni my.gov.uz orqali boshqaga o'tkazish mumkin bo'ladi Raqamni ota-ona, er-xotin,",
-   "views": 4
+   "views": 5
   },
   "64": {
    "date": "2026-12-16T15:21:47",
    "text": "🇺🇿 🌙 Kun yangiliklari ⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi 📈 Narxlar ",
-   "views": 4
+   "views": 5
   }
  },
  "recent_stories": [
@@ -4583,6 +4587,10 @@
   [
    1797443138,
    580
+  ],
+  [
+   1797446823,
+   586
   ]
  ]
 }

@@ -66,8 +66,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 10,
-   "usd": 0.143505
+   "calls": 11,
+   "usd": 0.143684
   }
  },
  "daily": {
@@ -144,26 +144,26 @@
    "wish": ""
   },
   "5c204cc5": {
-   "admin_msg_id": 96,
+   "admin_msg_id": 107,
    "album": [
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106
    ],
    "album_map": {
-    "88": 0,
-    "89": 1,
-    "90": 2,
-    "91": 3,
-    "92": 4,
-    "93": 5,
-    "94": 6,
-    "95": 7
+    "100": 1,
+    "101": 2,
+    "102": 3,
+    "103": 4,
+    "104": 5,
+    "105": 6,
+    "106": 7,
+    "99": 0
    },
    "chat": "-1005770689976:46",
    "created": 1797360285.3854601,
@@ -291,7 +291,7 @@
        "Фаррух",
        "Дильноза"
       ],
-      "image_prompt": "Medium two-shot of Farrukh tasting a spoonful of plov with blissful eyes closed while Dilnoza watches anxiously, steaming pot between them, warm light.",
+      "image_prompt": "Medium two-shot of Farrukh with a spoon of plov held in his hand at chest level, well away from his face, his eyes closed in blissful delight, while Dilnoza watches anxiously, steaming pot between them, warm light.",
       "lines": [
        {
         "text": "Ну вы обе правы… Это очень вкусно!",
@@ -329,7 +329,7 @@
     "AgACAgIAAyEGAAMBV_W9uAADUGsi3BY3IDPL61B-mnsZLOxrZuh6AALhKGsbkesISfikoabLSl-7AQADAgADdwADPQQ",
     "AgACAgIAAyEGAAMBV_W9uAADUWsi3BYh5z57mAuIyQ_Se5RLHVcvAALgKGsbkesISW8-AfD66UObAQADAgADdwADPQQ",
     "AgACAgIAAyEGAAMBV_W9uAADUmsi3BcOlPpUFQikhY9TqQlWLg2_AALkKGsbkesISWICPpDtbClBAQADAgADdwADPQQ",
-    "AgACAgIAAyEGAAMBV_W9uAADU2si3Bf7uBibKB7ZE0rZ4DsV8iWEAALlKGsbkesISSXq7yxTfxoDAQADAgADdwADPQQ",
+    "AgACAgIAAxUHayLcnoPSYN-B42O3fFRBr6luG54AAo4laxuGeBlJESXb6fcua00BAAMCAAN3AAM9BA",
     "AgACAgIAAxUHayLcG9HIPIrvP0pvNaHIbBkyFpgAAoQlaxuGeBlJNTvifhIPb74BAAMCAAN3AAM9BA"
    ],
    "id": "5c204cc5",
