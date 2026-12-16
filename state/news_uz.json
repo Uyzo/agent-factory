@@ -200,7 +200,7 @@
    "members": 29,
    "published": 13,
    "rejected": 2,
-   "views": 192
+   "views": 193
   }
  },
  "drafts": {
@@ -2461,10 +2461,14 @@
   [
    1797439535,
    29
+  ],
+  [
+   1797443136,
+   29
   ]
  ],
  "metrics": {
-  "last": 1797439534.6982498
+  "last": 1797443135.8666856
  },
  "posts": [
   {
@@ -2863,7 +2867,7 @@
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 93
+   "views": 94
   },
   "45": {
    "date": "2026-12-15T14:39:38",
@@ -4569,6 +4573,10 @@
   [
    1797439540,
    579
+  ],
+  [
+   1797443138,
+   580
   ]
  ]
 }
