@@ -167,11 +167,11 @@
   "2026-12-16": {
    "community_tips": 2,
    "drafts": 6,
-   "ig_posts": 2,
+   "ig_posts": 3,
    "left": 2,
    "members": 30,
-   "published": 4,
-   "views": 74
+   "published": 6,
+   "views": 85
   }
  },
  "drafts": {
@@ -434,8 +434,9 @@
    "title": "🌨 Морозная ночь и тёплый день: погода в Узбекистане 15 декабря"
   },
   "8495478f6f64": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 155,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 159,
+   "channel_msg_id": 57,
    "cover": [
     "INFLYATSIYA 10,2% DA QOLDI",
     "ИНФЛЯЦИЯ 10,2% ОСТАЛАСЬ"
@@ -444,8 +445,9 @@
    "id": "8495478f6f64",
    "link": "https://www.spot.uz/ru/2026/12/16/perception-nov26/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADm2siHq4zbjKOa4dm8ngcj0LWz3t3AAIiImsbqykYSakKy7QT7P84AQADAgADeQADPQQ",
+   "published": 1797399058.3092873,
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>📈 Narxlar hali ham yuqori: odamlar 10,2% zam sezmoqda</b>\nMarkaziy bank ma'lumotiga ko'ra, noyabrda aholi sezgan inflyatsiya oktabrdagidek 10,2% bo'lib qoldi. Eng ko'p benzin va yoqilg'i qimmatlashgani aytilgan, bu haqda 50% respondent gapirgan.\n\n🇷🇺 <b>📈 Цены не падают: люди чувствуют рост на 10,2%</b>\nЦентробанк сообщил, что ощущаемая инфляция в ноябре осталась на уровне октября — 10,2%. Чаще всего люди замечают подорожание бензина и топлива, об этом сказали 50% опрошенных.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/16/perception-nov26/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "📈 Цены не падают: люди чувствуют рост на 10,2%"
   },
@@ -683,18 +685,26 @@
    "title": "⛽ На АЗС до апреля можно платить за бензин наличными"
   },
   "d7aeadd7768c": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 156,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 158,
+   "channel_msg_id": 56,
    "cover": [
     "HAVO IFLOSLANISHI MUMKIN",
     "15–17 ДЕКАБРЯ: ЗАГРЯЗНЕНИЕ"
    ],
    "created": 1797398190.4826899,
    "id": "d7aeadd7768c",
+   "ig": {
+    "id": "18062674859564466",
+    "kind": "reel",
+    "link": "https://www.instagram.com/reel/Dg_2zyUhzVr/",
+    "ts": 1797399055.9156978
+   },
    "link": "https://kun.uz/news/2026/12/16/toshkent-havosida-ifloslantiruvchi-moddalar-toplanishi-mumkin-65030",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADnGsiHq5BNVH9ugTDY-Yjka-e9F0cAAIjImsbqykYSd_FpCC0vmHIAQADAgADeQADPQQ",
+   "published": 1797398970.8473804,
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🌫 Toshkentda havo ifloslanishi mumkin</b>\n15–17-dekabrda sovuq va tungi inversiya tufayli zararli moddalar yer yaqinida to‘planishi mumkin. 18–19-dekabrda yomg‘ir havoni tozalashga yordam beradi.\n\n🇷🇺 <b>🌫 15–17 декабря в Ташкенте воздух может загрязниться</b>\n15–17 декабря холод и ночная инверсия могут задержать вредные вещества у земли. 18–19 декабря дожди и смена погоды должны помочь воздуху очиститься.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/16/toshkent-havosida-ifloslantiruvchi-moddalar-toplanishi-mumkin-65030\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🌫 15–17 декабря в Ташкенте воздух может загрязниться"
   },
@@ -1718,6 +1728,21 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚧 КПП «Баймак» на границе временно не пропускает людей",
    "ts": 1797398192
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🌫 15–17 декабря в Ташкенте воздух может загрязниться",
+   "ts": 1797398971
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel): 🌫 15–17 декабря в Ташкенте воздух может загрязниться",
+   "ts": 1797399056
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 📈 Цены не падают: люди чувствуют рост на 10,2%",
+   "ts": 1797399058
   }
  ],
  "goals": {
@@ -1770,14 +1795,14 @@
   "nudge_day": "2026-12-15"
  },
  "ig": {
-  "checked": 1797395437.7250893,
+  "checked": 1797399060.6235588,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
    "2026-12-16": 81
   },
-  "media": 9,
-  "posts": 8,
+  "media": 10,
+  "posts": 9,
   "username": "uz_life_today"
  },
  "last_collect": 1797398138.3276136,
@@ -1933,10 +1958,14 @@
   [
    1797395436,
    30
+  ],
+  [
+   1797399060,
+   30
   ]
  ],
  "metrics": {
-  "last": 1797395435.6372757
+  "last": 1797399059.1340632
  },
  "posts": [
   {
@@ -2114,6 +2143,22 @@
    "score": 9,
    "title": "⚡️ Газа стало на 12% меньше: в регионах ввели лимиты",
    "ts": 1797391729.6963584
+  },
+  {
+   "id": "d7aeadd7768c",
+   "msg_id": 56,
+   "rubric": null,
+   "score": 8,
+   "title": "🌫 15–17 декабря в Ташкенте воздух может загрязниться",
+   "ts": 1797398970.847383
+  },
+  {
+   "id": "8495478f6f64",
+   "msg_id": 57,
+   "rubric": null,
+   "score": 8,
+   "title": "📈 Цены не падают: люди чувствуют рост на 10,2%",
+   "ts": 1797399058.30929
   }
  ],
  "posts_stats": {
@@ -2263,7 +2308,7 @@
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 66
+   "views": 68
   },
   "45": {
    "date": "2026-12-15T14:39:38",
@@ -2288,22 +2333,32 @@
   "52": {
    "date": "2026-12-16T03:25:35",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌤 Toshkent: hozir -4,2°, kunduzi +1,2° gacha, tunda -4,4° ",
-   "views": 6
+   "views": 7
   },
   "53": {
    "date": "2026-12-16T03:28:44",
    "text": "🇺🇿 ✈️ AQSh bilan $33 mlrd paketda yangi Boeing samolyotlari Uzbekiston va AQSh Mayamida $3",
-   "views": 5
+   "views": 7
   },
   "54": {
    "date": "2026-12-16T03:28:46",
    "text": "🇺🇿 💸 Moskvada o'zbek qurilochilarga oylik to'lana boshladi Moskvadagi qurilish obyektida b",
-   "views": 7
+   "views": 9
   },
   "55": {
    "date": "2026-12-16T03:28:49",
    "text": "🇺🇿 ⚡️ Gaz 12% kamaydi: viloyatlarga limit qo'yildi Ichki bozorga gaz 12% ga kamaydi, gazga",
-   "views": 8
+   "views": 10
+  },
+  "56": {
+   "date": "2026-12-16T05:29:30",
+   "text": "🇺🇿 🌫 Toshkentda havo ifloslanishi mumkin 15–17-dekabrda sovuq va tungi inversiya tufayli z",
+   "views": 1
+  },
+  "57": {
+   "date": "2026-12-16T05:30:58",
+   "text": "🇺🇿 📈 Narxlar hali ham yuqori: odamlar 10,2% zam sezmoqda Markaziy bank ma'lumotiga ko'ra, ",
+   "views": 1
   }
  },
  "recent_stories": [
@@ -3610,6 +3665,10 @@
   [
    1797395437,
    461
+  ],
+  [
+   1797399060,
+   472
   ]
  ]
 }
