@@ -151,7 +151,7 @@ instagram:
   max_per_day: 3      # новому аккаунту лучше 2–3 сильных ролика в день, чем 6 подряд; остальные — кнопкой
   min_score: 8        # автоматически в Instagram — только самые важные/интересные (оценка 8+ из 10)
   format: reels       # reels — ролик 8 с: наезд + заголовок в первые 0.5 с, полоса прогресса, призыв в конце; photo — пост-картинка
-  voice: "ru-RU-DmitryNeural"   # диктор (бесплатные голоса Edge): ru-RU-SvetlanaNeural — женский, uz-UZ-SardorNeural / uz-UZ-MadinaNeural — узбекские; пусто — без озвучки
+  voice: "ru-RU-SvetlanaNeural"   # диктор (бесплатные голоса Edge): ru-RU-DmitryNeural — мужской, uz-UZ-SardorNeural / uz-UZ-MadinaNeural — узбекские; пусто — без озвучки
   reel_cta: "Подробнее — в Telegram @uz_life_today"   # надпись в конце ролика (эмодзи не рисуются — шрифт без них)
   trial: false        # пробные Reels через API: Meta отвечает «нет разрешения» (код 10) — нужна проверка приложения (App Review)
   skip_rubrics: ["Вечер", "Приветствие"]  # дайджест из ссылок и приветствие в Instagram не нужны

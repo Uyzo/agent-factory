@@ -483,8 +483,10 @@ def handle_update(upd, bot, states, cfgs):
 
 def reel_preview(cfg, s):
     """Собирает ролик v3 из последнего опубликованного поста и шлёт его в «Руководитель» (не в Instagram)."""
-    s["reel_preview"] = 4  # один раз на версию, даже если не вышло — без бесконечных повторов
-    d = max((x for x in s.get("drafts", {}).values() if x.get("status") == "published" and x.get("photo")),
+    s["reel_preview"] = 5  # один раз на версию, даже если не вышло — без бесконечных повторов
+    skip = cfg["instagram"].get("skip_rubrics", [])  # берём пост, который реально ушёл бы в Instagram
+    d = max((x for x in s.get("drafts", {}).values() if x.get("status") == "published" and x.get("photo")
+             and x.get("rubric") not in skip and not x.get("pin")),
             key=lambda x: x.get("published", 0), default=None)
     if not d:
         return
@@ -503,7 +505,7 @@ def run_agents(dept, cfg, s):
     """Агент роста (раз в неделю / /growth), недельный отчёт (/report) и итог дня (вечером / /day)."""
     cost = st.month_cost(s)
     jobs = []
-    if HUB and ("reelpreview" in FORCED or s.get("reel_preview") != 4):  # пробный ролик v3 — только в редакцию
+    if HUB and ("reelpreview" in FORCED or s.get("reel_preview") != 5):  # пробный ролик v3 — только в редакцию
         jobs.append(("publisher", lambda: reel_preview(cfg, s)))
     g = cfg.get("growth", {})
     if g.get("enabled"):

@@ -125,7 +125,7 @@ def tts(text, path, voice):
     """Озвучка бесплатными нейроголосами Microsoft Edge (пакет edge-tts). Возвращает длительность, с."""
     import asyncio
     import edge_tts
-    asyncio.run(edge_tts.Communicate(text, voice, rate="+8%").save(path))
+    asyncio.run(edge_tts.Communicate(text, voice, rate="+5%").save(path))
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
                        capture_output=True, text=True, check=True)
     return float(r.stdout.strip())
@@ -144,7 +144,8 @@ def make(card, prompt, hook, text="", cta="", voice=""):
         vo, dur = os.path.join(tmp, "voice.mp3"), 0
         if voice:
             try:  # диктор читает заголовок и текст; ролик растягиваем под озвучку
-                dur = tts(f"{hook.capitalize()}. {text}".strip(" ."), vo, voice)
+                say = hook.capitalize() if text.lower().strip(" .!") in hook.lower() else f"{hook.capitalize()}. {text}"
+                dur = tts(say.strip(" ."), vo, voice)  # без повтора, если текст = заголовок
             except Exception as e:
                 print(f"[warn] озвучка не получилась: {e}")
         k = max(1.0, (dur + 1.2) / (sum(BASE) - 2 * XF)) if dur else 1.0
