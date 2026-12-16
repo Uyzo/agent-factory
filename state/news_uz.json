@@ -169,9 +169,9 @@
    "drafts": 6,
    "ig_posts": 3,
    "left": 3,
-   "members": 30,
+   "members": 29,
    "published": 6,
-   "views": 85
+   "views": 111
   }
  },
  "drafts": {
@@ -1760,7 +1760,7 @@
   "need_per_day": 9.3,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 30,
+  "subscribers_now": 29,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -1805,7 +1805,7 @@
   "nudge_day": "2026-12-16"
  },
  "ig": {
-  "checked": 1797399060.6235588,
+  "checked": 1797403531.5565681,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -1972,10 +1972,14 @@
   [
    1797399060,
    30
+  ],
+  [
+   1797403530,
+   29
   ]
  ],
  "metrics": {
-  "last": 1797399059.1340632
+  "last": 1797403530.0519106
  },
  "posts": [
   {
@@ -2318,22 +2322,22 @@
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 68
+   "views": 72
   },
   "45": {
    "date": "2026-12-15T14:39:38",
    "text": "🇺🇿 🏠 Bolalarga zo'ravonlik: murojaatlarning har uchinchisi oilada Bolalarga zo'ravonlik bo",
-   "views": 23
+   "views": 24
   },
   "46": {
    "date": "2026-12-15T15:24:37",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚧 Markazda uchta ko'chada deyarli oy davomida harakat cheklanadi 🏷 T",
-   "views": 26
+   "views": 27
   },
   "50": {
    "date": "2026-12-15T16:48:40",
    "text": "🇺🇿 👋 UZ Life Today'ga xush kelibsiz! O'zbekistondagi eng muhim yangiliklar — qisqa va tush",
-   "views": 17
+   "views": 18
   },
   "51": {
    "date": "2026-12-15T16:48:40",
@@ -2343,32 +2347,32 @@
   "52": {
    "date": "2026-12-16T03:25:35",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌤 Toshkent: hozir -4,2°, kunduzi +1,2° gacha, tunda -4,4° ",
-   "views": 7
+   "views": 10
   },
   "53": {
    "date": "2026-12-16T03:28:44",
    "text": "🇺🇿 ✈️ AQSh bilan $33 mlrd paketda yangi Boeing samolyotlari Uzbekiston va AQSh Mayamida $3",
-   "views": 7
+   "views": 9
   },
   "54": {
    "date": "2026-12-16T03:28:46",
    "text": "🇺🇿 💸 Moskvada o'zbek qurilochilarga oylik to'lana boshladi Moskvadagi qurilish obyektida b",
-   "views": 9
+   "views": 11
   },
   "55": {
    "date": "2026-12-16T03:28:49",
    "text": "🇺🇿 ⚡️ Gaz 12% kamaydi: viloyatlarga limit qo'yildi Ichki bozorga gaz 12% ga kamaydi, gazga",
-   "views": 10
+   "views": 12
   },
   "56": {
    "date": "2026-12-16T05:29:30",
    "text": "🇺🇿 🌫 Toshkentda havo ifloslanishi mumkin 15–17-dekabrda sovuq va tungi inversiya tufayli z",
-   "views": 1
+   "views": 6
   },
   "57": {
    "date": "2026-12-16T05:30:58",
    "text": "🇺🇿 📈 Narxlar hali ham yuqori: odamlar 10,2% zam sezmoqda Markaziy bank ma'lumotiga ko'ra, ",
-   "views": 1
+   "views": 6
   }
  },
  "recent_stories": [
@@ -3679,6 +3683,10 @@
   [
    1797399060,
    472
+  ],
+  [
+   1797403531,
+   498
   ]
  ]
 }
