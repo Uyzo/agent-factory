@@ -172,7 +172,7 @@
    "members": 29,
    "published": 11,
    "rejected": 2,
-   "views": 171
+   "views": 173
   }
  },
  "drafts": {
@@ -256,6 +256,13 @@
    "ig": {
     "id": "17920005510513187",
     "link": "https://www.instagram.com/p/Dg9SoLwjUft/",
+    "stats": {
+     "likes": 2,
+     "reach": 11,
+     "saved": 0,
+     "shares": 0,
+     "views": 21
+    },
     "ts": 1797312953.8426464
    },
    "link": "https://upl.uz/obshestvo/69073-news.html",
@@ -314,6 +321,13 @@
     "id": "17884439013632327",
     "kind": "reel",
     "link": "https://www.instagram.com/reel/Dg_pCQ1PSf4/",
+    "stats": {
+     "likes": 2,
+     "reach": 106,
+     "saved": 0,
+     "shares": 0,
+     "views": 133
+    },
     "ts": 1797391836.582848
    },
    "link": "https://www.gazeta.uz/ru/2026/12/15/gas-deficit/",
@@ -451,6 +465,13 @@
    "ig": {
     "id": "18118297889175379",
     "link": "https://www.instagram.com/p/Dg9Sp4AlvGl/",
+    "stats": {
+     "likes": 1,
+     "reach": 9,
+     "saved": 0,
+     "shares": 0,
+     "views": 26
+    },
     "ts": 1797312968.1373003
    },
    "link": "https://kun.uz/news/2026/12/15/ayrim-tadbirkorlar-uchun-soliq-stavkasi-1-foizga-tushiriladi-64893",
@@ -569,6 +590,13 @@
    "ig": {
     "id": "17915240406578191",
     "link": "https://www.instagram.com/p/Dg9lTK3Du05/",
+    "stats": {
+     "likes": 2,
+     "reach": 14,
+     "saved": 0,
+     "shares": 0,
+     "views": 44
+    },
     "ts": 1797322748.6774948
    },
    "link": "https://kun.uz/news/2026/12/15/hududlarga-gaz-istemoli-limitlari-belgilandi-vazir-buning-sabablarini-tushuntirdi-64715",
@@ -624,6 +652,13 @@
    "ig": {
     "id": "18082583018773055",
     "link": "https://www.instagram.com/p/Dg9GmeEF1Ts/",
+    "stats": {
+     "likes": 1,
+     "reach": 12,
+     "saved": 0,
+     "shares": 0,
+     "views": 30
+    },
     "ts": 1797306649.8763523
    },
    "link": "https://podrobno.uz/cat/obchestvo/v-tsentre-tashkenta-pochti-na-mesyats-ogranichili-dvizhenie-na-trekh-ulitsakh/",
@@ -714,6 +749,13 @@
    "ig": {
     "id": "18027213182950987",
     "link": "https://www.instagram.com/p/Dg9lROeDhJo/",
+    "stats": {
+     "likes": 2,
+     "reach": 11,
+     "saved": 0,
+     "shares": 0,
+     "views": 19
+    },
     "ts": 1797322729.747445
    },
    "link": "https://daryo.uz/ru/2026/12/15/na-tryox-tsentralnix-ulitsax-tashkenta-do-12-yanvarya-ogranichili-dvijenie-avto/",
@@ -789,6 +831,13 @@
     "id": "18062674859564466",
     "kind": "reel",
     "link": "https://www.instagram.com/reel/Dg_2zyUhzVr/",
+    "stats": {
+     "likes": 1,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "views": 6
+    },
     "ts": 1797399055.9156978
    },
    "link": "https://kun.uz/news/2026/12/16/toshkent-havosida-ifloslantiruvchi-moddalar-toplanishi-mumkin-65030",
@@ -1002,6 +1051,13 @@
    "ig": {
     "id": "18421233307083456",
     "link": "https://www.instagram.com/p/Dg9C7dBmOPD/",
+    "stats": {
+     "likes": 2,
+     "reach": 10,
+     "saved": 0,
+     "shares": 0,
+     "views": 21
+    },
     "ts": 1797304724.2265098
    },
    "link": "#",
@@ -1026,6 +1082,13 @@
     "id": "18136628993509371",
     "kind": "reel",
     "link": "https://www.instagram.com/reel/Dg_ooKrhohp/",
+    "stats": {
+     "likes": 0,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "views": 12
+    },
     "ts": 1797391622.9542546
    },
    "link": "#",
@@ -2017,7 +2080,7 @@
   "nudge_day": "2026-12-16"
  },
  "ig": {
-  "checked": 1797426941.9842877,
+  "checked": 1797430548.2723122,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -2212,10 +2275,14 @@
   [
    1797426939,
    29
+  ],
+  [
+   1797430545,
+   29
   ]
  ],
  "metrics": {
-  "last": 1797426938.8778098
+  "last": 1797430544.7979596
  },
  "posts": [
   {
@@ -2598,7 +2665,7 @@
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 87
+   "views": 89
   },
   "45": {
    "date": "2026-12-15T14:39:38",
@@ -4195,6 +4262,10 @@
   [
    1797426941,
    558
+  ],
+  [
+   1797430548,
+   560
   ]
  ]
 }
