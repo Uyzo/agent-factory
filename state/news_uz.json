@@ -200,7 +200,7 @@
    "members": 29,
    "published": 13,
    "rejected": 2,
-   "views": 183
+   "views": 192
   }
  },
  "drafts": {
@@ -2249,7 +2249,7 @@
   "nudge_day": "2026-12-16"
  },
  "ig": {
-  "checked": 1797434514.4714293,
+  "checked": 1797439541.0898845,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -2457,10 +2457,14 @@
   [
    1797434512,
    29
+  ],
+  [
+   1797439535,
+   29
   ]
  ],
  "metrics": {
-  "last": 1797434511.9727516
+  "last": 1797439534.6982498
  },
  "posts": [
   {
@@ -2924,27 +2928,27 @@
   "60": {
    "date": "2026-12-16T12:42:33",
    "text": "🇺🇿 🏜 Surxondaryoda Qizil kanyon: Marsga o'xshash manzara Baysun yaqinidagi Qizil kanyon Ma",
-   "views": 8
+   "views": 9
   },
   "61": {
    "date": "2026-12-16T12:42:39",
    "text": "🇺🇿 ⛽ Samarqandda yashirin bunkerda 27 tonna gaz o'g'irlandi Guruh aholiga mo'ljallangan ba",
-   "views": 7
+   "views": 8
   },
   "62": {
    "date": "2026-12-16T12:42:41",
    "text": "🇺🇿 🗑 Toshkentda chiqindi tashish narxi 11 200 so'mga oshadi 2027-yil 1-yanvardan Toshkentd",
-   "views": 7
+   "views": 8
   },
   "63": {
    "date": "2026-12-16T15:21:42",
    "text": "🇺🇿 📱 Raqamni my.gov.uz orqali boshqaga o'tkazish mumkin bo'ladi Raqamni ota-ona, er-xotin,",
-   "views": 1
+   "views": 4
   },
   "64": {
    "date": "2026-12-16T15:21:47",
    "text": "🇺🇿 🌙 Kun yangiliklari ⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi 📈 Narxlar ",
-   "views": 1
+   "views": 4
   }
  },
  "recent_stories": [
@@ -4561,6 +4565,10 @@
   [
    1797434514,
    570
+  ],
+  [
+   1797439540,
+   579
   ]
  ]
 }
