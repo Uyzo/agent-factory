@@ -168,7 +168,7 @@
    "community_tips": 2,
    "drafts": 6,
    "ig_posts": 3,
-   "left": 2,
+   "left": 3,
    "members": 30,
    "published": 6,
    "views": 85
@@ -1743,6 +1743,11 @@
    "agent": "publisher",
    "text": "опубликовал: 📈 Цены не падают: люди чувствуют рост на 10,2%",
    "ts": 1797399058
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797400770
   }
  ],
  "goals": {
