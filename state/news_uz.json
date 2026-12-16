@@ -205,7 +205,7 @@
   },
   "2026-12-17": {
    "members": 30,
-   "views": 2
+   "views": 4
   }
  },
  "drafts": {
@@ -2319,7 +2319,7 @@
   "nudge_day": "2026-12-16"
  },
  "ig": {
-  "checked": 1797454830.440164,
+  "checked": 1797458463.1495912,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -2548,10 +2548,14 @@
   [
    1797454829,
    30
+  ],
+  [
+   1797458462,
+   30
   ]
  ],
  "metrics": {
-  "last": 1797454828.8944757
+  "last": 1797458461.2194638
  },
  "posts": [
   {
@@ -3030,12 +3034,12 @@
   "63": {
    "date": "2026-12-16T15:21:42",
    "text": "🇺🇿 📱 Raqamni my.gov.uz orqali boshqaga o'tkazish mumkin bo'ladi Raqamni ota-ona, er-xotin,",
-   "views": 6
+   "views": 7
   },
   "64": {
    "date": "2026-12-16T15:21:47",
    "text": "🇺🇿 🌙 Kun yangiliklari ⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi 📈 Narxlar ",
-   "views": 6
+   "views": 7
   }
  },
  "recent_stories": [
@@ -4672,6 +4676,10 @@
   [
    1797454830,
    588
+  ],
+  [
+   1797458463,
+   590
   ]
  ]
 }
