@@ -66,8 +66,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 15,
-   "usd": 0.268836
+   "calls": 16,
+   "usd": 0.293462
   }
  },
  "daily": {
@@ -635,6 +635,166 @@
    "photo_msg": null,
    "series": "Свекровь на связи",
    "status": "approved"
+  },
+  "fcd1d6b1": {
+   "admin_msg_id": 139,
+   "album": [],
+   "album_map": {},
+   "chat": "-1005770689976:46",
+   "created": 1797449090.2115939,
+   "ep": {
+    "caption": "Гулсум-опа съела «идеальный» плов с сахаром… Как думаете, она правда не заметила? Пишите свои версии! 👇",
+    "cliffhanger": "Гулсум-опа с сияющим лицом уходит к столу, а Фаррух молча подменяет её тарелку и шепчет: «Мам, держись».",
+    "hashtags": "#свекровьнасвязи #семейнаякомедия #свекровь #невестка #юмор #сериал #умнаяколонка #плов",
+    "hook": "Шесть утра. Гулсум-опа в дверях кухни с огромной кастрюлей и сладкой улыбкой: «Доброе утро, милая. Я пришла спасти твой завтрак».",
+    "scenes": [
+     {
+      "characters": [
+       "Гулсум-опа"
+      ],
+      "image_prompt": "Medium close-up of Гулсум-опа standing in a kitchen doorway at dawn, sweet smug smile, holding a big pot, cold blue morning light from the window.",
+      "lines": [
+       {
+        "text": "Доброе утро, Дильнозочка! Я пришла спасти твой завтрак.",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 6,
+      "shot": "Гулсум-опа стоит в дверях кухни на рассвете, сладко улыбается, вид торжественный"
+     },
+     {
+      "characters": [
+       "Дильноза"
+      ],
+      "image_prompt": "Close-up of Дильноза in a bathrobe with messy hair, forced polite smile with sarcastic eyes, warm kitchen light, slightly tilted camera.",
+      "lines": [
+       {
+        "text": "Конечно, Гулсум-опа, как скажете…",
+        "who": "Дильноза"
+       },
+       {
+        "text": "Она улыбалась. Это был плохой знак.",
+        "who": "Голос за кадром"
+       }
+      ],
+      "seconds": 8,
+      "shot": "Дильноза с мятым сонным лицом, натянуто улыбается, глаза горят от злости"
+     },
+     {
+      "characters": [
+       "Гулсум-опа"
+      ],
+      "image_prompt": "Medium shot of Гулсум-опа at the stove seen from the side, chin raised, commanding expression, steam rising, warm golden light.",
+      "lines": [
+       {
+        "text": "Лук режешь неправильно, но я молчу. Совсем молчу.",
+        "who": "Гулсум-опа"
+       },
+       {
+        "text": "Я не слежу, милая. Я просто знаю.",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 9,
+      "shot": "Гулсум-опа у плиты, величественно командует, не оборачиваясь"
+     },
+     {
+      "characters": [
+       "Дильноза"
+      ],
+      "image_prompt": "Close-up of Дильноза peeking sideways with a conspiratorial smirk, leaning toward the camera, dim kitchen light, dramatic shadows.",
+      "lines": [
+       {
+        "text": "Колонка, ты на чьей стороне? Молчишь? Вот и молчи.",
+        "who": "Дильноза"
+       },
+       {
+        "text": "Сахар вместо соли. Посмотрим, кто тут всеведущий.",
+        "who": "Дильноза"
+       }
+      ],
+      "seconds": 9,
+      "shot": "Дильноза в углу кухни, замышляет, шепчет, косится на солонку"
+     },
+     {
+      "characters": [
+       "Фаррух"
+      ],
+      "image_prompt": "Medium close-up of Фаррух in the doorway in pajamas, wide frightened eyes, mouth slightly open, looking between two unseen people, soft morning light.",
+      "lines": [
+       {
+        "text": "Э-э… вы что, правда? Это же… плов?",
+        "who": "Фаррух"
+       },
+       {
+        "text": "Это не соль, Фаррух. Это стратегия.",
+        "who": "Дильноза"
+       }
+      ],
+      "seconds": 8,
+      "shot": "Фаррух в дверях в ужасе, смотрит на обеих, бледнеет"
+     },
+     {
+      "characters": [
+       "Гулсум-опа"
+      ],
+      "image_prompt": "Close-up of Гулсум-опа with narrowed eyes and a suspicious frozen expression over a steaming pot, warm light, shallow depth of field.",
+      "lines": [
+       {
+        "text": "Хм… Дильнозочка, я же просто переживаю.",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 6,
+      "shot": "Гулсум-опа у кастрюли, чуть прищурилась, замерла, драматичная пауза"
+     },
+     {
+      "characters": [
+       "Дильноза"
+      ],
+      "image_prompt": "Close-up of Дильноза holding her breath, tense hopeful eyes, tiny smirk, warm kitchen background softly blurred.",
+      "lines": [
+       {
+        "text": "Ну же… скажите, что пересолено.",
+        "who": "Дильноза"
+       }
+      ],
+      "seconds": 5,
+      "shot": "Дильноза напряжённо ждёт, затаив дыхание, победная искра в глазах"
+     },
+     {
+      "characters": [
+       "Гулсум-опа"
+      ],
+      "image_prompt": "Close-up of Гулсум-опа beaming with radiant pride, eyes closed in satisfaction, warm golden light, soft glow.",
+      "lines": [
+       {
+        "text": "Идеально! Вот так надо, Дильнозочка. Учись!",
+        "who": "Гулсум-опа"
+       }
+      ],
+      "seconds": 6,
+      "shot": "Гулсум-опа сияет, лицо светится гордостью, поднимает подбородок"
+     }
+    ],
+    "title": "Серия 3. Сахар вместо соли"
+   },
+   "frames": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "id": "fcd1d6b1",
+   "kind": "episode",
+   "number": 3,
+   "photo_msg": null,
+   "series": "Свекровь на связи",
+   "status": "pending"
   }
  },
  "episodes": {
@@ -1049,6 +1209,11 @@
    "agent": "showrunner",
    "text": "утверждён план сезона «Свекровь на связи»",
    "ts": 1797448784
+  },
+  {
+   "agent": "showrunner",
+   "text": "серия 3 «Свекровь на связи»: Серия 3. Сахар вместо соли",
+   "ts": 1797449096
   }
  ],
  "hub": {
