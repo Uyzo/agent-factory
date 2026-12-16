@@ -27,6 +27,7 @@ TOPICS = [  # ключ, название темы, цвет значка (пал
     ("showrunner", "🎭 Шоураннер", 0xCB86DB),
     ("cast", "🎭 Персонажи на проверку", 0x6FB9F0),
     ("episodes", "🎬 Серии на проверку", 0xFB6F5F),
+    ("video", "🎥 Видео", 0x8EEE98),
 ]
 INTRO = {
     "ideas": "Сюда шоураннер присылает концепты сериалов. ✅ — берём, ❌ — нет.\n"
@@ -37,10 +38,12 @@ INTRO = {
             "✅ — утвердить, 🔄 — другой вариант. Ответьте (reply) пожеланием — переделаю; /img в ответе — новые картинки.",
     "episodes": "Сюда приходят серии: альбом кадров и сценарий. ✅ — снимаем, 🔄 — написать заново. "
                 "Ответьте (reply) на сценарий пожеланием — перепишу; /img в ответе — перерисую кадры.",
+    "video": "Готовые видео серий: кадры с движением камеры, голоса героев и субтитры. "
+             "Отсюда их можно скачать и выложить в Instagram, YouTube и TikTok.",
     "showrunner": "Команды студии:\n/series — 3 новых концепта\n/series комедия про свекровь — с пожеланием\n"
-                  "/bible — что уже в библии (и кнопки «Сделать персонажей»)\n/cast — сделать персонажей сериала\n/season — план сезона (5 серий, развязка в финале)\n/episode — написать следующую серию\n/id — узнать свой id (для секрета EDITOR_IDS)",
+                  "/bible — что уже в библии (и кнопки «Сделать персонажей»)\n/cast — сделать персонажей сериала\n/season — план сезона (5 серий, развязка в финале)\n/episode — написать следующую серию\n/video — собрать видео утверждённой серии\n/id — узнать свой id (для секрета EDITOR_IDS)",
 }
-COMMANDS = ("/studio", "/series", "/bible", "/cast", "/episode", "/season")
+COMMANDS = ("/studio", "/series", "/bible", "/cast", "/episode", "/season", "/video")
 
 FIELDS = ("title", "genre", "logline", "format", "hero_name", "hero_look", "hero_character",
           "hook_ep1", "why_viral", "money", "portrait_prompt")
@@ -256,6 +259,9 @@ def on_update(upd, admin):
             new_round(wish)
         elif cmd in ("/bible", "/cast"):
             show_bible(here)
+        elif cmd == "/video":
+            from departments.series_ai import video
+            video.menu(here)
         elif cmd == "/season":
             from departments.series_ai import episodes
             episodes.season_menu(here)
@@ -442,6 +448,10 @@ def decide(action, cid, here):
     s = state()
     if action == "cast":
         make_cast(int(cid), here)
+        return
+    if action == "vid":
+        from departments.series_ai import video
+        video.make(cid, here)
         return
     if action == "season":
         from departments.series_ai import episodes
