@@ -171,7 +171,7 @@
    "left": 3,
    "members": 29,
    "published": 8,
-   "views": 124
+   "views": 130
   }
  },
  "drafts": {
@@ -1902,7 +1902,7 @@
   "nudge_day": "2026-12-16"
  },
  "ig": {
-  "checked": 1797410746.7448595,
+  "checked": 1797415235.0340447,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -2081,10 +2081,14 @@
   [
    1797410745,
    29
+  ],
+  [
+   1797415233,
+   29
   ]
  ],
  "metrics": {
-  "last": 1797410744.347304
+  "last": 1797415232.9565153
  },
  "posts": [
   {
@@ -2443,7 +2447,7 @@
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 79
+   "views": 82
   },
   "45": {
    "date": "2026-12-15T14:39:38",
@@ -2498,12 +2502,12 @@
   "58": {
    "date": "2026-12-16T08:24:29",
    "text": "🇺🇿 ⛽️ Nogironlar va faxriylarga benzin pulи 252 ming so'mgacha oshishi mumkin Energetika v",
-   "views": 3
+   "views": 5
   },
   "59": {
    "date": "2026-12-16T08:24:31",
    "text": "🇺🇿 🌫 15–17 dekabrda Toshkentda havo iflos bo'lishi mumkin Sovuq va harorat inversiyasi sab",
-   "views": 3
+   "views": 4
   }
  },
  "recent_stories": [
@@ -3915,6 +3919,10 @@
   [
    1797410746,
    511
+  ],
+  [
+   1797415234,
+   517
   ]
  ]
 }
