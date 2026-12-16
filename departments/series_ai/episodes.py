@@ -356,8 +356,12 @@ def season_menu(here):
 
 
 def _season_ask(k, cast, n, extra=""):
-    return (_brief(k, cast, []).split("\n\nПрошлые серии:")[0] +
-            f"\n\nСоставь план сезона из {n} серий.{extra}")
+    done = studio.state().get("episodes", {}).get(k["title"], [])
+    made = ("\n\nУже утверждены и сняты (план сезона начинается с них, их сюжет не меняй):\n" +
+            "\n".join(f"Серия {e['number']}: {e['title']} — {e['hook']} … {e['cliffhanger']}" for e in done)) if done else ""
+    return (_brief(k, cast, []).split("\n\nПрошлые серии:")[0] + made +
+            f"\n\nСоставь план сезона из {n} серий" + (f" (серии 1–{len(done)} в плане — это уже снятые)" if done else "") +
+            f".{extra}")
 
 
 def make_season(i, here, n=None):
