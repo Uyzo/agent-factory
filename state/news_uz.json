@@ -172,7 +172,7 @@
    "members": 29,
    "published": 11,
    "rejected": 2,
-   "views": 145
+   "views": 171
   }
  },
  "drafts": {
@@ -2017,7 +2017,7 @@
   "nudge_day": "2026-12-16"
  },
  "ig": {
-  "checked": 1797423339.7070334,
+  "checked": 1797426941.9842877,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -2208,10 +2208,14 @@
   [
    1797423335,
    29
+  ],
+  [
+   1797426939,
+   29
   ]
  ],
  "metrics": {
-  "last": 1797423334.2534766
+  "last": 1797426938.8778098
  },
  "posts": [
   {
@@ -2594,7 +2598,7 @@
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 86
+   "views": 87
   },
   "45": {
    "date": "2026-12-15T14:39:38",
@@ -2609,7 +2613,7 @@
   "50": {
    "date": "2026-12-15T16:48:40",
    "text": "🇺🇿 👋 UZ Life Today'ga xush kelibsiz! O'zbekistondagi eng muhim yangiliklar — qisqa va tush",
-   "views": 18
+   "views": 19
   },
   "51": {
    "date": "2026-12-15T16:48:40",
@@ -2639,22 +2643,37 @@
   "56": {
    "date": "2026-12-16T05:29:30",
    "text": "🇺🇿 🌫 Toshkentda havo ifloslanishi mumkin 15–17-dekabrda sovuq va tungi inversiya tufayli z",
-   "views": 8
+   "views": 9
   },
   "57": {
    "date": "2026-12-16T05:30:58",
    "text": "🇺🇿 📈 Narxlar hali ham yuqori: odamlar 10,2% zam sezmoqda Markaziy bank ma'lumotiga ko'ra, ",
-   "views": 11
+   "views": 12
   },
   "58": {
    "date": "2026-12-16T08:24:29",
    "text": "🇺🇿 ⛽️ Nogironlar va faxriylarga benzin pulи 252 ming so'mgacha oshishi mumkin Energetika v",
-   "views": 7
+   "views": 8
   },
   "59": {
    "date": "2026-12-16T08:24:31",
    "text": "🇺🇿 🌫 15–17 dekabrda Toshkentda havo iflos bo'lishi mumkin Sovuq va harorat inversiyasi sab",
-   "views": 5
+   "views": 7
+  },
+  "60": {
+   "date": "2026-12-16T12:42:33",
+   "text": "🇺🇿 🏜 Surxondaryoda Qizil kanyon: Marsga o'xshash manzara Baysun yaqinidagi Qizil kanyon Ma",
+   "views": 7
+  },
+  "61": {
+   "date": "2026-12-16T12:42:39",
+   "text": "🇺🇿 ⛽ Samarqandda yashirin bunkerda 27 tonna gaz o'g'irlandi Guruh aholiga mo'ljallangan ba",
+   "views": 6
+  },
+  "62": {
+   "date": "2026-12-16T12:42:41",
+   "text": "🇺🇿 🗑 Toshkentda chiqindi tashish narxi 11 200 so'mga oshadi 2027-yil 1-yanvardan Toshkentd",
+   "views": 6
   }
  },
  "recent_stories": [
@@ -4172,6 +4191,10 @@
   [
    1797423339,
    532
+  ],
+  [
+   1797426941,
+   558
   ]
  ]
 }
