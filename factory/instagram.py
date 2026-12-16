@@ -148,8 +148,20 @@ def publish(cfg, s, draft, photo):
     kind = "photo"
     if ig_cfg.get("format") == "reels":
         try:
+            card = hosting._bytes(photo)
             hook = re.sub(r"^\W+", "", draft.get("title", "")).strip()
-            video = reel_video(hosting._bytes(photo), hook, ig_cfg.get("reel_cta", ""))
+            video = None
+            if draft.get("image_prompt"):
+                try:  # v3: три сцены, переходы, текст по словам (импорт здесь: сбой модуля не трогает остальное)
+                    from factory import reels
+                    video = reels.make(card, draft["image_prompt"], hook,
+                                       draft.get("ru_text") or (draft.get("cover") or [""])[-1],
+                                       ig_cfg.get("reel_cta", ""))
+                    kind_v = "v3"
+                except Exception as e:
+                    st.event(s, "publisher", f"ролик v3 не собрался, делаю простой: {str(e)[:160]}")
+            if not video:
+                video, kind_v = reel_video(card, hook, ig_cfg.get("reel_cta", "")), "v2"
             url = hosting.publish_file(video, "mp4")
             if not url:
                 raise RuntimeError("не удалось выложить ролик по публичной ссылке")
@@ -158,14 +170,14 @@ def publish(cfg, s, draft, photo):
                 params["trial_params"] = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
             try:
                 box = _call("POST", f"{acc}/media", **params)["id"]
-                kind = "trial reel" if ig_cfg.get("trial") else "reel"
+                kind = ("trial reel" if ig_cfg.get("trial") else "reel") + " " + kind_v
             except RuntimeError as e:
                 if not params.pop("trial_params", None):
                     raise
                 s.setdefault("ig", {})["trial_error"] = str(e)[:300]  # причину видно в state и в отчёте
                 st.event(s, "publisher", f"пробный Reels не принят: {str(e)[:160]}")
                 box = _call("POST", f"{acc}/media", **params)["id"]
-                kind = "reel"
+                kind = "reel " + kind_v
             _wait(box, "ролик", tries=40, pause=5)
         except Exception as e:  # не вышло с роликом — публикуем картинкой, пост не теряем
             print(f"[warn] Reels не получился: {e} — публикую фото")
@@ -180,6 +192,8 @@ def publish(cfg, s, draft, photo):
     media_id = _call("POST", f"{acc}/media_publish", creation_id=box)["id"]
     link = _call("GET", media_id, fields="permalink").get("permalink", "")
     draft["ig"] = {"id": media_id, "link": link, "ts": time.time(), "kind": kind}
+    if kind != "photo":
+        draft["ig"]["video_url"] = url
     ig = s.setdefault("ig", {})
     ig["posts"] = ig.get("posts", 0) + 1
     st.event(s, "publisher", f"опубликовал в Instagram ({kind}): {draft.get('title', '')}")

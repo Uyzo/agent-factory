@@ -1,0 +1,182 @@
+"""Reels v3: 10-секундный ролик из трёх сцен вместо «картинка + приближение».
+
+  0–3.3 с  сцена 1 — ИИ-кадр на весь экран, резкий наезд и панорама; заголовок появляется
+           по словам (каждое слово «выпрыгивает») — первые секунды решают, досмотрят ли ролик;
+  3.6–6.5  сцена 2 — второй ИИ-кадр (крупный план), переход «наезд», субтитры новости по фразам;
+  6.9–10   сцена 3 — карточка поста (как в Telegram) и пульсирующий призыв перейти в Telegram.
+Внизу всё время идёт полоса прогресса. Музыка — из assets/music (если там есть треки).
+
+Текст рисуем покадрово в PIL (прозрачные PNG), фон и переходы собирает ffmpeg.
+Две дополнительные картинки — тот же бесплатный FLUX (Cloudflare), ~200 нейронов на ролик.
+"""
+import glob
+import io
+import math
+import os
+import random
+import re
+import shutil
+import subprocess
+import tempfile
+
+from PIL import Image, ImageDraw
+
+from factory import images
+
+W, H, FPS = 1080, 1920, 30
+SHOTS = (3.6, 3.6, 3.5)     # длительность сцен, с
+XF = 0.35                   # длительность перехода, с
+CYAN, YELLOW, WHITE = (0, 181, 226), (255, 205, 40), (255, 255, 255)
+EMOJI = re.compile("[\U00010000-\U0010FFFF☀-➿️‍]")
+
+
+def clean(text):
+    return re.sub(r"\s+", " ", EMOJI.sub("", re.sub(r"<[^>]+>", "", text or ""))).strip()
+
+
+def _times():
+    o1 = SHOTS[0] - XF
+    o2 = o1 + SHOTS[1] - XF
+    return o1, o2, o2 + SHOTS[2]          # начало сцены 2, начало сцены 3, конец
+
+
+def _ease(x):
+    x = max(0.0, min(1.0, x))
+    return 1 - (1 - x) ** 3
+
+
+class _Fonts(dict):
+    def __missing__(self, size):
+        self[size] = images._font(images.FONT_BOLD, size)
+        return self[size]
+
+
+F = _Fonts()
+
+
+def _chunks(d, text, size, max_w, lines_per=2):
+    lines = images._wrap(d, text, F[size], max_w)
+    return [" ".join(lines[i:i + lines_per]) for i in range(0, len(lines), lines_per)]
+
+
+def _frame(t, hook_lines, caps, cta, total):
+    """Один прозрачный кадр с текстом для момента t."""
+    s2, s3, _ = _times()
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    pad = 70
+    if t < s2:                                    # сцена 1: плашка + заголовок по словам
+        a = _ease(t / 0.25)
+        f = F[40]
+        label = "НОВОСТИ УЗБЕКИСТАНА"
+        lw = d.textlength(label, font=f)
+        x0, y0 = (W - lw) / 2 - 24, 300 - 40 * (1 - a)
+        d.rounded_rectangle((x0, y0, x0 + lw + 48, y0 + 66), 33, fill=CYAN + (int(235 * a),))
+        d.text((x0 + 24, y0 + 10), label, font=f, fill=(255, 255, 255, int(255 * a)))
+        y, k = 410, 0
+        for line in hook_lines:                   # раскладка строк фиксирована, слова появляются по очереди
+            words, x_line = line.split(), (W - d.textlength(line, font=F[88])) / 2
+            for wd in words:
+                start = 0.25 + 0.16 * k
+                p = (t - start) / 0.14
+                if p > 0:
+                    size = int(88 * (1 + 0.35 * (1 - _ease(p))))
+                    cx = x_line + d.textlength(wd, font=F[88]) / 2
+                    ww = d.textlength(wd, font=F[size])
+                    d.text((cx - ww / 2, y - (size - 88) / 2), wd, font=F[size], fill=WHITE + (255,),
+                           stroke_width=5, stroke_fill=(0, 0, 0, 230))
+                x_line += d.textlength(wd + " ", font=F[88])
+                k += 1
+            y += 106
+    elif t < s3 and caps:                         # сцена 2: субтитры по фразам
+        span = (s3 - s2) / len(caps)
+        i = min(len(caps) - 1, int((t - s2) / span))
+        a = _ease((t - s2 - i * span) / 0.15)
+        lines = images._wrap(d, caps[i], F[56], W - 2 * pad - 40)
+        bh = len(lines) * 70 + 40
+        y0 = 1230 + 20 * (1 - a)
+        d.rounded_rectangle((pad, y0, W - pad, y0 + bh), 26, fill=(10, 14, 28, int(200 * a)))
+        y = y0 + 20
+        for line in lines:
+            lw = d.textlength(line, font=F[56])
+            d.text(((W - lw) / 2, y), line, font=F[56], fill=WHITE + (int(255 * a),))
+            y += 70
+    elif t >= s3 and cta:                         # сцена 3: пульсирующий призыв
+        a = _ease((t - s3 - 0.3) / 0.3)
+        size = int(54 * (1 + 0.05 * math.sin((t - s3) * 7)))
+        lines = images._wrap(d, cta, F[size], W - 2 * pad)
+        y = 1560
+        for line in lines:
+            lw = d.textlength(line, font=F[size])
+            d.text(((W - lw) / 2, y), line, font=F[size], fill=YELLOW + (int(255 * a),),
+                   stroke_width=4, stroke_fill=(0, 0, 0, int(220 * a)))
+            y += int(size * 1.25)
+    d.rectangle((0, H - 14, int(W * t / total), H), fill=CYAN + (255,))   # полоса прогресса
+    return img
+
+
+def _music():
+    files = sorted(glob.glob(os.path.join(os.path.dirname(__file__), "..", "assets", "music", "*.mp3")))
+    return random.choice(files) if files else None
+
+
+def make(card, prompt, hook, text="", cta=""):
+    """card — картинка поста (bytes), prompt — описание сцены для ИИ. Возвращает mp4 (bytes)."""
+    if not shutil.which("ffmpeg"):
+        subprocess.run(["sudo", "apt-get", "install", "-y", "-qq", "ffmpeg"], check=True, capture_output=True)
+    shots = [images.generate(f"{prompt}. {v}. Vertical cinematic frame, no text, no letters")
+             for v in ("Wide establishing shot, dramatic light", "Close-up detail shot, shallow depth of field")]
+    s2, s3, total = _times()
+    hook, text, cta = clean(hook).upper(), clean(text), clean(cta)
+    with tempfile.TemporaryDirectory() as tmp:
+        paths = []
+        for i, im in enumerate(shots):
+            p = os.path.join(tmp, f"s{i}.jpg")
+            im.convert("RGB").save(p, quality=92)
+            paths.append(p)
+        card_p = os.path.join(tmp, "card.jpg")
+        with open(card_p, "wb") as f:
+            f.write(card)
+        probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+        hook_lines = images._wrap(probe, hook, F[88], W - 140)[:4]
+        caps = _chunks(probe, text, 56, W - 180)[:3] if text else []
+        ov = os.path.join(tmp, "ov")
+        os.makedirs(ov)
+        for n in range(int(total * FPS)):
+            t = n / FPS
+            buf = io.BytesIO()
+            _frame(t, hook_lines, caps, cta, total).save(buf, "PNG", compress_level=1)
+            with open(os.path.join(ov, f"{n:04d}.png"), "wb") as f:
+                f.write(buf.getvalue())
+        n1, n2, n3 = (int(x * FPS) for x in SHOTS)
+        full = ("scale=1920:1920,crop=1080:1920,scale=2160:3840,"
+                "zoompan=z='{z}':x='{x}':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,setsar=1")
+        vf = (f"[0:v]{full.format(z=f'if(lt(on,12),1.35-0.25*on/12,1.1+0.1*(on-12)/{n1})', x=f'(iw-iw/zoom)*on/{n1}')}[a];"
+              f"[1:v]{full.format(z=f'1.22-0.18*on/{n2}', x=f'(iw-iw/zoom)*(1-on/{n2})')}[b];"
+              "[2:v]split[c1][c2];"
+              "[c1]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=30,"
+              "eq=brightness=-0.15[cbg];"
+              f"[c2]scale=2160:2160,zoompan=z='1+0.06*on/{n3}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+              ":d=1:s=1080x1080:fps=30[cfg];"
+              "[cbg][cfg]overlay=0:(H-h)/2-120,setsar=1[c];"
+              f"[a][b]xfade=transition=zoomin:duration={XF}:offset={s2:.3f}[ab];"
+              f"[ab][c]xfade=transition=slideup:duration={XF}:offset={s3:.3f}[bg];"
+              "[bg][3:v]overlay=0:0,format=yuv420p[v]")
+        track = _music()
+        audio = (["-ss", str(random.randint(0, 20)), "-t", f"{total:.2f}", "-i", track] if track else
+                 ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"])
+        af = ["-af", f"volume=0.6,afade=in:d=0.3,afade=out:st={total - 1:.2f}:d=1"] if track else []
+        out = os.path.join(tmp, "out.mp4")
+        cmd = ["ffmpeg", "-y", "-loglevel", "error",
+               "-loop", "1", "-framerate", "30", "-t", str(SHOTS[0]), "-i", paths[0],
+               "-loop", "1", "-framerate", "30", "-t", str(SHOTS[1]), "-i", paths[1],
+               "-loop", "1", "-framerate", "30", "-t", str(SHOTS[2]), "-i", card_p,
+               "-framerate", "30", "-i", os.path.join(ov, "%04d.png"),
+               *audio, "-filter_complex", vf, "-map", "[v]", "-map", "4:a", *af,
+               "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "30",
+               "-c:a", "aac", "-t", f"{total:.2f}", "-movflags", "+faststart", out]
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode:
+            raise RuntimeError(f"ffmpeg: {r.stderr[-300:]}")
+        with open(out, "rb") as f:
+            return f.read()

@@ -115,7 +115,8 @@ def write(cfg, item, score, cost, stats, extra="", credit=""):
         print(f"[info] автор пропустил (мало фактов): {item['title']}")
         return None
     draft = {"id": item["id"], "text": render(post, item, cfg, credit), "score": score,
-             "link": item["link"], "title": post["ru_title"], "cover": [post["uz_cover"], post["ru_cover"]]}
+             "link": item["link"], "title": post["ru_title"], "cover": [post["uz_cover"], post["ru_cover"]],
+             "image_prompt": post["image_prompt"], "ru_text": post["ru_text"]}  # — для Reels
     img_cfg = cfg.get("images", {})
     if img_cfg.get("enabled") and images.available():
         draft["image"] = images.make(post["image_prompt"], img_cfg,  # bytes или None

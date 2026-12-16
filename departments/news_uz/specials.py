@@ -25,7 +25,8 @@ POST_SCHEMA = {"type": "object", "properties": {k: {"type": "string"} for k in (
 
 def _draft(cfg, name, title, text_uz, text_ru, image_prompt, score=8, link="#", cover=None):
     text = f"{text_uz.strip()}\n\n{text_ru.strip()}\n\n{esc(cfg['footer'])}"
-    d = {"id": f"{name}-{st.today()}", "text": text, "title": title, "score": score, "link": link, "rubric": name}
+    d = {"id": f"{name}-{st.today()}", "text": text, "title": title, "score": score, "link": link, "rubric": name,
+         "image_prompt": image_prompt}
     img = cfg.get("images", {})
     if image_prompt and img.get("enabled") and images.available():
         if not cover:  # надпись на картинке = заголовок без эмодзи
