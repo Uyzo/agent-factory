@@ -170,7 +170,7 @@
    "ig_posts": 3,
    "left": 3,
    "members": 29,
-   "published": 6,
+   "published": 8,
    "views": 115
   }
  },
@@ -201,8 +201,9 @@
    "title": "✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing"
   },
   "0b59e113446e": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 162,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 165,
+   "channel_msg_id": 59,
    "cover": [
     "15–17 DEKABR HAVO IFLOS",
     "ГРЯЗНЫЙ ВОЗДУХ 15–17 ДЕКАБРЯ"
@@ -211,8 +212,9 @@
    "id": "0b59e113446e",
    "link": "https://kun.uz/ru/news/2026/12/16/v-vozdukhe-tashkenta-vozmozhno-nakoplenie-zagryaznyayushchikh-veshchestv-65070",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADomsiSO7aw2fT4tkusntZdN6ex1RvAAK6ImsbqykYSYAH3FuzRNxqAQADAgADeQADPQQ",
+   "published": 1797409471.1272404,
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🌫 15–17 dekabrda Toshkentda havo iflos bo'lishi mumkin</b>\nSovuq va harorat inversiyasi sabab 15–17 dekabrda havoda zararli moddalar to'planishi mumkin. 18–19 dekabrda yomg'ir va qor yog'adi, havo yaxshilanishi mumkin.\n\n🇷🇺 <b>🌫 15–17 декабря в Ташкенте может быть грязный воздух</b>\nИз-за холода и инверсии вредные вещества могут копиться в воздухе 15–17 декабря. 18–19 декабря ожидаются дождь и снег, и воздух должен стать чище.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/16/v-vozdukhe-tashkenta-vozmozhno-nakoplenie-zagryaznyayushchikh-veshchestv-65070\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "🌫 15–17 декабря в Ташкенте может быть грязный воздух"
   },
@@ -650,8 +652,9 @@
    "title": "🛂 Оман: безвиз для узбекистанцев до 30 дней за поездку"
   },
   "b8ba0e1ee229": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 163,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 164,
+   "channel_msg_id": 58,
    "cover": [
     "BENZIN PULI 252 MING",
     "БЕНЗИН ЗА 252 ТЫСЯЧИ"
@@ -660,8 +663,9 @@
    "id": "b8ba0e1ee229",
    "link": "https://www.spot.uz/ru/2026/12/16/gasoline-subsidies/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADo2siSO99X9bqj_uRwIYhDbGfM3d4AAK7ImsbqykYSYnRvYnZ6pNlAQADAgADeQADPQQ",
+   "published": 1797409469.442639,
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>⛽️ Nogironlar va faxriylarga benzin pulи 252 ming so'mgacha oshishi mumkin</b>\nEnergetika vazirligi loyiha taklif qildi: benzin kompensatsiyasi endi pensiya asosida hisoblanadi, 504 ming so'mning 50 foizi, ya'ni 252 ming so'm bo'ladi. To'lovni Uzbekneftegaz emas, Pensiya jamg'armasi amalga oshiradi.\n\n🇷🇺 <b>⛽️ Льготный бензин для ветеранов и инвалидов могут поднять до 252 тысяч сумов</b>\nМинэнерго предлагает привязать компенсацию на бензин к базовой величине пенсии: это 50% от 504 тысяч, то есть 252 тысячи сумов. Выплачивать деньги будет Пенсионный фонд, а не Узбекнефтегаз.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/16/gasoline-subsidies/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "⛽️ Льготный бензин для ветеранов и инвалидов могут поднять до 252 тысяч сумов"
   },
@@ -1836,6 +1840,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ⛽️ Льготный бензин для ветеранов и инвалидов могут поднять до 252 тысяч сумов",
    "ts": 1797409008
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⛽️ Льготный бензин для ветеранов и инвалидов могут поднять до 252 тысяч сумов",
+   "ts": 1797409469
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🌫 15–17 декабря в Ташкенте может быть грязный воздух",
+   "ts": 1797409471
   }
  ],
  "goals": {
@@ -2260,6 +2274,22 @@
    "score": 8,
    "title": "📈 Цены не падают: люди чувствуют рост на 10,2%",
    "ts": 1797399058.30929
+  },
+  {
+   "id": "b8ba0e1ee229",
+   "msg_id": 58,
+   "rubric": null,
+   "score": 8,
+   "title": "⛽️ Льготный бензин для ветеранов и инвалидов могут поднять до 252 тысяч сумов",
+   "ts": 1797409469.4426415
+  },
+  {
+   "id": "0b59e113446e",
+   "msg_id": 59,
+   "rubric": null,
+   "score": 8,
+   "title": "🌫 15–17 декабря в Ташкенте может быть грязный воздух",
+   "ts": 1797409471.127243
   }
  ],
  "posts_stats": {
