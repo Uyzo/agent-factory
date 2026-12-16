@@ -196,6 +196,7 @@
    "community_tips": 2,
    "drafts": 15,
    "ig_posts": 3,
+   "joined": 1,
    "left": 3,
    "members": 29,
    "published": 13,
@@ -2197,6 +2198,11 @@
    "agent": "analyst",
    "text": "прислал итог дня",
    "ts": 1797436856
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ новый подписчик",
+   "ts": 1797443314
   }
  ],
  "goals": {
@@ -2249,7 +2255,7 @@
   "nudge_day": "2026-12-16"
  },
  "ig": {
-  "checked": 1797439541.0898845,
+  "checked": 1797443314.6657655,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
