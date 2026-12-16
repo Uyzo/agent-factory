@@ -171,7 +171,7 @@
    "left": 3,
    "members": 29,
    "published": 8,
-   "views": 115
+   "views": 124
   }
  },
  "drafts": {
@@ -1902,7 +1902,7 @@
   "nudge_day": "2026-12-16"
  },
  "ig": {
-  "checked": 1797407136.69243,
+  "checked": 1797410746.7448595,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -2077,10 +2077,14 @@
   [
    1797407135,
    29
+  ],
+  [
+   1797410745,
+   29
   ]
  ],
  "metrics": {
-  "last": 1797407134.9803836
+  "last": 1797410744.347304
  },
  "posts": [
   {
@@ -2439,7 +2443,7 @@
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 76
+   "views": 79
   },
   "45": {
    "date": "2026-12-15T14:39:38",
@@ -2490,6 +2494,16 @@
    "date": "2026-12-16T05:30:58",
    "text": "🇺🇿 📈 Narxlar hali ham yuqori: odamlar 10,2% zam sezmoqda Markaziy bank ma'lumotiga ko'ra, ",
    "views": 6
+  },
+  "58": {
+   "date": "2026-12-16T08:24:29",
+   "text": "🇺🇿 ⛽️ Nogironlar va faxriylarga benzin pulи 252 ming so'mgacha oshishi mumkin Energetika v",
+   "views": 3
+  },
+  "59": {
+   "date": "2026-12-16T08:24:31",
+   "text": "🇺🇿 🌫 15–17 dekabrda Toshkentda havo iflos bo'lishi mumkin Sovuq va harorat inversiyasi sab",
+   "views": 3
   }
  },
  "recent_stories": [
@@ -3897,6 +3911,10 @@
   [
    1797407136,
    502
+  ],
+  [
+   1797410746,
+   511
   ]
  ]
 }
