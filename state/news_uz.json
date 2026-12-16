@@ -167,7 +167,7 @@
   "2026-12-16": {
    "drafts": 3,
    "members": 32,
-   "views": 15
+   "views": 27
   }
  },
  "drafts": {
@@ -1614,7 +1614,7 @@
   "nudge_day": "2026-12-15"
  },
  "ig": {
-  "checked": 1797387333.9643793,
+  "checked": 1797390936.541091,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -1769,10 +1769,14 @@
   [
    1797387332,
    32
+  ],
+  [
+   1797390935,
+   32
   ]
  ],
  "metrics": {
-  "last": 1797387331.2536159
+  "last": 1797390934.296126
  },
  "posts": [
   {
@@ -2052,37 +2056,37 @@
   "41": {
    "date": "2026-12-15T11:17:32",
    "text": "🇺🇿 🛂 AQŞ sudi grin-karta lotereyasi ro'yxatini ochishni buyurdi AQŞ federal sudi Davlat de",
-   "views": 7
+   "views": 8
   },
   "42": {
    "date": "2026-12-15T11:17:33",
    "text": "🇺🇿 🛂 Ummon: o'zbekistonliklar uchun 30 kungacha vizasiz rejim Ummon va O'zbekiston bitim i",
-   "views": 9
+   "views": 10
   },
   "43": {
    "date": "2026-12-15T14:39:32",
    "text": "🇺🇿 🏷 Toshkentda chiqindi olib ketish tarifi 2027 yil 1 yanvardan oshadi Toshkent shahar Ke",
-   "views": 11
+   "views": 12
   },
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 50
+   "views": 56
   },
   "45": {
    "date": "2026-12-15T14:39:38",
    "text": "🇺🇿 🏠 Bolalarga zo'ravonlik: murojaatlarning har uchinchisi oilada Bolalarga zo'ravonlik bo",
-   "views": 21
+   "views": 22
   },
   "46": {
    "date": "2026-12-15T15:24:37",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚧 Markazda uchta ko'chada deyarli oy davomida harakat cheklanadi 🏷 T",
-   "views": 24
+   "views": 25
   },
   "50": {
    "date": "2026-12-15T16:48:40",
    "text": "🇺🇿 👋 UZ Life Today'ga xush kelibsiz! O'zbekistondagi eng muhim yangiliklar — qisqa va tush",
-   "views": 15
+   "views": 16
   },
   "51": {
    "date": "2026-12-15T16:48:40",
@@ -3337,6 +3341,10 @@
   [
    1797387333,
    402
+  ],
+  [
+   1797390936,
+   414
   ]
  ]
 }
