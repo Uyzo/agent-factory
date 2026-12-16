@@ -24,7 +24,8 @@ from PIL import Image, ImageDraw
 from factory import images
 
 W, H, FPS = 1080, 1920, 30
-SHOTS = (3.6, 3.6, 3.5)     # длительность сцен, с
+BASE = (3.6, 3.6, 3.5)      # длительность сцен, с (растягивается под длину озвучки)
+SHOTS = BASE
 XF = 0.35                   # длительность перехода, с
 CYAN, YELLOW, WHITE = (0, 181, 226), (255, 205, 40), (255, 255, 255)
 EMOJI = re.compile("[\U00010000-\U0010FFFF☀-➿️‍]")
@@ -120,15 +121,35 @@ def _music():
     return random.choice(files) if files else None
 
 
-def make(card, prompt, hook, text="", cta=""):
-    """card — картинка поста (bytes), prompt — описание сцены для ИИ. Возвращает mp4 (bytes)."""
+def tts(text, path, voice):
+    """Озвучка бесплатными нейроголосами Microsoft Edge (пакет edge-tts). Возвращает длительность, с."""
+    import asyncio
+    import edge_tts
+    asyncio.run(edge_tts.Communicate(text, voice, rate="+8%").save(path))
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                       capture_output=True, text=True, check=True)
+    return float(r.stdout.strip())
+
+
+def make(card, prompt, hook, text="", cta="", voice=""):
+    """card — картинка поста (bytes), prompt — описание сцены для ИИ, voice — голос диктора
+    (например ru-RU-DmitryNeural; пусто — без озвучки). Возвращает mp4 (bytes)."""
+    global SHOTS
     if not shutil.which("ffmpeg"):
         subprocess.run(["sudo", "apt-get", "install", "-y", "-qq", "ffmpeg"], check=True, capture_output=True)
     shots = [images.generate(f"{prompt}. {v}. Vertical cinematic frame, no text, no letters")
              for v in ("Wide establishing shot, dramatic light", "Close-up detail shot, shallow depth of field")]
-    s2, s3, total = _times()
     hook, text, cta = clean(hook).upper(), clean(text), clean(cta)
     with tempfile.TemporaryDirectory() as tmp:
+        vo, dur = os.path.join(tmp, "voice.mp3"), 0
+        if voice:
+            try:  # диктор читает заголовок и текст; ролик растягиваем под озвучку
+                dur = tts(f"{hook.capitalize()}. {text}".strip(" ."), vo, voice)
+            except Exception as e:
+                print(f"[warn] озвучка не получилась: {e}")
+        k = max(1.0, (dur + 1.2) / (sum(BASE) - 2 * XF)) if dur else 1.0
+        SHOTS = tuple(round(x * k, 2) for x in BASE)
+        s2, s3, total = _times()
         paths = []
         for i, im in enumerate(shots):
             p = os.path.join(tmp, f"s{i}.jpg")
@@ -165,14 +186,19 @@ def make(card, prompt, hook, text="", cta=""):
         track = _music()
         audio = (["-ss", str(random.randint(0, 20)), "-t", f"{total:.2f}", "-i", track] if track else
                  ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"])
-        af = ["-af", f"volume=0.6,afade=in:d=0.3,afade=out:st={total - 1:.2f}:d=1"] if track else []
+        if dur:  # голос + тихая музыка (или тишина) под ним
+            audio += ["-i", vo]
+            vf += (f";[4:a]volume={0.18 if track else 0},afade=out:st={total - 1:.2f}:d=1[bgm];"
+                   "[5:a]adelay=350|350,volume=1.5[vo];[vo][bgm]amix=inputs=2:duration=longest:normalize=0[aud]")
+        else:
+            vf += f";[4:a]volume={0.6 if track else 0},afade=in:d=0.3,afade=out:st={total - 1:.2f}:d=1[aud]"
         out = os.path.join(tmp, "out.mp4")
         cmd = ["ffmpeg", "-y", "-loglevel", "error",
                "-loop", "1", "-framerate", "30", "-t", str(SHOTS[0]), "-i", paths[0],
                "-loop", "1", "-framerate", "30", "-t", str(SHOTS[1]), "-i", paths[1],
                "-loop", "1", "-framerate", "30", "-t", str(SHOTS[2]), "-i", card_p,
                "-framerate", "30", "-i", os.path.join(ov, "%04d.png"),
-               *audio, "-filter_complex", vf, "-map", "[v]", "-map", "4:a", *af,
+               *audio, "-filter_complex", vf, "-map", "[v]", "-map", "[aud]",
                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "30",
                "-c:a", "aac", "-t", f"{total:.2f}", "-movflags", "+faststart", out]
         r = subprocess.run(cmd, capture_output=True, text=True)

@@ -156,7 +156,7 @@ def publish(cfg, s, draft, photo):
                     from factory import reels
                     video = reels.make(card, draft["image_prompt"], hook,
                                        draft.get("ru_text") or (draft.get("cover") or [""])[-1],
-                                       ig_cfg.get("reel_cta", ""))
+                                       ig_cfg.get("reel_cta", ""), ig_cfg.get("voice", ""))
                     kind_v = "v3"
                 except Exception as e:
                     st.event(s, "publisher", f"ролик v3 не собрался, делаю простой: {str(e)[:160]}")

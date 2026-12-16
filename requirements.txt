@@ -4,3 +4,4 @@ requests
 beautifulsoup4
 pyyaml
 pillow
+edge-tts
