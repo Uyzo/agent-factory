@@ -12,7 +12,7 @@
     --series-1: #338ced; --series-neg: #eb6263;
     --seq-250: #84b9f3; --seq-400: #338ced; --seq-550: #1b64be; --seq-600: #1757ac;
     --good: #0aac23; --warning: #fbb315; --critical: #dc3c3d;
-    --cyan: #49c6ff; --glow: 0 0 18px rgba(73,198,255,.35);
+    --cyan: #49c6ff; --reel: #c77dff; --glow: 0 0 18px rgba(73,198,255,.35);
     --mono: ui-monospace, "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
   }
   * { box-sizing: border-box; }
@@ -37,6 +37,27 @@
   .tab { padding: 5px 11px; border-radius: 6px; color: var(--text-secondary); border: 1px solid var(--line); font-size: 13px; white-space: nowrap; }
   .tab.on { color: var(--text-primary); border-color: var(--line-hot); box-shadow: inset 0 0 12px rgba(73,198,255,.15); }
   .tab small { color: var(--text-muted); }
+  /* разделы пульта */
+  .views { position: sticky; top: 0; z-index: 20; display: flex; gap: 4px; padding: 8px 24px; overflow-x: auto;
+           background: rgba(5,8,15,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .views button { background: transparent; border: 1px solid transparent; color: var(--text-secondary); padding: 7px 14px;
+                  border-radius: 6px; font: 600 13px system-ui, sans-serif; cursor: pointer; white-space: nowrap; }
+  .views button:hover { color: var(--text-primary); border-color: var(--line); }
+  .views button.on { color: var(--text-primary); border-color: var(--line-hot); background: rgba(73,198,255,.10); box-shadow: inset 0 -2px 0 var(--cyan); }
+  .views button .badge { margin-left: 6px; }
+  [data-view] { display: none !important; }
+  [data-view].show { display: grid !important; }
+  section.card[data-view].show, .sec-title[data-view].show { display: block !important; }
+  .toolbar[data-view].show { display: flex !important; }
+  .sec-title { font-size: 12px; color: var(--text-secondary); letter-spacing: .14em; text-transform: uppercase; margin: 6px 0 -6px; }
+  .fmt { display: inline-block; font-size: 11px; padding: 0 7px; border-radius: 10px; margin-right: 6px; color: #05080f; font-weight: 700; }
+  .ig-row { display: grid; grid-template-columns: minmax(0, 1fr) repeat(4, 64px); gap: 8px; align-items: center; padding: 8px 0;
+            border-bottom: 1px solid var(--line); font-size: 13px; }
+  .ig-row:last-child { border-bottom: 0; }
+  .ig-row .n { text-align: right; font-family: var(--mono); }
+  .ig-row.head { color: var(--text-muted); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; }
+  .ig-row .t { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .hint { font-size: 13px; color: var(--text-secondary); border-left: 3px solid var(--cyan); padding: 4px 0 4px 10px; margin-top: 10px; }
   .live { margin-left: auto; color: var(--text-secondary); font-size: 12px; display: flex; gap: 10px; align-items: center; white-space: nowrap; }
   .clock { font-family: var(--mono); color: var(--cyan); font-size: 15px; text-shadow: var(--glow); }
   .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--good); animation: pulse 2s infinite; }
@@ -212,22 +233,29 @@
   </div>
   <div class="live"><span class="pulse"></span><span id="updated">загрузка…</span><span class="clock" id="clock">--:--:--</span></div>
 </header>
+<nav class="views" id="views">
+  <button data-v="overview">📋 Обзор</button><button data-v="tg">✈️ Telegram</button><button data-v="ig">📸 Instagram</button>
+  <button data-v="office">🏢 Офис</button><button data-v="drafts">📝 Черновики <span class="badge num" id="pend-badge"></span></button>
+</nav>
 
 <main>
-  <section class="grid g-kpi" id="kpis"></section>
+  <div class="sec-title" data-view="overview">✈️ Telegram</div>
+  <section class="grid g-kpi" id="kpis" data-view="overview"></section>
+  <div class="sec-title" data-view="overview">📸 Instagram <a href="#ig" style="text-transform:none;letter-spacing:0">подробнее →</a></div>
+  <section class="grid g-kpi" id="ig-mini" data-view="overview"></section>
 
-  <section class="card">
+  <section class="card" data-view="office">
     <h2>Офис <small>нажмите на сотрудника — откроется его кабинет: что делает, что планирует, кому передаёт</small></h2>
     <div class="office-wrap"><div class="office" id="office"></div></div>
   </section>
 
-  <section class="grid g-3">
+  <section class="grid g-3" data-view="overview">
     <div class="card"><h2>Цели</h2><div id="goals"></div></div>
     <div class="card"><h2>Лента событий <small>кто что сделал</small></h2><div class="feed" id="feed"></div></div>
     <div class="card report" id="report"><h2>Итог дня от аналитика</h2></div>
   </section>
 
-  <section class="toolbar">
+  <section class="toolbar" data-view="tg">
     <span class="title">Аналитика за период</span>
     <div class="seg" id="period">
       <button data-p="1">День</button><button data-p="7">7 дн</button><button data-p="14">14 дн</button>
@@ -236,9 +264,9 @@
     <span class="range" id="range"></span>
   </section>
 
-  <section class="grid g-kpi" id="pkpis"></section>
+  <section class="grid g-kpi" id="pkpis" data-view="tg"></section>
 
-  <section class="grid g-11">
+  <section class="grid g-11" data-view="tg">
     <div class="card"><h2>Подписчики <small>всего</small></h2><svg class="chart" id="ch-members"></svg></div>
     <div class="card">
       <h2>Подписки и отписки <small>по дням</small></h2>
@@ -247,17 +275,29 @@
     </div>
   </section>
 
-  <section class="grid g-11">
+  <section class="grid g-11" data-view="tg">
     <div class="card"><h2>Просмотры <small>по дням</small></h2><svg class="chart" id="ch-views"></svg></div>
     <div class="card"><h2>Воронка <small>от новости до поста</small></h2><svg class="chart" id="ch-funnel"></svg></div>
   </section>
 
-  <section class="grid g-2">
+  <section class="grid g-2" data-view="tg">
     <div class="card"><h2>Просмотры по постам <small>последние 10 за период · пунктир — цель</small></h2><svg class="chart" id="ch-posts" style="height:300px"></svg></div>
     <div class="card"><h2>Взаимопиар</h2><div class="chips" id="growth-chips"></div><div id="partners" style="margin-top:10px"></div></div>
   </section>
 
-  <section class="card"><h2>Черновики</h2><div id="drafts"></div></section>
+  <section class="card" data-view="drafts"><h2>Черновики <small>последние 30</small></h2><div id="drafts"></div></section>
+
+  <section class="grid g-kpi" id="ig-kpis" data-view="ig"></section>
+  <section class="grid g-11" data-view="ig">
+    <div class="card"><h2>Подписчики Instagram <small>по дням</small></h2><svg class="chart" id="ch-ig-followers"></svg></div>
+    <div class="card"><h2>Reels против фото <small>средние просмотры на пост</small></h2><svg class="chart" id="ch-ig-format" style="height:150px"></svg><div id="ig-hint"></div></div>
+  </section>
+  <section class="card" data-view="ig">
+    <h2>Просмотры по постам <small>последние 20 · данные Instagram обновляются раз в час</small></h2>
+    <div class="legend"><span><i style="background:var(--reel)"></i>Reels</span><span><i style="background:var(--series-1)"></i>фото</span></div>
+    <svg class="chart" id="ch-ig-posts" style="height:240px"></svg>
+  </section>
+  <section class="card" data-view="ig"><h2>Посты в Instagram <small>нажмите — откроется пост</small></h2><div id="ig-list"></div></section>
 </main>
 
 <div class="cab" id="cab"><div class="cab-in" id="cab-in"></div></div>
@@ -371,7 +411,7 @@ function barChart(svg, items, { unit = "", target = null } = {}) {
   const bw = (w - pad.l - pad.r) / items.length, Y = v => h - pad.b - (h - pad.t - pad.b) * v / max, gap = bw > 10 ? 2 : 1;
   let s = yGrid(h, pad, max, w);
   items.forEach((it, i) => { const x = pad.l + i * bw + gap, wd = Math.max(1, bw - 2 * gap), r = Math.min(4, wd / 2);
-    if (it.value) s += `<path d="M${x},${h - pad.b}V${Y(it.value) + r}q0,-${r} ${r},-${r}h${wd - 2 * r}q${r},0 ${r},${r}V${h - pad.b}Z" fill="var(--series-1)"/>`;
+    if (it.value) s += `<path d="M${x},${h - pad.b}V${Y(it.value) + r}q0,-${r} ${r},-${r}h${wd - 2 * r}q${r},0 ${r},${r}V${h - pad.b}Z" fill="${it.color || "var(--series-1)"}"/>`;
     if (it.value && bw > 22) s += `<text class="val" x="${x + wd / 2}" y="${Y(it.value) - 5}" text-anchor="middle">${nf(it.value)}</text>`;
     if (i % Math.ceil(items.length / 8) === 0 || i === items.length - 1) s += `<text x="${x + wd / 2}" y="${h - 6}" text-anchor="middle">${it.label}</text>`;
     s += `<rect data-i="${i}" x="${pad.l + i * bw}" y="${pad.t}" width="${bw}" height="${h - pad.t - pad.b}" fill="transparent"/>`; });
@@ -625,7 +665,7 @@ function renderGrowth(s) {
 }
 function renderDrafts(s) {
   const lab = { pending: "⏳ ждёт", published: "✅ в канале", rejected: "❌ отклонён" };
-  $("drafts").innerHTML = Object.values(s.drafts || {}).sort((a, b) => b.created - a.created).slice(0, 10)
+  $("drafts").innerHTML = Object.values(s.drafts || {}).sort((a, b) => b.created - a.created).slice(0, 30)
     .map(d => `<div class="row-item"><span><a href="${esc(d.link)}" target="_blank">${esc(d.title || "без заголовка")}</a>
       <span class="muted">· ${ago(d.created)} · ${d.score}/10${d.rubric ? ` · ${esc(d.rubric)}` : ""}</span></span><span>${lab[d.status] || d.status}</span></div>`).join("")
     || `<p class="muted">Пока пусто</p>`;
@@ -700,7 +740,7 @@ addEventListener("keydown", e => { if (!CAB) return; const keys = Object.keys(AG
   if (e.key === "Escape") closeCabinet(); if (e.key === "ArrowRight") openCabinet(keys[(i + 1) % keys.length]); if (e.key === "ArrowLeft") openCabinet(keys[(i + keys.length - 1) % keys.length]); });
 
 /* ---------- период ---------- */
-document.querySelectorAll("#period button").forEach(b => b.onclick = () => { PERIOD = +b.dataset.p; try { localStorage.period = PERIOD; } catch {} S && renderCharts(derive(S)); });
+document.querySelectorAll("#period button").forEach(b => b.onclick = () => { PERIOD = +b.dataset.p; try { localStorage.period = PERIOD; } catch {} S && VIEW === "tg" && renderCharts(derive(S)); });
 function renderCharts(D) {
   document.querySelectorAll("#period button").forEach(b => b.classList.toggle("on", +b.dataset.p === PERIOD));
   const W = windowOf(D), dl = W.days.map(d => ({ date: d, ...(D.daily[d] || {}) }));
@@ -719,19 +759,77 @@ function renderCharts(D) {
     tip: `${esc((p.text || "").slice(0, 140))}<br><b class="num">${nf(p.views)}</b> просмотров · #${p.id}` })), { target: D.goals.views_per_post });
 }
 
+/* ---------- Instagram ---------- */
+const isReel = k => /reel/.test(k || "");
+function igPosts(s) {
+  return Object.values(s.drafts || {}).filter(d => d.ig && d.ig.id).sort((a, b) => b.ig.ts - a.ig.ts)
+    .map(d => ({ title: d.title || "", link: d.ig.link, ts: d.ig.ts, reel: isReel(d.ig.kind), kind: d.ig.kind || "photo", st: d.ig.stats || {} }));
+}
+function igSummary(s) {
+  const P = igPosts(s), withSt = P.filter(p => p.st.views != null), ig = s.ig || {};
+  const avg = a => a.length ? Math.round(sum(a, p => p.st.views) / a.length) : null;
+  const hist = Object.entries(ig.history || {}).sort(), prev = hist.length > 1 ? hist[hist.length - 2][1] : null;
+  const best = withSt.slice().sort((a, b) => b.st.views - a.st.views)[0];
+  return { P, withSt, ig, hist, prev, best, avgR: avg(withSt.filter(p => p.reel)), avgP: avg(withSt.filter(p => !p.reel)),
+           week: sum(withSt.filter(p => p.ts > now() - 7 * 86400), p => p.st.views),
+           reach: sum(withSt.filter(p => p.ts > now() - 7 * 86400), p => p.st.reach) };
+}
+function renderIgTiles(s) {
+  const X = igSummary(s), t = (label, value, sub) => `<div class="card kpi"><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${sub}</div></div>`;
+  const dF = X.prev != null ? (X.ig.followers || 0) - X.prev : null;
+  const tiles = [
+    t("👥 Подписчики", nf(X.ig.followers ?? "—"), dF != null ? `${dF >= 0 ? "+" : ""}${dF} за день · @${esc(X.ig.username || "")}` : "@" + esc(X.ig.username || "")),
+    t("👁 Просмотры за 7 дней", nf(X.week), `охват ${nf(X.reach)} человек`),
+    t("🎬 Reels: в среднем", X.avgR != null ? nf(X.avgR) : "—", "просмотров на ролик"),
+    t("🖼 Фото: в среднем", X.avgP != null ? nf(X.avgP) : "—", "просмотров на пост"),
+    t("🏆 Лучший пост", X.best ? nf(X.best.st.views) : "—", X.best ? esc(X.best.title.slice(0, 40)) : "ждём статистику"),
+    t("📮 Постов", nf(X.ig.media ?? X.P.length), `сегодня: ${(s.daily?.[today()]?.ig_posts) || 0}`)];
+  $("ig-mini").innerHTML = tiles.slice(0, 3).join("") + tiles[5] + tiles[4] + tiles[3];
+  $("ig-kpis").innerHTML = tiles.join("");
+  return X;
+}
+function renderIg(s) {
+  const X = renderIgTiles(s);
+  lineChart($("ch-ig-followers"), X.hist.map(([d, v]) => [Date.parse(d + "T12:00:00+05:00") / 1000, v]), { unit: "подписчиков" });
+  const fm = [{ label: "🎬 Reels", value: X.avgR || 0 }, { label: "🖼 Фото", value: X.avgP || 0 }];
+  hbarChart($("ch-ig-format"), fm, { colors: ["var(--reel)", "var(--series-1)"] });
+  $("ig-hint").innerHTML = X.avgR && X.avgP ? `<div class="hint">Reels набирают в ${(X.avgR / Math.max(1, X.avgP)).toFixed(1)}× ${X.avgR >= X.avgP ? "больше" : "меньше"} просмотров, чем фото.${X.ig.trial_probe ? "" : " Проверка пробных Reels — в работе."}</div>` : "";
+  const last = X.withSt.slice(0, 20).reverse();
+  barChart($("ch-ig-posts"), last.map(p => ({ label: dd(tzDate(p.ts)), value: p.st.views || 0, color: p.reel ? "var(--reel)" : "var(--series-1)",
+    tip: `${esc(p.title)}<br><b class="num">${nf(p.st.views)}</b> просмотров · охват ${nf(p.st.reach)}<br>❤️ ${nf(p.st.likes)} · ↗️ ${nf(p.st.shares)} · 🔖 ${nf(p.st.saved)}<br>${p.reel ? "Reels" : "фото"} · ${dd(tzDate(p.ts))} ${hm(p.ts)}` })), { unit: "просмотров" });
+  $("ig-list").innerHTML = `<div class="ig-row head"><span>Пост</span><span class="n">👁</span><span class="n">охват</span><span class="n">❤️</span><span class="n">↗️</span></div>` +
+    X.P.slice(0, 30).map(p => `<div class="ig-row"><span class="t"><span class="fmt" style="background:${p.reel ? "var(--reel)" : "var(--series-1)"}">${p.reel ? "Reels" : "фото"}</span><a href="${esc(p.link)}" target="_blank">${esc(p.title)}</a> <span class="muted">· ${ago(p.ts)}</span></span>
+      <span class="n">${nf(p.st.views)}</span><span class="n">${nf(p.st.reach)}</span><span class="n">${nf(p.st.likes)}</span><span class="n">${nf(p.st.shares)}</span></div>`).join("");
+}
+
+/* ---------- разделы ---------- */
+let VIEW = (location.hash.slice(1) || (() => { try { return localStorage.view; } catch { return ""; } })() || "overview");
+function showView(v) {
+  if (!document.querySelector(`#views button[data-v="${v}"]`)) v = "overview";
+  VIEW = v; try { localStorage.view = v; } catch {}
+  if (location.hash.slice(1) !== v) history.replaceState(null, "", "#" + v);
+  document.querySelectorAll("#views button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
+  document.querySelectorAll("[data-view]").forEach(el => el.classList.toggle("show", el.dataset.view === v));
+  if (S) { if (v === "tg") renderCharts(derive(S)); if (v === "ig") renderIg(S); }   // графики меряют ширину — рисуем видимые
+}
+document.querySelectorAll("#views button").forEach(b => b.onclick = () => showView(b.dataset.v));
+addEventListener("hashchange", () => showView(location.hash.slice(1)));
+
 /* ---------- сборка ---------- */
 function render(s) {
   S = s; const D = derive(s);
   $("updated").innerHTML = `данные ${s.metrics?.last ? ago(s.metrics.last) : "—"} · <a href="${ACTIONS}" target="_blank">запуски</a>`;
-  renderKpis(D); renderOffice(D); renderFeed(s); renderGoals(D); renderReport(s); renderGrowth(s); renderDrafts(s); renderCharts(D);
+  renderKpis(D); renderOffice(D); renderFeed(s); renderGoals(D); renderReport(s); renderGrowth(s); renderDrafts(s); renderIgTiles(s);
+  $("pend-badge").textContent = D.pending || "";
+  if (VIEW === "tg") renderCharts(D); if (VIEW === "ig") renderIg(s);
   if (CAB) openCabinet(CAB);
 }
 async function load() {
   try { const r = await fetch(`${STATE_URL}?t=${Date.now()}`, { cache: "no-store" }); render(await r.json()); }
   catch (e) { $("updated").textContent = "нет связи с данными — повторю через минуту"; }
 }
-let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => S && renderCharts(derive(S)), 150); });
-load(); setInterval(load, 60000);
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => S && showView(VIEW), 150); });
+showView(VIEW); load(); setInterval(load, 60000);
 </script>
 </body>
 </html>
