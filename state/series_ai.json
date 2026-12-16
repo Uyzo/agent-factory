@@ -66,8 +66,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 9,
-   "usd": 0.143318
+   "calls": 10,
+   "usd": 0.143505
   }
  },
  "daily": {
@@ -144,26 +144,26 @@
    "wish": ""
   },
   "5c204cc5": {
-   "admin_msg_id": 85,
+   "admin_msg_id": 96,
    "album": [
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95
    ],
    "album_map": {
-    "77": 0,
-    "78": 1,
-    "79": 2,
-    "80": 3,
-    "81": 4,
-    "82": 5,
-    "83": 6,
-    "84": 7
+    "88": 0,
+    "89": 1,
+    "90": 2,
+    "91": 3,
+    "92": 4,
+    "93": 5,
+    "94": 6,
+    "95": 7
    },
    "chat": "-1005770689976:46",
    "created": 1797360285.3854601,
@@ -309,7 +309,7 @@
       "characters": [
        "Дильноза"
       ],
-      "image_prompt": "Close-up of Dilnoza frozen with a spoon in hand, eyes wide, looking toward a front door in the background, dramatic low light, comedic suspense.",
+      "image_prompt": "Close-up of Dilnoza frozen with a spoon in hand, the spoon-holding hand clearly showing exactly five fingers, eyes wide, looking toward a front door in the background, dramatic low light, comedic suspense.",
       "lines": [
        {
         "text": "Открой, милая. Я давно за дверью. Колонка просто для разогрева.",
@@ -323,14 +323,14 @@
     "title": "Серия 1. Лук, которого ещё нет"
    },
    "frames": [
-    "AgACAgIAAxUHayGLUvem8RwXSNrw0ro9YSVl9oEAAuMoaxuR6whJHR_4DifJXD8BAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGLUucR4dFC1wnLhgYXHMKvWOYAAuIoaxuR6whJ2OZdxXL6KUQBAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGRoiXKatO0nc-aPpgiFRSUk9gAAh8paxuR6whJnKEtA7DU44cBAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGLUrx3GM3pKt7-5uT_ifFh188AAuEoaxuR6whJ-KShpstKX7sBAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGLUi5d8s98ZP4ztUIrv7YfWg0AAuAoaxuR6whJbz4B8PrpQ5sBAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGLUozP-NPyxv42L51LsB3_sRAAAuQoaxuR6whJYgI-kO1sKUEBAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGLUsS26p0S5inW5iDfFvbnpYcAAuUoaxuR6whJJervLFN_GgMBAAMCAAN3AAM9BA",
-    "AgACAgIAAxUHayGLUiyHy85_flEmjxECh1P-kIYAAuYoaxuR6whJY__kEb3y54sBAAMCAAN3AAM9BA"
+    "AgACAgIAAyEGAAMBV_W9uAADTWsi3BWYCoGCSkoXyuKYd9hcqDstAALjKGsbkesISR0f-A4nyVw_AQADAgADdwADPQQ",
+    "AgACAgIAAyEGAAMBV_W9uAADTmsi3BUPiWeHM4iQVjMfSSKI3FkEAALiKGsbkesISdjmXcVy-ilEAQADAgADdwADPQQ",
+    "AgACAgIAAyEGAAMBV_W9uAADT2si3BasiqjsOfG2IT1qZ-Fe7d_0AAIfKWsbkesISZyhLQOw1OOHAQADAgADdwADPQQ",
+    "AgACAgIAAyEGAAMBV_W9uAADUGsi3BY3IDPL61B-mnsZLOxrZuh6AALhKGsbkesISfikoabLSl-7AQADAgADdwADPQQ",
+    "AgACAgIAAyEGAAMBV_W9uAADUWsi3BYh5z57mAuIyQ_Se5RLHVcvAALgKGsbkesISW8-AfD66UObAQADAgADdwADPQQ",
+    "AgACAgIAAyEGAAMBV_W9uAADUmsi3BcOlPpUFQikhY9TqQlWLg2_AALkKGsbkesISWICPpDtbClBAQADAgADdwADPQQ",
+    "AgACAgIAAyEGAAMBV_W9uAADU2si3Bf7uBibKB7ZE0rZ4DsV8iWEAALlKGsbkesISSXq7yxTfxoDAQADAgADdwADPQQ",
+    "AgACAgIAAxUHayLcG9HIPIrvP0pvNaHIbBkyFpgAAoQlaxuGeBlJNTvifhIPb74BAAMCAAN3AAM9BA"
    ],
    "id": "5c204cc5",
    "kind": "episode",
