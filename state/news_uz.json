@@ -170,14 +170,16 @@
    "ig_posts": 3,
    "left": 3,
    "members": 29,
-   "published": 8,
+   "published": 11,
+   "rejected": 2,
    "views": 145
   }
  },
  "drafts": {
   "03bab290b1b0": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 167,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 172,
+   "channel_msg_id": 61,
    "cover": [
     "27 TONNA GAZ O'G'IRLANDI",
     "27 ТОНН ГАЗА УКРАЛИ"
@@ -186,8 +188,9 @@
    "id": "03bab290b1b0",
    "link": "https://daryo.uz/ru/2026/12/16/v-samarkande-prestupnaya-gruppa-organizovala-tayniy-bunker-i-prisvoila-27-tonn-gaza/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADp2sidphnp747N-DG1JT5gqHYTKx7AAKZI2sbqykYSVlDYISOSMnXAQADAgADeQADPQQ",
+   "published": 1797424959.9390006,
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>⛽ Samarqandda yashirin bunkerda 27 tonna gaz o'g'irlandi</b>\nGuruh aholiga mo'ljallangan ballonlardan gazni Jambay tumanidagi yashirin bunkerga quyib olgan. Jami 27 098 kg gaz o'g'irlangan, ish ochildi.\n\n🇷🇺 <b>⛽ В Самарканде украли 27 тонн газа через тайный бункер</b>\nГруппа сливала газ из бытовых баллонов, предназначенных для людей, в тайный бункер в Джамбайском районе. Украли 27 098 кг, дело возбуждено.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/16/v-samarkande-prestupnaya-gruppa-organizovala-tayniy-bunker-i-prisvoila-27-tonn-gaza/\">Daryo</a>\n📲 @uz_life_today",
    "title": "⛽ В Самарканде украли 27 тонн газа через тайный бункер"
   },
@@ -335,8 +338,9 @@
    "title": "🗓 Кто отдохнёт 4 дня в новогодние праздники?"
   },
   "36908f04472c": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 145,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 169,
+   "channel_msg_id": 60,
    "cover": [
     "QIZIL KANYON, MARS MANZARASI",
     "КРАСНЫЙ КАНЬОН КАК МАРС"
@@ -345,8 +349,9 @@
    "id": "36908f04472c",
    "link": "https://nuz.uz/2026/12/15/krasnyj-kanon-marsianskie-pejzazhi-v-surhandare/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADkWsh8Q2HgoSmmdSs8DF-F3vWAAGspgACjC1rG6spEElNjNWIolPuNAEAAwIAA3kAAz0E",
+   "published": 1797424953.3241384,
    "score": 7,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🏜 Surxondaryoda Qizil kanyon: Marsga o'xshash manzara</b>\nBaysun yaqinidagi Qizil kanyon Marsga o'xshaydi: qizil qoyalar va tosh labirintlar. Bahorda yonbag'irlarda yashillik paydo bo'ladi. Borib ko'ramizmi?\n\n🇷🇺 <b>🏜 Красный каньон в Сурхандарье: пейзаж как на Марсе</b>\nКрасный каньон возле Байсуна в Сурхандарье выглядит как Марс: красные скалы и каменные лабиринты. Весной здесь появляется зелень. Съездим?\n\n🔗 <a href=\"https://nuz.uz/2026/12/15/krasnyj-kanon-marsianskie-pejzazhi-v-surhandare/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🏜 Красный каньон в Сурхандарье: пейзаж как на Марсе"
   },
@@ -361,8 +366,8 @@
    "text": "🇺🇿 <b>🔇 11 dekabrdan yangi shovqin qoidalari: jarima 2,2 mln so'mgacha</b>\n11 dekabrdan shovqinga qarshi yangi qoidalar kuchga kiradi. Sukunat vaqti: ish kunlari 23:00–07:00, dam olish va bayram kunlari 22:00–09:00. Jarima: baland musiqa va ta'mirlash uchun 2,2 mln so'mgacha, takror bo'lsa 3,08 mln so'mgacha; shovqinli glushitel uchun 440 ming so'm.\n\n🇷🇺 <b>🔇 С 11 декабря — новые правила тишины: штрафы до 2,2 млн сумов</b>\nС 11 декабря в стране действуют новые правила защиты от шума. Тишина: в будни с 23:00 до 07:00, в выходные и праздники — с 22:00 до 09:00. Штрафы за громкую музыку и ремонт — до 2,2 млн сумов, за повторные — до 3,08 млн, за шумный выхлоп — 440 тысяч.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/13/shakhmatnaya-korona-toplivnyy-defitsit-novye-ekzameny-i-zashchita-pokupateley-zhilya-novosti-nedeli-64588\">Manba / Источник: Kun.uz</a>\n📲 @tashkent_life_today"
   },
   "4812c0a7d86b": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 157,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 170,
    "cover": [
     "BAYMAK KPP VAQTINCHA YOPIQ",
     "БАЙМАК ВРЕМЕННО НЕ РАБОТАЕТ"
@@ -372,7 +377,7 @@
    "link": "https://daryo.uz/ru/2026/12/16/na-kirgizsko-uzbekskoy-granitse-priostanovili-propusk-cherez-kpp-baymak/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADnWsiHq_E9knGAu1gDqTxEaKLHYUpAAIkImsbqykYSWFuLruegtuHAQADAgADeQADPQQ",
    "score": 7,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>🚧 «Baymak» KPP'da o'tish vaqtincha to'xtatildi</b>\nQirg'iziston tomonida texnik nosozlik sabab, 15-dekabr kuni soat 16:00 dan «Baymak» KPP orqali o'tish to'xtatildi. Boshqa punktlar odatdagidek ishlamoqda.\n\n🇷🇺 <b>🚧 КПП «Баймак» на границе временно не пропускает людей</b>\nИз-за сбоя в кыргызской системе учета миграции с 15 декабря, с 16:00, КПП «Баймак» не пропускает людей. Другие пункты на границе работают в обычном режиме.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/16/na-kirgizsko-uzbekskoy-granitse-priostanovili-propusk-cherez-kpp-baymak/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🚧 КПП «Баймак» на границе временно не пропускает людей"
   },
@@ -742,8 +747,9 @@
    "title": "🏫 Учителям повысят надбавки и введут премии до 30 млн сумов"
   },
   "c5a1cd2935cb": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 168,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 173,
+   "channel_msg_id": 62,
    "cover": [
     "CHIQINDI 11 200 SO'M",
     "МУСОР ЗА 11 200 СУМОВ"
@@ -752,8 +758,9 @@
    "id": "c5a1cd2935cb",
    "link": "https://daryo.uz/ru/2026/12/16/maxsustrans-obyasnil-povishenie-tarifov-na-vivoz-musora-v-tashkente/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADqGsidpirNXeFpEbozyYCAAHGx8XO7gACmiNrG6spGEnn6685YxrkGwEAAwIAA3kAAz0E",
+   "published": 1797424961.6520653,
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🗑 Toshkentda chiqindi tashish narxi 11 200 so'mga oshadi</b>\n2027-yil 1-yanvardan Toshkentda bir kishi uchun oylik chiqindi tashish to'lovi 8 400 so'mdan 11 200 so'mga chiqadi. «Maxsustrans» narx oshishi sabablarini tushuntirdi, asosan xarajatlar kallaygani sababli. Hozircha uch yil narx o'zgarmagan edi.\n\n🇷🇺 <b>🗑 Вывоз мусора в Ташкенте подорожает до 11 200 сумов</b>\nС 1 января 2027 года плата за вывоз мусора в столице вырастет с 8 400 до 11 200 сумов в месяц на человека. В «Maxsustrans» объяснили, что подорожали ресурсы, необходимые для работы, и пообещали изучить замечания жителей.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/16/maxsustrans-obyasnil-povishenie-tarifov-na-vivoz-musora-v-tashkente/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🗑 Вывоз мусора в Ташкенте подорожает до 11 200 сумов"
   },
@@ -858,8 +865,8 @@
    "title": "🏭 BYD в Узбекистане: производство выросло в 2,1 раза"
   },
   "ed069922708f": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 161,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 171,
    "cover": [
     "AVTOBUSLAR YO‘NALISHI O‘ZGARDI",
     "АВТОБУСЫ МЕНЯЮТ МАРШРУТ"
@@ -869,7 +876,7 @@
    "link": "https://daryo.uz/ru/2026/12/16/v-tashkente-vremenno-izmenili-marshruti-trex-avtobusov/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADoWsiSO2DXYoqIetv62eHP6_GeMJwAAK5ImsbqykYSQTAeZKFRQweAQADAgADeQADPQQ",
    "score": 8,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>🚌 37, 91, 115-avtobuslar 12-yanvargacha o‘zgardi</b>\n14-dekabrdan 12-yanvargacha 37, 91, 115-avtobuslar Navoiy ko‘chasi orqali yuradi. Milliy kutubxona yonida transport harakati cheklangan. Intervallar o‘zgarishi mumkin.\n\n🇷🇺 <b>🚌 Автобусы 37, 91 и 115 до 12 января поедут иначе</b>\nС 14 декабря по 12 января автобусы 37, 91 и 115 идут по улице Алишера Навои: у Национальной библиотеки движение закрыто. Интервалы могут поменяться.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/16/v-tashkente-vremenno-izmenili-marshruti-trex-avtobusov/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🚌 Автобусы 37, 91 и 115 до 12 января поедут иначе"
   },
@@ -1933,6 +1940,31 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🗑 Вывоз мусора в Ташкенте подорожает до 11 200 сумов",
    "ts": 1797420697
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏜 Красный каньон в Сурхандарье: пейзаж как на Марсе",
+   "ts": 1797424953
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🚧 КПП «Баймак» на границе временно не пропускает людей",
+   "ts": 1797424954
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🚌 Автобусы 37, 91 и 115 до 12 января поедут иначе",
+   "ts": 1797424958
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⛽ В Самарканде украли 27 тонн газа через тайный бункер",
+   "ts": 1797424960
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🗑 Вывоз мусора в Ташкенте подорожает до 11 200 сумов",
+   "ts": 1797424962
   }
  ],
  "goals": {
@@ -2389,6 +2421,30 @@
    "score": 8,
    "title": "🌫 15–17 декабря в Ташкенте может быть грязный воздух",
    "ts": 1797409471.127243
+  },
+  {
+   "id": "36908f04472c",
+   "msg_id": 60,
+   "rubric": null,
+   "score": 7,
+   "title": "🏜 Красный каньон в Сурхандарье: пейзаж как на Марсе",
+   "ts": 1797424953.3241415
+  },
+  {
+   "id": "03bab290b1b0",
+   "msg_id": 61,
+   "rubric": null,
+   "score": 8,
+   "title": "⛽ В Самарканде украли 27 тонн газа через тайный бункер",
+   "ts": 1797424959.939003
+  },
+  {
+   "id": "c5a1cd2935cb",
+   "msg_id": 62,
+   "rubric": null,
+   "score": 8,
+   "title": "🗑 Вывоз мусора в Ташкенте подорожает до 11 200 сумов",
+   "ts": 1797424961.6520674
   }
  ],
  "posts_stats": {
