@@ -37,6 +37,33 @@
   .tab { padding: 5px 11px; border-radius: 6px; color: var(--text-secondary); border: 1px solid var(--line); font-size: 13px; white-space: nowrap; }
   .tab.on { color: var(--text-primary); border-color: var(--line-hot); box-shadow: inset 0 0 12px rgba(73,198,255,.15); }
   .tab small { color: var(--text-muted); }
+  button.tab { background: transparent; font: inherit; font-size: 13px; cursor: pointer; }
+  button.tab:hover { color: var(--text-primary); border-color: var(--line-hot); }
+  .views button.off { display: none; }
+  /* 🎬 Студия сериалов */
+  .sr-steps { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+  .sr-step { border: 1px solid var(--line); border-radius: 6px; padding: 10px; font-size: 13px; }
+  .sr-step b { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 4px; }
+  .sr-step.done { border-color: var(--good); } .sr-step.now { border-color: var(--cyan); box-shadow: var(--glow); }
+  .sr-step.soon { opacity: .55; }
+  .sr-todo { font-size: 15px; display: grid; gap: 8px; }
+  .sr-todo div { border-left: 3px solid var(--cyan); padding: 4px 0 4px 10px; }
+  .sr-series { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .sr-series:last-child { border-bottom: 0; }
+  .sr-pic { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); background: var(--panel-2);
+            display: flex; align-items: center; justify-content: center; font-size: 42px; }
+  .sr-series h3 { margin: 0 0 4px; font-size: 18px; } .sr-series p { margin: 4px 0; font-size: 13px; color: var(--text-secondary); }
+  .sr-cast { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; margin-top: 10px; }
+  .sr-char { border: 1px solid var(--line); border-radius: 6px; padding: 8px; font-size: 12px; }
+  .sr-char .sr-pic { aspect-ratio: 2 / 1; font-size: 28px; margin-bottom: 6px; }
+  .sr-char b { font-size: 14px; }
+  .sr-frames { display: flex; gap: 6px; overflow-x: auto; padding: 6px 0; }
+  .sr-frames img, .sr-frames span { height: 150px; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 4px; border: 1px solid var(--line);
+                                    flex: none; display: flex; align-items: center; justify-content: center; background: var(--panel-2); }
+  .sr-status { font-size: 12px; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--line); white-space: nowrap; }
+  .row-item .sr-status { align-self: flex-start; }
+  .sr-status.wait { border-color: var(--warning); color: var(--warning); } .sr-status.ok { border-color: var(--good); color: var(--good); }
+  @media (max-width: 900px) { .sr-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sr-series { grid-template-columns: minmax(0, 1fr); } }
   /* разделы пульта */
   .views { position: sticky; top: 0; z-index: 20; display: flex; gap: 4px; padding: 8px 24px; overflow-x: auto;
            background: rgba(5,8,15,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
@@ -227,15 +254,17 @@
 <header>
   <h1><span>◆</span> Фабрика агентов</h1>
   <div class="tabs">
-    <span class="tab on">📰 Новости UZ</span>
-    <span class="tab">🎬 Сериалы <small>скоро</small></span>
+    <button class="tab on" data-dept="news">📰 Новости UZ</button>
+    <button class="tab" data-dept="series">🎬 Сериалы</button>
     <span class="tab">📱 Приложения <small>скоро</small></span>
   </div>
   <div class="live"><span class="pulse"></span><span id="updated">загрузка…</span><span class="clock" id="clock">--:--:--</span></div>
 </header>
 <nav class="views" id="views">
-  <button data-v="overview">📋 Обзор</button><button data-v="tg">✈️ Telegram</button><button data-v="ig">📸 Instagram</button>
-  <button data-v="office">🏢 Офис</button><button data-v="drafts">📝 Черновики <span class="badge num" id="pend-badge"></span></button>
+  <button data-v="overview" data-dept="news">📋 Обзор</button><button data-v="tg" data-dept="news">✈️ Telegram</button><button data-v="ig" data-dept="news">📸 Instagram</button>
+  <button data-v="office" data-dept="news">🏢 Офис</button><button data-v="drafts" data-dept="news">📝 Черновики <span class="badge num" id="pend-badge"></span></button>
+  <button data-v="sr-over" data-dept="series">🎬 Обзор</button><button data-v="sr-ideas" data-dept="series">💡 Идеи <span class="badge num" id="sr-badge"></span></button>
+  <button data-v="sr-bible" data-dept="series">📖 Сериалы и герои</button><button data-v="sr-eps" data-dept="series">🎞 Серии</button>
 </nav>
 
 <main>
@@ -298,6 +327,15 @@
     <svg class="chart" id="ch-ig-posts" style="height:240px"></svg>
   </section>
   <section class="card" data-view="ig"><h2>Посты в Instagram <small>нажмите — откроется пост</small></h2><div id="ig-list"></div></section>
+  <!-- ===== 🎬 Студия сериалов (state/series_ai.json) ===== -->
+  <section class="grid g-kpi" id="sr-kpis" data-view="sr-over"></section>
+  <section class="card" data-view="sr-over"><h2>Что сделать сейчас</h2><div class="sr-todo" id="sr-todo"></div></section>
+  <section class="card" data-view="sr-over"><h2>Путь студии <small>от идеи до денег</small></h2><div class="sr-steps" id="sr-steps"></div></section>
+  <section class="card" data-view="sr-over"><h2>Лента студии <small>что происходило</small></h2><div class="feed" id="sr-feed"></div></section>
+  <section class="card" data-view="sr-ideas"><h2>Идеи ждут решения <small>решаете кнопками в Telegram-группе «Студия Сериала»</small></h2><div id="sr-ideas"></div></section>
+  <section class="card" data-view="sr-ideas"><h2>Отклонённые идеи</h2><div id="sr-rejected"></div></section>
+  <section class="card" data-view="sr-bible"><h2>Сериалы и герои <small>утверждённое — канон студии</small></h2><div id="sr-bible"></div></section>
+  <section class="card" data-view="sr-eps"><h2>Серии</h2><div id="sr-eps"></div></section>
 </main>
 
 <div class="cab" id="cab"><div class="cab-in" id="cab-in"></div></div>
@@ -308,6 +346,10 @@ const STATE_URL = "https://raw.githubusercontent.com/Uyzo/agent-factory/main/sta
 const BOT = "tashkent_life_today_bot";
 const CONFIG_EDIT = "https://github.com/Uyzo/agent-factory/edit/main/departments/news_uz/config.yaml";
 const ACTIONS = "https://github.com/Uyzo/agent-factory/actions";
+const SERIES_URL = "https://raw.githubusercontent.com/Uyzo/agent-factory/main/state/series_ai.json";
+const MEDIA_URL = "https://raw.githubusercontent.com/Uyzo/agent-factory/main/state/";
+// отделы: у каждого свой набор разделов (кнопки #views с data-dept); «📱 Приложения» добавит свои так же
+const DEPTS = { news: "overview", series: "sr-over" };
 
 const AGENTS = {
   collector: { face: "🛰️", color: "#2f7fd6", name: "Сборщик", role: "Читает новостные сайты (RSS)", x: 90, y: 118 },
@@ -807,12 +849,20 @@ let VIEW = (location.hash.slice(1) || (() => { try { return localStorage.view; }
 function showView(v) {
   if (!document.querySelector(`#views button[data-v="${v}"]`)) v = "overview";
   VIEW = v; try { localStorage.view = v; } catch {}
+  const dept = document.querySelector(`#views button[data-v="${v}"]`).dataset.dept || "news";
+  try { localStorage["view_" + dept] = v; } catch {}
+  document.querySelectorAll(".tabs .tab[data-dept]").forEach(t => t.classList.toggle("on", t.dataset.dept === dept));
+  document.querySelectorAll("#views button").forEach(b => b.classList.toggle("off", (b.dataset.dept || "news") !== dept));
   if (location.hash.slice(1) !== v) history.replaceState(null, "", "#" + v);
   document.querySelectorAll("#views button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
   document.querySelectorAll("[data-view]").forEach(el => el.classList.toggle("show", el.dataset.view === v));
   if (S) { if (v === "tg") renderCharts(derive(S)); if (v === "ig") renderIg(S); }   // графики меряют ширину — рисуем видимые
 }
 document.querySelectorAll("#views button").forEach(b => b.onclick = () => showView(b.dataset.v));
+document.querySelectorAll(".tabs .tab[data-dept]").forEach(t => t.onclick = () => {
+  let last = ""; try { last = localStorage["view_" + t.dataset.dept] || ""; } catch {}
+  showView(document.querySelector(`#views button[data-v="${last}"][data-dept="${t.dataset.dept}"]`) ? last : DEPTS[t.dataset.dept]);
+});
 addEventListener("hashchange", () => showView(location.hash.slice(1)));
 
 /* ---------- сборка ---------- */
@@ -827,6 +877,65 @@ function render(s) {
 async function load() {
   try { const r = await fetch(`${STATE_URL}?t=${Date.now()}`, { cache: "no-store" }); render(await r.json()); }
   catch (e) { $("updated").textContent = "нет связи с данными — повторю через минуту"; }
+  try { const r = await fetch(`${SERIES_URL}?t=${Date.now()}`, { cache: "no-store" }); renderSeries(await r.json()); }
+  catch (e) { $("sr-todo").innerHTML = `<div>Нет связи с данными студии — повторю через минуту.</div>`; }
+}
+
+/* ---------- 🎬 Студия сериалов ---------- */
+const pic = (img, ph, cls = "sr-pic") => img ? `<img class="${cls}" src="${MEDIA_URL}${esc(img)}" alt="" loading="lazy">` : `<div class="${cls}">${ph}</div>`;
+function renderSeries(ss) {
+  const drafts = Object.values(ss.drafts || {}), pend = k => drafts.filter(d => (d.kind || "concept") === k && d.status === "pending");
+  const ideas = pend("concept"), chars = pend("char"), eps = pend("episode");
+  const bible = ss.bible || [], cast = ss.cast || {}, done = ss.episodes || {};
+  const nChars = sum(Object.values(cast), c => c.length), nEps = sum(Object.values(done), e => e.length);
+  const month = (ss.costs || {})[new Date().toISOString().slice(0, 7)] || {};
+  const tile = (label, value, sub) => `<div class="card kpi"><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${sub}</div></div>`;
+  $("sr-kpis").innerHTML = tile("💡 Идей ждут", ideas.length, "решить в «Идеи на проверку»") + tile("📖 Сериалов", bible.length, "утверждено") +
+    tile("🎭 Героев", nChars, chars.length ? `ещё ${chars.length} ждут решения` : "утверждено") +
+    tile("🎞 Серий готово", nEps, eps.length ? `${eps.length} на проверке` : "сценарий + кадры") +
+    tile("🎥 Видео", 0, "сборка видео — скоро") + tile("💰 Потрачено за месяц", "$" + (month.usd || 0).toFixed(2), `≈ ${Math.round((month.usd || 0) * 100)} центов · ${month.calls || 0} запросов к ИИ`);
+  $("sr-badge").textContent = ideas.length || "";
+  // что сделать
+  const todo = [];
+  if (!ss.hub) todo.push("Настроить группу студии: в Telegram-группе с темами написать /studio.");
+  if (eps.length) todo.push(`🎞 Проверить серию ${eps.map(e => e.number).join(", ")} в теме «🎬 Серии на проверку»: ✅ «Снимаем», 🔄 «Переписать» или ответить на кадр, что исправить.`);
+  if (chars.length) todo.push(`🎭 Решить по героям (${chars.map(c => esc(c.char.name)).join(", ")}) в теме «🎭 Персонажи на проверку».`);
+  if (ideas.length) todo.push(`💡 Решить по ${ideas.length} идеям в теме «💡 Идеи на проверку»: ✅ берём или ❌ нет.`);
+  const noCast = bible.filter(k => !(cast[k.title] || []).length);
+  if (noCast.length) todo.push(`🎭 Сделать героев для «${esc(noCast[0].title)}»: в теме «🎭 Шоураннер» написать /bible и нажать «Сделать персонажей».`);
+  if (!todo.length && nChars) todo.push("🎞 Написать следующую серию: в теме «🎭 Шоураннер» написать /episode и нажать кнопку.");
+  if (!todo.length) todo.push("💡 Получить идеи сериалов: в теме «🎭 Шоураннер» написать /series (можно с пожеланием).");
+  $("sr-todo").innerHTML = todo.map(t => `<div>${t}</div>`).join("");
+  // путь
+  const steps = [["1 · Идеи", "Шоураннер предлагает сериалы", bible.length > 0], ["2 · Герои", "Описание и портреты героев", nChars > 0],
+    ["3 · Серии", "Сценарий и кадры", nEps > 0], ["4 · Видео", "Кадры + голоса + субтитры", false, true],
+    ["5 · Публикация", "Instagram, YouTube, TikTok", false, true], ["6 · Рост и деньги", "Подписчики, реклама, монетизация", false, true]];
+  const cur = steps.findIndex(x => !x[2]);
+  $("sr-steps").innerHTML = steps.map(([t, d, ok, soon], i) => `<div class="sr-step ${ok ? "done" : i === cur ? "now" : soon ? "soon" : ""}"><b>${t}</b>${ok ? "✅ " : i === cur ? "👉 " : ""}${d}${soon && i !== cur ? " · скоро" : ""}</div>`).join("");
+  $("sr-feed").innerHTML = (ss.events || []).slice().reverse().slice(0, 40).map(e => `<div class="ev"><span>🎭</span><div>${esc(e.text)}<div class="who">шоураннер</div></div><span class="t">${ago(e.ts)}</span></div>`).join("")
+    || `<p class="muted">Пока тихо.</p>`;
+  // идеи
+  $("sr-ideas").innerHTML = ideas.sort((a, b) => b.created - a.created).map(d => { const k = d.concept;
+    return `<div class="row-item"><span><b>${esc(k.title)}</b> <span class="muted">· ${esc(k.genre)} · ${ago(d.created)}</span><br>${esc(k.logline)}<br><span class="muted">Главный герой: ${esc(k.hero_name)} — ${esc(k.hero_character)}</span></span><span class="sr-status wait">⏳ ждёт</span></div>`; }).join("")
+    || `<p class="muted">Новых идей нет. Хотите ещё — /series в теме «🎭 Шоураннер».</p>`;
+  $("sr-rejected").innerHTML = (ss.rejected_titles || []).slice().reverse().map(t => `<div class="row-item"><span>${esc(t)}</span><span>❌</span></div>`).join("") || `<p class="muted">Пока ничего.</p>`;
+  // библия
+  $("sr-bible").innerHTML = bible.map(k => { const cs = cast[k.title] || [], ne = (done[k.title] || []).length;
+    return `<div class="sr-series">${pic(k.img, "🎬")}<div><h3>${esc(k.title)}</h3><span class="chip">${esc(k.genre)}</span> <span class="chip">серий: ${ne}</span>
+      <p>${esc(k.logline)}</p><p>🎞 ${esc(k.format)}</p><p>🔥 ${esc(k.why_viral)}</p><p>💰 ${esc(k.money)}</p>
+      <div class="sr-cast">${cs.map(c => `<div class="sr-char">${pic(c.img, "🎭")}<b>${esc(c.name)}</b>, ${esc(c.age)}<br><span class="muted">${esc(c.role)}</span><br>${esc(c.character)}<br><i class="muted">${esc(c.phrases)}</i></div>`).join("")
+        || `<p class="muted">Героев ещё нет: /bible → «Сделать персонажей».</p>`}</div></div></div>`; }).join("")
+    || `<p class="muted">Пока ни одного утверждённого сериала. Выберите идею кнопкой ✅ в Telegram.</p>`;
+  // серии
+  const secs = e => sum(e.scenes || [], x => x.seconds);
+  $("sr-eps").innerHTML = bible.map(k => { const ok = done[k.title] || [], wait = eps.filter(e => e.series === k.title);
+    const row = (e, st, imgs) => `<div class="row-item" style="display:block"><div style="display:flex;justify-content:space-between;gap:10px"><span><b>Серия ${e.number}. ${esc(String(e.title || "").replace(/^\s*Серия\s*\d+[.:]?\s*/i, ""))}</b> <span class="muted">· ${(e.scenes || []).length} сцен · ≈ ${secs(e)} с</span></span>${st}</div>
+      <div>🪝 ${esc(e.hook)}</div><div class="muted">🔚 ${esc(e.cliffhanger)}</div>${imgs}</div>`;
+    const items = wait.map(d => row({ ...d.ep, number: d.number }, `<span class="sr-status wait">⏳ на проверке</span>`, ""))
+      .concat(ok.slice().reverse().map(e => row(e, `<span class="sr-status ok">✅ утверждена</span>`,
+        `<div class="sr-frames">${(e.imgs || e.frames || []).map((im, i) => typeof im === "string" && im.startsWith("series_media/") ? `<img src="${MEDIA_URL}${esc(im)}" alt="кадр ${i + 1}" loading="lazy">` : `<span>${i + 1}</span>`).join("")}</div>`)));
+    return `<h3 style="margin:14px 0 4px">${esc(k.title)}</h3>` + (items.join("") || `<p class="muted">Серий пока нет — /episode в теме «🎭 Шоураннер».</p>`); }).join("")
+    || `<p class="muted">Серии появятся, когда будет утверждён сериал и его герои.</p>`;
 }
 let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => S && showView(VIEW), 150); });
 showView(VIEW); load(); setInterval(load, 60000);

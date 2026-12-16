@@ -146,8 +146,54 @@ def resend_lost():
             deliver(card)
 
 
+MEDIA = os.path.join(st.STATE_DIR, "series_media")  # картинки для пульта (file_id Telegram браузер не покажет)
+
+
+def media(file_id, name):
+    """Скачать картинку из Telegram в state/series_media/<name>.jpg; вернуть путь для пульта или None."""
+    if not file_id:
+        return None
+    path = os.path.join(MEDIA, f"{name}.jpg")
+    if not os.path.exists(path):
+        try:
+            fp = tg.call("getFile", file_id=file_id)["file_path"]
+            data = requests.get(f"https://api.telegram.org/file/bot{tg.TOKEN}/{fp}", timeout=60).content
+            os.makedirs(MEDIA, exist_ok=True)
+            with open(path, "wb") as f:
+                f.write(data)
+        except Exception as e:
+            err = re.sub(r"bot[0-9]+:[\w-]+", "bot***", str(e))[:200]
+            print(f"[warn] картинка для пульта {name}: {err}")
+            return None
+    return f"series_media/{name}.jpg"
+
+
+def backfill_media():
+    """Утверждённое (сериалы, персонажи, кадры серий) — сохраняем картинки для пульта."""
+    s = state()
+    for n, k in enumerate(s.get("bible", [])):
+        if k.get("photo") and not k.get("img"):
+            k["img"] = media(k["photo"], f"series-{n}")
+    for t, cast in s.get("cast", {}).items():
+        sn = next((n for n, k in enumerate(s.get("bible", [])) if k["title"] == t), 0)
+        for m, ch in enumerate(cast):
+            if ch.get("photo") and not ch.get("img"):
+                ch["img"] = media(ch["photo"], f"char-{sn}-{m}-{ch.get('approved', 0):.0f}")
+    for t, eps in s.get("episodes", {}).items():
+        sn = next((n for n, k in enumerate(s.get("bible", [])) if k["title"] == t), 0)
+        for e in eps:
+            if e.get("frames") and not e.get("imgs"):
+                e["imgs"] = [media(fid, f"ep-{sn}-{e['number']}-{i + 1}") for i, fid in enumerate(e["frames"])]
+
+
 def tick():
     """Каждый запуск фабрики: дослать карточки, которые не дошли. Ошибки студии новости не роняют."""
+    try:
+        if state().get("hub"):
+            backfill_media()
+            save()
+    except Exception as e:
+        print(f"[error] студия, картинки для пульта: {e}")
     try:
         if state().get("hub") and any(c["status"] == "pending" and not c.get("admin_msg_id")
                                       and c.get("tries", 0) < 5 for c in state().get("drafts", {}).values()):
