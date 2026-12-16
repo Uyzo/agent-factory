@@ -170,9 +170,9 @@
    "ig_posts": 3,
    "left": 3,
    "members": 29,
-   "published": 11,
+   "published": 13,
    "rejected": 2,
-   "views": 173
+   "views": 183
   }
  },
  "drafts": {
@@ -326,7 +326,7 @@
      "reach": 106,
      "saved": 0,
      "shares": 0,
-     "views": 133
+     "views": 134
     },
     "ts": 1797391836.582848
    },
@@ -380,8 +380,9 @@
    "text": "🇺🇿 <b>🔇 11 dekabrdan yangi shovqin qoidalari: jarima 2,2 mln so'mgacha</b>\n11 dekabrdan shovqinga qarshi yangi qoidalar kuchga kiradi. Sukunat vaqti: ish kunlari 23:00–07:00, dam olish va bayram kunlari 22:00–09:00. Jarima: baland musiqa va ta'mirlash uchun 2,2 mln so'mgacha, takror bo'lsa 3,08 mln so'mgacha; shovqinli glushitel uchun 440 ming so'm.\n\n🇷🇺 <b>🔇 С 11 декабря — новые правила тишины: штрафы до 2,2 млн сумов</b>\nС 11 декабря в стране действуют новые правила защиты от шума. Тишина: в будни с 23:00 до 07:00, в выходные и праздники — с 22:00 до 09:00. Штрафы за громкую музыку и ремонт — до 2,2 млн сумов, за повторные — до 3,08 млн, за шумный выхлоп — 440 тысяч.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/13/shakhmatnaya-korona-toplivnyy-defitsit-novye-ekzameny-i-zashchita-pokupateley-zhilya-novosti-nedeli-64588\">Manba / Источник: Kun.uz</a>\n📲 @tashkent_life_today"
   },
   "38aa21c5d26c": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 176,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 181,
+   "channel_msg_id": 63,
    "cover": [
     "RAQAM ENDI BEPUL O'TKAZILADI",
     "НОМЕР — РОДНЫМ БЕСПЛАТНО"
@@ -391,9 +392,10 @@
    "image_prompt": "A young Uzbek man in a bright Tashkent apartment hands a smartphone to his mother, while a laptop on the table shows a government portal page. Soft morning daylight comes through a window, spring season, clean composition with the main subjects in the upper two-thirds of the frame, no text or letters.",
    "link": "https://kun.uz/news/2026/12/16/mobil-raqamni-boshqa-shaxc-nomiga-mygovuz-orqali-qayta-rasmiylashtirish-imkoniyati-yaratiladi-65134",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADsGsiq20dIIDpxvtOkKuvuiOJ0E69AALRJGsbqykYSWvvhunskKNUAQADAgADeQADPQQ",
+   "published": 1797434502.6645224,
    "ru_text": "Номер можно переоформить на родителей, супруга, детей или братьев через my.gov.uz бесплатно. Новые правила вступят в силу 15 марта.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>📱 Raqamni my.gov.uz orqali boshqaga o'tkazish mumkin bo'ladi</b>\nRaqamni ota-ona, er-xotin, farzandlar yoki aka-ukaga o'tkazish bepul bo'ladi. Pullik xizmatlarni o'chirish ham bepul. Kuchga 15-martdan kiradi.\n\n🇷🇺 <b>📱 Номер можно переоформить на родных через my.gov.uz</b>\nНомер можно переоформить на родителей, супруга, детей или братьев через my.gov.uz бесплатно. Новые правила вступят в силу 15 марта.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/16/mobil-raqamni-boshqa-shaxc-nomiga-mygovuz-orqali-qayta-rasmiylashtirish-imkoniyati-yaratiladi-65134\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "📱 Номер можно переоформить на родных через my.gov.uz"
   },
@@ -485,10 +487,10 @@
     "link": "https://www.instagram.com/p/Dg9Sp4AlvGl/",
     "stats": {
      "likes": 1,
-     "reach": 9,
+     "reach": 10,
      "saved": 0,
      "shares": 0,
-     "views": 26
+     "views": 27
     },
     "ts": 1797312968.1373003
    },
@@ -1098,9 +1100,10 @@
    "title": "🌙 Главное за день"
   },
   "Вечер-2026-12-16": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 178,
-   "admin_photo_msg": 177,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 183,
+   "admin_photo_msg": 182,
+   "channel_msg_id": 64,
    "cover": [
     "Главное за день"
    ],
@@ -1109,9 +1112,10 @@
    "image_prompt": "Evening view of Tashkent, Uzbekistan, after sunset: warm golden street lights, illuminated domes and arches of a modern cityscape, soft blue dusk sky, subtle traditional Uzbek ornamental patterns in the foreground, cozy atmosphere, digital illustration, no text, no letters, no numbers",
    "link": "#",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADsWsiq26Kf39XsVr7if8pkwHyVOYQAALSJGsbqykYSWItW7pu6aqJAQADAgADeQADPQQ",
+   "published": 1797434507.3520515,
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/55\">⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi</a>\n<a href=\"https://t.me/uz_life_today/57\">📈 Narxlar tushmayapti: odamlar 10,2% o'sishni his qilmoqda</a>\n<a href=\"https://t.me/uz_life_today/54\">💸 Moskvada o'zbek qurilishchilariga qarzlarni to'lay boshlashdi</a>\n<a href=\"https://t.me/uz_life_today/56\">🌫 15–17 dekabrda Toshkentda havo ifloslanishi mumkin</a>\n<a href=\"https://t.me/uz_life_today/58\">⛽️ Imtiyozli benzin narxi 252 ming so'mgacha oshirilishi mumkin</a>\n\n<i>Sizni qaysi yangilik ko'proq qiziqtirdi? 👇</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/55\">⚡️ Газа стало на 12% меньше: в регионах ввели лимиты</a>\n<a href=\"https://t.me/uz_life_today/57\">📈 Цены не падают: люди чувствуют рост на 10,2%</a>\n<a href=\"https://t.me/uz_life_today/54\">💸 В Москве начали платить долги узбекским строителям</a>\n<a href=\"https://t.me/uz_life_today/56\">🌫 15–17 декабря в Ташкенте воздух может загрязниться</a>\n<a href=\"https://t.me/uz_life_today/58\">⛽️ Льготный бензин могут поднять до 252 тысяч сумов</a>\n\n<i>Какая новость дня зацепила вас больше всего? 👇</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
@@ -1156,10 +1160,10 @@
     "link": "https://www.instagram.com/reel/Dg_ooKrhohp/",
     "stats": {
      "likes": 0,
-     "reach": 3,
+     "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 12
+     "views": 13
     },
     "ts": 1797391622.9542546
    },
@@ -2145,6 +2149,21 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🌙 Главное за день",
    "ts": 1797434223
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 📱 Номер можно переоформить на родных через my.gov.uz",
+   "ts": 1797434503
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🌙 Главное за день",
+   "ts": 1797434507
+  },
+  {
+   "agent": "publisher",
+   "text": "проверка пробных Reels: {'feed_true': 'Instagram: Application does not have permission for this action (код 10)', 'feed_false': 'Instagram: Application does not have permission for this action (код 10",
+   "ts": 1797434517
   }
  ],
  "goals": {
@@ -2197,7 +2216,7 @@
   "nudge_day": "2026-12-16"
  },
  "ig": {
-  "checked": 1797430548.2723122,
+  "checked": 1797434514.4714293,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -2205,6 +2224,11 @@
   },
   "media": 10,
   "posts": 9,
+  "trial_probe": {
+   "feed_false": "Instagram: Application does not have permission for this action (код 10)",
+   "feed_true": "Instagram: Application does not have permission for this action (код 10)",
+   "manual": "Instagram: Application does not have permission for this action (код 10)"
+  },
   "username": "uz_life_today"
  },
  "last_collect": 1797434135.2651362,
@@ -2396,10 +2420,14 @@
   [
    1797430545,
    29
+  ],
+  [
+   1797434512,
+   29
   ]
  ],
  "metrics": {
-  "last": 1797430544.7979596
+  "last": 1797434511.9727516
  },
  "posts": [
   {
@@ -2633,6 +2661,22 @@
    "score": 8,
    "title": "🗑 Вывоз мусора в Ташкенте подорожает до 11 200 сумов",
    "ts": 1797424961.6520674
+  },
+  {
+   "id": "38aa21c5d26c",
+   "msg_id": 63,
+   "rubric": null,
+   "score": 8,
+   "title": "📱 Номер можно переоформить на родных через my.gov.uz",
+   "ts": 1797434502.6645257
+  },
+  {
+   "id": "Вечер-2026-12-16",
+   "msg_id": 64,
+   "rubric": "Вечер",
+   "score": 9,
+   "title": "🌙 Главное за день",
+   "ts": 1797434507.352055
   }
  ],
  "posts_stats": {
@@ -2782,7 +2826,7 @@
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 89
+   "views": 93
   },
   "45": {
    "date": "2026-12-15T14:39:38",
@@ -2807,7 +2851,7 @@
   "52": {
    "date": "2026-12-16T03:25:35",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌤 Toshkent: hozir -4,2°, kunduzi +1,2° gacha, tunda -4,4° ",
-   "views": 10
+   "views": 11
   },
   "53": {
    "date": "2026-12-16T03:28:44",
@@ -2847,17 +2891,27 @@
   "60": {
    "date": "2026-12-16T12:42:33",
    "text": "🇺🇿 🏜 Surxondaryoda Qizil kanyon: Marsga o'xshash manzara Baysun yaqinidagi Qizil kanyon Ma",
-   "views": 7
+   "views": 8
   },
   "61": {
    "date": "2026-12-16T12:42:39",
    "text": "🇺🇿 ⛽ Samarqandda yashirin bunkerda 27 tonna gaz o'g'irlandi Guruh aholiga mo'ljallangan ba",
-   "views": 6
+   "views": 7
   },
   "62": {
    "date": "2026-12-16T12:42:41",
    "text": "🇺🇿 🗑 Toshkentda chiqindi tashish narxi 11 200 so'mga oshadi 2027-yil 1-yanvardan Toshkentd",
-   "views": 6
+   "views": 7
+  },
+  "63": {
+   "date": "2026-12-16T15:21:42",
+   "text": "🇺🇿 📱 Raqamni my.gov.uz orqali boshqaga o'tkazish mumkin bo'ladi Raqamni ota-ona, er-xotin,",
+   "views": 1
+  },
+  "64": {
+   "date": "2026-12-16T15:21:47",
+   "text": "🇺🇿 🌙 Kun yangiliklari ⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi 📈 Narxlar ",
+   "views": 1
   }
  },
  "recent_stories": [
@@ -4470,6 +4524,10 @@
   [
    1797430548,
    560
+  ],
+  [
+   1797434514,
+   570
   ]
  ]
 }
