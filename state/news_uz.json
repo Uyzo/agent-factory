@@ -168,6 +168,7 @@
    "community_tips": 2,
    "drafts": 3,
    "ig_posts": 2,
+   "left": 1,
    "members": 32,
    "published": 4,
    "views": 27
@@ -1624,6 +1625,11 @@
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel): ⚡️ Газа стало на 12% меньше: в регионах ввели лимиты",
    "ts": 1797391837
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797391901
   }
  ],
  "goals": {
