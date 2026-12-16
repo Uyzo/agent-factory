@@ -165,8 +165,11 @@
    "views": 189
   },
   "2026-12-16": {
+   "community_tips": 1,
    "drafts": 3,
+   "ig_posts": 1,
    "members": 32,
+   "published": 1,
    "views": 27
   }
  },
@@ -833,19 +836,26 @@
    "title": "☀️ Доброе утро, Ташкент!"
   },
   "Утро-2026-12-16": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 148,
-   "admin_photo_msg": 147,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 150,
+   "channel_msg_id": 52,
    "cover": [
     "Доброе утро, Узбекистан!"
    ],
    "created": 1797386511.0416672,
    "id": "Утро-2026-12-16",
+   "ig": {
+    "id": "18136628993509371",
+    "kind": "reel",
+    "link": "https://www.instagram.com/reel/Dg_ooKrhohp/",
+    "ts": 1797391622.9542546
+   },
    "link": "#",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADk2sh8Q-7JUVlGzCJpL2ZYtTejnDtAAKOLWsbqykQScNAFDiMaJVlAQADAgADeQADPQQ",
+   "published": 1797391535.6819406,
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n🌤 <b>Toshkent:</b> hozir -4,2°, kunduzi +1,2° gacha, tunda -4,4° gacha, o'zgaruvchan bulut, yog'insiz. Iliq kiyining!\n💵 <b>MB kursi:</b> USD 12 213,08 so'm ▲14,5; EUR 13 107,08 so'm ▼13,71; RUB 147,66 so'm ▲0,97\n🔌 <b>Uzilishlar:</b> Sergeli tumanida 10 mingdan ortiq oila kun bo'yi gazsiz qoladi — <a href=\"https://podrobno.uz/cat/proisshestviya/bolee-10-tysyach-semey-v-sergeli-na-ves-den-ostanutsya-bez-gaza/\">batafsil</a>\nXayrli kun, toshkentliklar! ❤️\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n🌤 <b>Ташкент:</b> сейчас -4,2°, днём до +1,2°, ночью до -4,4°, переменная облачность, без осадков. Одевайтесь тепло!\n💵 <b>Курс ЦБ:</b> USD 12 213,08 сум ▲14,5; EUR 13 107,08 сум ▼13,71; RUB 147,66 сум ▲0,97\n🔌 <b>Отключения:</b> более 10 тысяч семей в Сергели весь день без газа — <a href=\"https://podrobno.uz/cat/proisshestviya/bolee-10-tysyach-semey-v-sergeli-na-ves-den-ostanutsya-bez-gaza/\">подробнее</a>\nХорошего дня, ташкентцы! ❤️\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -1562,6 +1572,21 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ☀️ Доброе утро, Узбекистан!",
    "ts": 1797386512
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1797391536
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1797391536
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel): ☀️ Доброе утро, Узбекистан!",
+   "ts": 1797391623
   }
  ],
  "goals": {
@@ -1621,7 +1646,7 @@
    "2026-12-16": 81
   },
   "media": 7,
-  "posts": 6,
+  "posts": 7,
   "username": "uz_life_today"
  },
  "last_collect": 1797386433.210886,
@@ -1922,6 +1947,14 @@
    "score": 10,
    "title": "📌 Приветственный пост",
    "ts": 1797353320.2608242
+  },
+  {
+   "id": "Утро-2026-12-16",
+   "msg_id": 52,
+   "rubric": "Утро",
+   "score": 9,
+   "title": "☀️ Доброе утро, Узбекистан!",
+   "ts": 1797391535.6819427
   }
  ],
  "posts_stats": {
