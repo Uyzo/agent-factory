@@ -249,6 +249,7 @@
          font-weight: 600; margin: 4px 6px 4px 0; box-shadow: 0 0 16px rgba(51,140,237,.4); }
   .btn.ghost { background: transparent; color: var(--text-primary); border: 1px solid var(--line-hot); box-shadow: none; }
 </style>
+<link rel="stylesheet" href="apps.css">
 </head>
 <body>
 <header>
@@ -256,7 +257,7 @@
   <div class="tabs">
     <button class="tab on" data-dept="news">📰 Новости UZ</button>
     <button class="tab" data-dept="series">🎬 Сериалы</button>
-    <span class="tab">📱 Приложения <small>скоро</small></span>
+    <button class="tab" data-dept="apps">📱 Приложения</button>
   </div>
   <div class="live"><span class="pulse"></span><span id="updated">загрузка…</span><span class="clock" id="clock">--:--:--</span></div>
 </header>
@@ -341,6 +342,7 @@
 <div class="cab" id="cab"><div class="cab-in" id="cab-in"></div></div>
 <div class="tip" id="tip"></div>
 
+<script src="apps.js"></script>
 <script>
 const STATE_URL = "https://raw.githubusercontent.com/Uyzo/agent-factory/main/state/news_uz.json";
 const BOT = "tashkent_life_today_bot";
