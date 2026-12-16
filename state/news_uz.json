@@ -165,11 +165,11 @@
    "views": 189
   },
   "2026-12-16": {
-   "community_tips": 1,
+   "community_tips": 2,
    "drafts": 3,
-   "ig_posts": 1,
+   "ig_posts": 2,
    "members": 32,
-   "published": 1,
+   "published": 4,
    "views": 27
   }
  },
@@ -263,18 +263,26 @@
    "text": "🇺🇿 <b>🌤 Toshkentda yangi hafta boshida ob-havo qanday bo'ladi?</b>\nMaterial sarlavhasiga ko'ra, gap Toshkentda yangi hafta boshidagi ob-havo prognozi haqida ketmoqda, biroq yuborilgan matnda prognozning o'zi keltirilmagan. Aniq ma'lumot uchun rasmiy ob-havo xizmatlarini kuzatib boring.\n\n🇷🇺 <b>🌤 Какая погода ожидается в Ташкенте в начале недели?</b>\nСогласно заголовку материала, речь идёт о прогнозе погоды в Ташкенте на начало новой недели, однако в присланном тексте сам прогноз не приведён. Для точных данных следите за сообщениями официальных метеослужб.\n\n🔗 <a href=\"https://upl.uz/pogoda/69033-news.html\">Manba / Источник: UPL</a>\n📲 @tashkent_life_today"
   },
   "30c379961bf5": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 142,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 154,
+   "channel_msg_id": 55,
    "cover": [
     "GAZ 12% KAMAYDI",
     "ГАЗА СТАЛО НА 12% МЕНЬШЕ"
    ],
    "created": 1797355897.1967876,
    "id": "30c379961bf5",
+   "ig": {
+    "id": "17884439013632327",
+    "kind": "reel",
+    "link": "https://www.instagram.com/reel/Dg_pCQ1PSf4/",
+    "ts": 1797391836.582848
+   },
    "link": "https://www.gazeta.uz/ru/2026/12/15/gas-deficit/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADjmsheXl3cT71BS0Y-yIDUkuXDPLDAAK1KWsbFP8RSdMoMRHNCcQ3AQADAgADeQADPQQ",
+   "published": 1797391729.6963565,
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>⚡️ Gaz 12% kamaydi: viloyatlarga limit qo'yildi</b>\nIchki bozorga gaz 12% ga kamaydi, gazga ulangan xonadonlar esa deyarli 200 ming taga oshdi. Har bir viloyatga limit qo'yildi, avval gaz aholiga beriladi.\n\n🇷🇺 <b>⚡️ Газа стало на 12% меньше: в регионах ввели лимиты</b>\nГаза для рынка стало на 12% меньше, а подключённых домов за год прибавилось почти 200 тысяч. Каждому региону ввели лимит, людям газ дают в первую очередь.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/15/gas-deficit/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "⚡️ Газа стало на 12% меньше: в регионах ввели лимиты"
   },
@@ -409,8 +417,9 @@
    "title": "🌨 Морозная ночь и тёплый день: погода в Узбекистане 15 декабря"
   },
   "8799c4eb3d7c": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 144,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 152,
+   "channel_msg_id": 54,
    "cover": [
     "MOSKVADA MAOSH TO'LANMOQDA",
     "В МОСКВЕ ПЛАТЯТ ДОЛГИ"
@@ -419,8 +428,9 @@
    "id": "8799c4eb3d7c",
    "link": "https://podrobno.uz/cat/obchestvo/v-moskve-nachali-vyplachivat-dolgi-po-zarplate-uzbekistanskim-stroitelyam-video/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADkGsh8QxqCY8izSCJ-NQbtPPTIGcBAAKLLWsbqykQSW6Wg_-_qeCXAQADAgADeQADPQQ",
+   "published": 1797391727.106254,
    "score": 7,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>💸 Moskvada o'zbek qurilochilarga oylik to'lana boshladi</b>\nMoskvadagi qurilish obyektida bir necha oy maosh olmagan o'zbekistonliklarga qarzni to'lash boshlandi. Ish beruvchi hafta oxirigacha to'liq hisob-kitob qilishga va'da berdi. Agentlik masalani nazoratda ushlab turadi.\n\n🇷🇺 <b>💸 В Москве начали платить долги узбекским строителям</b>\nНа стройке в Москве работникам из Узбекистана несколько месяцев не платили зарплату. Работодатель пообещал рассчитаться со всеми до конца недели, а ведомство будет следить за ситуацией. Если задержали деньги, звоните 1282.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-moskve-nachali-vyplachivat-dolgi-po-zarplate-uzbekistanskim-stroitelyam-video/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "💸 В Москве начали платить долги узбекским строителям"
   },
@@ -548,8 +558,9 @@
    "title": "🛂 Суд США обязал открыть регистрацию на грин-карту DV-2027"
   },
   "ace84927ee7f": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 146,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 151,
+   "channel_msg_id": 53,
    "cover": [
     "YANGI BOEING SAMOLYOTLARI",
     "НОВЫЕ BOEING ДЛЯ УЗБЕКИСТАНА"
@@ -558,9 +569,10 @@
    "id": "ace84927ee7f",
    "link": "https://kun.uz/ru/news/2026/12/14/uzbekistan-planiruet-realizovat-novye-proekty-s-ssha-na-33-mlrd-64687",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADkmsh8Q7mX_NhLSPgFT6Ajkwr7g5UAAKNLWsbqykQSUH3xDDpu8beAQADAgADeQADPQQ",
+   "published": 1797391724.4678853,
    "rubric": "Авиация",
    "score": 6,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>✈️ AQSh bilan $33 mlrd paketda yangi Boeing samolyotlari</b>\nUzbekiston va AQSh Mayamida $33 mlrd qiymatli loyihalar paketini tayyorladi, unda yangi Boeing samolyotlari bor. Muddati va sonini hali aytishmadi.\n\n🇷🇺 <b>✈️ Новые Boeing для Узбекистана: сделки с США на $33 млрд</b>\nВ пакете на $33 млрд, который Узбекистан и США подготовили в Майами, есть новые самолеты Boeing. Сроки и количество пока не назвали.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/14/uzbekistan-planiruet-realizovat-novye-proekty-s-ssha-na-33-mlrd-64687\">Kun.uz</a>\n✈️ Больше об авиации — @Tashkent_SkyNews\n📲 @uz_life_today",
    "title": "✈️ Новые Boeing для Узбекистана: сделки с США на $33 млрд"
   },
@@ -1587,6 +1599,31 @@
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel): ☀️ Доброе утро, Узбекистан!",
    "ts": 1797391623
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ✈️ Новые Boeing для Узбекистана: сделки с США на $33 млрд",
+   "ts": 1797391724
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 💸 В Москве начали платить долги узбекским строителям",
+   "ts": 1797391727
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⚡️ Газа стало на 12% меньше: в регионах ввели лимиты",
+   "ts": 1797391730
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: ⚡️ Газа стало на 12% меньше: в регионах ввели лимиты",
+   "ts": 1797391730
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel): ⚡️ Газа стало на 12% меньше: в регионах ввели лимиты",
+   "ts": 1797391837
   }
  ],
  "goals": {
@@ -1646,7 +1683,7 @@
    "2026-12-16": 81
   },
   "media": 7,
-  "posts": 7,
+  "posts": 8,
   "username": "uz_life_today"
  },
  "last_collect": 1797386433.210886,
@@ -1955,6 +1992,30 @@
    "score": 9,
    "title": "☀️ Доброе утро, Узбекистан!",
    "ts": 1797391535.6819427
+  },
+  {
+   "id": "ace84927ee7f",
+   "msg_id": 53,
+   "rubric": "Авиация",
+   "score": 6,
+   "title": "✈️ Новые Boeing для Узбекистана: сделки с США на $33 млрд",
+   "ts": 1797391724.4678879
+  },
+  {
+   "id": "8799c4eb3d7c",
+   "msg_id": 54,
+   "rubric": null,
+   "score": 7,
+   "title": "💸 В Москве начали платить долги узбекским строителям",
+   "ts": 1797391727.1062562
+  },
+  {
+   "id": "30c379961bf5",
+   "msg_id": 55,
+   "rubric": null,
+   "score": 9,
+   "title": "⚡️ Газа стало на 12% меньше: в регионах ввели лимиты",
+   "ts": 1797391729.6963584
   }
  ],
  "posts_stats": {
