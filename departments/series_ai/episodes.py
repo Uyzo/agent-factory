@@ -209,8 +209,9 @@ def rework(card, text, here):
     if text.lower().startswith(("/img", "/pic")):
         nums = {int(x) for x in re.findall(r"\d+", text)}
         if nums:
-            card["redraw"] = sorted(nums)
             studio.say(here, f"🎨 Перерисовываю кадр(ы) {', '.join(map(str, sorted(nums)))} — 1–2 минуты.")
+            redraw_in_place(card, sorted(nums), here)
+            return
         else:
             card["frames"] = None
             studio.say(here, "🎨 Перерисовываю все кадры — 3–5 минут.")
@@ -263,6 +264,44 @@ def fix_frame(card, n, text, here):
             "faces over hands, no food or cutlery near the mouth, no text. Answer in English, 1-2 sentences.",
             f"Scene (Russian): {sc['shot']}\nCurrent prompt: {sc['image_prompt']}\nProducer's wish (Russian): {wish}",
             FIX, st.month_cost(s))["image_prompt"]
-    card["redraw"] = [n + 1]
-    drop(card)
-    send(card)
+    redraw_in_place(card, [n + 1], here)
+
+
+def redraw_in_place(card, nums, here):
+    """Перерисовать только указанные кадры — заменить картинку прямо в альбоме, остальное не трогать."""
+    s, c = studio.state(), studio.cfg()
+    cast = s.get("cast", {}).get(card["series"], [])
+    img_cfg = c.get("images", {})
+    msg_of = {n: int(mid) for mid, n in (card.get("album_map") or {}).items()}
+    frames = list(card.get("frames") or []) + [None] * len(card["ep"]["scenes"])
+    done, missing = [], []
+    for num in nums:
+        n = num - 1
+        if not 0 <= n < len(card["ep"]["scenes"][:10]):
+            continue
+        if n not in msg_of:  # этого кадра нет в альбоме — придётся прислать серию заново
+            missing.append(num)
+            continue
+        img = frame(card["ep"]["scenes"][n], cast, img_cfg)
+        if not img:
+            studio.say(here, f"⚠️ Кадр {num} не получился — попробуйте ещё раз.")
+            continue
+        chat, _ = tg.split(card["chat"])
+        cap = f"Кадр {num}. {card['ep']['scenes'][n]['shot']}"[:1000]
+        r = requests.post(f"https://api.telegram.org/bot{tg.TOKEN}/editMessageMedia",
+                          data={"chat_id": chat, "message_id": msg_of[n],
+                                "media": json.dumps({"type": "photo", "media": "attach://f", "caption": cap},
+                                                    ensure_ascii=False)},
+                          files={"f": ("f.jpg", img, "image/jpeg")}, timeout=120).json()
+        if not r.get("ok"):
+            raise RuntimeError(f"Telegram editMessageMedia: {r.get('description')}")
+        frames[n] = r["result"]["photo"][-1]["file_id"]
+        done.append(num)
+    card["frames"] = frames[:len(card["ep"]["scenes"][:10])]
+    if missing:
+        card["redraw"] = missing
+        drop(card)
+        send(card)
+    elif done:
+        studio.say(here, f"✅ Кадр {', '.join(map(str, done))} перерисован — смотрите в альбоме выше, "
+                         f"остальные кадры не менялись.")
