@@ -57,6 +57,18 @@ def send(chat_id, text, buttons=None, preview=True, image_url=None):
 CAPTION_LIMIT = 1024  # лимит подписи к фото у ботов
 
 
+def send_video(chat_id, video, caption=""):
+    chat, thread = split(chat_id)
+    data = {"chat_id": chat, "caption": caption, "parse_mode": "HTML", "supports_streaming": "true"}
+    if thread:
+        data["message_thread_id"] = thread
+    r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendVideo", data=data,
+                      files={"video": ("reel.mp4", video, "video/mp4")}, timeout=120).json()
+    if not r.get("ok"):
+        raise RuntimeError(f"Telegram sendVideo: {r.get('description')}")
+    return r["result"]
+
+
 def send_post(chat_id, text, photo=None, buttons=None, meta=None):
     """Пост с картинкой (bytes или file_id) или без.
     Возвращает (id сообщения с кнопками, file_id картинки).

@@ -50,6 +50,8 @@ HELP = ("🏭 <b>Фабрика агентов</b>\n"
         "/rubric — пост рубрики (например, «Авиация») прямо сейчас\n"
         "/morning, /evening, /weekend — утренняя сводка, дайджест дня, «Выходные» сейчас\n"
         "/welcome — приветственный пост (после публикации закрепится)\n"
+        "/reel — пробный ролик для Instagram из последнего поста (только посмотреть)
+"
         "/tasks — задачи по росту с дедлайнами (сами приходят каждый день в 11:00)\n"
         "/hub — (в группе с темами) сделать её редакцией: черновики, вышедшие, агенты — по темам\n"
         "/studio — (в другой группе с темами) сделать её «🎬 Студией сериалов»; /series — идеи сериалов\n"
@@ -455,6 +457,9 @@ def handle_update(upd, bot, states, cfgs):
     elif cmd == "/rubric":
         FORCED["rubric"] = True
         tg.send(here, "🗂 Готовлю пост рубрики — пришлю черновик через 1–3 минуты.")
+    elif cmd == "/reel":
+        FORCED["reelpreview"] = True
+        tg.send(here, "🎬 Собираю пробный ролик из последнего поста — пришлю в «Руководитель» через 2–3 минуты (в Instagram не уходит).")
     elif cmd == "/tasks":
         FORCED["tasks"] = True
         tg.send(here, "⏰ Собираю задачи — пришлю в тему «🌱 Рост» через минуту.")
@@ -477,10 +482,29 @@ def handle_update(upd, bot, states, cfgs):
                     st.month_cost(states[dept]))
 
 
+def reel_preview(cfg, s):
+    """Собирает ролик v3 из последнего опубликованного поста и шлёт его в «Руководитель» (не в Instagram)."""
+    s["reel_preview"] = 3  # один раз на версию, даже если не вышло — без бесконечных повторов
+    d = max((x for x in s.get("drafts", {}).values() if x.get("status") == "published" and x.get("photo")),
+            key=lambda x: x.get("published", 0), default=None)
+    if not d:
+        return
+    from factory import reels
+    prompt = d.get("image_prompt") or f"Photorealistic news illustration about: {d.get('title', '')}, Uzbekistan"
+    try:
+        video = reels.make(hosting._bytes(d["photo"]), prompt, d.get("title", ""),
+                           d.get("ru_text") or (d.get("cover") or [""])[-1], cfg["instagram"].get("reel_cta", ""))
+        tg.send_video(room("manager"), video, f"🎬 Пробный ролик v3 для Instagram (не опубликован): {tg.esc(d.get('title', ''))}")
+    except Exception as e:
+        tg.send(room("errors"), tg.esc(redact(f"Пробный ролик v3 не собрался: {e}"))[:500])
+
+
 def run_agents(dept, cfg, s):
     """Агент роста (раз в неделю / /growth), недельный отчёт (/report) и итог дня (вечером / /day)."""
     cost = st.month_cost(s)
     jobs = []
+    if HUB and ("reelpreview" in FORCED or s.get("reel_preview") != 3):  # пробный ролик v3 — только в редакцию
+        jobs.append(("publisher", lambda: reel_preview(cfg, s)))
     g = cfg.get("growth", {})
     if g.get("enabled"):
         due = time.time() - s.setdefault("growth", {}).get("last_run", 0) >= g.get("every_days", 7) * 86400
