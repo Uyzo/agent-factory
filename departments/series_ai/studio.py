@@ -201,6 +201,13 @@ def tick():
             save()
     except Exception as e:
         print(f"[error] студия, досылка: {e}")
+    try:
+        if state().get("hub"):
+            from departments.series_ai import episodes
+            episodes.retry_frames()
+            save()
+    except Exception as e:
+        print(f"[error] студия, дорисовка кадров: {e}")
 
 
 def handles(upd):

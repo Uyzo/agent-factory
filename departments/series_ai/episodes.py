@@ -194,6 +194,10 @@ def send(card):
     card["frames"] = frames
     note = ("\n\n<i>Ответьте (reply) на сценарий пожеланием — перепишу · /img 3 — перерисую кадр 3 "
             "(можно несколько: /img 2 5) · /img — все кадры · или ответьте прямо на картинку, что исправить</i>")
+    if not have:
+        card["frames_try"] = time.time()
+        note += ("\n\n⚠️ <b>Кадры не нарисовались</b> — похоже, на сегодня закончился бесплатный лимит художника "
+                 "(обновляется в 05:00 по Ташкенту). Дорисую сам, когда лимит вернётся, и пришлю серию с кадрами.")
     buttons = [[{"text": "✅ Снимаем", "callback_data": f"st:eok:{card['id']}"},
                 {"text": "🔄 Переписать", "callback_data": f"st:ere:{card['id']}"}]]
     card["admin_msg_id"] = studio._retry(tg.send, where, render(card) + note, buttons)["message_id"]
@@ -436,3 +440,21 @@ def decide_season(action, card, here):
     studio._retry(tg.send, studio.room("showrunner"),
                   f"📜 План сезона «{tg.esc(card['series'])}» утверждён. Серии пишутся по нему:",
                   ep_button(i, card["series"], next_number(card["series"])))
+
+
+def retry_frames():
+    """Серии без кадров (кончился дневной лимит художника) — раз в 2 часа пробуем дорисовать."""
+    s, c = studio.state(), studio.cfg()
+    cast_of = s.get("cast", {})
+    for card in list(s.get("drafts", {}).values()):
+        if (card.get("kind") != "episode" or card["status"] != "pending" or not card.get("admin_msg_id")
+                or any(card.get("frames") or []) or time.time() - card.get("frames_try", 0) < 7200):
+            continue
+        card["frames_try"] = time.time()
+        test = frame(card["ep"]["scenes"][0], cast_of.get(card["series"], []), c.get("images", {}))
+        if not test:  # лимит ещё не вернулся
+            continue
+        drop(card)
+        card["frames"] = None
+        send(card)
+        studio.say(studio.room("showrunner"), f"🎨 Дорисовал кадры серии {card['number']} — смотрите в «🎬 Серии на проверку».")
