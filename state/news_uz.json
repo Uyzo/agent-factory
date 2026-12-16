@@ -169,9 +169,9 @@
    "drafts": 3,
    "ig_posts": 2,
    "left": 2,
-   "members": 32,
+   "members": 30,
    "published": 4,
-   "views": 27
+   "views": 74
   }
  },
  "drafts": {
@@ -1639,10 +1639,10 @@
  ],
  "goals": {
   "days_left": 104,
-  "need_per_day": 9.2,
+  "need_per_day": 9.3,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 32,
+  "subscribers_now": 30,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -1687,13 +1687,13 @@
   "nudge_day": "2026-12-15"
  },
  "ig": {
-  "checked": 1797390936.541091,
+  "checked": 1797395437.7250893,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
    "2026-12-16": 81
   },
-  "media": 7,
+  "media": 9,
   "posts": 8,
   "username": "uz_life_today"
  },
@@ -1846,10 +1846,14 @@
   [
    1797390935,
    32
+  ],
+  [
+   1797395436,
+   30
   ]
  ],
  "metrics": {
-  "last": 1797390934.296126
+  "last": 1797395435.6372757
  },
  "posts": [
   {
@@ -2126,12 +2130,12 @@
   "34": {
    "date": "2026-12-14T16:15:40",
    "text": "🇺🇿 🌙 Kun yangiliklari 🗓 Yangi yil bayramlarida kim 4 kun dam oladi? 💵 Dollar kursi 12 200 ",
-   "views": 6
+   "views": 7
   },
   "35": {
    "date": "2026-12-15T03:18:30",
    "text": "🇺🇿 ☀️ Xayrli tong, Toshkent! 🌡 Hozir -4.6°C, kunduzi 4.1°C gacha, tunda -4.9°C gacha. Bulu",
-   "views": 4
+   "views": 5
   },
   "36": {
    "date": "2026-12-15T03:50:35",
@@ -2151,22 +2155,22 @@
   "39": {
    "date": "2026-12-15T08:18:35",
    "text": "🇺🇿 🚦 Toshkentda 3 ta markaziy ko‘chada 12 yanvargacha avtomobil harakati cheklanadi 14 dek",
-   "views": 4
+   "views": 6
   },
   "40": {
    "date": "2026-12-15T08:18:50",
    "text": "🇺🇿 ⛽ Hududlarga gaz iste'moli limitlari belgilandi Bu yil ilk bor hududlar kesimida gaz is",
-   "views": 8
+   "views": 9
   },
   "41": {
    "date": "2026-12-15T11:17:32",
    "text": "🇺🇿 🛂 AQŞ sudi grin-karta lotereyasi ro'yxatini ochishni buyurdi AQŞ federal sudi Davlat de",
-   "views": 8
+   "views": 9
   },
   "42": {
    "date": "2026-12-15T11:17:33",
    "text": "🇺🇿 🛂 Ummon: o'zbekistonliklar uchun 30 kungacha vizasiz rejim Ummon va O'zbekiston bitim i",
-   "views": 10
+   "views": 12
   },
   "43": {
    "date": "2026-12-15T14:39:32",
@@ -2176,27 +2180,47 @@
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 56
+   "views": 66
   },
   "45": {
    "date": "2026-12-15T14:39:38",
    "text": "🇺🇿 🏠 Bolalarga zo'ravonlik: murojaatlarning har uchinchisi oilada Bolalarga zo'ravonlik bo",
-   "views": 22
+   "views": 23
   },
   "46": {
    "date": "2026-12-15T15:24:37",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚧 Markazda uchta ko'chada deyarli oy davomida harakat cheklanadi 🏷 T",
-   "views": 25
+   "views": 26
   },
   "50": {
    "date": "2026-12-15T16:48:40",
    "text": "🇺🇿 👋 UZ Life Today'ga xush kelibsiz! O'zbekistondagi eng muhim yangiliklar — qisqa va tush",
-   "views": 16
+   "views": 17
   },
   "51": {
    "date": "2026-12-15T16:48:40",
    "text": "UZ Life Today · Новости Узбекистана pinned a photo",
    "views": 0
+  },
+  "52": {
+   "date": "2026-12-16T03:25:35",
+   "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌤 Toshkent: hozir -4,2°, kunduzi +1,2° gacha, tunda -4,4° ",
+   "views": 6
+  },
+  "53": {
+   "date": "2026-12-16T03:28:44",
+   "text": "🇺🇿 ✈️ AQSh bilan $33 mlrd paketda yangi Boeing samolyotlari Uzbekiston va AQSh Mayamida $3",
+   "views": 5
+  },
+  "54": {
+   "date": "2026-12-16T03:28:46",
+   "text": "🇺🇿 💸 Moskvada o'zbek qurilochilarga oylik to'lana boshladi Moskvadagi qurilish obyektida b",
+   "views": 7
+  },
+  "55": {
+   "date": "2026-12-16T03:28:49",
+   "text": "🇺🇿 ⚡️ Gaz 12% kamaydi: viloyatlarga limit qo'yildi Ichki bozorga gaz 12% ga kamaydi, gazga",
+   "views": 8
   }
  },
  "recent_stories": [
@@ -3450,6 +3474,10 @@
   [
    1797390936,
    414
+  ],
+  [
+   1797395437,
+   461
   ]
  ]
 }
