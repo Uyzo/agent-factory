@@ -206,7 +206,7 @@
   "2026-12-17": {
    "drafts": 3,
    "members": 30,
-   "views": 8
+   "views": 13
   }
  },
  "drafts": {
@@ -2431,7 +2431,7 @@
   "nudge_day": "2026-12-16"
  },
  "ig": {
-  "checked": 1797478237.471477,
+  "checked": 1797482734.1019304,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -2684,10 +2684,14 @@
   [
    1797478236,
    30
+  ],
+  [
+   1797482732,
+   30
   ]
  ],
  "metrics": {
-  "last": 1797478235.5417516
+  "last": 1797482731.5885868
  },
  "posts": [
   {
@@ -3086,7 +3090,7 @@
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 96
+   "views": 97
   },
   "45": {
    "date": "2026-12-15T14:39:38",
@@ -3151,22 +3155,22 @@
   "60": {
    "date": "2026-12-16T12:42:33",
    "text": "🇺🇿 🏜 Surxondaryoda Qizil kanyon: Marsga o'xshash manzara Baysun yaqinidagi Qizil kanyon Ma",
-   "views": 10
+   "views": 11
   },
   "61": {
    "date": "2026-12-16T12:42:39",
    "text": "🇺🇿 ⛽ Samarqandda yashirin bunkerda 27 tonna gaz o'g'irlandi Guruh aholiga mo'ljallangan ba",
-   "views": 9
+   "views": 10
   },
   "62": {
    "date": "2026-12-16T12:42:41",
    "text": "🇺🇿 🗑 Toshkentda chiqindi tashish narxi 11 200 so'mga oshadi 2027-yil 1-yanvardan Toshkentd",
-   "views": 9
+   "views": 10
   },
   "63": {
    "date": "2026-12-16T15:21:42",
    "text": "🇺🇿 📱 Raqamni my.gov.uz orqali boshqaga o'tkazish mumkin bo'ladi Raqamni ota-ona, er-xotin,",
-   "views": 7
+   "views": 8
   },
   "64": {
    "date": "2026-12-16T15:21:47",
@@ -4869,6 +4873,10 @@
   [
    1797478237,
    594
+  ],
+  [
+   1797482733,
+   599
   ]
  ]
 }
