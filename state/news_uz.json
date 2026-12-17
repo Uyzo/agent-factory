@@ -2452,11 +2452,16 @@
    "agent": "publisher",
    "text": "отклонено: ⛽ Газ на заправках: режим теперь решают регионы",
    "ts": 1797485071
+  },
+  {
+   "agent": "growth",
+   "text": "напомнил о задачах: не отправлено 5, молчат 0",
+   "ts": 1797488134
   }
  ],
  "goals": {
   "days_left": 103,
-  "need_per_day": 9.3,
+  "need_per_day": 9.4,
   "new_per_day": 10,
   "posts_per_day": 3,
   "subscribers_now": 30,
@@ -2561,7 +2566,7 @@
    "45": "Tashkent_SkyNews",
    "47": "Tashkent_SkyNews"
   },
-  "nudge_day": "2026-12-16"
+  "nudge_day": "2026-12-17"
  },
  "ig": {
   "checked": 1797486336.07661,
