@@ -159,6 +159,12 @@ instagram:
   cta: "📲 Все новости Узбекистана — в Telegram: t.me/uz_life_today (ссылка в шапке профиля)"
   hashtags: ["#узбекистан", "#uzbekistan", "#ozbekiston", "#новостиузбекистана", "#ташкент", "#tashkent", "#yangiliklar"]
 
+# 🔁 Тот же ролик Reels — ещё в Threads и YouTube Shorts (официальные API). Ключи — в секретах GitHub:
+# THREADS_TOKEN; YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN. Нет ключа — площадка пропускается.
+crosspost:
+  threads: true
+  youtube: true
+
 # 📣 Местные чаты: полезный пост (отключения, цены, дороги…) — бот просит переслать его в 1–2
 # районных чата, пока новость свежая (в тему «🌱 Рост», со сроком). Сам бот в чужие чаты не пишет.
 community:

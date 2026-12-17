@@ -13,7 +13,7 @@ import time
 import requests
 import yaml
 
-from factory import analyst, growth, hosting, images, instagram, llm, metrics, office
+from factory import analyst, crosspost, growth, hosting, images, instagram, llm, metrics, office
 from factory import state as st
 from factory import telegram as tg
 try:  # 🎬 Студия сериалов; её поломка не должна останавливать новости
@@ -287,6 +287,9 @@ def auto_instagram(cfg, s, draft, photo):
                            if link else status_button("✅ Опубликовано · 📸 в Instagram"))
     except Exception as e:
         report_error(s, RuntimeError(f"Instagram: {e}"))
+        return
+    for e in crosspost.publish(cfg, s, draft):  # тот же ролик — в Threads и YouTube Shorts
+        report_error(s, e)
 
 
 def handle_updates(states, cfgs):
@@ -362,6 +365,8 @@ def handle_update(upd, bot, states, cfgs):
                 tg.set_buttons(dchat(draft), draft["admin_msg_id"],
                                status_button("✅ Опубликовано") + [[{"text": "📸 В Instagram — открыть", "url": link}]]
                                if link else status_button("✅ Опубликовано · 📸 в Instagram"))
+                for err in crosspost.publish(cfgs[d], states[d], draft):  # и в Threads / YouTube Shorts
+                    tg.send(here, f"🔁 Не ушло в Threads/YouTube: {tg.esc(redact(str(err))[:300])}")
             except Exception as e:
                 tg.set_buttons(dchat(draft), draft["admin_msg_id"], published_buttons(d, cfgs[d], draft))
                 tg.send(here, f"📸 Instagram не принял пост: {tg.esc(redact(str(e))[:300])}")
