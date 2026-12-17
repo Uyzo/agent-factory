@@ -208,7 +208,7 @@
    "community_tips": 2,
    "drafts": 9,
    "joined": 48,
-   "left": 1,
+   "left": 2,
    "members": 78,
    "published": 6,
    "rejected": 2,
@@ -2845,6 +2845,11 @@
    "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797499118
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797499183
   }
  ],
  "goals": {
