@@ -2497,6 +2497,7 @@
    },
    "my_tash": {
     "created": 1797447814.9388285,
+    "deadline": 1797516000.2798042,
     "dialog": [],
     "members": 9983,
     "msg_id": 189,
@@ -2507,6 +2508,7 @@
    },
    "tashkent_gogo": {
     "created": 1797447815.680729,
+    "deadline": 1797516000.2798042,
     "dialog": [],
     "members": 12909,
     "msg_id": 191,
@@ -2517,6 +2519,7 @@
    },
    "tashkent_segodnya": {
     "created": 1797447815.337517,
+    "deadline": 1797516000.2798042,
     "dialog": [],
     "members": 59544,
     "msg_id": 190,
@@ -2527,6 +2530,7 @@
    },
    "tashkenttodayuz": {
     "created": 1797447820.0758858,
+    "deadline": 1797516000.2798042,
     "dialog": [],
     "members": 14086,
     "msg_id": 192,
@@ -2537,6 +2541,7 @@
    },
    "tashkentvokrug": {
     "created": 1797447814.5790315,
+    "deadline": 1797516000.2798042,
     "dialog": [],
     "members": 2335,
     "msg_id": 188,
