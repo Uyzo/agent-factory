@@ -209,7 +209,7 @@
    "members": 30,
    "published": 3,
    "rejected": 2,
-   "views": 13
+   "views": 27
   }
  },
  "drafts": {
@@ -2559,7 +2559,7 @@
   "nudge_day": "2026-12-16"
  },
  "ig": {
-  "checked": 1797482734.1019304,
+  "checked": 1797486336.07661,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -2816,10 +2816,14 @@
   [
    1797482732,
    30
+  ],
+  [
+   1797486334,
+   30
   ]
  ],
  "metrics": {
-  "last": 1797482731.5885868
+  "last": 1797486333.9049973
  },
  "posts": [
   {
@@ -3322,12 +3326,27 @@
   "63": {
    "date": "2026-12-16T15:21:42",
    "text": "🇺🇿 📱 Raqamni my.gov.uz orqali boshqaga o'tkazish mumkin bo'ladi Raqamni ota-ona, er-xotin,",
-   "views": 8
+   "views": 9
   },
   "64": {
    "date": "2026-12-16T15:21:47",
    "text": "🇺🇿 🌙 Kun yangiliklari ⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi 📈 Narxlar ",
-   "views": 8
+   "views": 9
+  },
+  "65": {
+   "date": "2026-12-17T05:22:37",
+   "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -5.7°C, kunduzi 5.7°C gacha, tunda -6.3",
+   "views": 4
+  },
+  "66": {
+   "date": "2026-12-17T05:23:33",
+   "text": "🇺🇿 📈 Inflyatsiya kutilmasi 9% ga yetdi, o'zgarmadi Markaziy bank noyabr so'rovida aholi va",
+   "views": 4
+  },
+  "67": {
+   "date": "2026-12-17T05:23:36",
+   "text": "🇺🇿 ⚡️ Chiqindi qarzi: elektr cheklovlari to'xtatildi Chiqindi olish xizmati uchun qarzi bo",
+   "views": 4
   }
  },
  "recent_stories": [
@@ -5070,6 +5089,10 @@
   [
    1797482733,
    599
+  ],
+  [
+   1797486335,
+   613
   ]
  ]
 }
