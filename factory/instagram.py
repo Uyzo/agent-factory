@@ -150,14 +150,15 @@ def publish(cfg, s, draft, photo):
         try:
             card = hosting._bytes(photo)
             hook = re.sub(r"^\W+", "", draft.get("title", "")).strip()
-            video = None
+            video, cover_ms, made = None, None, {}
             if draft.get("image_prompt"):
                 try:  # v3: три сцены, переходы, текст по словам (импорт здесь: сбой модуля не трогает остальное)
                     from factory import reels
                     video = reels.make(card, draft["image_prompt"], hook,
                                        draft.get("ru_text") or (draft.get("cover") or [""])[-1],
                                        ig_cfg.get("reel_cta", ""), ig_cfg.get("voice", ""))
-                    kind_v = "v3"
+                    kind_v, made = "v3", dict(reels.LAST)
+                    cover_ms = made.get("cover_ms")
                 except Exception as e:
                     st.event(s, "publisher", f"ролик v3 не собрался, делаю простой: {str(e)[:160]}")
             if not video:
@@ -166,6 +167,8 @@ def publish(cfg, s, draft, photo):
             if not url:
                 raise RuntimeError("не удалось выложить ролик по публичной ссылке")
             params = dict(media_type="REELS", video_url=url, caption=text, share_to_feed="true")
+            if cover_ms:  # обложка в ленте — кадр с полным заголовком, а не первый кадр со вспышкой
+                params["thumb_offset"] = str(cover_ms)
             if ig_cfg.get("trial"):
                 params["trial_params"] = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
             try:
@@ -194,6 +197,8 @@ def publish(cfg, s, draft, photo):
     draft["ig"] = {"id": media_id, "link": link, "ts": time.time(), "kind": kind}
     if kind != "photo":
         draft["ig"]["video_url"] = url
+        if made:
+            draft["ig"]["made"] = {k: made.get(k) for k in ("voice", "music", "shots")}
     ig = s.setdefault("ig", {})
     ig["posts"] = ig.get("posts", 0) + 1
     st.event(s, "publisher", f"опубликовал в Instagram ({kind}): {draft.get('title', '')}")

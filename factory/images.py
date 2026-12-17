@@ -1,7 +1,10 @@
 """Картинки к постам: ИИ-иллюстрация (Cloudflare Workers AI, бесплатный лимит) + брендовая плашка."""
 import base64
 import io
+import json
 import os
+import time
+import traceback
 
 import requests
 from PIL import Image, ImageDraw, ImageFont
@@ -12,6 +15,10 @@ MODEL = "@cf/black-forest-labs/flux-2-klein-4b"     # качественнее, 
 FALLBACK = "@cf/black-forest-labs/flux-1-schnell"   # запасная, если основная недоступна
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+# Бесплатный лимит Cloudflare общий для всех отделов и обнуляется в 00:00 UTC (05:00 Ташкент).
+# Студия сериалов рисует много — ограничиваем её долю, чтобы новостям и Reels всегда хватало.
+STUDIO_PER_DAY = int(os.environ.get("STUDIO_IMAGES_PER_DAY", "25"))
+USAGE = os.path.join(os.path.dirname(os.path.dirname(__file__)), "state", "_images.json")
 
 
 def available():
@@ -25,12 +32,43 @@ def _font(path, size):
         return ImageFont.load_default()
 
 
+def _who():
+    """Кто рисует: студия сериалов или новости (по тому, откуда вызвали)."""
+    return "studio" if any("series_ai" in f.filename for f in traceback.extract_stack()) else "news"
+
+
+def _usage():
+    day = time.strftime("%Y-%m-%d", time.gmtime())
+    try:
+        with open(USAGE, encoding="utf-8") as f:
+            u = json.load(f)
+    except (OSError, ValueError):
+        u = {}
+    return u if u.get("day") == day else {"day": day}
+
+
+def _count(who):
+    u = _usage()
+    u[who] = u.get(who, 0) + 1
+    try:
+        os.makedirs(os.path.dirname(USAGE), exist_ok=True)
+        with open(USAGE, "w", encoding="utf-8") as f:
+            json.dump(u, f)
+    except OSError:
+        pass
+
+
 def _run(model, **kwargs):
+    who = _who()
+    if who == "studio" and _usage().get("studio", 0) >= STUDIO_PER_DAY:
+        raise RuntimeError(f"дневная доля студии ({STUDIO_PER_DAY} картинок) израсходована — остальной "
+                           f"бесплатный лимит оставлен новостям; продолжим после 05:00 по Ташкенту")
     r = requests.post(f"https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT}/ai/run/{model}",
                       headers={"Authorization": f"Bearer {CF_TOKEN}"}, timeout=120, **kwargs)
     data = r.json()
     if not data.get("success"):
         raise RuntimeError(f"Cloudflare {model}: {data.get('errors')}")
+    _count(who)
     return Image.open(io.BytesIO(base64.b64decode(data["result"]["image"]))).convert("RGB")
 
 
@@ -128,4 +166,18 @@ def make(prompt, cfg, title="", subtitle=""):
         return buf.getvalue()
     except Exception as e:
         print(f"[warn] картинка не получилась: {e}")
-        return None
+        if not title or _who() == "studio":
+            return None
+        try:  # новости без картинки не уходят в Instagram — рисуем простую карточку с заголовком сами
+            img = Image.new("RGB", (1024, 1024))
+            d = ImageDraw.Draw(img)
+            for y in range(1024):
+                k = y / 1023
+                d.line([(0, y), (1024, y)], fill=(int(8 + 10 * k), int(40 + 60 * k), int(70 + 80 * k)))
+            img = brand(headline(img, title, subtitle), cfg.get("brand", ""), cfg.get("label", ""))
+            buf = io.BytesIO()
+            img.save(buf, "JPEG", quality=90)
+            return buf.getvalue()
+        except Exception as e2:
+            print(f"[warn] и простая карточка не получилась: {e2}")
+            return None

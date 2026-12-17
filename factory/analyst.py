@@ -148,6 +148,25 @@ def daily_facts(cfg, s):
         "события_дня": [f"{e['agent']}: {e['text']}" for e in s.get("events", [])
                         if st.today(e["ts"]) == today][-25:],
         "расход_за_месяц_usd": st.month_cost(s).get("usd", 0),
+        "instagram": ig_facts(cfg, s),
+    }
+
+
+def ig_facts(cfg, s):
+    """Instagram для отчётов и чата с агентами: как работает автопостинг и что вышло."""
+    c, ig = cfg.get("instagram", {}), s.get("ig", {})
+    if not c.get("enabled"):
+        return {"подключён": False}
+    done = sorted((d for d in s.get("drafts", {}).values() if d.get("ig")), key=lambda d: d["ig"].get("ts", 0))
+    return {
+        "подключён": True, "аккаунт": "@" + str(ig.get("username") or ""),
+        "подписчиков": ig.get("followers"), "публикаций_всего": ig.get("media"),
+        "как_работает": (f"после публикации в Telegram посты с важностью {c.get('min_score', 0)}+ сами уходят "
+                         f"в Instagram роликом Reels с диктором (до {c.get('max_per_day')} в день); "
+                         f"остальные — кнопкой «Ещё и в Instagram»" if c.get("auto") else "только кнопкой"),
+        "в_instagram_сегодня": st.day(s).get("ig_posts", 0),
+        "последние": [{"тема": d.get("title"), "вид": d["ig"].get("kind"),
+                       "просмотры": (d["ig"].get("stats") or {}).get("views")} for d in done[-6:]],
     }
 
 

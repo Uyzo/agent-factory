@@ -27,6 +27,12 @@ W, H, FPS = 1080, 1920, 30
 BASE = (3.6, 3.6, 3.5)      # длительность сцен, с (растягивается под длину озвучки)
 SHOTS = BASE
 XF = 0.35                   # длительность перехода, с
+LAST = {}                   # что вошло в последний ролик: голос, музыка, кадры, обложка (для отчётов)
+# Своя фоновая музыка, если в assets/music нет треков: ритм 120 BPM + мягкие аккорды (ffmpeg, без скачиваний)
+BED = ("0.5*sin(2*PI*52*mod(t,0.5)*(1+1.5*exp(-25*mod(t,0.5))))*exp(-9*mod(t,0.5))"
+       "+0.05*(sin(2*PI*if(lt(mod(t,4),2),110,87.31)*t)+sin(2*PI*if(lt(mod(t,4),2),220,174.61)*t)"
+       "+sin(2*PI*if(lt(mod(t,4),2),261.63,220)*t)+sin(2*PI*if(lt(mod(t,4),2),329.63,261.63)*t))"
+       "*(0.7+0.3*sin(2*PI*2*t))+0.04*(2*random(0)-1)*exp(-45*mod(t+0.25,0.5))")
 CYAN, YELLOW, WHITE = (0, 181, 226), (255, 205, 40), (255, 255, 255)
 EMOJI = re.compile("[\U00010000-\U0010FFFF☀-➿️‍]")
 
@@ -66,8 +72,10 @@ def _frame(t, hook_lines, caps, cta, total):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     pad = 70
-    if t < s2:                                    # сцена 1: плашка + заголовок по словам
-        a = _ease(t / 0.25)
+    if t < s2:                                    # сцена 1: вспышка, плашка, маркер, заголовок по словам
+        if t < 0.2:                               # белая вспышка в первые доли секунды — «удар», цепляет взгляд
+            d.rectangle((0, 0, W, H), fill=(255, 255, 255, int(255 * (1 - t / 0.2))))
+        a = _ease(t / 0.2)
         f = F[40]
         label = "НОВОСТИ УЗБЕКИСТАНА"
         lw = d.textlength(label, font=f)
@@ -77,8 +85,14 @@ def _frame(t, hook_lines, caps, cta, total):
         y, k = 410, 0
         for line in hook_lines:                   # раскладка строк фиксирована, слова появляются по очереди
             words, x_line = line.split(), (W - d.textlength(line, font=F[88])) / 2
+            if y == 410:                          # жёлтый маркер под первой строкой прочерчивается слева направо
+                m = _ease((t - 0.1) / 0.35)
+                if m > 0:
+                    lw_line = d.textlength(line, font=F[88])
+                    d.rectangle((x_line - 18, y + 6, x_line - 18 + (lw_line + 36) * m, y + 102),
+                                fill=(220, 30, 60, 235))
             for wd in words:
-                start = 0.25 + 0.16 * k
+                start = 0.12 + 0.11 * k
                 p = (t - start) / 0.14
                 if p > 0:
                     size = int(88 * (1 + 0.35 * (1 - _ease(p))))
@@ -122,10 +136,27 @@ def _music():
 
 
 def tts(text, path, voice):
-    """Озвучка бесплатными нейроголосами Microsoft Edge (пакет edge-tts). Возвращает длительность, с."""
+    """Озвучка: бесплатные нейроголоса Microsoft Edge (edge-tts), запасной — Google (gTTS).
+    Возвращает длительность, с."""
     import asyncio
-    import edge_tts
-    asyncio.run(edge_tts.Communicate(text, voice, rate="+5%").save(path))
+    errs = []
+    for _ in range(2):
+        try:
+            import edge_tts
+            asyncio.run(edge_tts.Communicate(text, voice, rate="+5%").save(path))
+            if os.path.getsize(path) > 2000:
+                LAST["voice_engine"] = "Edge"
+                break
+            errs.append("edge: пустой файл")
+        except Exception as e:
+            errs.append(f"edge: {str(e)[:120]}")
+    else:
+        try:
+            from gtts import gTTS
+            gTTS(text, lang=voice[:2] or "ru").save(path)
+            LAST["voice_engine"] = "Google"
+        except Exception as e:
+            raise RuntimeError("; ".join(errs + [f"google: {str(e)[:120]}"]))
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
                        capture_output=True, text=True, check=True)
     return float(r.stdout.strip())
@@ -137,8 +168,17 @@ def make(card, prompt, hook, text="", cta="", voice=""):
     global SHOTS
     if not shutil.which("ffmpeg"):
         subprocess.run(["sudo", "apt-get", "install", "-y", "-qq", "ffmpeg"], check=True, capture_output=True)
-    shots = [images.generate(f"{prompt}. {v}. Vertical cinematic frame, no text, no letters")
-             for v in ("Wide establishing shot, dramatic light", "Close-up detail shot, shallow depth of field")]
+    LAST.clear()
+    try:
+        shots = [images.generate(f"{prompt}. {v}. Vertical cinematic frame, no text, no letters")
+                 for v in ("Wide establishing shot, dramatic light", "Close-up detail shot, shallow depth of field")]
+        LAST["shots"] = "ИИ-кадры"
+    except Exception as e:  # лимит художника — двигаем саму картинку поста (общий план и крупный)
+        print(f"[warn] ИИ-кадры для ролика не нарисовались: {e}")
+        base = Image.open(io.BytesIO(card)).convert("RGB")
+        w, h = base.size
+        shots = [base, base.crop((int(w * .15), int(h * .08), int(w * .85), int(h * .78))).resize((1024, 1024))]
+        LAST["shots"] = "картинка поста"
     hook, text, cta = clean(hook).upper(), clean(text), clean(cta)
     with tempfile.TemporaryDirectory() as tmp:
         vo, dur = os.path.join(tmp, "voice.mp3"), 0
@@ -146,11 +186,14 @@ def make(card, prompt, hook, text="", cta="", voice=""):
             try:  # диктор читает заголовок и текст; ролик растягиваем под озвучку
                 say = hook.capitalize() if text.lower().strip(" .!") in hook.lower() else f"{hook.capitalize()}. {text}"
                 dur = tts(say.strip(" ."), vo, voice)  # без повтора, если текст = заголовок
+                LAST["voice"] = f"{LAST.get('voice_engine')}, {dur:.0f} с"
             except Exception as e:
                 print(f"[warn] озвучка не получилась: {e}")
+                LAST["voice"] = f"нет — {str(e)[:200]}"
         k = max(1.0, (dur + 1.2) / (sum(BASE) - 2 * XF)) if dur else 1.0
         SHOTS = tuple(round(x * k, 2) for x in BASE)
         s2, s3, total = _times()
+        LAST["cover_ms"] = int((s2 - 0.3) * 1000)   # обложка в ленте — кадр, где виден весь заголовок
         paths = []
         for i, im in enumerate(shots):
             p = os.path.join(tmp, f"s{i}.jpg")
@@ -172,9 +215,13 @@ def make(card, prompt, hook, text="", cta="", voice=""):
                 f.write(buf.getvalue())
         n1, n2, n3 = (int(x * FPS) for x in SHOTS)
         full = ("scale=1920:1920,crop=1080:1920,scale=2160:3840,"
-                "zoompan=z='{z}':x='{x}':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,setsar=1")
-        vf = (f"[0:v]{full.format(z=f'if(lt(on,12),1.35-0.25*on/12,1.1+0.1*(on-12)/{n1})', x=f'(iw-iw/zoom)*on/{n1}')}[a];"
-              f"[1:v]{full.format(z=f'1.22-0.18*on/{n2}', x=f'(iw-iw/zoom)*(1-on/{n2})')}[b];"
+                "zoompan=z='{z}':x='{x}':y='{y}':d=1:s=1080x1920:fps=30,setsar=1")
+        mid = "ih/2-(ih/zoom/2)"
+        shake_x = "+if(lt(on,14),26*abs(sin(on*2.9))*(14-on)/14,0)"   # «тряска камеры» в первые полсекунды
+        shake_y = "+if(lt(on,14),20*sin(on*3.3)*(14-on)/14,0)"
+        z1 = f"if(lt(on,12),1.35-0.25*on/12,1.1+0.1*(on-12)/{n1})"
+        vf = (f"[0:v]{full.format(z=z1, x=f'(iw-iw/zoom)*on/{n1}' + shake_x, y=mid + shake_y)}[a];"
+              f"[1:v]{full.format(z=f'1.22-0.18*on/{n2}', x=f'(iw-iw/zoom)*(1-on/{n2})', y=mid)}[b];"
               "[2:v]split[c1][c2];"
               "[c1]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=30,"
               "eq=brightness=-0.15[cbg];"
@@ -186,13 +233,14 @@ def make(card, prompt, hook, text="", cta="", voice=""):
               "[bg][3:v]overlay=0:0,format=yuv420p[v]")
         track = _music()
         audio = (["-ss", str(random.randint(0, 20)), "-t", f"{total:.2f}", "-i", track] if track else
-                 ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"])
-        if dur:  # голос + тихая музыка (или тишина) под ним
+                 ["-f", "lavfi", "-t", f"{total:.2f}", "-i", f"aevalsrc='{BED}':s=44100:c=stereo"])
+        LAST["music"] = os.path.basename(track) if track else "свой фоновый бит"
+        if dur:  # голос + тихая музыка под ним
             audio += ["-i", vo]
-            vf += (f";[4:a]volume={0.18 if track else 0},afade=out:st={total - 1:.2f}:d=1[bgm];"
+            vf += (f";[4:a]lowpass=f=6000,volume={0.18 if track else 0.3},afade=out:st={total - 1:.2f}:d=1[bgm];"
                    "[5:a]adelay=350|350,volume=1.5[vo];[vo][bgm]amix=inputs=2:duration=longest:normalize=0[aud]")
         else:
-            vf += f";[4:a]volume={0.6 if track else 0},afade=in:d=0.3,afade=out:st={total - 1:.2f}:d=1[aud]"
+            vf += f";[4:a]lowpass=f=6000,volume=0.6,afade=in:d=0.3,afade=out:st={total - 1:.2f}:d=1[aud]"
         out = os.path.join(tmp, "out.mp4")
         cmd = ["ffmpeg", "-y", "-loglevel", "error",
                "-loop", "1", "-framerate", "30", "-t", str(SHOTS[0]), "-i", paths[0],
