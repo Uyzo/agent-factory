@@ -208,10 +208,10 @@
    "community_tips": 2,
    "drafts": 9,
    "joined": 48,
-   "members": 30,
+   "members": 78,
    "published": 6,
    "rejected": 2,
-   "views": 34
+   "views": 58
   }
  },
  "drafts": {
@@ -2843,10 +2843,10 @@
  ],
  "goals": {
   "days_left": 103,
-  "need_per_day": 9.4,
+  "need_per_day": 8.9,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 30,
+  "subscribers_now": 78,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -2980,7 +2980,7 @@
   "nudge_day": "2026-12-17"
  },
  "ig": {
-  "checked": 1797495338.689599,
+  "checked": 1797498999.8108306,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -3249,10 +3249,14 @@
   [
    1797495337,
    30
+  ],
+  [
+   1797498995,
+   78
   ]
  ],
  "metrics": {
-  "last": 1797495336.410098
+  "last": 1797498994.1442084
  },
  "posts": [
   {
@@ -3789,17 +3793,32 @@
   "65": {
    "date": "2026-12-17T05:22:37",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -5.7°C, kunduzi 5.7°C gacha, tunda -6.3",
-   "views": 6
+   "views": 9
   },
   "66": {
    "date": "2026-12-17T05:23:33",
    "text": "🇺🇿 📈 Inflyatsiya kutilmasi 9% ga yetdi, o'zgarmadi Markaziy bank noyabr so'rovida aholi va",
-   "views": 6
+   "views": 9
   },
   "67": {
    "date": "2026-12-17T05:23:36",
    "text": "🇺🇿 ⚡️ Chiqindi qarzi: elektr cheklovlari to'xtatildi Chiqindi olish xizmati uchun qarzi bo",
-   "views": 7
+   "views": 10
+  },
+  "68": {
+   "date": "2026-12-17T08:44:34",
+   "text": "🇺🇿 🧠 1 fevraldan yangi psixiatriya markazi ishlaydi Prezident qarori bilan psixiatriya va ",
+   "views": 5
+  },
+  "69": {
+   "date": "2026-12-17T08:44:37",
+   "text": "🇺🇿 🏗 Chirchiq bo'yida 50 qavatli 2 ta bino qurilishi taklif qilindi Toshkentda Chirchiq da",
+   "views": 5
+  },
+  "70": {
+   "date": "2026-12-17T08:44:39",
+   "text": "🇺🇿 🚆 Qishki ta'tilda poyezdlar ko'payadi 20-dekabrdan 21-yanvargacha Buxoro, Andijon va Ur",
+   "views": 5
   }
  },
  "recent_stories": [
@@ -5625,6 +5644,10 @@
   [
    1797495338,
    620
+  ],
+  [
+   1797498999,
+   644
   ]
  ]
 }
