@@ -135,6 +135,36 @@ def _music():
     return random.choice(files) if files else None
 
 
+WORDS = {"my": "май", "gov": "гов", "uz": "уз", "ru": "ру", "com": "ком", "org": "орг", "net": "нэт",
+         "t": "тэ", "me": "ми", "www": "", "http": "", "https": "", "kun": "кун", "daryo": "дарё",
+         "gazeta": "газета", "spot": "спот", "podrobno": "подробно", "lex": "лекс", "stat": "стат",
+         "id": "ай-ди", "egov": "и-гов", "soliq": "солик", "mygov": "май гов"}
+LAT = [("sh", "ш"), ("ch", "ч"), ("kh", "х"), ("ya", "я"), ("yo", "ё"), ("yu", "ю"), ("o'", "о"), ("g'", "г"),
+       ("a", "а"), ("b", "б"), ("c", "к"), ("d", "д"), ("e", "е"), ("f", "ф"), ("g", "г"), ("h", "х"), ("i", "и"),
+       ("j", "ж"), ("k", "к"), ("l", "л"), ("m", "м"), ("n", "н"), ("o", "о"), ("p", "п"), ("q", "к"), ("r", "р"),
+       ("s", "с"), ("t", "т"), ("u", "у"), ("v", "в"), ("w", "в"), ("x", "кс"), ("y", "й"), ("z", "з")]
+
+
+def _say_word(w):
+    w = w.lower()
+    if "_" in w:
+        return " ".join(_say_word(x) for x in w.split("_"))
+    if w in WORDS:
+        return WORDS[w]
+    for a, b in LAT:
+        w = w.replace(a, b)
+    return w
+
+
+def speakable(text):
+    """Сайты и @-ссылки диктор читает словами («май гов точка уз»), а не по буквам."""
+    def site(m):
+        parts = [_say_word(p) for p in re.split(r"[./]+", m.group(0).lower()) if p]
+        return " точка ".join(p for p in parts[:3] if p) + " " + " ".join(p for p in parts[3:] if p)
+    text = re.sub(r"(?:https?://)?(?:www\.)?(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}\b(?:/[\w./-]*)?", site, text)
+    return re.sub(r"@(\w+)", lambda m: " ".join(_say_word(x) for x in m.group(1).split("_")), text)
+
+
 def tts(text, path, voice):
     """Озвучка: бесплатные нейроголоса Microsoft Edge (edge-tts), запасной — Google (gTTS).
     Возвращает длительность, с."""
@@ -185,7 +215,7 @@ def make(card, prompt, hook, text="", cta="", voice=""):
         if voice:
             try:  # диктор читает заголовок и текст; ролик растягиваем под озвучку
                 say = hook.capitalize() if text.lower().strip(" .!") in hook.lower() else f"{hook.capitalize()}. {text}"
-                dur = tts(say.strip(" ."), vo, voice)  # без повтора, если текст = заголовок
+                dur = tts(speakable(say.strip(" .")), vo, voice)  # без повтора, если текст = заголовок
                 LAST["voice"] = f"{LAST.get('voice_engine')}, {dur:.0f} с"
             except Exception as e:
                 print(f"[warn] озвучка не получилась: {e}")
