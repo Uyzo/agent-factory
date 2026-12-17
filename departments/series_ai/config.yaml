@@ -110,9 +110,10 @@ images:
     no text, no letters, no watermark
   brand: "СТУДИЯ СЕРИАЛОВ"
   label: "AI-персонаж"
-  # Кадры серий: сначала модель качественнее (FLUX.2 klein 9B, ≈ $0.015 за кадр сверх бесплатного
-  # лимита Cloudflare 10 000 нейронов в день ≈ 7 кадров), если отказала — бесплатная попроще.
-  frame_models: ["@cf/black-forest-labs/flux-2-klein-9b", "@cf/black-forest-labs/flux-2-klein-4b"]
+  # Кадры серий и портреты героев: FLUX.2 klein 4B (~105 нейронов за картинку). Доля студии —
+  # 4000 нейронов в сутки из общих бесплатных 10 000 (STUDIO_NEURONS_PER_DAY), это ~38 картинок.
+  # klein-9b (~1364 нейрона, всего ~3 картинки в долю) сюда не ставить: он съедал весь лимит.
+  frame_models: ["@cf/black-forest-labs/flux-2-klein-4b"]
   frame_style: >-
     anatomically correct people, natural proportions, each person has exactly two arms and two hands,
     hands relaxed or out of frame, clean simple composition, medium close-up
