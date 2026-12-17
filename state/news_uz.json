@@ -208,7 +208,7 @@
    "drafts": 6,
    "members": 30,
    "published": 3,
-   "rejected": 1,
+   "rejected": 2,
    "views": 13
   }
  },
@@ -560,8 +560,8 @@
    "title": "👶 С 2027 года государство будет компенсировать детский сад работающим матерям"
   },
   "6754b578ad4f": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 195,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 206,
    "cover": [
     "BEKATLAR REJIMI HOKIMLARDA",
     "ЗАПРАВКИ: РЕЖИМ РЕШАЮТ РЕГИОНЫ"
@@ -573,7 +573,7 @@
    "photo": null,
    "ru_text": "Режим метановых заправок теперь определяют местные власти, а не Минэнерго. Зимой они забирают 11–12% суточного газа, поэтому их ограничивают.",
    "score": 8,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>⛽ Metan bekatlari ish vaqtini mahalliy hokimlar belgilaydi</b>\nBu qish metan bekatlarining ish rejimini mahalliy hokimliklar belgilaydi. Qishda ular gaz sarfining 11–12% ini oladi, shu sababli ish vaqti cheklanadi.\n\n🇷🇺 <b>⛽ Газ на заправках: режим теперь решают регионы</b>\nРежим метановых заправок теперь определяют местные власти, а не Минэнерго. Зимой они забирают 11–12% суточного газа, поэтому их ограничивают.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/17/metan/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "⛽ Газ на заправках: режим теперь решают регионы"
   },
@@ -2447,6 +2447,11 @@
    "agent": "publisher",
    "text": "опубликовал: ⚡️ Долги за мусор: ограничения на свет пока приостановлены",
    "ts": 1797485017
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: ⛽ Газ на заправках: режим теперь решают регионы",
+   "ts": 1797485071
   }
  ],
  "goals": {
