@@ -242,8 +242,8 @@
   },
   "2026-12-18": {
    "left": 1,
-   "members": 102,
-   "views": 12
+   "members": 101,
+   "views": 15
   }
  },
  "drafts": {
@@ -3160,7 +3160,7 @@
   "need_per_day": 8.7,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 102,
+  "subscribers_now": 101,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -3305,7 +3305,7 @@
   "nudge_day": "2026-12-17"
  },
  "ig": {
-  "checked": 1797535846.702533,
+  "checked": 1797540335.6605961,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -3615,10 +3615,14 @@
   [
    1797535842,
    102
+  ],
+  [
+   1797540334,
+   101
   ]
  ],
  "metrics": {
-  "last": 1797535839.9392655
+  "last": 1797540333.579547
  },
  "posts": [
   {
@@ -4235,17 +4239,17 @@
   "73": {
    "date": "2026-12-17T14:23:33",
    "text": "🇺🇿 🚦 Toshkentda AI svetofor ishga tushdi: tirbandlik kamaydimi? Uch Qahramon chorrahasida ",
-   "views": 23
+   "views": 24
   },
   "74": {
    "date": "2026-12-17T14:23:35",
    "text": "🇺🇿 🚌 18-dekabrdan talabalarga maxsus avtobuslar Qishki ta'tilda talabalarga Xorazm, Samarq",
-   "views": 25
+   "views": 26
   },
   "75": {
    "date": "2026-12-17T15:01:43",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚆 Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi 🏗 Chirchiq b",
-   "views": 22
+   "views": 23
   }
  },
  "recent_stories": [
@@ -6248,6 +6252,10 @@
   [
    1797535846,
    897
+  ],
+  [
+   1797540335,
+   900
   ]
  ]
 }
