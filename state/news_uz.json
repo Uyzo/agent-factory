@@ -210,7 +210,7 @@
    "joined": 48,
    "left": 6,
    "members": 73,
-   "published": 8,
+   "published": 10,
    "rejected": 4,
    "views": 182
   }
@@ -963,8 +963,9 @@
    "text": "🇺🇿 <b>⛽ Benzin va suyultirilgan gazni naqd pulga sotishga vaqtincha ruxsat berildi</b>\nO‘zbekistonda avtomobil benzini va suyultirilgan gazni yoqilg‘i quyish shoxobchalarida naqd pulga chakana sotishga vaqtincha ruxsat berildi. Shu bilan birga, yoqilg‘i importi uchun bojxona talablari soddalashtirildi, eksporti esa vaqtincha cheklandi. Yangi choralar 2027-yil 1-aprelgacha amal qiladi.\n\n🇷🇺 <b>⛽ В Узбекистане временно разрешили продавать бензин и газ за наличные</b>\nВ Узбекистане на АЗС временно разрешили розничную продажу автобензина и сжиженного газа за наличные — до 1 апреля 2027 года. Также упрощены таможенные требования к импорту топлива, а его экспорт временно ограничен. Меры призваны обеспечить население бензином и газом в достаточных объёмах и по стабильным ценам.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/13/v-uzbekistane-razreshili-prodavat-benzin-za-nalichnie/\">Manba / Источник: Daryo</a>\n📲 @tashkent_life_today"
   },
   "b34d0f2f288e": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 233,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 235,
+   "channel_msg_id": 74,
    "cover": [
     "TALABALAR UCHUN AVTOBUSLAR",
     "АВТОБУСЫ ДЛЯ СТУДЕНТОВ"
@@ -974,9 +975,10 @@
    "image_prompt": "A cozy intercity bus parked at a Tashkent university bus stop on a cold winter evening, with a few young students with backpacks boarding through the open door. Soft warm streetlight, light snowfall, and distant Tashkent apartment blocks in the background. The main subject sits in the upper two-thirds of the frame, leaving the bottom area clear and free of any text or lettering.",
    "link": "https://kun.uz/news/2026/12/17/talabalar-uchun-maxsus-avtobus-qatnovlari-tashkil-qilinadi-65303",
    "photo": null,
+   "published": 1797517415.855541,
    "ru_text": "На зимних каникулах студенты Ташкента смогут доехать до Хорезма, Самарканда, Навои и других областей на спецавтобусах. Билет 65 000–340 000 сум.",
    "score": 7,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🚌 18-dekabrdan talabalarga maxsus avtobuslar</b>\nQishki ta'tilda talabalarga Xorazm, Samarqand, Navoiy va boshqa viloyatlarga maxsus avtobuslar yuradi. Chipta 65 000–340 000 so'm.\n\n🇷🇺 <b>🚌 С 18 декабря автобусы для студентов</b>\nНа зимних каникулах студенты Ташкента смогут доехать до Хорезма, Самарканда, Навои и других областей на спецавтобусах. Билет 65 000–340 000 сум.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/17/talabalar-uchun-maxsus-avtobus-qatnovlari-tashkil-qilinadi-65303\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚌 С 18 декабря автобусы для студентов"
   },
@@ -1066,8 +1068,9 @@
    "title": "⚡ В Яшнабадском районе временно отключили электричество"
   },
   "c0b49c29134a": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 232,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 234,
+   "channel_msg_id": 73,
    "cover": [
     "AI SVETOFOR TOSHKENTDA",
     "ИИ-СВЕТОФОР В ТАШКЕНТЕ"
@@ -1077,9 +1080,10 @@
    "image_prompt": "A glowing traffic light at a busy intersection in Tashkent, Uzbekistan, with a green signal lit and a subtle digital overlay of camera sensors and data lines above the road. Daytime, clear sky, wide angle, cars lined up at the crossing, modern city buildings in the background, soft natural light. The main subject sits in the upper two thirds of the frame.",
    "link": "https://www.spot.uz/ru/2026/12/17/adaptive-traffic-light/",
    "photo": null,
+   "published": 1797517413.585678,
    "ru_text": "На перекрестке «Уч Кахрамон» камеры считают машины, и светофор дольше держит зелёный там, где больше всего авто. Утром через перекрёсток проехало на 10,5% машин больше, но система пока в тестовом режиме.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🚦 Toshkentda AI svetofor ishga tushdi: tirbandlik kamaydimi?</b>\nUch Qahramon chorrahasida sun'iy intellekt svetoforlarni transport oqimiga qarab boshqarmoqda. Ertalabki tiqilish vaqtida mashinalar 10,5% ko'p o'tdi, lekin tajriba hali sinov rejimida.\n\n🇷🇺 <b>🚦 В Ташкенте запустили светофор с ИИ: пробки стали меньше?</b>\nНа перекрестке «Уч Кахрамон» камеры считают машины, и светофор дольше держит зелёный там, где больше всего авто. Утром через перекрёсток проехало на 10,5% машин больше, но система пока в тестовом режиме.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/17/adaptive-traffic-light/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "🚦 В Ташкенте запустили светофор с ИИ: пробки стали меньше?"
   },
@@ -1545,16 +1549,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🌙 Главное за день",
-   "ts": 1797264941
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 34",
-   "ts": 1797264951
-  },
   {
    "agent": "scorer",
    "text": "оценил 34, важных (≥7): 9",
@@ -3044,6 +3038,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚌 С 18 декабря автобусы для студентов",
    "ts": 1797517355
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚦 В Ташкенте запустили светофор с ИИ: пробки стали меньше?",
+   "ts": 1797517414
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚌 С 18 декабря автобусы для студентов",
+   "ts": 1797517416
   }
  ],
  "goals": {
@@ -3802,6 +3806,22 @@
    "score": 8,
    "title": "❄️ 18 декабря в некоторых регионах возможен снег",
    "ts": 1797506561.909807
+  },
+  {
+   "id": "c0b49c29134a",
+   "msg_id": 73,
+   "rubric": null,
+   "score": 8,
+   "title": "🚦 В Ташкенте запустили светофор с ИИ: пробки стали меньше?",
+   "ts": 1797517413.5856812
+  },
+  {
+   "id": "b34d0f2f288e",
+   "msg_id": 74,
+   "rubric": null,
+   "score": 7,
+   "title": "🚌 С 18 декабря автобусы для студентов",
+   "ts": 1797517415.8555443
   }
  ],
  "posts_stats": {
