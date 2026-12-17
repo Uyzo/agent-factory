@@ -209,7 +209,7 @@
    "members": 30,
    "published": 3,
    "rejected": 2,
-   "views": 27
+   "views": 31
   }
  },
  "drafts": {
@@ -900,10 +900,10 @@
     "link": "https://www.instagram.com/p/Dg9lROeDhJo/",
     "stats": {
      "likes": 2,
-     "reach": 12,
+     "reach": 13,
      "saved": 0,
      "shares": 0,
-     "views": 20
+     "views": 21
     },
     "ts": 1797322729.747445
    },
@@ -982,10 +982,10 @@
     "link": "https://www.instagram.com/reel/Dg_2zyUhzVr/",
     "stats": {
      "likes": 1,
-     "reach": 3,
+     "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 6
+     "views": 8
     },
     "ts": 1797399055.9156978
    },
@@ -2616,7 +2616,7 @@
   "nudge_day": "2026-12-17"
  },
  "ig": {
-  "checked": 1797486336.07661,
+  "checked": 1797490850.5797353,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -2877,10 +2877,14 @@
   [
    1797486334,
    30
+  ],
+  [
+   1797490849,
+   30
   ]
  ],
  "metrics": {
-  "last": 1797486333.9049973
+  "last": 1797490848.4391422
  },
  "posts": [
   {
@@ -3393,17 +3397,17 @@
   "65": {
    "date": "2026-12-17T05:22:37",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -5.7°C, kunduzi 5.7°C gacha, tunda -6.3",
-   "views": 4
+   "views": 5
   },
   "66": {
    "date": "2026-12-17T05:23:33",
    "text": "🇺🇿 📈 Inflyatsiya kutilmasi 9% ga yetdi, o'zgarmadi Markaziy bank noyabr so'rovida aholi va",
-   "views": 4
+   "views": 5
   },
   "67": {
    "date": "2026-12-17T05:23:36",
    "text": "🇺🇿 ⚡️ Chiqindi qarzi: elektr cheklovlari to'xtatildi Chiqindi olish xizmati uchun qarzi bo",
-   "views": 4
+   "views": 6
   }
  },
  "recent_stories": [
@@ -5150,6 +5154,10 @@
   [
    1797486335,
    613
+  ],
+  [
+   1797490850,
+   617
   ]
  ]
 }
