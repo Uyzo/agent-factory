@@ -211,7 +211,7 @@
    "left": 5,
    "members": 73,
    "published": 6,
-   "rejected": 2,
+   "rejected": 3,
    "views": 87
   }
  },
@@ -1332,8 +1332,8 @@
    "title": "🌙 Главное за день"
   },
   "Выходные-2026-12-17": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 221,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 222,
    "cover": [
     "Выходные в Ташкенте"
    ],
@@ -1344,7 +1344,7 @@
    "photo": null,
    "rubric": "Выходные",
    "score": 8,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>Dam olish kunlari Toshkentda: tasdiqlangan tadbirlar hali yo'q</b> Shanba-yakshanba, 19-20 dekabr uchun tekshirilgan tadbir yoki chegirma topilmadi. Yangi ma'lumot chiqishi bilan xabar beramiz. Siz qaysi joyga borasiz?\n\n🇷🇺 <b>Выходные в Ташкенте: проверенных событий пока нет</b> На 19-20 декабря мы не нашли подтверждённых мероприятий или скидок с ссылками на источник. Как только появится проверенная информация, сообщим. Куда пойдёте вы?\n\n📲 @uz_life_today",
    "title": "🎉 Выходные в Ташкенте"
   },
@@ -2897,6 +2897,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🎉 Выходные в Ташкенте",
    "ts": 1797505365
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🎉 Выходные в Ташкенте",
+   "ts": 1797505960
   }
  ],
  "goals": {
