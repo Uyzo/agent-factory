@@ -11,6 +11,10 @@ const SB = "https://abdocsqqsrqruxtyvany.supabase.co", SBK = "sb_publishable_oL6
 const STATUS_URL = "https://raw.githubusercontent.com/Uyzo/kubiki/main/STATUS.md";
 const COMMITS_URL = "https://api.github.com/repos/Uyzo/kubiki/commits?per_page=30";
 const OLD_PULT = "https://uyzo.github.io/kubiki/pult.html";
+// сортировщик отзывов (departments/apps_kubiki/triage.py, раз в час): разметка по номерам отзывов, сводка, цифры PostHog
+const TRIAGE_URL = "https://raw.githubusercontent.com/Uyzo/agent-factory/main/state/apps_kubiki.json";
+const REPO = "https://github.com/Uyzo/agent-factory";
+const TYPE = { bug: ["🐞 баг", "#eb6263"], idea: ["💡 идея", "#fbb315"], praise: ["❤️ похвала", "#0aac23"], question: ["❓ вопрос", "#49c6ff"], other: ["💬 другое", "#c77dff"] };
 const AUTH_KEY = "pult.auth";
 
 const PROJECTS = [
@@ -36,6 +40,8 @@ const g$ = id => document.getElementById(id);
 const pct = (a, b) => b ? Math.round(a * 100 / b) : 0;
 const agoIso = iso => ago(Date.parse(iso) / 1000);
 let auth = null, data = null, fb = [], status = null, commits = null, err = "", loading = false, loadedAt = 0;
+let tri = null, fbSort = "imp";
+const tagOf = f => tri?.tags?.[String(f.id)];
 let fbGame = "all", fbStatus = "new";
 
 /* ---------- вход и сервер ---------- */
@@ -63,7 +69,8 @@ async function load() {
   if (loading) return; loading = true; err = "";
   const pub = Promise.all([
     status ? null : fetch(STATUS_URL + "?t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.text() : null).then(t => t && (status = parseStatus(t))).catch(() => {}),
-    fetch(COMMITS_URL).then(r => r.ok ? r.json() : null).then(j => { if (Array.isArray(j)) commits = j; }).catch(() => {})]);
+    fetch(COMMITS_URL).then(r => r.ok ? r.json() : null).then(j => { if (Array.isArray(j)) commits = j; }).catch(() => {}),
+    fetch(TRIAGE_URL + "?t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(j => { if (j) tri = j; }).catch(() => {})]);
   if (auth) try {
     const t = await token();
     [data, fb] = await Promise.all([call("/rest/v1/rpc/stats", {}, t), call("/rest/v1/rpc/feedback_list", {}, t).catch(() => [])]);
@@ -137,20 +144,23 @@ function mount() {
     <div class="card"><h2>Задание дня <small>сколько человек сыграли</small></h2><svg class="chart" id="ap-ch-daily"></svg></div>
   </section>
   <section class="card" data-view="ap-stats"><h2>Как читать</h2><p class="muted" style="margin:0">Возврат считается по новичкам последних 30 дней: «на следующий день» — зашёл на второй день после первого входа, «через неделю» — на восьмой. Пока новичков меньше 5, цель не засчитывается, чтобы случайность не выглядела успехом. Дни — по UTC.</p></section>
+  <section class="card" data-view="ap-stats" id="ap-ph"></section>
 
   <section class="card" data-view="ap-agents"><h2>Кто что делает <small>игроки → игра → база → пульт → вы → разработчик → новая версия</small></h2>
-    <p class="muted" style="margin:0">ИИ-агентов, работающих по расписанию, тут пока нет: данные собирают игра и сервер, считает пульт, а новые версии пишет разработчик — отдельная сессия Claude Code в проекте kubiki.</p></section>
+    <p class="muted" style="margin:0">По расписанию работает один ИИ-агент — сортировщик отзывов (Claude Haiku, раз в час). Данные собирают игра и сервер, цели считает пульт, а новые версии пишет разработчик — отдельная сессия Claude Code в проекте kubiki.</p></section>
   <section class="grid ap-agents" data-view="ap-agents" id="ap-agents"></section>
 
+  <section class="card" data-view="ap-fb" id="ap-tri"></section>
   <section class="card" data-view="ap-fb"><h2>Отзывы игроков <small>кнопка 💬 в играх · пишет любой игрок, смотрите вы</small></h2>
-    <div class="toolbar" style="margin-bottom:8px"><div class="seg" id="ap-fb-games"></div><div class="seg" id="ap-fb-st"></div></div>
+    <div class="toolbar" style="margin-bottom:8px"><div class="seg" id="ap-fb-games"></div><div class="seg" id="ap-fb-st"></div><div class="seg" id="ap-fb-sort"></div></div>
     <div id="ap-fb-list"></div></section>
 
   <section class="ap-road" data-view="ap-rel" id="ap-road"></section>
   <section class="grid g-11" data-view="ap-rel">
     <div class="card"><h2>Релизы <small>последние изменения в играх</small></h2><div id="ap-commits"></div></div>
     <div class="card"><h2>Что дальше <small id="ap-upd-status"></small></h2><div id="ap-next"></div></div>
-  </section>`);
+  </section>
+  <section class="card" data-view="ap-rel" id="ap-connect"></section>`);
   g$("ap-reload").onclick = () => { status = null; load(); };
   g$("ap-out").onclick = () => { forget(); render(); };
   return true;
@@ -163,7 +173,7 @@ function afterView(v) {
     const want = on && (el.id !== "ap-login-card" || (!data && ["ap-over", "ap-stats", "ap-fb"].includes(v)));
     el.dataset.view = want ? v : ""; el.classList.toggle("show", want); });
   if (!on) return;
-  if (v === "ap-stats") drawCharts();
+  if (v === "ap-stats") { drawCharts(); renderPosthog(); }
   if (!loading && (!loadedAt || Date.now() - loadedAt > 5 * 60e3)) load();
 }
 
@@ -214,10 +224,10 @@ function renderOverview() {
     if (GAMES.some(g => g.id === el.dataset.p)) { fbGame = el.dataset.p; fbStatus = "all"; if (data) return go("ap-fb"); }
     go("ap-rel"); });
   const nw = fb.filter(f => f.status === "new");
-  g$("ap-fb-mini").innerHTML = !data ? `<p class="muted">Видно после входа.</p>`
+  g$("ap-fb-mini").innerHTML = (tri?.summary?.text ? `<div class="hint" style="margin:0 0 10px">🧹 ${esc(tri.summary.text)}</div>` : "") + (!data ? `<p class="muted">Сами отзывы видно после входа.</p>`
     : `<div class="chips" style="margin-bottom:8px">${GAMES.map(g => `<span class="chip" style="border-color:${g.col}">${g.name}: <b class="num">${fbNew(g.id)}</b></span>`).join("")}</div>`
       + (nw.slice(0, 4).map(f => `<div class="row-item"><span>${esc(f.text.slice(0, 90))}</span><span class="muted">${agoIso(f.at)}</span></div>`).join("") || `<p class="muted">Новых отзывов нет 🎉</p>`)
-      + `<p style="margin:8px 0 0"><a href="#" id="ap-fb-go">Все отзывы →</a></p>`;
+      + `<p style="margin:8px 0 0"><a href="#" id="ap-fb-go">Все отзывы →</a></p>`);
   const fbGo = g$("ap-fb-go"); if (fbGo) fbGo.onclick = e => { e.preventDefault(); fbGame = "all"; fbStatus = "new"; go("ap-fb"); };
   g$("ap-commits-mini").innerHTML = commitList(5);
   g$("ap-todo-mini").innerHTML = status ? status.todo.map(t => `<li class="${t.done ? "done" : ""}"><span>${t.done ? "✅" : "⬜"}</span><span>${esc(t.text)}</span></li>`).join("") || "<li><span></span><span>Всё сделано</span></li>"
@@ -259,6 +269,70 @@ function stackChart(svg, days) {
     r.onmousemove = e => showTip(e, `<b>${dd(d.d)}</b><br>всего: <b class="num">${d.dau}</b><br>новые: ${d.new} · вернулись: ${d.ret}`); r.onmouseleave = hideTip; });
 }
 
+function triStats() {
+  if (!tri) return null;
+  if (tri.status === "no_key") return [["Статус", "ждёт ключ"], ["Что сделать", "см. «Подключения»"], ["Стоимость", "≈ центы в месяц"], ["Модель", "Claude Haiku"]];
+  const c = tri.counts || {}, m = Object.entries(tri.costs || {}).sort().pop()?.[1] || {};
+  return [["Разобрал отзывов", nf(tri.sorted_total || 0)], ["Важных открыто", c.important_open ?? 0],
+          ["Последний запуск", tri.last_run ? ago(tri.last_run) : "—"], ["Расход за месяц", "$" + (m.usd || 0).toFixed(3)]];
+}
+function renderTriage() {
+  const el = g$("ap-tri"); if (!el) return;
+  if (!tri) { el.innerHTML = `<h2>🧹 Сортировщик отзывов</h2><p class="muted">Ещё не запускался или загрузка…</p>`; return; }
+  if (tri.status === "no_key") { el.innerHTML = `<h2>🧹 Сортировщик отзывов <small>Claude Haiku, раз в час</small></h2>
+    <p style="margin:0">Готов к работе, но ещё не подключён к базе отзывов: нужен ключ. Это 2 минуты —
+    <a href="#ap-rel">инструкция в «Релизы и планы» → «Подключения»</a>.</p>`; return; }
+  const c = tri.counts || {}, sm = tri.summary || {};
+  el.innerHTML = `<h2>🧹 Сводка сортировщика <small>${sm.at ? "обновлена " + ago(sm.at) : ""} · Claude Haiku, раз в час</small></h2>
+    ${sm.text ? `<div class="sum" style="font-size:15px">${esc(sm.text)}</div>` : `<p class="muted">Отзывов пока нет — сводка появится с первым.</p>`}
+    <div class="chips" style="margin:10px 0">${Object.entries(TYPE).map(([k, [n, col]]) => `<span class="chip" style="border-color:${col}">${n}: <b class="num">${(c.by_type || {})[k] || 0}</b></span>`).join("")}
+      <span class="chip" style="border-color:var(--critical)">🔥 важных открыто: <b class="num">${c.important_open || 0}</b></span>
+      <span class="chip">дублей: <b class="num">${c.dups || 0}</b></span>${c.unsorted ? `<span class="chip">ждут разбора: <b class="num">${c.unsorted}</b></span>` : ""}</div>
+    ${(sm.themes || []).length ? `<h3 style="font-size:12px;margin:8px 0 4px;letter-spacing:.06em">ГЛАВНЫЕ ТЕМЫ</h3>` + sm.themes.map(t => { const [n, col] = TYPE[t.type] || TYPE.other;
+      return `<div class="row-item"><span><span class="ap-k" style="background:${col}">${n}</span> ${esc(t.title)}</span><span class="muted">${t.count} шт · важность ${t.importance}</span></div>`; }).join("") : ""}
+    ${(tri.errors || []).length ? `<p class="muted" style="font-size:12px;color:var(--warning)">⚠️ ${esc(tri.errors.join(" · "))}</p>` : ""}`;
+}
+function renderPosthog() {
+  const el = g$("ap-ph"); if (!el) return;
+  const ph = tri?.posthog;
+  if (!ph?.connected) { el.innerHTML = `<h2>📈 PostHog <small>не подключён</small></h2>
+    <p style="margin:0">Бесплатная аналитика (до ~1 млн событий в месяц): что игроки делают в играх, записи сессий (видно, где путаются), короткие опросы прямо в игре.
+    Цифры появятся здесь сами. <a href="#ap-rel">Как подключить →</a></p>`; return; }
+  const days = ph.days || [], last = days[days.length - 1] || {};
+  el.innerHTML = `<h2>📈 PostHog <small>30 дней · обновлено ${ago(ph.at)}</small></h2>
+    <div class="chips" style="margin-bottom:8px"><span class="chip">игроков сегодня: <b class="num">${nf(last.users || 0)}</b></span>
+      <span class="chip">событий сегодня: <b class="num">${nf(last.events || 0)}</b></span>
+      <span class="chip">игроков за 30 дней (сумма по дням): <b class="num">${nf(sum(days, d => d.users))}</b></span>
+      <a class="chip" href="${esc(ph.host || "https://eu.posthog.com")}" target="_blank">открыть PostHog →</a></div>
+    <svg class="chart" id="ap-ch-ph"></svg>`;
+  barChart(g$("ap-ch-ph"), days.map(d => ({ label: dd(d.d), value: d.users, color: "#f9bd2b" })), { unit: "игроков" });
+}
+function renderConnect() {
+  const el = g$("ap-connect"); if (!el) return;
+  const ok = v => v ? `<span class="badge" style="color:var(--good)">✓ подключено</span>` : `<span class="badge" style="color:var(--warning)">ждёт вас</span>`;
+  el.innerHTML = `<h2>🔌 Подключения <small>что сделать один раз, чтобы всё заработало</small></h2>
+    <div class="ap-road">
+    <div><h3 style="font-size:14px;margin:0 0 6px">🧹 Сортировщик отзывов ${ok(tri && tri.status !== "no_key")}</h3>
+      <ol class="ap-steps">
+        <li>Откройте <a href="https://supabase.com/dashboard" target="_blank">supabase.com</a> → проект <b>kubiki</b> → Project Settings → <b>API Keys</b>.</li>
+        <li>Во вкладке «Secret keys» нажмите «Add new secret key» (или скопируйте готовый, он начинается с <code>sb_secret_</code>).</li>
+        <li>Откройте <a href="${REPO}/settings/secrets/actions/new" target="_blank">секреты репозитория agent-factory</a>: Name — <code>KUBIKI_SUPABASE_SECRET</code>, Secret — вставить ключ → Add secret.</li>
+        <li>Готово: через час (или сразу — <a href="${REPO}/actions/workflows/apps.yml" target="_blank">Actions → apps → Run workflow</a>) появится сводка, а важные отзывы придут вам в Telegram.</li>
+      </ol>
+      <p class="muted" style="font-size:12px">Ключ даёт полный доступ к базе игр: только в секреты GitHub, никому не пересылать. Сортировщик им только читает отзывы.</p></div>
+    <div><h3 style="font-size:14px;margin:0 0 6px">📈 PostHog ${ok(tri?.posthog?.connected)}</h3>
+      <ol class="ap-steps">
+        <li>Зарегистрируйтесь на <a href="https://eu.posthog.com/signup" target="_blank">posthog.com</a> (бесплатно, сервер в Европе — EU).</li>
+        <li>Скопируйте <b>Project API key</b> (начинается с <code>phc_</code>, он не секретный) и передайте его сессии Claude Code проекта kubiki: «подключи PostHog в игры: аналитика, записи сессий, опросы».</li>
+        <li>Для цифр на этом пульте: Settings → <b>Personal API keys</b> → Create, доступ «Query: Read». В <a href="${REPO}/settings/secrets/actions/new" target="_blank">секреты</a> положите <code>POSTHOG_PERSONAL_KEY</code> и <code>POSTHOG_PROJECT_ID</code> (число из адреса проекта). Если выбрали US — ещё <code>POSTHOG_HOST</code> = <code>https://us.posthog.com</code>.</li>
+      </ol></div>
+    <div><h3 style="font-size:14px;margin:0 0 6px">🏪 Магазины приложений <span class="badge" style="color:var(--text-secondary)">на будущее</span></h3>
+      <p style="margin:0 0 6px;font-size:13px">Когда игры выйдут в магазины, отзывы оттуда можно брать тем же сортировщиком — только через официальные API:</p>
+      <ul class="ap-steps"><li><b>Google Play Developer API</b> — отзывы и ответы на них, выпуск версий. Нужен аккаунт разработчика ($25 один раз) и сервисный аккаунт Google Cloud.</li>
+        <li><b>App Store Connect API</b> — отзывы и ответы, TestFlight, релизы. Нужен Apple Developer Program ($99 в год) и API-ключ.</li></ul>
+      <p class="muted" style="font-size:12px">Пока не подключаем: решите сами, когда дойдёт до магазинов.</p></div>
+    </div>`;
+}
 function renderAgents() {
   const k = data ? kpis(data) : null, last = (data?.days || []).slice(-1)[0] || {}, nw = fbNew(), lc = commits?.[0];
   const A = [
@@ -268,6 +342,8 @@ function renderAgents() {
       to: "Рейтинг «Весь мир» и «Друзья»", who: "Сам себя: всё проверяется на сервере", st: data ? [["Партий за 30 дней", nf(sum(data.days || [], d => d.games))], ["Задание дня сегодня", (last.daily ?? 0) + " чел."], ["Пар друзей", data.friendships], ["Очки с телефона", "не принимаются"]] : null },
     { face: "💬", color: "#7a5cd6", name: "Сборщик отзывов", role: "Кнопка 💬 в Кубиках, Выходе и Квартале: идея, ошибка или другое — всё в одну папку",
       to: "Раздел «Обратная связь»", who: "Вы — отмечаете «прочитано» и «сделано»", st: data ? [["Всего отзывов", fb.length], ["Новых", nw], ["Идей", fb.filter(f => f.kind === "idea").length], ["Ошибок", fb.filter(f => f.kind === "bug").length]] : null },
+    { face: "🧹", color: "#5fae3a", name: "Сортировщик отзывов (ИИ)", role: "Раз в час: баг, идея, похвала или вопрос; ищет дубли, ставит важность 1–5, пишет сводку. Claude Haiku",
+      to: "Сводка в «Обратной связи», важное — вам в Telegram", who: "Вы", st: triStats() },
     { face: "📈", color: "#3aa0c8", name: "Аналитик пульта", role: "Считает 6 целей этапа: сыграли, минуты, возврат на 1-й и 7-й день, партии, «делятся»",
       to: "Вы — «Обзор» и «Кубики: цифры»", who: "Вы решаете, что дальше (правила — в «Релизах и планах»)", st: k ? [["Целей выполнено", `${won(k)} из ${k.length}`], ["Возврат на 1-й день", k[2].v + "%"], ["Минут в день", k[1].v], ["Делятся", k[5].v + "%"]] : null },
     { face: "🧑‍💻", color: "#d68a2f", name: "Разработчик (Claude Code)", role: "Отдельная сессия в проекте kubiki: делает игры, чинит по отзывам, ведёт STATUS.md",
@@ -280,19 +356,30 @@ function renderAgents() {
     <div class="who"><span>➡️ Передаёт: <b>${esc(a.to)}</b></span><span>👀 Кто смотрит: <b>${esc(a.who)}</b></span></div></div>`).join("");
 }
 
+function tagBadges(f) {
+  const t = tagOf(f); if (!t) return "";
+  const [n, col] = TYPE[t.type] || TYPE.other, hot = t.importance >= 4;
+  return ` <span class="ap-tag" style="border-color:${col};color:${col}" title="Разметка ИИ-сортировщика">🧹 ${n}</span>`
+    + `<span class="ap-tag" style="${hot ? "border-color:var(--critical);color:var(--critical)" : ""}" title="Важность 1–5">${hot ? "🔥 " : ""}важность ${t.importance}</span>`
+    + (t.dup ? `<span class="ap-tag" title="Про то же самое, что отзыв №${t.dup}">дубль №${t.dup}</span>` : "");
+}
 function renderFb() {
+  renderTriage();
   const list = g$("ap-fb-list"); if (!list) return;
   g$("ap-fb-games").innerHTML = [{ id: "all", name: "Все игры" }, ...GAMES].map(g => { const n = fbNew(g.id);
     return `<button data-g="${g.id}" class="${fbGame === g.id ? "on" : ""}">${esc(g.name)}${n ? ` · ${n}` : ""}</button>`; }).join("");
   g$("ap-fb-st").innerHTML = [["new", "Новые"], ["seen", "Прочитанные"], ["done", "Сделано"], ["all", "Все"]].map(([v, n]) => `<button data-s="${v}" class="${fbStatus === v ? "on" : ""}">${n}</button>`).join("");
   g$("ap-fb-games").querySelectorAll("button").forEach(b => b.onclick = () => { fbGame = b.dataset.g; renderFb(); });
   g$("ap-fb-st").querySelectorAll("button").forEach(b => b.onclick = () => { fbStatus = b.dataset.s; renderFb(); });
+  g$("ap-fb-sort").innerHTML = [["imp", "Сначала важные"], ["time", "Сначала свежие"]].map(([v, n]) => `<button data-o="${v}" class="${fbSort === v ? "on" : ""}">${n}</button>`).join("");
+  g$("ap-fb-sort").querySelectorAll("button").forEach(b => b.onclick = () => { fbSort = b.dataset.o; renderFb(); });
   if (!data) { list.innerHTML = `<p class="muted">Отзывы видно после входа (форма выше).</p>`; return; }
   const items = fb.filter(f => (fbGame === "all" || f.g === fbGame) && (fbStatus === "all" || f.status === fbStatus));
+  if (fbSort === "imp") items.sort((a, b) => ((tagOf(b)?.importance || 0) - (tagOf(a)?.importance || 0)) || (Date.parse(b.at) - Date.parse(a.at)));
   const label = { new: "Вернуть в новые", seen: "Прочитано", done: "Сделано ✓" };
   list.innerHTML = items.map(f => { const g = GAMES.find(x => x.id === f.g), kd = KIND[f.kind] || KIND.other;
     return `<div class="ap-fb ${esc(f.status)}"><div class="t">${esc(f.text)}</div><div class="m">
-      <span class="k" style="background:${g.col}">${esc(g.name)}</span>${f.where ? `<span>${esc(f.where)}</span>` : ""}<span class="k" style="background:${kd[1]}">${kd[0]}</span>
+      <span class="k" style="background:${g.col}">${esc(g.name)}</span>${f.where ? `<span>${esc(f.where)}</span>` : ""}<span class="k" style="background:${kd[1]}">${kd[0]}</span>${tagBadges(f)}
       <span>${esc(f.nick || "")}</span><span>${new Date(f.at).toLocaleString("ru-RU", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}</span>
       <span class="a">${Object.keys(label).filter(s => s !== f.status).map(s => `<button class="ap-btn ghost sm" data-id="${esc(f.id)}" data-to="${s}">${label[s]}</button>`).join("")}</span></div></div>`; }).join("")
     || `<p class="muted">${fbStatus === "new" ? "Новых отзывов нет. Игроки пишут через кнопку 💬 в игре." : "Здесь пока пусто."}</p>`;
@@ -310,6 +397,7 @@ function renderReleases() {
       .map(([a, b, ok]) => `<li class="${ok ? "done" : ""}"><span>${ok ? "✅" : "🎯"}</span><span>${esc(a)}: <b>${esc(b)}</b></span></li>`).join("")}</ul>
     ${p.link ? `<a href="${p.link}" target="_blank">▶ Открыть игру</a>` : ""}</div>`).join("");
   g$("ap-commits").innerHTML = commitList(15);
+  renderConnect();
   g$("ap-upd-status").textContent = status?.upd ? "STATUS.md от " + status.upd : "";
   g$("ap-next").innerHTML = !status ? `<p class="muted">Загрузка STATUS.md…</p>` :
     `<h3 style="font-size:12px;margin:0 0 4px">Не забыть</h3><ul class="ap-check">${status.todo.map(t => `<li class="${t.done ? "done" : ""}"><span>${t.done ? "✅" : "⬜"}</span><span>${esc(t.text)}</span></li>`).join("")}</ul>
