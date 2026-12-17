@@ -323,10 +323,15 @@ def make(card, prompt, hook, text="", cta="", voice=""):
         LAST["music"] = os.path.basename(track) if track else "свой фоновый бит"
         if dur:  # голос + тихая музыка под ним
             audio += ["-i", vo]
-            vf += (f";[4:a]lowpass=f=6000,volume={0.18 if track else 0.3},afade=out:st={total - 1:.2f}:d=1[bgm];"
-                   "[5:a]adelay=350|350,volume=1.5[vo];[vo][bgm]amix=inputs=2:duration=longest:normalize=0[aud]")
+            # музыка сама притихает, когда говорит диктор (sidechain), громкость — как у Reels (-14 LUFS)
+            vf += (f";[4:a]lowpass=f=6000,volume={0.35 if track else 0.5},afade=out:st={total - 1:.2f}:d=1[bg0];"
+                   "[5:a]adelay=350|350,volume=1.5,asplit=2[vo][sc];"
+                   "[bg0][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=350[bgm];"
+                   "[vo][bgm]amix=inputs=2:duration=longest:normalize=0,"
+                   "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[aud]")
         else:
-            vf += f";[4:a]lowpass=f=6000,volume=0.6,afade=in:d=0.3,afade=out:st={total - 1:.2f}:d=1[aud]"
+            vf += (f";[4:a]lowpass=f=6000,volume=0.6,afade=in:d=0.3,afade=out:st={total - 1:.2f}:d=1,"
+                   "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[aud]")
         out = os.path.join(tmp, "out.mp4")
         cmd = ["ffmpeg", "-y", "-loglevel", "error",
                "-loop", "1", "-framerate", "30", "-t", str(SHOTS[0]), "-i", paths[0],
