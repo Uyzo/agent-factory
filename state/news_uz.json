@@ -210,8 +210,8 @@
    "joined": 48,
    "left": 5,
    "members": 73,
-   "published": 6,
-   "rejected": 3,
+   "published": 8,
+   "rejected": 4,
    "views": 87
   }
  },
@@ -260,8 +260,9 @@
    "title": "✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing"
   },
   "0a6f06ab6bfd": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 194,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 228,
+   "channel_msg_id": 71,
    "cover": [
     "ELEKTR CHEKLOVI TO'XTADI",
     "СВЕТ ОПЛАЧИВАТЬ МОЖНО"
@@ -271,9 +272,10 @@
    "image_prompt": "A calm Tashkent apartment living room in winter evening light, a person paying an electricity bill on a smartphone by a warm window with a glowing lamp, city lights of Uzbekistan outside. Close-up composition with the phone and hands in the upper two thirds of the frame, soft natural lighting, no text or logos.",
    "link": "https://podrobno.uz/cat/obchestvo/v-uzbekistane-priostanovili-ogranicheniya-na-oplatu-elektroenergii-iz-za-dolgov-za-musor/",
    "photo": null,
+   "published": 1797506556.461453,
    "ru_text": "Ограничения на оплату электроэнергии для тех, кто не платит за вывоз мусора, приостановили до 15 января 2027 года. Но сами долги никуда не делись, их все равно придется погасить.",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>⚡️ Elektr to'lovi cheklovi 15-yanvargacha to'xtatildi</b>\nChiqindi olish qarzi bor odamlarga elektr uchun to'lov cheklovi 2027-yil 15-yanvargacha vaqtincha to'xtatildi. Qarzlar esa baribir o'chirilmaydi, shuni unutmang.\n\n🇷🇺 <b>⚡️ Электричество можно оплачивать даже с долгом за мусор</b>\nОграничения на оплату электроэнергии для тех, кто не платит за вывоз мусора, приостановили до 15 января 2027 года. Но сами долги никуда не делись, их все равно придется погасить.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-uzbekistane-priostanovili-ogranicheniya-na-oplatu-elektroenergii-iz-za-dolgov-za-musor/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "⚡️ Электричество можно оплачивать даже с долгом за мусор"
   },
@@ -857,8 +859,8 @@
    "title": "🏷 Вывоз мусора в Ташкенте подорожает с 1 января 2027 года"
   },
   "a395557443a0": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 226,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 229,
    "cover": [
     "QO'SHIMCHA POYEZDLAR KELADI",
     "ПОЕЗДА НА ЗИМНИЕ КАНИКУЛЫ"
@@ -870,7 +872,7 @@
    "photo": null,
    "ru_text": "С 18 декабря по 21 января между Ташкентом и регионами пустят дополнительные рейсы. К поездам будут прицеплять от 4 до 6 вагонов в зависимости от спроса.",
    "score": 8,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>🚄 Qishki ta'tilda qo'shimcha poyezdlar yuradi</b>\n18-dekabrdan 21-yanvarga qadar Toshkent va viloyatlar orasida qo'shimcha poyezd reyslari bo'ladi, asosiy yo'nalishlarda esa vagonlar ham qo'shiladi.\n\n🇷🇺 <b>🚄 Зимние каникулы: поезда из Ташкента добавят</b>\nС 18 декабря по 21 января между Ташкентом и регионами пустят дополнительные рейсы. К поездам будут прицеплять от 4 до 6 вагонов в зависимости от спроса.\n\n🔗 <a href=\"https://nuz.uz/2026/12/17/na-vremya-zimnih-kanikul-mezhdu-tashkentom-i-regionami-zapustyat-dopolnitelnye-poezda/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🚄 Зимние каникулы: поезда из Ташкента добавят"
   },
@@ -932,8 +934,9 @@
    "title": "✈️ Новые Boeing для Узбекистана: сделки с США на $33 млрд"
   },
   "ada2aca8144d": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 227,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 230,
+   "channel_msg_id": 72,
    "cover": [
     "18 DEKABRDA QOR KUTILMOQDA",
     "В ПЯТНИЦУ МОЖЕТ ВЫПАСТЬ СНЕГ"
@@ -943,9 +946,10 @@
    "image_prompt": "A calm cold winter evening in Tashkent, Uzbekistan, with a close-up of a wet city street under a soft street lamp, light snowflakes beginning to fall through the air. Upper two-thirds of the frame shows the snowy sky and lamp, lower part left empty, muted blue and grey tones, no text or logos.",
    "link": "https://daryo.uz/ru/2026/12/17/18-dekabrya-v-nekotorix-regionax-uzbekistana-vozmojen-sneg/",
    "photo": null,
+   "published": 1797506561.9098043,
    "ru_text": "В пятницу в Ташкенте ожидается вечерний дождь, а в Бухарской, Навоийской, Ташкентской и Самаркандской областях дождь к вечеру может перейти в снег. Местами на дорогах гололед, будьте осторожны.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>❄️ 18 dekabrda ba'zi viloyatlarda qor yog'ishi mumkin</b>\nJuma kuni Toshkentda yomg'ir, kechqurun esa qor bo'lishi mumkin, Buxoro va Navoiyda ham shunday kutilmoqda. Ba'zi joylarda yo'llarda muz paydo bo'lishi mumkin, ehtiyot bo'ling.\n\n🇷🇺 <b>❄️ 18 декабря в некоторых регионах возможен снег</b>\nВ пятницу в Ташкенте ожидается вечерний дождь, а в Бухарской, Навоийской, Ташкентской и Самаркандской областях дождь к вечеру может перейти в снег. Местами на дорогах гололед, будьте осторожны.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/17/18-dekabrya-v-nekotorix-regionax-uzbekistana-vozmojen-sneg/\">Daryo</a>\n📲 @uz_life_today",
    "title": "❄️ 18 декабря в некоторых регионах возможен снег"
   },
@@ -1487,26 +1491,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🗓 Кто отдохнёт 4 дня в новогодние праздники?",
-   "ts": 1797258277
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 💵 Курс доллара приблизился к 12 200 сумов — впервые с апреля",
-   "ts": 1797258637
-  },
-  {
-   "agent": "writer",
-   "text": "рубрика «Авиация»: ✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing",
-   "ts": 1797260282
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing",
-   "ts": 1797260284
-  },
   {
    "agent": "artist",
    "text": "перерисовал: широкофюзеляжный Boeing 787 Dreamliner в ливрее Uzbekistan A",
@@ -2986,6 +2970,26 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ❄️ 18 декабря в некоторых регионах возможен снег",
    "ts": 1797506489
+  },
+  {
+   "agent": "growth",
+   "text": "@my_tash: 🙅 Отказ / молчат",
+   "ts": 1797506555
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⚡️ Электричество можно оплачивать даже с долгом за мусор",
+   "ts": 1797506556
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🚄 Зимние каникулы: поезда из Ташкента добавят",
+   "ts": 1797506559
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ❄️ 18 декабря в некоторых регионах возможен снег",
+   "ts": 1797506562
   }
  ],
  "goals": {
@@ -3059,7 +3063,7 @@
     "pitch": "Здравствуйте! Мы молодой канал @uz_life_today о жизни Ташкента. Предлагаем взаимный репост или упоминание, готовы сделать первыми. Думаем, нашей аудитории тоже интересны городские события. Будем рады обмену.",
     "status": "no",
     "title": "Мои́ Ташкент",
-    "updated": 1797506437.8584213,
+    "updated": 1797506553.402954,
     "why": "Афиша и события города привлекают тех же людей, которые читают про жизнь Ташкента."
    },
    "tashkent_gogo": {
@@ -3716,6 +3720,22 @@
    "score": 9,
    "title": "🚆 На зимние каникулы — больше поездов и вагонов",
    "ts": 1797497079.2439034
+  },
+  {
+   "id": "0a6f06ab6bfd",
+   "msg_id": 71,
+   "rubric": null,
+   "score": 9,
+   "title": "⚡️ Электричество можно оплачивать даже с долгом за мусор",
+   "ts": 1797506556.4614558
+  },
+  {
+   "id": "ada2aca8144d",
+   "msg_id": 72,
+   "rubric": null,
+   "score": 8,
+   "title": "❄️ 18 декабря в некоторых регионах возможен снег",
+   "ts": 1797506561.909807
   }
  ],
  "posts_stats": {
