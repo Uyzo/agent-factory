@@ -206,7 +206,7 @@
   "2026-12-17": {
    "drafts": 3,
    "members": 30,
-   "views": 4
+   "views": 7
   }
  },
  "drafts": {
@@ -2431,7 +2431,7 @@
   "nudge_day": "2026-12-16"
  },
  "ig": {
-  "checked": 1797470717.9523907,
+  "checked": 1797474635.2774138,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -2676,10 +2676,14 @@
   [
    1797470717,
    30
+  ],
+  [
+   1797474633,
+   30
   ]
  ],
  "metrics": {
-  "last": 1797470716.5843697
+  "last": 1797474632.9329853
  },
  "posts": [
   {
@@ -3078,7 +3082,7 @@
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
-   "views": 94
+   "views": 95
   },
   "45": {
    "date": "2026-12-15T14:39:38",
@@ -3103,7 +3107,7 @@
   "52": {
    "date": "2026-12-16T03:25:35",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌤 Toshkent: hozir -4,2°, kunduzi +1,2° gacha, tunda -4,4° ",
-   "views": 11
+   "views": 12
   },
   "53": {
    "date": "2026-12-16T03:28:44",
@@ -3163,7 +3167,7 @@
   "64": {
    "date": "2026-12-16T15:21:47",
    "text": "🇺🇿 🌙 Kun yangiliklari ⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi 📈 Narxlar ",
-   "views": 7
+   "views": 8
   }
  },
  "recent_stories": [
@@ -4853,6 +4857,10 @@
   [
    1797470718,
    590
+  ],
+  [
+   1797474634,
+   593
   ]
  ]
 }
