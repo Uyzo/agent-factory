@@ -170,8 +170,8 @@
  "channel_id": "-1002557441427",
  "costs": {
   "2026-12": {
-   "calls": 119,
-   "usd": 0.321712
+   "calls": 120,
+   "usd": 0.321962
   }
  },
  "daily": {
@@ -207,7 +207,7 @@
    "community_tips": 2,
    "drafts": 9,
    "members": 30,
-   "published": 3,
+   "published": 6,
    "rejected": 2,
    "views": 34
   }
@@ -522,8 +522,9 @@
    "title": "⚖️ Иски по бесспорным долгам упрощены: до 440 млн сумов их будут рассматривать нотариусы"
   },
   "5a515cee6433": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 213,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 216,
+   "channel_msg_id": 68,
    "cover": [
     "RUHIY SALOMATLIK YORDAMI O'ZGARADI",
     "ПОМОЩЬ ПСИХИКЕ МЕНЯЕТСЯ"
@@ -533,9 +534,10 @@
    "image_prompt": "A calm Uzbek family sitting together in a bright courtyard of a Tashkent mahalla house, with a warm morning light and a blossoming tree in spring. In the upper part of the frame, a gentle close-up of a friendly doctor's hand holding a simple folder, with soft blue and green tones and no text or logos.",
    "link": "https://podrobno.uz/cat/obchestvo/v-uzbekistane-vnedryat-novuyu-sistemu-pomoshchi-lyudyam-s-psikhicheskimi-rasstroystvami-i-zavisimost/",
    "photo": null,
+   "published": 1797497074.5270162,
    "ru_text": "По указу президента в Узбекистане откроют новые психиатрические и наркологические клиники. Помощь начнут давать и в поликлиниках, махаллях и семьях, а в отдалённых районах врачам будут компенсировать аренду жилья до пяти БРВ.",
    "score": 7,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🧠 1 fevraldan yangi psixiatriya markazi ishlaydi</b>\nPrezident qarori bilan psixiatriya va narkologiya yordami o'zgaradi: Milliy ruhiy salomatlik markazi va yangi klinikalar ochiladi. 2027-yil 1-martdan Samarqand va Qashqadaryo viloyatlarida yangi model boshlanadi, 1-avgustdan esa boshqa hududlarda.\n\n🇷🇺 <b>🧠 С 1 февраля 2027 года меняется помощь при психике</b>\nПо указу президента в Узбекистане откроют новые психиатрические и наркологические клиники. Помощь начнут давать и в поликлиниках, махаллях и семьях, а в отдалённых районах врачам будут компенсировать аренду жилья до пяти БРВ.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-uzbekistane-vnedryat-novuyu-sistemu-pomoshchi-lyudyam-s-psikhicheskimi-rasstroystvami-i-zavisimost/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🧠 С 1 февраля 2027 года меняется помощь при психике"
   },
@@ -596,8 +598,9 @@
    "title": "⛽ Газ на заправках: режим теперь решают регионы"
   },
   "6c8a646f30ce": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 212,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 217,
+   "channel_msg_id": 69,
    "cover": [
     "CHIRCHIQ BO'YIDA 50 QAVAT",
     "50 ЭТАЖЕЙ НА ЧИРЧИКЕ"
@@ -607,9 +610,10 @@
    "image_prompt": "Wide daytime view of the Chirchiq river bank in Tashkent, Uzbekistan, with two tall modern glass skyscrapers rising in the distance above the tree-lined embankment and calm water. A few joggers walk along a newly paved riverside path in the foreground, soft spring sunlight, realistic architectural illustration style. Main subject placed in the upper two-thirds of the frame, leaving the lower area clear for text.",
    "link": "https://daryo.uz/ru/2026/12/17/na-beregu-reki-chirchik-v-tashkente-predlagayut-postroit-dva-50-etajnix-zdaniya/",
    "photo": null,
+   "published": 1797497077.4323807,
    "ru_text": "Проект постановления предлагает разрешить 50-этажные здания на участке в Бектемирском районе, а землю отдавать инвесторам без конкурса. Инвестор должен вложить не менее $50 млн, а за сотку заплатить $10 тыс.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🏗 Chirchiq bo'yida 50 qavatli 2 ta bino qurilishi taklif qilindi</b>\nToshkentda Chirchiq daryosi bo'yida 50 qavatgacha binolar qurish rejalashtirilgan, birinchi bosqichda 2 ta shunday bino uchun hujjat 2 oy ichida rasmiylashtiriladi. Yer uchastkasi investorlarga to'g'ridan-to'g'ri muzokaralar orqali ijaraga beriladi.\n\n🇷🇺 <b>🏗 На Чирчике в Ташкенте предложили построить два 50-этажных дома</b>\nПроект постановления предлагает разрешить 50-этажные здания на участке в Бектемирском районе, а землю отдавать инвесторам без конкурса. Инвестор должен вложить не менее $50 млн, а за сотку заплатить $10 тыс.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/17/na-beregu-reki-chirchik-v-tashkente-predlagayut-postroit-dva-50-etajnix-zdaniya/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🏗 На Чирчике в Ташкенте предложили построить два 50-этажных дома"
   },
@@ -775,8 +779,9 @@
    "title": "⛽ Власти ввели лимиты на потребление газа по регионам"
   },
   "9559a91eb1aa": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 211,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 218,
+   "channel_msg_id": 70,
    "cover": [
     "QISHDA POYEZDLAR KO'PAYADI",
     "ПОЕЗДОВ БУДЕТ БОЛЬШЕ"
@@ -786,9 +791,10 @@
    "image_prompt": "A snowy winter railway platform at a train station in Tashkent, Uzbekistan, at dusk, with a long modern passenger train with extra carriages pulling in, its warm windows glowing. Several travelers with suitcases walk toward the train in the foreground, the main train placed in the upper two thirds of the frame, soft cold blue and warm yellow lighting, wide shot, no text or lettering.",
    "link": "https://daryo.uz/ru/2026/12/17/v-uzbekistane-v-period-zimnix-kanikul-zapustyat-dopolnitelnie-poezda-spisok/",
    "photo": null,
+   "published": 1797497079.2439008,
    "ru_text": "С 20 декабря по 21 января к поездам на Бухару, Андижан и Ургенч прицепят 4–6 вагонов. Добавят и рейсы электричек. Билеты лучше брать заранее.",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🚆 Qishki ta'tilda poyezdlar ko'payadi</b>\n20-dekabrdan 21-yanvargacha Buxoro, Andijon va Urganch poyezdlariga 4–6 tagacha vagon qo'shiladi. Elektrichkalar reyslari ko'payadi. Chiptani oldindan oling.\n\n🇷🇺 <b>🚆 На зимние каникулы — больше поездов и вагонов</b>\nС 20 декабря по 21 января к поездам на Бухару, Андижан и Ургенч прицепят 4–6 вагонов. Добавят и рейсы электричек. Билеты лучше брать заранее.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/17/v-uzbekistane-v-period-zimnix-kanikul-zapustyat-dopolnitelnie-poezda-spisok/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🚆 На зимние каникулы — больше поездов и вагонов"
   },
@@ -2571,6 +2577,26 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🧠 С 1 февраля 2027 года меняется помощь при психике",
    "ts": 1797495393
+  },
+  {
+   "agent": "growth",
+   "text": "подготовил ответ партнёру @my_tash",
+   "ts": 1797497073
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🧠 С 1 февраля 2027 года меняется помощь при психике",
+   "ts": 1797497075
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏗 На Чирчике в Ташкенте предложили построить два 50-этажных дома",
+   "ts": 1797497077
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚆 На зимние каникулы — больше поездов и вагонов",
+   "ts": 1797497079
   }
  ],
  "goals": {
@@ -2617,13 +2643,24 @@
    "my_tash": {
     "created": 1797447814.9388285,
     "deadline": 1797516000.2798042,
-    "dialog": [],
+    "dialog": [
+     {
+      "text": "[17.12.2026 11:24] Шухрат Кабаканов: 🇷🇺 Здравствуйте! Мы молодой канал @uz_life_today о жизни Ташкента. Предлагаем взаимный репост или упоминание, готовы сделать первыми. Думаем, нашей аудитории тоже интересны городские события. Будем рады обмену.\n\n🇺🇿 Salom! Biz yangi @uz_life_today kanalimiz, Toshkent hayoti haqida yozamiz. O'zaro repost yoki eslatma taklif qilamiz, birinchi bo'lib tayyor bo'lamiz. Shahar voqealariga qiziqqan odamlar bizda ham bor, deb o'ylaymiz.\n[17.12.2026 13:41] Vladislav: Добрый день\n[17.12.2026 13:42] Vladislav: Можем предложить размещение рекламы в наших каналах",
+      "ts": 1797497070.5732644,
+      "who": "partner"
+     },
+     {
+      "text": "Здравствуйте, Владислав! Спасибо за предложение. Мы сейчас ищем именно взаимный обмен репостами, платную рекламу пока не рассматриваем. Если интересно, можем сделать первый репост у себя о вашей афише и посмотрим, как пойдёт. Что скажете?",
+      "ts": 1797497072.9764302,
+      "who": "we"
+     }
+    ],
     "members": 9983,
     "msg_id": 189,
     "pitch": "Здравствуйте! Мы молодой канал @uz_life_today о жизни Ташкента. Предлагаем взаимный репост или упоминание, готовы сделать первыми. Думаем, нашей аудитории тоже интересны городские события. Будем рады обмену.",
     "status": "sent",
     "title": "Мои́ Ташкент",
-    "updated": 1797488677.7873752,
+    "updated": 1797497072.9764314,
     "why": "Афиша и события города привлекают тех же людей, которые читают про жизнь Ташкента."
    },
    "tashkent_gogo": {
@@ -2694,6 +2731,7 @@
    "191": "tashkent_gogo",
    "192": "tashkenttodayuz",
    "210": "tashkent_segodnya",
+   "215": "my_tash",
    "45": "Tashkent_SkyNews",
    "47": "Tashkent_SkyNews"
   },
@@ -3246,6 +3284,30 @@
    "score": 9,
    "title": "⚡️ Долги за мусор: ограничения на свет пока приостановлены",
    "ts": 1797485017.0483327
+  },
+  {
+   "id": "5a515cee6433",
+   "msg_id": 68,
+   "rubric": null,
+   "score": 7,
+   "title": "🧠 С 1 февраля 2027 года меняется помощь при психике",
+   "ts": 1797497074.5270197
+  },
+  {
+   "id": "6c8a646f30ce",
+   "msg_id": 69,
+   "rubric": null,
+   "score": 8,
+   "title": "🏗 На Чирчике в Ташкенте предложили построить два 50-этажных дома",
+   "ts": 1797497077.4323838
+  },
+  {
+   "id": "9559a91eb1aa",
+   "msg_id": 70,
+   "rubric": null,
+   "score": 9,
+   "title": "🚆 На зимние каникулы — больше поездов и вагонов",
+   "ts": 1797497079.2439034
   }
  ],
  "posts_stats": {
