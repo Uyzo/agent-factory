@@ -56,10 +56,13 @@ def _usage():
     return u if u.get("day") == day else {"day": day}
 
 
-def _count(who, cost):
+def _count(who, cost=0, error=None):
     u = _usage()
-    u[who] = u.get(who, 0) + 1
-    u[who + "_neurons"] = u.get(who + "_neurons", 0) + cost
+    if error:  # последние ошибки художников — видно в state/_images.json (без секретов: только текст ответа)
+        u["errors"] = (u.get("errors", []) + [time.strftime("%H:%M ", time.gmtime()) + error[:200]])[-6:]
+    else:
+        u[who] = u.get(who, 0) + 1
+        u[who + "_neurons"] = u.get(who + "_neurons", 0) + cost
     try:
         os.makedirs(os.path.dirname(USAGE), exist_ok=True)
         with open(USAGE, "w", encoding="utf-8") as f:
@@ -131,6 +134,7 @@ def generate(prompt):
         except Exception as e:
             print(f"[warn] художник {name}: {str(e)[:200]}")
             errs.append(f"{name}: {str(e)[:120]}")
+    _count("", error="; ".join(errs))
     raise RuntimeError("; ".join(errs))
 
 
