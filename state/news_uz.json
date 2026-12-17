@@ -170,8 +170,8 @@
  "channel_id": "-1002557441427",
  "costs": {
   "2026-12": {
-   "calls": 134,
-   "usd": 0.389499
+   "calls": 135,
+   "usd": 0.390018
   }
  },
  "daily": {
@@ -1447,6 +1447,24 @@
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/55\">⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi</a>\n<a href=\"https://t.me/uz_life_today/57\">📈 Narxlar tushmayapti: odamlar 10,2% o'sishni his qilmoqda</a>\n<a href=\"https://t.me/uz_life_today/54\">💸 Moskvada o'zbek qurilishchilariga qarzlarni to'lay boshlashdi</a>\n<a href=\"https://t.me/uz_life_today/56\">🌫 15–17 dekabrda Toshkentda havo ifloslanishi mumkin</a>\n<a href=\"https://t.me/uz_life_today/58\">⛽️ Imtiyozli benzin narxi 252 ming so'mgacha oshirilishi mumkin</a>\n\n<i>Sizni qaysi yangilik ko'proq qiziqtirdi? 👇</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/55\">⚡️ Газа стало на 12% меньше: в регионах ввели лимиты</a>\n<a href=\"https://t.me/uz_life_today/57\">📈 Цены не падают: люди чувствуют рост на 10,2%</a>\n<a href=\"https://t.me/uz_life_today/54\">💸 В Москве начали платить долги узбекским строителям</a>\n<a href=\"https://t.me/uz_life_today/56\">🌫 15–17 декабря в Ташкенте воздух может загрязниться</a>\n<a href=\"https://t.me/uz_life_today/58\">⛽️ Льготный бензин могут поднять до 252 тысяч сумов</a>\n\n<i>Какая новость дня зацепила вас больше всего? 👇</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
+  "Вечер-2026-12-17": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 238,
+   "admin_photo_msg": 237,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1797519638.8313334,
+   "id": "Вечер-2026-12-17",
+   "image_prompt": "Evening view of Tashkent, Uzbekistan at dusk, warm golden and deep blue sky, modern skyline with a planned tall residential tower silhouette near the Chirchik river, illuminated streetlights, a train passing on elevated tracks, light snowflakes drifting in cool air, cozy urban atmosphere, cinematic digital illustration, no text, no letters, no signs",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgAD7Wsj-Rcb-PlJEBroKWSmKlPLgn1cAAIsJWsbO3AgSU010_DvWDrHAQADAgADeQADPQQ",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "<b>🇺🇿 🌙 Kun yangiliklari</b>\n\n🚆 <a href=\"https://t.me/uz_life_today/70\">Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi</a>\n🏗 <a href=\"https://t.me/uz_life_today/69\">Chirchiq bo'yida 50 qavatli ikkita uy qurish taklif qilindi</a>\n⚡️ <a href=\"https://t.me/uz_life_today/71\">Chiqindi qarzi bo'lsa ham elektrga to'lash mumkin</a>\n❄️ <a href=\"https://t.me/uz_life_today/72\">18-dekabrda ba'zi viloyatlarda qor yog'ishi mumkin</a>\n⚡️ <a href=\"https://t.me/uz_life_today/67\">Chiqindi qarzi: elektr cheklovlari hozircha to'xtatildi</a>\n\nBugungi qaysi yangilik sizni ko'proq qiziqtirdi? Fikringizni izohda yozing 👇\n\n<b>🇷🇺 🌙 Главное за день</b>\n\n🚆 <a href=\"https://t.me/uz_life_today/70\">На зимние каникулы — больше поездов и вагонов</a>\n🏗 <a href=\"https://t.me/uz_life_today/69\">На Чирчике предложили построить два 50-этажных дома</a>\n⚡️ <a href=\"https://t.me/uz_life_today/71\">Электричество можно оплачивать даже с долгом за мусор</a>\n❄️ <a href=\"https://t.me/uz_life_today/72\">18 декабря в некоторых регионах возможен снег</a>\n⚡️ <a href=\"https://t.me/uz_life_today/67\">Долги за мусор: ограничения на свет пока приостановлены</a>\n\nКакая новость дня зацепила вас больше всего? Пишите в комментариях 👇\n\n📲 @uz_life_today",
+   "title": "🌙 Главное за день"
+  },
   "Выходные-2026-12-17": {
    "admin_chat": "-1005642528094:108",
    "admin_msg_id": 222,
@@ -1549,16 +1567,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 3",
-   "ts": 1797265001
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 👶 С 2027 года государство будет компенсировать детский сад работающим матерям",
-   "ts": 1797265003
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🌫 В Ташкенте снова ухудшилось качество воздуха",
@@ -3048,6 +3056,16 @@
    "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797519239
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1797519639
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1797519640
   }
  ],
  "goals": {
@@ -5819,7 +5837,7 @@
   "ffe619a17088": 1797322565.1366267
  },
  "specials": {
-  "evening": "2026-12-16",
+  "evening": "2026-12-17",
   "morning": "2026-12-17",
   "weekend": "2026-12-17"
  },
