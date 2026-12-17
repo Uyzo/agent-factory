@@ -204,8 +204,10 @@
    "views": 199
   },
   "2026-12-17": {
+   "community_tips": 1,
    "drafts": 6,
    "members": 30,
+   "published": 1,
    "views": 13
   }
  },
@@ -1319,8 +1321,9 @@
    "title": "☀️ Доброе утро, Узбекистан!"
   },
   "Утро-2026-12-17": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 196,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 201,
+   "channel_msg_id": 65,
    "cover": [
     "Доброе утро, Узбекистан!"
    ],
@@ -1329,9 +1332,10 @@
    "image_prompt": "Cozy winter sunrise over the city of Tashkent, Uzbekistan, clear pale blue sky with soft golden light on the horizon, silhouettes of traditional domes and minarets, a few bare trees with light frost, calm atmosphere, warm morning glow contrasting with cold air, cinematic wide shot, detailed, no text, no letters, no signs",
    "link": "#",
    "photo": null,
+   "published": 1797484957.2057805,
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n🌡 Toshkentda hozir -5.7°C, kunduzi 5.7°C gacha, tunda -6.3°C. Ochiq, yog'in yo'q. Issiq kiyining!\n💵 Valyuta (MB): USD 12212.25 so'm ▼0.83, EUR 13071.99 so'm ▼35.09, RUB 146.04 so'm ▼1.62\n⚡ Rejali elektr uzilishlari bor: har bir hudud uchun soatbay cheklovlar. <a href=\"https://www.gazeta.uz/ru/2026/12/16/energy-uzbekistan/\">batafsil</a>\nBugun sovuq, lekin quyoshli. Yaxshi kun tilaymiz! 🤍\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n🌡 В Ташкенте сейчас -5.7°C, днём до 5.7°C, ночью до -6.3°C. Ясно, осадков нет. Одевайтесь тепло!\n💵 Курс ЦБ: USD 12212.25 сум ▼0.83, EUR 13071.99 сум ▼35.09, RUB 146.04 сум ▼1.62\n⚡ Есть плановые отключения электричества: для каждого региона установлены почасовые лимиты. <a href=\"https://www.gazeta.uz/ru/2026/12/16/energy-uzbekistan/\">подробнее</a>\nМорозно, но солнечно. Пусть день будет хорошим! 🤍\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -2408,6 +2412,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 📈 Ожидания инфляции — 9%, выше всего в Самарканде",
    "ts": 1797483686
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1797484957
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1797484958
   }
  ],
  "goals": {
@@ -3025,6 +3039,14 @@
    "score": 9,
    "title": "🌙 Главное за день",
    "ts": 1797434507.352055
+  },
+  {
+   "id": "Утро-2026-12-17",
+   "msg_id": 65,
+   "rubric": "Утро",
+   "score": 9,
+   "title": "☀️ Доброе утро, Узбекистан!",
+   "ts": 1797484957.2057834
   }
  ],
  "posts_stats": {
