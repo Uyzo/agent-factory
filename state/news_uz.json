@@ -645,10 +645,10 @@
     "link": "https://www.instagram.com/p/Dg9lTK3Du05/",
     "stats": {
      "likes": 2,
-     "reach": 14,
+     "reach": 15,
      "saved": 0,
      "shares": 0,
-     "views": 44
+     "views": 45
     },
     "ts": 1797322748.6774948
    },
@@ -707,10 +707,10 @@
     "link": "https://www.instagram.com/p/Dg9GmeEF1Ts/",
     "stats": {
      "likes": 1,
-     "reach": 12,
+     "reach": 13,
      "saved": 0,
      "shares": 0,
-     "views": 30
+     "views": 32
     },
     "ts": 1797306649.8763523
    },
@@ -822,10 +822,10 @@
     "link": "https://www.instagram.com/p/Dg9lROeDhJo/",
     "stats": {
      "likes": 2,
-     "reach": 11,
+     "reach": 12,
      "saved": 0,
      "shares": 0,
-     "views": 19
+     "views": 20
     },
     "ts": 1797322729.747445
    },
@@ -2319,7 +2319,7 @@
   "nudge_day": "2026-12-16"
  },
  "ig": {
-  "checked": 1797462955.1504142,
+  "checked": 1797466559.3176615,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -2556,10 +2556,14 @@
   [
    1797462953,
    30
+  ],
+  [
+   1797466558,
+   30
   ]
  ],
  "metrics": {
-  "last": 1797462952.2604866
+  "last": 1797466557.5599968
  },
  "posts": [
   {
@@ -4687,6 +4691,10 @@
   ],
   [
    1797462955,
+   590
+  ],
+  [
+   1797466559,
    590
   ]
  ]
