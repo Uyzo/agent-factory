@@ -234,11 +234,11 @@
    "community_tips": 2,
    "drafts": 15,
    "joined": 87,
-   "left": 10,
-   "members": 70,
+   "left": 11,
+   "members": 106,
    "published": 11,
    "rejected": 4,
-   "views": 210
+   "views": 291
   }
  },
  "drafts": {
@@ -687,10 +687,10 @@
     "link": "https://www.instagram.com/p/Dg9Sp4AlvGl/",
     "stats": {
      "likes": 1,
-     "reach": 10,
+     "reach": 11,
      "saved": 0,
      "shares": 0,
-     "views": 27
+     "views": 29
     },
     "ts": 1797312968.1373003
    },
@@ -1595,11 +1595,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ⚡ Перебои со светом и газом не решить за год-два, — Минэнерго",
-   "ts": 1797333408
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🛂 Оман: безвиз для узбекистанцев до 30 дней за поездку",
@@ -3094,14 +3089,19 @@
    "agent": "analyst",
    "text": "прислал итог дня",
    "ts": 1797523265
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797523715
   }
  ],
  "goals": {
   "days_left": 103,
-  "need_per_day": 9.0,
+  "need_per_day": 8.7,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 70,
+  "subscribers_now": 106,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -3246,7 +3246,7 @@
   "nudge_day": "2026-12-17"
  },
  "ig": {
-  "checked": 1797519710.5387936,
+  "checked": 1797523717.6791801,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -3539,10 +3539,14 @@
   [
    1797519706,
    70
+  ],
+  [
+   1797523716,
+   106
   ]
  ],
  "metrics": {
-  "last": 1797519705.8128982
+  "last": 1797523715.229387
  },
  "posts": [
   {
@@ -4094,82 +4098,82 @@
   "60": {
    "date": "2026-12-16T12:42:33",
    "text": "🇺🇿 🏜 Surxondaryoda Qizil kanyon: Marsga o'xshash manzara Baysun yaqinidagi Qizil kanyon Ma",
-   "views": 14
+   "views": 16
   },
   "61": {
    "date": "2026-12-16T12:42:39",
    "text": "🇺🇿 ⛽ Samarqandda yashirin bunkerda 27 tonna gaz o'g'irlandi Guruh aholiga mo'ljallangan ba",
-   "views": 13
+   "views": 15
   },
   "62": {
    "date": "2026-12-16T12:42:41",
    "text": "🇺🇿 🗑 Toshkentda chiqindi tashish narxi 11 200 so'mga oshadi 2027-yil 1-yanvardan Toshkentd",
-   "views": 13
+   "views": 16
   },
   "63": {
    "date": "2026-12-16T15:21:42",
    "text": "🇺🇿 📱 Raqamni my.gov.uz orqali boshqaga o'tkazish mumkin bo'ladi Raqamni ota-ona, er-xotin,",
-   "views": 11
+   "views": 13
   },
   "64": {
    "date": "2026-12-16T15:21:47",
    "text": "🇺🇿 🌙 Kun yangiliklari ⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi 📈 Narxlar ",
-   "views": 12
+   "views": 15
   },
   "65": {
    "date": "2026-12-17T05:22:37",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -5.7°C, kunduzi 5.7°C gacha, tunda -6.3",
-   "views": 15
+   "views": 18
   },
   "66": {
    "date": "2026-12-17T05:23:33",
    "text": "🇺🇿 📈 Inflyatsiya kutilmasi 9% ga yetdi, o'zgarmadi Markaziy bank noyabr so'rovida aholi va",
-   "views": 14
+   "views": 16
   },
   "67": {
    "date": "2026-12-17T05:23:36",
    "text": "🇺🇿 ⚡️ Chiqindi qarzi: elektr cheklovlari to'xtatildi Chiqindi olish xizmati uchun qarzi bo",
-   "views": 16
+   "views": 18
   },
   "68": {
    "date": "2026-12-17T08:44:34",
    "text": "🇺🇿 🧠 1 fevraldan yangi psixiatriya markazi ishlaydi Prezident qarori bilan psixiatriya va ",
-   "views": 15
+   "views": 18
   },
   "69": {
    "date": "2026-12-17T08:44:37",
    "text": "🇺🇿 🏗 Chirchiq bo'yida 50 qavatli 2 ta bino qurilishi taklif qilindi Toshkentda Chirchiq da",
-   "views": 20
+   "views": 24
   },
   "70": {
    "date": "2026-12-17T08:44:39",
    "text": "🇺🇿 🚆 Qishki ta'tilda poyezdlar ko'payadi 20-dekabrdan 21-yanvargacha Buxoro, Andijon va Ur",
-   "views": 23
+   "views": 28
   },
   "71": {
    "date": "2026-12-17T11:22:36",
    "text": "🇺🇿 ⚡️ Elektr to'lovi cheklovi 15-yanvargacha to'xtatildi Chiqindi olish qarzi bor odamlarg",
-   "views": 22
+   "views": 30
   },
   "72": {
    "date": "2026-12-17T11:22:41",
    "text": "🇺🇿 ❄️ 18 dekabrda ba'zi viloyatlarda qor yog'ishi mumkin Juma kuni Toshkentda yomg'ir, kec",
-   "views": 21
+   "views": 28
   },
   "73": {
    "date": "2026-12-17T14:23:33",
    "text": "🇺🇿 🚦 Toshkentda AI svetofor ishga tushdi: tirbandlik kamaydimi? Uch Qahramon chorrahasida ",
-   "views": 10
+   "views": 20
   },
   "74": {
    "date": "2026-12-17T14:23:35",
    "text": "🇺🇿 🚌 18-dekabrdan talabalarga maxsus avtobuslar Qishki ta'tilda talabalarga Xorazm, Samarq",
-   "views": 9
+   "views": 20
   },
   "75": {
    "date": "2026-12-17T15:01:43",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚆 Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi 🏗 Chirchiq b",
-   "views": 1
+   "views": 15
   }
  },
  "recent_stories": [
@@ -6156,6 +6160,10 @@
   [
    1797519710,
    796
+  ],
+  [
+   1797523717,
+   877
   ]
  ]
 }
