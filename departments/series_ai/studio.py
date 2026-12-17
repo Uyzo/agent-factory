@@ -28,6 +28,7 @@ TOPICS = [  # ключ, название темы, цвет значка (пал
     ("cast", "🎭 Персонажи на проверку", 0x6FB9F0),
     ("episodes", "🎬 Серии на проверку", 0xFB6F5F),
     ("video", "🎥 Видео", 0x8EEE98),
+    ("flow", "🎬 Для Flow", 0xFFD67E),
 ]
 INTRO = {
     "ideas": "Сюда шоураннер присылает концепты сериалов. ✅ — берём, ❌ — нет.\n"
@@ -40,10 +41,12 @@ INTRO = {
                 "Ответьте (reply) на сценарий пожеланием — перепишу; /img в ответе — перерисую кадры.",
     "video": "Готовые видео серий: кадры с движением камеры, голоса героев и субтитры. "
              "Отсюда их можно скачать и выложить в Instagram, YouTube и TikTok.",
+    "flow": "Готовые тексты для съёмки в Google Flow: портреты-образцы героев, а по каждому клипу — "
+            "текст для фото и текст для видео. Нажмите на текст в рамке — он скопируется.",
     "showrunner": "Команды студии:\n/series — 3 новых концепта\n/series комедия про свекровь — с пожеланием\n"
-                  "/bible — что уже в библии (и кнопки «Сделать персонажей»)\n/cast — сделать персонажей сериала\n/season — план сезона (5 серий, развязка в финале)\n/episode — написать следующую серию\n/video — собрать видео утверждённой серии\n/id — узнать свой id (для секрета EDITOR_IDS)",
+                  "/bible — что уже в библии (и кнопки «Сделать персонажей»)\n/cast — сделать персонажей сериала\n/season — план сезона (5 серий, развязка в финале)\n/episode — написать следующую серию\n/flow — тексты для съёмки серии в Google Flow\n/video — собрать видео утверждённой серии\n/id — узнать свой id (для секрета EDITOR_IDS)",
 }
-COMMANDS = ("/studio", "/series", "/bible", "/cast", "/episode", "/season", "/video", "/restyle")
+COMMANDS = ("/studio", "/series", "/bible", "/cast", "/episode", "/season", "/video", "/restyle", "/flow")
 
 FIELDS = ("title", "genre", "logline", "format", "hero_name", "hero_look", "hero_character",
           "hook_ep1", "why_viral", "money", "portrait_prompt")
@@ -264,6 +267,9 @@ def on_update(upd, admin):
         elif cmd == "/video":
             from departments.series_ai import video
             video.menu(here)
+        elif cmd == "/flow":
+            from departments.series_ai import flow
+            flow.menu(here)
         elif cmd == "/season":
             from departments.series_ai import episodes
             episodes.season_menu(here)
@@ -454,6 +460,10 @@ def decide(action, cid, here):
     if action == "vid":
         from departments.series_ai import video
         video.make(cid, here)
+        return
+    if action == "flow":
+        from departments.series_ai import flow
+        flow.make(cid, here)
         return
     if action == "season":
         from departments.series_ai import episodes

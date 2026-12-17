@@ -265,8 +265,8 @@ def decide(action, card, here):
     i = next((n for n, b in enumerate(s.get("bible", [])) if b["title"] == card["series"]), 0)
     studio._retry(tg.send, studio.room("showrunner"),
                   f"🎉 Серия {card['number']} «{tg.esc(card['ep']['title'])}» утверждена.\n"
-                  f"Можно собрать из неё видео с голосами или писать следующую:",
-                  [[{"text": f"🎥 Собрать видео серии {card['number']}", "callback_data": f"st:vid:{i}.{card['number']}"}]]
+                  f"Можно получить тексты для съёмки во Flow или писать следующую:",
+                  [[{"text": f"🎬 Тексты для Flow · серия {card['number']}", "callback_data": f"st:flow:{i}.{card['number']}"}]]
                   + ep_button(i, card["series"], card["number"] + 1))
 
 
