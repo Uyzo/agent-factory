@@ -483,7 +483,7 @@ def handle_update(upd, bot, states, cfgs):
 
 def reel_preview(cfg, s):
     """Собирает ролик v3 из последнего опубликованного поста и шлёт его в «Руководитель» (не в Instagram)."""
-    s["reel_preview"] = 6  # один раз на версию, даже если не вышло — без бесконечных повторов
+    s["reel_preview"] = 7  # один раз на версию, даже если не вышло — без бесконечных повторов
     skip = cfg["instagram"].get("skip_rubrics", [])  # берём пост, который реально ушёл бы в Instagram
     d = max((x for x in s.get("drafts", {}).values() if x.get("status") == "published" and x.get("photo")
              and x.get("rubric") not in skip and not x.get("pin")),
@@ -500,7 +500,7 @@ def reel_preview(cfg, s):
         tg.send_video(room("manager"), video,
                       f"🎬 Пробный ролик для Instagram (не опубликован): {tg.esc(d.get('title', ''))}\n"
                       f"🔊 Голос: {tg.esc(str(m.get('voice', 'выключен')))}\n🎵 Музыка: {tg.esc(str(m.get('music')))}\n"
-                      f"🖼 Кадры: {tg.esc(str(m.get('shots')))}\n<i>Звук в Telegram включается нажатием на видео.</i>")
+                      f"🖼 Кадры: {tg.esc(str(m.get('shots')))}\n💬 Субтитры: {tg.esc(str(m.get('captions', 'по фразам')))}\n<i>Звук в Telegram включается нажатием на видео.</i>")
     except Exception as e:
         tg.send(room("errors"), tg.esc(redact(f"Пробный ролик v3 не собрался: {e}"))[:500])
 
@@ -509,7 +509,7 @@ def run_agents(dept, cfg, s):
     """Агент роста (раз в неделю / /growth), недельный отчёт (/report) и итог дня (вечером / /day)."""
     cost = st.month_cost(s)
     jobs = []
-    if HUB and ("reelpreview" in FORCED or s.get("reel_preview") != 6):  # пробный ролик v3 — только в редакцию
+    if HUB and ("reelpreview" in FORCED or s.get("reel_preview") != 7):  # пробный ролик v3 — только в редакцию
         jobs.append(("publisher", lambda: reel_preview(cfg, s)))
     g = cfg.get("growth", {})
     if g.get("enabled"):

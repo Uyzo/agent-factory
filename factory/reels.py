@@ -27,6 +27,7 @@ W, H, FPS = 1080, 1920, 30
 BASE = (3.6, 3.6, 3.5)      # длительность сцен, с (растягивается под длину озвучки)
 SHOTS = BASE
 XF = 0.35                   # длительность перехода, с
+PHRASES = []                # субтитры по словам: [[(начало, конец, слово), …], …] во времени ролика
 LAST = {}                   # что вошло в последний ролик: голос, музыка, кадры, обложка (для отчётов)
 # Своя фоновая музыка, если в assets/music нет треков: ритм 120 BPM + мягкие аккорды (ffmpeg, без скачиваний)
 BED = ("0.5*sin(2*PI*52*mod(t,0.5)*(1+1.5*exp(-25*mod(t,0.5))))*exp(-9*mod(t,0.5))"
@@ -66,6 +67,40 @@ def _chunks(d, text, size, max_w, lines_per=2):
     return [" ".join(lines[i:i + lines_per]) for i in range(0, len(lines), lines_per)]
 
 
+def _phrases(words, delay):
+    """Слова диктора → короткие фразы по 3 слова (новая фраза и после паузы)."""
+    out, cur = [], []
+    for st_, en, w in words:
+        if cur and (len(cur) >= 3 or st_ + delay - cur[-1][1] > 0.35):
+            out.append(cur)
+            cur = []
+        cur.append((st_ + delay, en + delay, w))
+    return out + ([cur] if cur else [])
+
+
+def _karaoke(d, t, y):
+    """Субтитры «как у блогеров»: фраза из 3 слов, звучащее слово — жёлтое и чуть крупнее."""
+    cur = None
+    for ph in PHRASES:
+        if ph[0][0] - 0.05 <= t <= ph[-1][1] + 0.4:
+            cur = ph
+    if not cur:
+        return
+    size = 68
+    line = " ".join(w for _, _, w in cur)
+    while d.textlength(line, font=F[size]) > W - 120 and size > 40:
+        size -= 4
+    x = (W - d.textlength(line, font=F[size])) / 2
+    for s_, e_, w in cur:
+        active, said = s_ <= t < e_ + 0.08, s_ <= t
+        sz = int(size * 1.15) if active else size
+        alpha = 255 if said else 120
+        ww, wa = d.textlength(w, font=F[size]), d.textlength(w, font=F[sz])
+        d.text((x + (ww - wa) / 2, y - (sz - size) / 2), w, font=F[sz],
+               fill=(YELLOW if active else WHITE) + (alpha,), stroke_width=6, stroke_fill=(0, 0, 0, min(235, alpha)))
+        x += d.textlength(w + " ", font=F[size])
+
+
 def _frame(t, hook_lines, caps, cta, total):
     """Один прозрачный кадр с текстом для момента t."""
     s2, s3, _ = _times()
@@ -103,7 +138,7 @@ def _frame(t, hook_lines, caps, cta, total):
                 x_line += d.textlength(wd + " ", font=F[88])
                 k += 1
             y += 106
-    elif t < s3 and caps:                         # сцена 2: субтитры по фразам
+    elif t < s3 and caps and not PHRASES:         # сцена 2: субтитры по фразам (если нет таймингов слов)
         span = (s3 - s2) / len(caps)
         i = min(len(caps) - 1, int((t - s2) / span))
         a = _ease((t - s2 - i * span) / 0.15)
@@ -126,6 +161,8 @@ def _frame(t, hook_lines, caps, cta, total):
             d.text(((W - lw) / 2, y), line, font=F[size], fill=YELLOW + (int(255 * a),),
                    stroke_width=4, stroke_fill=(0, 0, 0, int(220 * a)))
             y += int(size * 1.25)
+    if PHRASES and t >= s2:                       # субтитры по словам — синхронно с диктором
+        _karaoke(d, t, 1250 if t < s3 else 1420)
     d.rectangle((0, H - 14, int(W * t / total), H), fill=CYAN + (255,))   # полоса прогресса
     return img
 
@@ -170,10 +207,25 @@ def tts(text, path, voice):
     Возвращает длительность, с."""
     import asyncio
     errs = []
+
+    async def edge():
+        import edge_tts
+        try:  # edge-tts 7+: тайминги слов включаются явно
+            c = edge_tts.Communicate(text, voice, rate="+5%", boundary="WordBoundary")
+        except TypeError:
+            c = edge_tts.Communicate(text, voice, rate="+5%")
+        words = []
+        with open(path, "wb") as f:
+            async for ch in c.stream():
+                if ch["type"] == "audio":
+                    f.write(ch["data"])
+                elif ch["type"] == "WordBoundary":
+                    words.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
+        LAST["words"] = words
+
     for _ in range(2):
         try:
-            import edge_tts
-            asyncio.run(edge_tts.Communicate(text, voice, rate="+5%").save(path))
+            asyncio.run(edge())
             if os.path.getsize(path) > 2000:
                 LAST["voice_engine"] = "Edge"
                 break
@@ -183,6 +235,7 @@ def tts(text, path, voice):
     else:
         try:
             from gtts import gTTS
+            LAST["words"] = []  # у Google таймингов слов нет — будут субтитры по фразам
             gTTS(text, lang=voice[:2] or "ru").save(path)
             LAST["voice_engine"] = "Google"
         except Exception as e:
@@ -195,7 +248,8 @@ def tts(text, path, voice):
 def make(card, prompt, hook, text="", cta="", voice=""):
     """card — картинка поста (bytes), prompt — описание сцены для ИИ, voice — голос диктора
     (например ru-RU-DmitryNeural; пусто — без озвучки). Возвращает mp4 (bytes)."""
-    global SHOTS
+    global SHOTS, PHRASES
+    PHRASES = []
     if not shutil.which("ffmpeg"):
         subprocess.run(["sudo", "apt-get", "install", "-y", "-qq", "ffmpeg"], check=True, capture_output=True)
     LAST.clear()
@@ -217,6 +271,8 @@ def make(card, prompt, hook, text="", cta="", voice=""):
                 say = hook.capitalize() if text.lower().strip(" .!") in hook.lower() else f"{hook.capitalize()}. {text}"
                 dur = tts(speakable(say.strip(" .")), vo, voice)  # без повтора, если текст = заголовок
                 LAST["voice"] = f"{LAST.get('voice_engine')}, {dur:.0f} с"
+                PHRASES = _phrases(LAST.get("words") or [], 0.35)   # 0.35 с — задержка голоса в миксе
+                LAST["captions"] = f"по словам ({len(PHRASES)} фраз)" if PHRASES else "по фразам"
             except Exception as e:
                 print(f"[warn] озвучка не получилась: {e}")
                 LAST["voice"] = f"нет — {str(e)[:200]}"
