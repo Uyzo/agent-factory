@@ -209,10 +209,10 @@
    "drafts": 9,
    "joined": 48,
    "left": 5,
-   "members": 78,
+   "members": 73,
    "published": 6,
    "rejected": 2,
-   "views": 58
+   "views": 87
   }
  },
  "drafts": {
@@ -399,7 +399,7 @@
     "link": "https://www.instagram.com/reel/Dg_pCQ1PSf4/",
     "stats": {
      "likes": 2,
-     "reach": 106,
+     "reach": 107,
      "saved": 0,
      "shares": 0,
      "views": 134
@@ -1045,10 +1045,10 @@
     "link": "https://www.instagram.com/reel/Dg_2zyUhzVr/",
     "stats": {
      "likes": 1,
-     "reach": 4,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 8
+     "views": 9
     },
     "ts": 1797399055.9156978
    },
@@ -2874,10 +2874,10 @@
  ],
  "goals": {
   "days_left": 103,
-  "need_per_day": 8.9,
+  "need_per_day": 9.0,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 78,
+  "subscribers_now": 73,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -3011,7 +3011,7 @@
   "nudge_day": "2026-12-17"
  },
  "ig": {
-  "checked": 1797498999.8108306,
+  "checked": 1797503439.2696576,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -3284,10 +3284,14 @@
   [
    1797498995,
    78
+  ],
+  [
+   1797503437,
+   73
   ]
  ],
  "metrics": {
-  "last": 1797498994.1442084
+  "last": 1797503435.6554759
  },
  "posts": [
   {
@@ -3764,7 +3768,7 @@
   "53": {
    "date": "2026-12-16T03:28:44",
    "text": "🇺🇿 ✈️ AQSh bilan $33 mlrd paketda yangi Boeing samolyotlari Uzbekiston va AQSh Mayamida $3",
-   "views": 9
+   "views": 10
   },
   "54": {
    "date": "2026-12-16T03:28:46",
@@ -3819,37 +3823,37 @@
   "64": {
    "date": "2026-12-16T15:21:47",
    "text": "🇺🇿 🌙 Kun yangiliklari ⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi 📈 Narxlar ",
-   "views": 9
+   "views": 10
   },
   "65": {
    "date": "2026-12-17T05:22:37",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -5.7°C, kunduzi 5.7°C gacha, tunda -6.3",
-   "views": 9
+   "views": 12
   },
   "66": {
    "date": "2026-12-17T05:23:33",
    "text": "🇺🇿 📈 Inflyatsiya kutilmasi 9% ga yetdi, o'zgarmadi Markaziy bank noyabr so'rovida aholi va",
-   "views": 9
+   "views": 11
   },
   "67": {
    "date": "2026-12-17T05:23:36",
    "text": "🇺🇿 ⚡️ Chiqindi qarzi: elektr cheklovlari to'xtatildi Chiqindi olish xizmati uchun qarzi bo",
-   "views": 10
+   "views": 12
   },
   "68": {
    "date": "2026-12-17T08:44:34",
    "text": "🇺🇿 🧠 1 fevraldan yangi psixiatriya markazi ishlaydi Prezident qarori bilan psixiatriya va ",
-   "views": 5
+   "views": 9
   },
   "69": {
    "date": "2026-12-17T08:44:37",
    "text": "🇺🇿 🏗 Chirchiq bo'yida 50 qavatli 2 ta bino qurilishi taklif qilindi Toshkentda Chirchiq da",
-   "views": 5
+   "views": 12
   },
   "70": {
    "date": "2026-12-17T08:44:39",
    "text": "🇺🇿 🚆 Qishki ta'tilda poyezdlar ko'payadi 20-dekabrdan 21-yanvargacha Buxoro, Andijon va Ur",
-   "views": 5
+   "views": 14
   }
  },
  "recent_stories": [
@@ -5679,6 +5683,10 @@
   [
    1797498999,
    644
+  ],
+  [
+   1797503439,
+   673
   ]
  ]
 }
