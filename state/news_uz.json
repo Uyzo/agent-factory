@@ -208,7 +208,7 @@
    "community_tips": 2,
    "drafts": 15,
    "joined": 48,
-   "left": 7,
+   "left": 8,
    "members": 73,
    "published": 10,
    "rejected": 4,
@@ -1549,11 +1549,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "написал постов: 3, пропустил пустых: 0",
-   "ts": 1797265001
-  },
   {
    "agent": "artist",
    "text": "нарисовал иллюстраций: 3",
@@ -3048,6 +3043,11 @@
    "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797517473
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797519239
   }
  ],
  "goals": {
