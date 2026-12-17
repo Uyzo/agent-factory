@@ -59,7 +59,7 @@ def _usage():
 def _count(who, cost=0, error=None):
     u = _usage()
     if error:  # последние ошибки художников — видно в state/_images.json (без секретов: только текст ответа)
-        u["errors"] = (u.get("errors", []) + [time.strftime("%H:%M ", time.gmtime()) + error[:200]])[-6:]
+        u["errors"] = (u.get("errors", []) + [time.strftime("%H:%M ", time.gmtime()) + error[-260:]])[-6:]
     else:
         u[who] = u.get(who, 0) + 1
         u[who + "_neurons"] = u.get(who + "_neurons", 0) + cost
