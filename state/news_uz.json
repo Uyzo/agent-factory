@@ -212,7 +212,7 @@
    "members": 73,
    "published": 8,
    "rejected": 4,
-   "views": 129
+   "views": 156
   }
  },
  "drafts": {
@@ -3142,7 +3142,7 @@
   "nudge_day": "2026-12-17"
  },
  "ig": {
-  "checked": 1797507950.4385433,
+  "checked": 1797512435.5043182,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -3423,10 +3423,14 @@
   [
    1797507948,
    73
+  ],
+  [
+   1797512433,
+   73
   ]
  ],
  "metrics": {
-  "last": 1797507947.220775
+  "last": 1797512432.7856345
  },
  "posts": [
   {
@@ -3949,12 +3953,12 @@
   "59": {
    "date": "2026-12-16T08:24:31",
    "text": "🇺🇿 🌫 15–17 dekabrda Toshkentda havo iflos bo'lishi mumkin Sovuq va harorat inversiyasi sab",
-   "views": 9
+   "views": 10
   },
   "60": {
    "date": "2026-12-16T12:42:33",
    "text": "🇺🇿 🏜 Surxondaryoda Qizil kanyon: Marsga o'xshash manzara Baysun yaqinidagi Qizil kanyon Ma",
-   "views": 12
+   "views": 13
   },
   "61": {
    "date": "2026-12-16T12:42:39",
@@ -3979,42 +3983,42 @@
   "65": {
    "date": "2026-12-17T05:22:37",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -5.7°C, kunduzi 5.7°C gacha, tunda -6.3",
-   "views": 13
+   "views": 14
   },
   "66": {
    "date": "2026-12-17T05:23:33",
    "text": "🇺🇿 📈 Inflyatsiya kutilmasi 9% ga yetdi, o'zgarmadi Markaziy bank noyabr so'rovida aholi va",
-   "views": 12
+   "views": 13
   },
   "67": {
    "date": "2026-12-17T05:23:36",
    "text": "🇺🇿 ⚡️ Chiqindi qarzi: elektr cheklovlari to'xtatildi Chiqindi olish xizmati uchun qarzi bo",
-   "views": 13
+   "views": 15
   },
   "68": {
    "date": "2026-12-17T08:44:34",
    "text": "🇺🇿 🧠 1 fevraldan yangi psixiatriya markazi ishlaydi Prezident qarori bilan psixiatriya va ",
-   "views": 12
+   "views": 14
   },
   "69": {
    "date": "2026-12-17T08:44:37",
    "text": "🇺🇿 🏗 Chirchiq bo'yida 50 qavatli 2 ta bino qurilishi taklif qilindi Toshkentda Chirchiq da",
-   "views": 16
+   "views": 18
   },
   "70": {
    "date": "2026-12-17T08:44:39",
    "text": "🇺🇿 🚆 Qishki ta'tilda poyezdlar ko'payadi 20-dekabrdan 21-yanvargacha Buxoro, Andijon va Ur",
-   "views": 18
+   "views": 20
   },
   "71": {
    "date": "2026-12-17T11:22:36",
    "text": "🇺🇿 ⚡️ Elektr to'lovi cheklovi 15-yanvargacha to'xtatildi Chiqindi olish qarzi bor odamlarg",
-   "views": 8
+   "views": 16
   },
   "72": {
    "date": "2026-12-17T11:22:41",
    "text": "🇺🇿 ❄️ 18 dekabrda ba'zi viloyatlarda qor yog'ishi mumkin Juma kuni Toshkentda yomg'ir, kec",
-   "views": 8
+   "views": 15
   }
  },
  "recent_stories": [
@@ -5914,6 +5918,10 @@
   [
    1797507949,
    715
+  ],
+  [
+   1797512435,
+   742
   ]
  ]
 }
