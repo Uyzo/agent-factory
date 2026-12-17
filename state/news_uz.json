@@ -235,7 +235,7 @@
    "drafts": 18,
    "joined": 87,
    "left": 14,
-   "members": 104,
+   "members": 103,
    "published": 11,
    "rejected": 4,
    "views": 299
@@ -3155,7 +3155,7 @@
   "need_per_day": 8.7,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 104,
+  "subscribers_now": 103,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -3300,7 +3300,7 @@
   "nudge_day": "2026-12-17"
  },
  "ig": {
-  "checked": 1797527744.5703554,
+  "checked": 1797532239.403723,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -3601,10 +3601,14 @@
   [
    1797527739,
    104
+  ],
+  [
+   1797532234,
+   103
   ]
  ],
  "metrics": {
-  "last": 1797527738.2849705
+  "last": 1797532233.44668
  },
  "posts": [
   {
@@ -6225,6 +6229,10 @@
   ],
   [
    1797527744,
+   885
+  ],
+  [
+   1797532238,
    885
   ]
  ]
