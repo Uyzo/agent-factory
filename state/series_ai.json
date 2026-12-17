@@ -637,9 +637,19 @@
    "status": "approved"
   },
   "fcd1d6b1": {
-   "admin_msg_id": 139,
-   "album": [],
-   "album_map": {},
+   "admin_msg_id": 151,
+   "album": [
+    147,
+    148,
+    149,
+    150
+   ],
+   "album_map": {
+    "147": 1,
+    "148": 3,
+    "149": 5,
+    "150": 7
+   },
    "chat": "-1005770689976:46",
    "created": 1797449090.2115939,
    "ep": {
@@ -781,15 +791,15 @@
    },
    "frames": [
     null,
+    "AgACAgIAAxUHayQPDu1Iw2DaOK7dhiRp8YbnceoAAvAoaxsMviBJZvmRgwoz1EIBAAMCAAN5AAM9BA",
     null,
+    "AgACAgIAAxUHayQPDtW6jP8HfysH9rrCgzto2MoAAvEoaxsMviBJvHM_bV_9a4sBAAMCAAN5AAM9BA",
     null,
+    "AgACAgIAAxUHayQPDhxmST-1rrvUP9PSGeAyFWgAAvMoaxsMviBJPZCEor9FYTUBAAMCAAN5AAM9BA",
     null,
-    null,
-    null,
-    null,
-    null
+    "AgACAgIAAxUHayQPDnXS4RgYKxMOgIPf1JrhskUAAvIoaxsMviBJRU4UAXGe9ggBAAMCAAN5AAM9BA"
    ],
-   "frames_try": 1797516946.738823,
+   "frames_try": 1797525036.935148,
    "id": "fcd1d6b1",
    "kind": "episode",
    "number": 3,
