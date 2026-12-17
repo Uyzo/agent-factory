@@ -170,8 +170,8 @@
  "channel_id": "-1002557441427",
  "costs": {
   "2026-12": {
-   "calls": 121,
-   "usd": 0.322312
+   "calls": 123,
+   "usd": 0.378408
   }
  },
  "daily": {
@@ -1330,6 +1330,23 @@
    "status": "published",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/55\">⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi</a>\n<a href=\"https://t.me/uz_life_today/57\">📈 Narxlar tushmayapti: odamlar 10,2% o'sishni his qilmoqda</a>\n<a href=\"https://t.me/uz_life_today/54\">💸 Moskvada o'zbek qurilishchilariga qarzlarni to'lay boshlashdi</a>\n<a href=\"https://t.me/uz_life_today/56\">🌫 15–17 dekabrda Toshkentda havo ifloslanishi mumkin</a>\n<a href=\"https://t.me/uz_life_today/58\">⛽️ Imtiyozli benzin narxi 252 ming so'mgacha oshirilishi mumkin</a>\n\n<i>Sizni qaysi yangilik ko'proq qiziqtirdi? 👇</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/55\">⚡️ Газа стало на 12% меньше: в регионах ввели лимиты</a>\n<a href=\"https://t.me/uz_life_today/57\">📈 Цены не падают: люди чувствуют рост на 10,2%</a>\n<a href=\"https://t.me/uz_life_today/54\">💸 В Москве начали платить долги узбекским строителям</a>\n<a href=\"https://t.me/uz_life_today/56\">🌫 15–17 декабря в Ташкенте воздух может загрязниться</a>\n<a href=\"https://t.me/uz_life_today/58\">⛽️ Льготный бензин могут поднять до 252 тысяч сумов</a>\n\n<i>Какая новость дня зацепила вас больше всего? 👇</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
+  },
+  "Выходные-2026-12-17": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 221,
+   "cover": [
+    "Выходные в Ташкенте"
+   ],
+   "created": 1797505364.0607004,
+   "id": "Выходные-2026-12-17",
+   "image_prompt": "Cozy weekend evening atmosphere in Tashkent, Uzbekistan, in winter. Warm golden street lights, a small tea house with traditional patterned tablecloths and steaming teapot, friends walking along a quiet old-city street, soft snow on rooftops, blue hour sky, warm inviting mood, detailed illustration style, no text, no letters, no signs with writing.",
+   "link": "#",
+   "photo": null,
+   "rubric": "Выходные",
+   "score": 8,
+   "status": "pending",
+   "text": "🇺🇿 <b>Dam olish kunlari Toshkentda: tasdiqlangan tadbirlar hali yo'q</b> Shanba-yakshanba, 19-20 dekabr uchun tekshirilgan tadbir yoki chegirma topilmadi. Yangi ma'lumot chiqishi bilan xabar beramiz. Siz qaysi joyga borasiz?\n\n🇷🇺 <b>Выходные в Ташкенте: проверенных событий пока нет</b> На 19-20 декабря мы не нашли подтверждённых мероприятий или скидок с ссылками на источник. Как только появится проверенная информация, сообщим. Куда пойдёте вы?\n\n📲 @uz_life_today",
+   "title": "🎉 Выходные в Ташкенте"
   },
   "Утро-2026-12-15": {
    "admin_msg_id": 66,
@@ -2870,6 +2887,16 @@
    "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797501573
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Выходные» готова",
+   "ts": 1797505364
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🎉 Выходные в Ташкенте",
+   "ts": 1797505365
   }
  ],
  "goals": {
@@ -5441,7 +5468,8 @@
  },
  "specials": {
   "evening": "2026-12-16",
-  "morning": "2026-12-17"
+  "morning": "2026-12-17",
+  "weekend": "2026-12-17"
  },
  "views_hist": [
   [
