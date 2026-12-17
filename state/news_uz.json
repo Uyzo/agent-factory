@@ -208,7 +208,7 @@
    "community_tips": 2,
    "drafts": 9,
    "joined": 48,
-   "left": 4,
+   "left": 5,
    "members": 78,
    "published": 6,
    "rejected": 2,
@@ -2865,6 +2865,11 @@
    "agent": "manager",
    "text": "ответил владельцу в чате",
    "ts": 1797501406
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797501573
   }
  ],
  "goals": {
