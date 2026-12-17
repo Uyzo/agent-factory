@@ -204,10 +204,11 @@
    "views": 199
   },
   "2026-12-17": {
-   "community_tips": 1,
+   "community_tips": 2,
    "drafts": 6,
    "members": 30,
-   "published": 1,
+   "published": 3,
+   "rejected": 1,
    "views": 13
   }
  },
@@ -362,8 +363,8 @@
    "text": "🇺🇿 <b>🌤 Toshkentda yangi hafta boshida ob-havo qanday bo'ladi?</b>\nMaterial sarlavhasiga ko'ra, gap Toshkentda yangi hafta boshidagi ob-havo prognozi haqida ketmoqda, biroq yuborilgan matnda prognozning o'zi keltirilmagan. Aniq ma'lumot uchun rasmiy ob-havo xizmatlarini kuzatib boring.\n\n🇷🇺 <b>🌤 Какая погода ожидается в Ташкенте в начале недели?</b>\nСогласно заголовку материала, речь идёт о прогнозе погоды в Ташкенте на начало новой недели, однако в присланном тексте сам прогноз не приведён. Для точных данных следите за сообщениями официальных метеослужб.\n\n🔗 <a href=\"https://upl.uz/pogoda/69033-news.html\">Manba / Источник: UPL</a>\n📲 @tashkent_life_today"
   },
   "2eb8459beb53": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 198,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 204,
    "cover": [
     "BUGUN JANUBDA +14 GACHA",
     "ЮГ ДО +14, СЕВЕР ДО −8"
@@ -375,7 +376,7 @@
    "photo": null,
    "ru_text": "Без осадков, местами туман и ветер восточный, местами до 13-18 м/с. В Ташкенте +5..+7, на юге до +14, на севере мороз до −8. Одевайтесь теплее!",
    "score": 8,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>🌤 Bugun janubda +14 gacha, shimolda −8 gacha sovuq</b>\nYog'insiz, joylarda tuman, shamol sharqiy, ba'zi joylarda 13-18 m/s gacha. Toshkentda +5..+7, janubda +14 gacha, shimolda −8 gacha sovuq. Issiqroq kiyining!\n\n🇷🇺 <b>🌤 Сегодня на юге до +14, на севере до −8</b>\nБез осадков, местами туман и ветер восточный, местами до 13-18 м/с. В Ташкенте +5..+7, на юге до +14, на севере мороз до −8. Одевайтесь теплее!\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/17/segodnya-v-yujnix-regionax-uzbekistana-potepleet-do-14-gradusov/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🌤 Сегодня на юге до +14, на севере до −8"
   },
@@ -488,8 +489,9 @@
    "title": "🚧 КПП «Баймак» на границе временно не пропускает людей"
   },
   "48da7e365379": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 199,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 203,
+   "channel_msg_id": 66,
    "cover": [
     "INFLYATSIYA 9% GA YETDI",
     "ИНФЛЯЦИЯ ОЖИДАЕТСЯ 9%"
@@ -499,9 +501,10 @@
    "image_prompt": "A Uzbek family sitting at a kitchen table in an apartment in Tashkent, looking thoughtfully at a utility bill and a calculator, with a small energy meter on the wall. Warm evening light through a window, late autumn mood. Main subject in the upper two thirds of the frame, leaving clean empty space at the bottom.",
    "link": "https://www.spot.uz/ru/2026/12/17/expectations-nov26/",
    "photo": null,
+   "published": 1797485013.307059,
    "ru_text": "Центробанк: в ноябре и население, и бизнес ждут роста цен примерно на 9% в следующем году. Чаще всего жалуются на энергию и коммуналку. В Самаркандской области прогноз самый высокий, в Бухаре — самый низкий. Вы тоже ждёте подорожания?",
    "score": 7,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>📈 Inflyatsiya kutilmasi 9% ga yetdi, o'zgarmadi</b>\nMarkaziy bank noyabr so'rovida aholi va biznes keyingi 12 oyda narxlar o'rtacha 9% ga oshishini kutayotganini aytdi. Energiya va kommunal to'lovlar eng ko'p tashvish uyg'otmoqda. Narxlar yana qimmatlashadimi-chi?\n\n🇷🇺 <b>📈 Ожидания инфляции — 9%, выше всего в Самарканде</b>\nЦентробанк: в ноябре и население, и бизнес ждут роста цен примерно на 9% в следующем году. Чаще всего жалуются на энергию и коммуналку. В Самаркандской области прогноз самый высокий, в Бухаре — самый низкий. Вы тоже ждёте подорожания?\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/17/expectations-nov26/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "📈 Ожидания инфляции — 9%, выше всего в Самарканде"
   },
@@ -1133,8 +1136,9 @@
    "text": "🇺🇿 <b>⛽ Yirik gaz konlarida zaxiralar kamaymoqda — energetika vaziri</b>\nEnergetika vaziri Sherzod Xodjayevning so'zicha, O'zbekistonda tabiiy gaz qazib olish hajmi asosan yirik konlardagi zaxiralarning kamayishi bilan bog'liq. Yangi konlar ochilayotgani va yangi quduqlardan gaz olinayotganiga qaramay, bu qo'shimcha hajmlar eski konlardagi pasayishni to'liq qoplay olmayapti. Vazir bu jahon miqyosida tabiiy jarayon ekanini ta'kidladi. Shuningdek, u isitishga gaz sarfi yuqori ekanini aytib, energiya tejamkorligiga o'tish zarurligini bildirdi.\n\n🇷🇺 <b>⛽ В Узбекистане сокращаются запасы на крупных газовых месторождениях</b>\nМинистр энергетики Шерзод Ходжаев сообщил, что добыча газа снижается из-за сокращения запасов на крупных месторождениях. Новые месторождения и скважины не полностью компенсируют спад на старых. По его словам, для роста добычи придётся работать на больших глубинах и в более сложных условиях. Министр также отметил высокий перерасход газа на отопление и необходимость перехода к энергоэффективности.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/13/v-uzbekistane-sokrashayutsya-zapasi-na-krupnix-gazovix-mestorojdeniyax-ministr-energetiki/\">Manba / Источник: Daryo</a>\n📲 @tashkent_life_today"
   },
   "fe2dd0e54b7a": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 197,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 205,
+   "channel_msg_id": 67,
    "cover": [
     "ELEKTR CHEKLOVLARI TOXTATILDI",
     "ОГРАНИЧЕНИЯ ПРИОСТАНОВЛЕНЫ"
@@ -1144,9 +1148,10 @@
    "image_prompt": "A warm, cozy apartment interior in Tashkent on a winter evening, with a single glowing table lamp and a small electric heater beside a sofa, viewed through a window with soft city lights outside. Calm, warm lighting with a peaceful mood, no text or letters. The main subject is placed in the upper two-thirds of the frame.",
    "link": "https://kun.uz/ru/news/2026/12/17/ogranicheniya-na-oplatu-elektroenergii-iz-za-dolgov-za-vyvoz-musora-vremenno-priostanovleny-65188",
    "photo": null,
+   "published": 1797485017.048329,
    "ru_text": "Должникам за вывоз мусора временно не ограничат оплату света до 15 января 2027 года. Это из-за отопительного сезона и Нового года.",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>⚡️ Chiqindi qarzi: elektr cheklovlari to'xtatildi</b>\nChiqindi olish xizmati uchun qarzi borlarga elektr to'lovi bo'yicha cheklovlar 2027-yil 15-yanvargacha to'xtatildi. Sabab: isitish mavsumi va Yangi yil.\n\n🇷🇺 <b>⚡️ Долги за мусор: ограничения на свет пока приостановлены</b>\nДолжникам за вывоз мусора временно не ограничат оплату света до 15 января 2027 года. Это из-за отопительного сезона и Нового года.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/17/ogranicheniya-na-oplatu-elektroenergii-iz-za-dolgov-za-vyvoz-musora-vremenno-priostanovleny-65188\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "⚡️ Долги за мусор: ограничения на свет пока приостановлены"
   },
@@ -2422,6 +2427,26 @@
    "agent": "growth",
    "text": "предложил переслать в чаты: ☀️ Доброе утро, Узбекистан!",
    "ts": 1797484958
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 📈 Ожидания инфляции — 9%, выше всего в Самарканде",
+   "ts": 1797485013
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: 📈 Ожидания инфляции — 9%, выше всего в Самарканде",
+   "ts": 1797485014
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🌤 Сегодня на юге до +14, на севере до −8",
+   "ts": 1797485015
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⚡️ Долги за мусор: ограничения на свет пока приостановлены",
+   "ts": 1797485017
   }
  ],
  "goals": {
@@ -3047,6 +3072,22 @@
    "score": 9,
    "title": "☀️ Доброе утро, Узбекистан!",
    "ts": 1797484957.2057834
+  },
+  {
+   "id": "48da7e365379",
+   "msg_id": 66,
+   "rubric": null,
+   "score": 7,
+   "title": "📈 Ожидания инфляции — 9%, выше всего в Самарканде",
+   "ts": 1797485013.307062
+  },
+  {
+   "id": "fe2dd0e54b7a",
+   "msg_id": 67,
+   "rubric": null,
+   "score": 9,
+   "title": "⚡️ Долги за мусор: ограничения на свет пока приостановлены",
+   "ts": 1797485017.0483327
   }
  ],
  "posts_stats": {
