@@ -235,10 +235,10 @@
    "drafts": 15,
    "joined": 87,
    "left": 13,
-   "members": 106,
+   "members": 104,
    "published": 11,
    "rejected": 4,
-   "views": 291
+   "views": 299
   }
  },
  "drafts": {
@@ -3101,7 +3101,7 @@
   "need_per_day": 8.7,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 106,
+  "subscribers_now": 104,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -3246,7 +3246,7 @@
   "nudge_day": "2026-12-17"
  },
  "ig": {
-  "checked": 1797523717.6791801,
+  "checked": 1797527744.5703554,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -3543,10 +3543,14 @@
   [
    1797523716,
    106
+  ],
+  [
+   1797527739,
+   104
   ]
  ],
  "metrics": {
-  "last": 1797523715.229387
+  "last": 1797527738.2849705
  },
  "posts": [
   {
@@ -4143,7 +4147,7 @@
   "69": {
    "date": "2026-12-17T08:44:37",
    "text": "🇺🇿 🏗 Chirchiq bo'yida 50 qavatli 2 ta bino qurilishi taklif qilindi Toshkentda Chirchiq da",
-   "views": 24
+   "views": 25
   },
   "70": {
    "date": "2026-12-17T08:44:39",
@@ -4158,22 +4162,22 @@
   "72": {
    "date": "2026-12-17T11:22:41",
    "text": "🇺🇿 ❄️ 18 dekabrda ba'zi viloyatlarda qor yog'ishi mumkin Juma kuni Toshkentda yomg'ir, kec",
-   "views": 28
+   "views": 29
   },
   "73": {
    "date": "2026-12-17T14:23:33",
    "text": "🇺🇿 🚦 Toshkentda AI svetofor ishga tushdi: tirbandlik kamaydimi? Uch Qahramon chorrahasida ",
-   "views": 20
+   "views": 21
   },
   "74": {
    "date": "2026-12-17T14:23:35",
    "text": "🇺🇿 🚌 18-dekabrdan talabalarga maxsus avtobuslar Qishki ta'tilda talabalarga Xorazm, Samarq",
-   "views": 20
+   "views": 22
   },
   "75": {
    "date": "2026-12-17T15:01:43",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚆 Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi 🏗 Chirchiq b",
-   "views": 15
+   "views": 18
   }
  },
  "recent_stories": [
@@ -6164,6 +6168,10 @@
   [
    1797523717,
    877
+  ],
+  [
+   1797527744,
+   885
   ]
  ]
 }
