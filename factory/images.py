@@ -3,7 +3,9 @@ import base64
 import io
 import json
 import os
+import random
 import time
+from urllib.parse import quote
 import traceback
 
 import requests
@@ -11,6 +13,10 @@ from PIL import Image, ImageDraw, ImageFont
 
 CF_ACCOUNT = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip()
 CF_TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
+# Запасные бесплатные художники, если лимит Cloudflare кончился: Gemini (по ключу из секретов GitHub,
+# бесплатный уровень Google AI Studio) и Pollinations (FLUX без регистрации, ~1 картинка в 15 с).
+GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GEMINI_MODEL = os.environ.get("GEMINI_IMAGE_MODEL", "gemini-2.5-flash-image").strip()
 MODEL = "@cf/black-forest-labs/flux-2-klein-4b"     # качественнее, ~100 нейронов за картинку
 FALLBACK = "@cf/black-forest-labs/flux-1-schnell"   # запасная, если основная недоступна
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
@@ -77,14 +83,55 @@ def _run(model, **kwargs):
     return Image.open(io.BytesIO(base64.b64decode(data["result"]["image"]))).convert("RGB")
 
 
+def _gemini(prompt):
+    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
+                      headers={"x-goog-api-key": GEMINI_KEY}, timeout=120,
+                      json={"contents": [{"parts": [{"text": f"{prompt}. Square 1:1 image, no text, no letters."}]}],
+                            "generationConfig": {"responseModalities": ["IMAGE"]}})
+    data = r.json()
+    for part in ((data.get("candidates") or [{}])[0].get("content") or {}).get("parts", []):
+        if part.get("inlineData"):
+            img = Image.open(io.BytesIO(base64.b64decode(part["inlineData"]["data"]))).convert("RGB")
+            return img.resize((1024, 1024))
+    raise RuntimeError(str((data.get("error") or {}).get("message") or data)[:200])
+
+
+def _pollinations(prompt):
+    code = None
+    for attempt in range(3):
+        if attempt:
+            time.sleep(16)  # без регистрации — примерно одна картинка в 15 секунд
+        r = requests.get(f"https://image.pollinations.ai/prompt/{quote(prompt[:900])}", timeout=150,
+                         params={"width": 1024, "height": 1024, "model": "flux", "nologo": "true",
+                                 "seed": random.randint(1, 10 ** 6)})
+        code = r.status_code
+        if code == 200 and r.headers.get("content-type", "").startswith("image"):
+            img = Image.open(io.BytesIO(r.content)).convert("RGB")
+            w, h = img.size  # срезаем нижний край с водяным знаком
+            return img.crop((int(w * .03), 0, int(w * .97), int(h * .94))).resize((1024, 1024))
+    raise RuntimeError(f"ответ {code}")
+
+
 def generate(prompt):
-    """Картинка 1024×1024 (PIL.Image). FLUX.2 принимает только multipart/form-data."""
-    try:
-        return _run(MODEL, files={"prompt": (None, prompt), "width": (None, "1024"),
-                                  "height": (None, "1024")})
-    except Exception as e:
-        print(f"[warn] {e} — пробую запасную модель")
-        return _run(FALLBACK, json={"prompt": prompt, "steps": 8})
+    """Картинка 1024×1024 (PIL.Image): Cloudflare FLUX.2 → FLUX.1 → Gemini → Pollinations.
+    FLUX.2 принимает только multipart/form-data."""
+    tries = [("Cloudflare", lambda: _run(MODEL, files={"prompt": (None, prompt), "width": (None, "1024"),
+                                                         "height": (None, "1024")})),
+             ("Cloudflare FLUX.1", lambda: _run(FALLBACK, json={"prompt": prompt, "steps": 8}))]
+    if GEMINI_KEY:
+        tries.append(("gemini", lambda: _gemini(prompt)))
+    tries.append(("pollinations", lambda: _pollinations(prompt)))
+    errs = []
+    for name, fn in tries:
+        try:
+            img = fn()
+            if not name.startswith("Cloudflare"):
+                _count(name, 0)  # сколько выручили запасные художники (видно в state/_images.json)
+            return img
+        except Exception as e:
+            print(f"[warn] художник {name}: {str(e)[:200]}")
+            errs.append(f"{name}: {str(e)[:120]}")
+    raise RuntimeError("; ".join(errs))
 
 
 def brand(img, brand_text, label):
