@@ -212,7 +212,7 @@
    "members": 73,
    "published": 8,
    "rejected": 4,
-   "views": 156
+   "views": 182
   }
  },
  "drafts": {
@@ -1103,10 +1103,10 @@
     "link": "https://www.instagram.com/reel/Dg_2zyUhzVr/",
     "stats": {
      "likes": 1,
-     "reach": 5,
+     "reach": 6,
      "saved": 0,
      "shares": 0,
-     "views": 9
+     "views": 10
     },
     "ts": 1797399055.9156978
    },
@@ -3142,7 +3142,7 @@
   "nudge_day": "2026-12-17"
  },
  "ig": {
-  "checked": 1797512435.5043182,
+  "checked": 1797516039.3866537,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -3427,10 +3427,14 @@
   [
    1797512433,
    73
+  ],
+  [
+   1797516038,
+   73
   ]
  ],
  "metrics": {
-  "last": 1797512432.7856345
+  "last": 1797516033.9258015
  },
  "posts": [
   {
@@ -3923,102 +3927,102 @@
   "53": {
    "date": "2026-12-16T03:28:44",
    "text": "🇺🇿 ✈️ AQSh bilan $33 mlrd paketda yangi Boeing samolyotlari Uzbekiston va AQSh Mayamida $3",
-   "views": 10
+   "views": 11
   },
   "54": {
    "date": "2026-12-16T03:28:46",
    "text": "🇺🇿 💸 Moskvada o'zbek qurilochilarga oylik to'lana boshladi Moskvadagi qurilish obyektida b",
-   "views": 11
+   "views": 12
   },
   "55": {
    "date": "2026-12-16T03:28:49",
    "text": "🇺🇿 ⚡️ Gaz 12% kamaydi: viloyatlarga limit qo'yildi Ichki bozorga gaz 12% ga kamaydi, gazga",
-   "views": 14
+   "views": 15
   },
   "56": {
    "date": "2026-12-16T05:29:30",
    "text": "🇺🇿 🌫 Toshkentda havo ifloslanishi mumkin 15–17-dekabrda sovuq va tungi inversiya tufayli z",
-   "views": 11
+   "views": 12
   },
   "57": {
    "date": "2026-12-16T05:30:58",
    "text": "🇺🇿 📈 Narxlar hali ham yuqori: odamlar 10,2% zam sezmoqda Markaziy bank ma'lumotiga ko'ra, ",
-   "views": 13
+   "views": 14
   },
   "58": {
    "date": "2026-12-16T08:24:29",
    "text": "🇺🇿 ⛽️ Nogironlar va faxriylarga benzin pulи 252 ming so'mgacha oshishi mumkin Energetika v",
-   "views": 9
+   "views": 10
   },
   "59": {
    "date": "2026-12-16T08:24:31",
    "text": "🇺🇿 🌫 15–17 dekabrda Toshkentda havo iflos bo'lishi mumkin Sovuq va harorat inversiyasi sab",
-   "views": 10
+   "views": 11
   },
   "60": {
    "date": "2026-12-16T12:42:33",
    "text": "🇺🇿 🏜 Surxondaryoda Qizil kanyon: Marsga o'xshash manzara Baysun yaqinidagi Qizil kanyon Ma",
-   "views": 13
+   "views": 14
   },
   "61": {
    "date": "2026-12-16T12:42:39",
    "text": "🇺🇿 ⛽ Samarqandda yashirin bunkerda 27 tonna gaz o'g'irlandi Guruh aholiga mo'ljallangan ba",
-   "views": 12
+   "views": 13
   },
   "62": {
    "date": "2026-12-16T12:42:41",
    "text": "🇺🇿 🗑 Toshkentda chiqindi tashish narxi 11 200 so'mga oshadi 2027-yil 1-yanvardan Toshkentd",
-   "views": 11
+   "views": 12
   },
   "63": {
    "date": "2026-12-16T15:21:42",
    "text": "🇺🇿 📱 Raqamni my.gov.uz orqali boshqaga o'tkazish mumkin bo'ladi Raqamni ota-ona, er-xotin,",
-   "views": 10
+   "views": 11
   },
   "64": {
    "date": "2026-12-16T15:21:47",
    "text": "🇺🇿 🌙 Kun yangiliklari ⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi 📈 Narxlar ",
-   "views": 11
+   "views": 12
   },
   "65": {
    "date": "2026-12-17T05:22:37",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -5.7°C, kunduzi 5.7°C gacha, tunda -6.3",
-   "views": 14
+   "views": 15
   },
   "66": {
    "date": "2026-12-17T05:23:33",
    "text": "🇺🇿 📈 Inflyatsiya kutilmasi 9% ga yetdi, o'zgarmadi Markaziy bank noyabr so'rovida aholi va",
-   "views": 13
+   "views": 14
   },
   "67": {
    "date": "2026-12-17T05:23:36",
    "text": "🇺🇿 ⚡️ Chiqindi qarzi: elektr cheklovlari to'xtatildi Chiqindi olish xizmati uchun qarzi bo",
-   "views": 15
+   "views": 16
   },
   "68": {
    "date": "2026-12-17T08:44:34",
    "text": "🇺🇿 🧠 1 fevraldan yangi psixiatriya markazi ishlaydi Prezident qarori bilan psixiatriya va ",
-   "views": 14
+   "views": 15
   },
   "69": {
    "date": "2026-12-17T08:44:37",
    "text": "🇺🇿 🏗 Chirchiq bo'yida 50 qavatli 2 ta bino qurilishi taklif qilindi Toshkentda Chirchiq da",
-   "views": 18
+   "views": 20
   },
   "70": {
    "date": "2026-12-17T08:44:39",
    "text": "🇺🇿 🚆 Qishki ta'tilda poyezdlar ko'payadi 20-dekabrdan 21-yanvargacha Buxoro, Andijon va Ur",
-   "views": 20
+   "views": 22
   },
   "71": {
    "date": "2026-12-17T11:22:36",
    "text": "🇺🇿 ⚡️ Elektr to'lovi cheklovi 15-yanvargacha to'xtatildi Chiqindi olish qarzi bor odamlarg",
-   "views": 16
+   "views": 19
   },
   "72": {
    "date": "2026-12-17T11:22:41",
    "text": "🇺🇿 ❄️ 18 dekabrda ba'zi viloyatlarda qor yog'ishi mumkin Juma kuni Toshkentda yomg'ir, kec",
-   "views": 15
+   "views": 18
   }
  },
  "recent_stories": [
@@ -5922,6 +5926,10 @@
   [
    1797512435,
    742
+  ],
+  [
+   1797516039,
+   768
   ]
  ]
 }
