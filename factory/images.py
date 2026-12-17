@@ -17,7 +17,10 @@ FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 # Бесплатный лимит Cloudflare общий для всех отделов и обнуляется в 00:00 UTC (05:00 Ташкент).
 # Студия сериалов рисует много — ограничиваем её долю, чтобы новостям и Reels всегда хватало.
-STUDIO_PER_DAY = int(os.environ.get("STUDIO_IMAGES_PER_DAY", "25"))
+# Цена картинки 1024×1024 в «нейронах» (прайс Cloudflare, 12.2026); бесплатно — 10 000 в сутки.
+# klein-9b очень дорогая: ~7 картинок съедают весь день, поэтому считаем нейроны, а не штуки.
+COST = {"flux-2-klein-9b": 1364, "flux-2-klein-4b": 105, "flux-1-schnell": 60}
+STUDIO_NEURONS = int(os.environ.get("STUDIO_NEURONS_PER_DAY", "4000"))   # студии; остальное (~6000) — новостям
 USAGE = os.path.join(os.path.dirname(os.path.dirname(__file__)), "state", "_images.json")
 
 
@@ -47,9 +50,10 @@ def _usage():
     return u if u.get("day") == day else {"day": day}
 
 
-def _count(who):
+def _count(who, cost):
     u = _usage()
     u[who] = u.get(who, 0) + 1
+    u[who + "_neurons"] = u.get(who + "_neurons", 0) + cost
     try:
         os.makedirs(os.path.dirname(USAGE), exist_ok=True)
         with open(USAGE, "w", encoding="utf-8") as f:
@@ -60,15 +64,16 @@ def _count(who):
 
 def _run(model, **kwargs):
     who = _who()
-    if who == "studio" and _usage().get("studio", 0) >= STUDIO_PER_DAY:
-        raise RuntimeError(f"дневная доля студии ({STUDIO_PER_DAY} картинок) израсходована — остальной "
-                           f"бесплатный лимит оставлен новостям; продолжим после 05:00 по Ташкенту")
+    cost = next((v for k, v in COST.items() if k in model), 200)
+    if who == "studio" and _usage().get("studio_neurons", 0) + cost > STUDIO_NEURONS:
+        raise RuntimeError("закончилась дневная доля картинок студии (остальное бесплатное оставлено новостям); "
+                           "обновится в 05:00 по Ташкенту")
     r = requests.post(f"https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT}/ai/run/{model}",
                       headers={"Authorization": f"Bearer {CF_TOKEN}"}, timeout=120, **kwargs)
     data = r.json()
     if not data.get("success"):
         raise RuntimeError(f"Cloudflare {model}: {data.get('errors')}")
-    _count(who)
+    _count(who, cost)
     return Image.open(io.BytesIO(base64.b64decode(data["result"]["image"]))).convert("RGB")
 
 
