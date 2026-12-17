@@ -239,6 +239,10 @@
    "published": 11,
    "rejected": 4,
    "views": 299
+  },
+  "2026-12-18": {
+   "members": 102,
+   "views": 12
   }
  },
  "drafts": {
@@ -1577,7 +1581,7 @@
      "reach": 10,
      "saved": 0,
      "shares": 0,
-     "views": 21
+     "views": 23
     },
     "ts": 1797304724.2265098
    },
@@ -3155,7 +3159,7 @@
   "need_per_day": 8.7,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 103,
+  "subscribers_now": 102,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -3300,12 +3304,13 @@
   "nudge_day": "2026-12-17"
  },
  "ig": {
-  "checked": 1797532239.403723,
+  "checked": 1797535846.702533,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
    "2026-12-16": 81,
-   "2026-12-17": 81
+   "2026-12-17": 81,
+   "2026-12-18": 81
   },
   "media": 10,
   "posts": 9,
@@ -3605,10 +3610,14 @@
   [
    1797532234,
    103
+  ],
+  [
+   1797535842,
+   102
   ]
  ],
  "metrics": {
-  "last": 1797532233.44668
+  "last": 1797535839.9392655
  },
  "posts": [
   {
@@ -4210,32 +4219,32 @@
   "70": {
    "date": "2026-12-17T08:44:39",
    "text": "🇺🇿 🚆 Qishki ta'tilda poyezdlar ko'payadi 20-dekabrdan 21-yanvargacha Buxoro, Andijon va Ur",
-   "views": 28
+   "views": 29
   },
   "71": {
    "date": "2026-12-17T11:22:36",
    "text": "🇺🇿 ⚡️ Elektr to'lovi cheklovi 15-yanvargacha to'xtatildi Chiqindi olish qarzi bor odamlarg",
-   "views": 30
+   "views": 31
   },
   "72": {
    "date": "2026-12-17T11:22:41",
    "text": "🇺🇿 ❄️ 18 dekabrda ba'zi viloyatlarda qor yog'ishi mumkin Juma kuni Toshkentda yomg'ir, kec",
-   "views": 29
+   "views": 30
   },
   "73": {
    "date": "2026-12-17T14:23:33",
    "text": "🇺🇿 🚦 Toshkentda AI svetofor ishga tushdi: tirbandlik kamaydimi? Uch Qahramon chorrahasida ",
-   "views": 21
+   "views": 23
   },
   "74": {
    "date": "2026-12-17T14:23:35",
    "text": "🇺🇿 🚌 18-dekabrdan talabalarga maxsus avtobuslar Qishki ta'tilda talabalarga Xorazm, Samarq",
-   "views": 22
+   "views": 25
   },
   "75": {
    "date": "2026-12-17T15:01:43",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚆 Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi 🏗 Chirchiq b",
-   "views": 18
+   "views": 22
   }
  },
  "recent_stories": [
@@ -6234,6 +6243,10 @@
   [
    1797532238,
    885
+  ],
+  [
+   1797535846,
+   897
   ]
  ]
 }
