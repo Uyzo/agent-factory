@@ -274,7 +274,7 @@
    "left": 14,
    "members": 88,
    "published": 7,
-   "rejected": 4,
+   "rejected": 5,
    "views": 186
   }
  },
@@ -1286,8 +1286,8 @@
    "title": "🚌 С 18 декабря автобусы для студентов"
   },
   "b499d9870e2c": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 279,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 282,
    "cover": [
     "GAZ EKSPORTI TO‘XTAYDI",
     "ЭКСПОРТ ГАЗА НА ПАУЗЕ"
@@ -1299,7 +1299,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACARdrJWqGA0dEFao7EIulHH0J-8PmXgAC-iNrGztwKEl8zUet0_iWiAEAAwIAA3kAAz0E",
    "ru_text": "Из-за падения добычи и зимнего спроса экспорт газа встанет на ноябрь и декабрь. Главный покупатель — Китай. Сначала газ пойдёт населению и соцобъектам.",
    "score": 9,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>⚡️ Noyabr–dekabrda gaz eksporti to‘xtaydi</b>\nQish uchun ichki talab oshgani va gaz qazib olish kamaygani sababli eksport noyabr–dekabrda to‘xtatiladi. Asosiy xaridor — Xitoy. Avval aholi ta'minlanadi.\n\n🇷🇺 <b>⚡️ Узбекистан остановит экспорт газа на ноябрь–декабрь</b>\nИз-за падения добычи и зимнего спроса экспорт газа встанет на ноябрь и декабрь. Главный покупатель — Китай. Сначала газ пойдёт населению и соцобъектам.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/18/ozbekiston-gazi-qaysi-mamlakatlarga-eksport-qilinadi-65493\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "⚡️ Узбекистан остановит экспорт газа на ноябрь–декабрь"
   },
@@ -2099,11 +2099,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 34",
-   "ts": 1797398145
-  },
   {
    "agent": "scorer",
    "text": "оценил 34, важных (≥7): 7",
@@ -3598,6 +3593,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚆 Доп. поезд для студентов: Ташкент — Ургенч",
    "ts": 1797614216
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: ⚡️ Узбекистан остановит экспорт газа на ноябрь–декабрь",
+   "ts": 1797614680
   }
  ],
  "goals": {
