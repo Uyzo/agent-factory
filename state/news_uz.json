@@ -243,8 +243,8 @@
   "2026-12-18": {
    "drafts": 2,
    "left": 2,
-   "members": 101,
-   "views": 15
+   "members": 100,
+   "views": 20
   }
  },
  "drafts": {
@@ -3215,7 +3215,7 @@
   "need_per_day": 8.7,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 101,
+  "subscribers_now": 100,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -3360,7 +3360,7 @@
   "nudge_day": "2026-12-17"
  },
  "ig": {
-  "checked": 1797556569.1244884,
+  "checked": 1797561038.995532,
   "followers": 81,
   "history": {
    "2026-12-15": 81,
@@ -3690,10 +3690,14 @@
   [
    1797556568,
    101
+  ],
+  [
+   1797561037,
+   100
   ]
  ],
  "metrics": {
-  "last": 1797556567.3501897
+  "last": 1797561036.9594457
  },
  "posts": [
   {
@@ -4260,7 +4264,7 @@
   "63": {
    "date": "2026-12-16T15:21:42",
    "text": "🇺🇿 📱 Raqamni my.gov.uz orqali boshqaga o'tkazish mumkin bo'ladi Raqamni ota-ona, er-xotin,",
-   "views": 13
+   "views": 14
   },
   "64": {
    "date": "2026-12-16T15:21:47",
@@ -4310,17 +4314,17 @@
   "73": {
    "date": "2026-12-17T14:23:33",
    "text": "🇺🇿 🚦 Toshkentda AI svetofor ishga tushdi: tirbandlik kamaydimi? Uch Qahramon chorrahasida ",
-   "views": 24
+   "views": 25
   },
   "74": {
    "date": "2026-12-17T14:23:35",
    "text": "🇺🇿 🚌 18-dekabrdan talabalarga maxsus avtobuslar Qishki ta'tilda talabalarga Xorazm, Samarq",
-   "views": 26
+   "views": 27
   },
   "75": {
    "date": "2026-12-17T15:01:43",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚆 Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi 🏗 Chirchiq b",
-   "views": 23
+   "views": 25
   }
  },
  "recent_stories": [
@@ -6374,6 +6378,10 @@
   [
    1797556569,
    900
+  ],
+  [
+   1797561038,
+   905
   ]
  ]
 }
