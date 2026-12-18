@@ -244,7 +244,7 @@
    "community_tips": 2,
    "drafts": 14,
    "ig_posts": 3,
-   "left": 13,
+   "left": 14,
    "members": 90,
    "published": 7,
    "rejected": 4,
@@ -2019,11 +2019,6 @@
  ],
  "events": [
   {
-   "agent": "growth",
-   "text": "предложил переслать в чаты: ☀️ Доброе утро, Узбекистан!",
-   "ts": 1797391536
-  },
-  {
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel): ☀️ Доброе утро, Узбекистан!",
    "ts": 1797391623
@@ -3517,6 +3512,11 @@
    "agent": "publisher",
    "text": "опубликовал: 🌙 Главное за день",
    "ts": 1797607245
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797607301
   }
  ],
  "goals": {
