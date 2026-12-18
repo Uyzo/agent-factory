@@ -245,10 +245,10 @@
    "drafts": 8,
    "ig_posts": 3,
    "left": 11,
-   "members": 93,
+   "members": 91,
    "published": 3,
    "rejected": 2,
-   "views": 94
+   "views": 123
   }
  },
  "drafts": {
@@ -1408,6 +1408,13 @@
      "music": "свой фоновый бит",
      "shots": "ИИ-кадры",
      "voice": "Edge, 15 с"
+    },
+    "stats": {
+     "likes": 2,
+     "reach": 88,
+     "saved": 0,
+     "shares": 0,
+     "views": 141
     },
     "ts": 1797581109.2190669,
     "video_url": "https://uyzo.github.io/agent-factory/img/81573fea31840a5e.mp4"
@@ -3380,10 +3387,10 @@
  ],
  "goals": {
   "days_left": 102,
-  "need_per_day": 8.8,
+  "need_per_day": 8.9,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 93,
+  "subscribers_now": 91,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -3528,15 +3535,15 @@
   "nudge_day": "2026-12-18"
  },
  "ig": {
-  "checked": 1797580220.8286006,
-  "followers": 82,
+  "checked": 1797584451.862012,
+  "followers": 83,
   "history": {
    "2026-12-15": 81,
    "2026-12-16": 81,
    "2026-12-17": 81,
-   "2026-12-18": 82
+   "2026-12-18": 83
   },
-  "media": 12,
+  "media": 13,
   "posts": 12,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
@@ -3882,10 +3889,14 @@
   [
    1797580219,
    93
+  ],
+  [
+   1797584448,
+   91
   ]
  ],
  "metrics": {
-  "last": 1797580218.7687514
+  "last": 1797584447.500572
  },
  "posts": [
   {
@@ -4506,7 +4517,7 @@
   "69": {
    "date": "2026-12-17T08:44:37",
    "text": "🇺🇿 🏗 Chirchiq bo'yida 50 qavatli 2 ta bino qurilishi taklif qilindi Toshkentda Chirchiq da",
-   "views": 25
+   "views": 26
   },
   "70": {
    "date": "2026-12-17T08:44:39",
@@ -4521,7 +4532,7 @@
   "72": {
    "date": "2026-12-17T11:22:41",
    "text": "🇺🇿 ❄️ 18 dekabrda ba'zi viloyatlarda qor yog'ishi mumkin Juma kuni Toshkentda yomg'ir, kec",
-   "views": 36
+   "views": 37
   },
   "73": {
    "date": "2026-12-17T14:23:33",
@@ -4531,22 +4542,27 @@
   "74": {
    "date": "2026-12-17T14:23:35",
    "text": "🇺🇿 🚌 18-dekabrdan talabalarga maxsus avtobuslar Qishki ta'tilda talabalarga Xorazm, Samarq",
-   "views": 30
+   "views": 32
   },
   "75": {
    "date": "2026-12-17T15:01:43",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚆 Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi 🏗 Chirchiq b",
-   "views": 33
+   "views": 36
   },
   "76": {
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
-   "views": 22
+   "views": 27
   },
   "77": {
    "date": "2026-12-18T03:41:16",
    "text": "🇺🇿 🎓 Talabalarga ichki reyslarga 50% gacha chegirma Uzbekistan Airways talabalar va o'quvc",
-   "views": 19
+   "views": 24
+  },
+  "78": {
+   "date": "2026-12-18T08:02:35",
+   "text": "🇺🇿 ⛽️ Qishda gaz Xitoyga emas, uyларга! Eksport to'xtatildi Oʻzbekiston noyabr va dekabrda",
+   "views": 12
   }
  },
  "recent_stories": [
@@ -6757,6 +6773,10 @@
   [
    1797580220,
    979
+  ],
+  [
+   1797584451,
+   1008
   ]
  ]
 }
