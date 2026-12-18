@@ -247,7 +247,7 @@
    "left": 9,
    "members": 93,
    "published": 2,
-   "views": 90
+   "views": 94
   }
  },
  "drafts": {
@@ -1487,10 +1487,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 65,
+     "reach": 66,
      "saved": 0,
      "shares": 0,
-     "views": 73
+     "views": 76
     },
     "ts": 1797565410.393382,
     "video_url": "https://uyzo.github.io/agent-factory/img/5faa1201097b4f02.mp4"
@@ -3459,7 +3459,7 @@
   "nudge_day": "2026-12-18"
  },
  "ig": {
-  "checked": 1797576342.4684944,
+  "checked": 1797580220.8286006,
   "followers": 82,
   "history": {
    "2026-12-15": 81,
@@ -3809,10 +3809,14 @@
   [
    1797576341,
    93
+  ],
+  [
+   1797580219,
+   93
   ]
  ],
  "metrics": {
-  "last": 1797576340.262139
+  "last": 1797580218.7687514
  },
  "posts": [
   {
@@ -4435,12 +4439,12 @@
   "71": {
    "date": "2026-12-17T11:22:36",
    "text": "🇺🇿 ⚡️ Elektr to'lovi cheklovi 15-yanvargacha to'xtatildi Chiqindi olish qarzi bor odamlarg",
-   "views": 34
+   "views": 35
   },
   "72": {
    "date": "2026-12-17T11:22:41",
    "text": "🇺🇿 ❄️ 18 dekabrda ba'zi viloyatlarda qor yog'ishi mumkin Juma kuni Toshkentda yomg'ir, kec",
-   "views": 35
+   "views": 36
   },
   "73": {
    "date": "2026-12-17T14:23:33",
@@ -4460,12 +4464,12 @@
   "76": {
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
-   "views": 21
+   "views": 22
   },
   "77": {
    "date": "2026-12-18T03:41:16",
    "text": "🇺🇿 🎓 Talabalarga ichki reyslarga 50% gacha chegirma Uzbekistan Airways talabalar va o'quvc",
-   "views": 18
+   "views": 19
   }
  },
  "recent_stories": [
@@ -6585,6 +6589,10 @@
   [
    1797576342,
    975
+  ],
+  [
+   1797580220,
+   979
   ]
  ]
 }
