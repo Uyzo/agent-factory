@@ -248,7 +248,7 @@
    "members": 91,
    "published": 3,
    "rejected": 2,
-   "views": 123
+   "views": 130
   }
  },
  "drafts": {
@@ -1411,10 +1411,10 @@
     },
     "stats": {
      "likes": 2,
-     "reach": 88,
+     "reach": 99,
      "saved": 0,
      "shares": 0,
-     "views": 141
+     "views": 144
     },
     "ts": 1797581109.2190669,
     "video_url": "https://uyzo.github.io/agent-factory/img/81573fea31840a5e.mp4"
@@ -1563,10 +1563,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 66,
+     "reach": 69,
      "saved": 0,
      "shares": 0,
-     "views": 76
+     "views": 80
     },
     "ts": 1797565410.393382,
     "video_url": "https://uyzo.github.io/agent-factory/img/5faa1201097b4f02.mp4"
@@ -1856,11 +1856,11 @@
      "voice": "Edge, 3 с"
     },
     "stats": {
-     "likes": 0,
-     "reach": 1,
+     "likes": 1,
+     "reach": 2,
      "saved": 0,
      "shares": 0,
-     "views": 5
+     "views": 7
     },
     "ts": 1797565273.911568,
     "video_url": "https://uyzo.github.io/agent-factory/img/c03d19ec5cb51703.mp4"
@@ -3535,7 +3535,7 @@
   "nudge_day": "2026-12-18"
  },
  "ig": {
-  "checked": 1797584451.862012,
+  "checked": 1797588963.3883102,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -3893,10 +3893,14 @@
   [
    1797584448,
    91
+  ],
+  [
+   1797588962,
+   91
   ]
  ],
  "metrics": {
-  "last": 1797584447.500572
+  "last": 1797588961.2580364
  },
  "posts": [
   {
@@ -4492,7 +4496,7 @@
   "64": {
    "date": "2026-12-16T15:21:47",
    "text": "🇺🇿 🌙 Kun yangiliklari ⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi 📈 Narxlar ",
-   "views": 17
+   "views": 18
   },
   "65": {
    "date": "2026-12-17T05:22:37",
@@ -4547,22 +4551,22 @@
   "75": {
    "date": "2026-12-17T15:01:43",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚆 Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi 🏗 Chirchiq b",
-   "views": 36
+   "views": 37
   },
   "76": {
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
-   "views": 27
+   "views": 28
   },
   "77": {
    "date": "2026-12-18T03:41:16",
    "text": "🇺🇿 🎓 Talabalarga ichki reyslarga 50% gacha chegirma Uzbekistan Airways talabalar va o'quvc",
-   "views": 24
+   "views": 25
   },
   "78": {
    "date": "2026-12-18T08:02:35",
    "text": "🇺🇿 ⛽️ Qishda gaz Xitoyga emas, uyларга! Eksport to'xtatildi Oʻzbekiston noyabr va dekabrda",
-   "views": 12
+   "views": 15
   }
  },
  "recent_stories": [
@@ -6777,6 +6781,10 @@
   [
    1797584451,
    1008
+  ],
+  [
+   1797588963,
+   1015
   ]
  ]
 }
