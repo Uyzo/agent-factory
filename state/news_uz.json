@@ -245,9 +245,9 @@
    "drafts": 2,
    "ig_posts": 2,
    "left": 7,
-   "members": 99,
+   "members": 95,
    "published": 2,
-   "views": 24
+   "views": 71
   }
  },
  "drafts": {
@@ -1268,10 +1268,10 @@
     "link": "https://www.instagram.com/reel/Dg_2zyUhzVr/",
     "stats": {
      "likes": 1,
-     "reach": 6,
+     "reach": 7,
      "saved": 0,
      "shares": 0,
-     "views": 10
+     "views": 13
     },
     "ts": 1797399055.9156978
    },
@@ -1430,6 +1430,13 @@
      "music": "свой фоновый бит",
      "shots": "ИИ-кадры",
      "voice": "Edge, 20 с"
+    },
+    "stats": {
+     "likes": 0,
+     "reach": 28,
+     "saved": 0,
+     "shares": 0,
+     "views": 49
     },
     "ts": 1797565410.393382,
     "video_url": "https://uyzo.github.io/agent-factory/img/5faa1201097b4f02.mp4"
@@ -1717,6 +1724,13 @@
      "music": "свой фоновый бит",
      "shots": "ИИ-кадры",
      "voice": "Edge, 3 с"
+    },
+    "stats": {
+     "likes": 0,
+     "reach": 1,
+     "saved": 0,
+     "shares": 0,
+     "views": 5
     },
     "ts": 1797565273.911568,
     "video_url": "https://uyzo.github.io/agent-factory/img/c03d19ec5cb51703.mp4"
@@ -3246,7 +3260,7 @@
   "need_per_day": 8.8,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 99,
+  "subscribers_now": 95,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -3391,15 +3405,15 @@
   "nudge_day": "2026-12-17"
  },
  "ig": {
-  "checked": 1797564645.3158252,
-  "followers": 81,
+  "checked": 1797569130.5725234,
+  "followers": 82,
   "history": {
    "2026-12-15": 81,
    "2026-12-16": 81,
    "2026-12-17": 81,
-   "2026-12-18": 81
+   "2026-12-18": 82
   },
-  "media": 10,
+  "media": 12,
   "posts": 11,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
@@ -3729,10 +3743,14 @@
   [
    1797564644,
    99
+  ],
+  [
+   1797569129,
+   95
   ]
  ],
  "metrics": {
-  "last": 1797564640.6727781
+  "last": 1797569128.8833082
  },
  "posts": [
   {
@@ -4300,7 +4318,7 @@
   "60": {
    "date": "2026-12-16T12:42:33",
    "text": "🇺🇿 🏜 Surxondaryoda Qizil kanyon: Marsga o'xshash manzara Baysun yaqinidagi Qizil kanyon Ma",
-   "views": 16
+   "views": 17
   },
   "61": {
    "date": "2026-12-16T12:42:39",
@@ -4320,12 +4338,12 @@
   "64": {
    "date": "2026-12-16T15:21:47",
    "text": "🇺🇿 🌙 Kun yangiliklari ⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi 📈 Narxlar ",
-   "views": 15
+   "views": 17
   },
   "65": {
    "date": "2026-12-17T05:22:37",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -5.7°C, kunduzi 5.7°C gacha, tunda -6.3",
-   "views": 18
+   "views": 20
   },
   "66": {
    "date": "2026-12-17T05:23:33",
@@ -4350,32 +4368,42 @@
   "70": {
    "date": "2026-12-17T08:44:39",
    "text": "🇺🇿 🚆 Qishki ta'tilda poyezdlar ko'payadi 20-dekabrdan 21-yanvargacha Buxoro, Andijon va Ur",
-   "views": 29
+   "views": 30
   },
   "71": {
    "date": "2026-12-17T11:22:36",
    "text": "🇺🇿 ⚡️ Elektr to'lovi cheklovi 15-yanvargacha to'xtatildi Chiqindi olish qarzi bor odamlarg",
-   "views": 31
+   "views": 34
   },
   "72": {
    "date": "2026-12-17T11:22:41",
    "text": "🇺🇿 ❄️ 18 dekabrda ba'zi viloyatlarda qor yog'ishi mumkin Juma kuni Toshkentda yomg'ir, kec",
-   "views": 30
+   "views": 34
   },
   "73": {
    "date": "2026-12-17T14:23:33",
    "text": "🇺🇿 🚦 Toshkentda AI svetofor ishga tushdi: tirbandlik kamaydimi? Uch Qahramon chorrahasida ",
-   "views": 26
+   "views": 29
   },
   "74": {
    "date": "2026-12-17T14:23:35",
    "text": "🇺🇿 🚌 18-dekabrdan talabalarga maxsus avtobuslar Qishki ta'tilda talabalarga Xorazm, Samarq",
-   "views": 28
+   "views": 29
   },
   "75": {
    "date": "2026-12-17T15:01:43",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚆 Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi 🏗 Chirchiq b",
-   "views": 27
+   "views": 30
+  },
+  "76": {
+   "date": "2026-12-18T03:38:51",
+   "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
+   "views": 15
+  },
+  "77": {
+   "date": "2026-12-18T03:41:16",
+   "text": "🇺🇿 🎓 Talabalarga ichki reyslarga 50% gacha chegirma Uzbekistan Airways talabalar va o'quvc",
+   "views": 12
   }
  },
  "recent_stories": [
@@ -6437,6 +6465,10 @@
   [
    1797564645,
    909
+  ],
+  [
+   1797569130,
+   956
   ]
  ]
 }
