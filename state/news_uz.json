@@ -278,8 +278,9 @@
    "views": 194
   },
   "2026-12-19": {
-   "members": 88,
-   "views": 4
+   "left": 1,
+   "members": 87,
+   "views": 18
   }
  },
  "drafts": {
@@ -2104,11 +2105,6 @@
  ],
  "events": [
   {
-   "agent": "scorer",
-   "text": "оценил 34, важных (≥7): 7",
-   "ts": 1797398157
-  },
-  {
    "agent": "writer",
    "text": "написал постов: 3, пропустил пустых: 1",
    "ts": 1797398189
@@ -3602,6 +3598,11 @@
    "agent": "publisher",
    "text": "отклонено: ⚡️ Узбекистан остановит экспорт газа на ноябрь–декабрь",
    "ts": 1797614680
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797633281
   }
  ],
  "goals": {
@@ -3609,7 +3610,7 @@
   "need_per_day": 8.9,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 88,
+  "subscribers_now": 87,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -4157,10 +4158,14 @@
   [
    1797629461,
    88
+  ],
+  [
+   1797633281,
+   87
   ]
  ],
  "metrics": {
-  "last": 1797629460.9611092
+  "last": 1797633280.927691
  },
  "posts": [
   {
@@ -4818,67 +4823,67 @@
   "70": {
    "date": "2026-12-17T08:44:39",
    "text": "🇺🇿 🚆 Qishki ta'tilda poyezdlar ko'payadi 20-dekabrdan 21-yanvargacha Buxoro, Andijon va Ur",
-   "views": 30
+   "views": 31
   },
   "71": {
    "date": "2026-12-17T11:22:36",
    "text": "🇺🇿 ⚡️ Elektr to'lovi cheklovi 15-yanvargacha to'xtatildi Chiqindi olish qarzi bor odamlarg",
-   "views": 36
+   "views": 37
   },
   "72": {
    "date": "2026-12-17T11:22:41",
    "text": "🇺🇿 ❄️ 18 dekabrda ba'zi viloyatlarda qor yog'ishi mumkin Juma kuni Toshkentda yomg'ir, kec",
-   "views": 37
+   "views": 38
   },
   "73": {
    "date": "2026-12-17T14:23:33",
    "text": "🇺🇿 🚦 Toshkentda AI svetofor ishga tushdi: tirbandlik kamaydimi? Uch Qahramon chorrahasida ",
-   "views": 31
+   "views": 32
   },
   "74": {
    "date": "2026-12-17T14:23:35",
    "text": "🇺🇿 🚌 18-dekabrdan talabalarga maxsus avtobuslar Qishki ta'tilda talabalarga Xorazm, Samarq",
-   "views": 32
+   "views": 33
   },
   "75": {
    "date": "2026-12-17T15:01:43",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚆 Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi 🏗 Chirchiq b",
-   "views": 37
+   "views": 38
   },
   "76": {
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
-   "views": 31
+   "views": 32
   },
   "77": {
    "date": "2026-12-18T03:41:16",
    "text": "🇺🇿 🎓 Talabalarga ichki reyslarga 50% gacha chegirma Uzbekistan Airways talabalar va o'quvc",
-   "views": 30
+   "views": 31
   },
   "78": {
    "date": "2026-12-18T08:02:35",
    "text": "🇺🇿 ⛽️ Qishda gaz Xitoyga emas, uyларга! Eksport to'xtatildi Oʻzbekiston noyabr va dekabrda",
-   "views": 21
+   "views": 22
   },
   "79": {
    "date": "2026-12-18T14:54:38",
    "text": "🇺🇿 🎄 Toshkentda bosh archa 21 dekabrda ochiladi, 18 ta maydon 21 dekabrdan boshlab Toshken",
-   "views": 13
+   "views": 15
   },
   "80": {
    "date": "2026-12-18T14:54:43",
    "text": "🇺🇿 🚧 Samarqand atrofidan 75 km yangi yo'l qurilishi taklif qilindi Samarqand shahridagi ti",
-   "views": 12
+   "views": 13
   },
   "81": {
    "date": "2026-12-18T14:54:47",
    "text": "🇺🇿 👵 Pensiya oshishi uchun onlayn ariza — 5 daqiqada Pensiyani qayta hisoblashga ariza my.",
-   "views": 13
+   "views": 14
   },
   "82": {
    "date": "2026-12-18T15:20:45",
    "text": "🇺🇿 🌙 Kun yangiliklari 🎓 Talabalarga ichki reyslarga 50% gacha chegirma ⛽️ Qishda gaz aholi",
-   "views": 11
+   "views": 12
   }
  },
  "recent_stories": [
@@ -7281,6 +7286,10 @@
   [
    1797629463,
    1083
+  ],
+  [
+   1797633282,
+   1097
   ]
  ]
 }
