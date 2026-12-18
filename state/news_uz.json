@@ -106,9 +106,36 @@
      "Лучший пост дня «На Чирчике... два 50-этажных дома» — 20 просмотров, «На зимние каникулы — больше поездов» — 23, «Электричество можно оплачивать...» — 22",
      "Пост «Иски по бесспорным долгам упрощены» набрал 97 просмотров за неделю — самая сильная тема недели"
     ]
+   },
+   {
+    "date": "2026-12-18",
+    "done": [
+     "Опубликовано 7 постов в Telegram (включая «Главное за день»)",
+     "Отправлено на одобрение 5 материалов, опубликовано 3, отклонено 2",
+     "Написано 6 постов писателем за два цикла, нарисовано 6 иллюстраций",
+     "Подключён Instagram: за день 3 Reels (@uz_life_today, 83 подписчика)"
+    ],
+    "failed": [
+     "0 новых подписчиков при цели +8.9 в день, отписок 14 — чистый минус 14",
+     "Средний охват поста 18 просмотров при цели 150 — в 8 раз ниже",
+     "Из 3 постов по норме (3 в день) ни один не достиг 150 просмотров; лучший сегодня — 30"
+    ],
+    "goal_tomorrow": "+9 подписчиков и 3 поста по 100+ просмотров",
+    "summary": "День провальный по росту: 0 новых подписчиков при 14 отписках, итог 88 подписчиков при цели 1000 (нужно ~8.9 в день, а сегодня −14). Просмотров 185 при цели 150 на пост, средний пост сегодня около 18.",
+    "tomorrow": [
+     "Поставить на публикацию темы с утренним и погодным спросом (снег, морозы, светофор ИИ) и проверить охват",
+     "Пересмотреть заголовки сегодняшних низкоохватных постов (ёлка, трасса, пенсия — по 10–11 просмотров) и сократить их долю",
+     "Разобрать причину 14 отписок: какие темы или формат дают отток"
+    ],
+    "ts": 1797609664.116281,
+    "worked": [
+     "Газовая тема «Газ зимой — людям, а не в Китай» дала 20 просмотров в Telegram и 147 в Instagram Reels",
+     "Инстаграм-ролик «Газа стало на 12% меньше» набрал 136 просмотров, это выше дневных показателей Telegram",
+     "Пост «Иски по бесспорным долгам…» за неделю набрал 97 просмотров — лучший результат недели"
+    ]
    }
   ],
-  "daily_last": "2026-12-17",
+  "daily_last": "2026-12-18",
   "last_run": 1797188466.1635947,
   "reports": [
    {
@@ -196,8 +223,8 @@
  "channel_id": "-1002557441427",
  "costs": {
   "2026-12": {
-   "calls": 167,
-   "usd": 0.424314
+   "calls": 168,
+   "usd": 0.424942
   }
  },
  "daily": {
@@ -245,10 +272,10 @@
    "drafts": 14,
    "ig_posts": 3,
    "left": 14,
-   "members": 90,
+   "members": 88,
    "published": 7,
    "rejected": 4,
-   "views": 133
+   "views": 185
   }
  },
  "drafts": {
@@ -1524,7 +1551,7 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
-     "likes": 2,
+     "likes": 3,
      "reach": 100,
      "saved": 0,
      "shares": 0,
@@ -1677,10 +1704,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 74,
+     "reach": 76,
      "saved": 0,
      "shares": 0,
-     "views": 85
+     "views": 87
     },
     "ts": 1797565410.393382,
     "video_url": "https://uyzo.github.io/agent-factory/img/5faa1201097b4f02.mp4"
@@ -1936,10 +1963,10 @@
     "link": "https://www.instagram.com/reel/Dg_ooKrhohp/",
     "stats": {
      "likes": 0,
-     "reach": 4,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 13
+     "views": 14
     },
     "ts": 1797391622.9542546
    },
@@ -2018,11 +2045,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel): ☀️ Доброе утро, Узбекистан!",
-   "ts": 1797391623
-  },
   {
    "agent": "publisher",
    "text": "опубликовал: ✈️ Новые Boeing для Узбекистана: сделки с США на $33 млрд",
@@ -3517,6 +3539,11 @@
    "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797607301
+  },
+  {
+   "agent": "analyst",
+   "text": "прислал итог дня",
+   "ts": 1797609664
   }
  ],
  "goals": {
@@ -3524,7 +3551,7 @@
   "need_per_day": 8.9,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 90,
+  "subscribers_now": 88,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -3669,7 +3696,7 @@
   "nudge_day": "2026-12-18"
  },
  "ig": {
-  "checked": 1797605327.453813,
+  "checked": 1797609650.3865204,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -4047,10 +4074,14 @@
   [
    1797605325,
    90
+  ],
+  [
+   1797609648,
+   88
   ]
  ],
  "metrics": {
-  "last": 1797605324.887396
+  "last": 1797609647.658579
  },
  "posts": [
   {
@@ -4688,12 +4719,12 @@
   "66": {
    "date": "2026-12-17T05:23:33",
    "text": "🇺🇿 📈 Inflyatsiya kutilmasi 9% ga yetdi, o'zgarmadi Markaziy bank noyabr so'rovida aholi va",
-   "views": 16
+   "views": 17
   },
   "67": {
    "date": "2026-12-17T05:23:36",
    "text": "🇺🇿 ⚡️ Chiqindi qarzi: elektr cheklovlari to'xtatildi Chiqindi olish xizmati uchun qarzi bo",
-   "views": 18
+   "views": 19
   },
   "68": {
    "date": "2026-12-17T08:44:34",
@@ -4713,7 +4744,7 @@
   "71": {
    "date": "2026-12-17T11:22:36",
    "text": "🇺🇿 ⚡️ Elektr to'lovi cheklovi 15-yanvargacha to'xtatildi Chiqindi olish qarzi bor odamlarg",
-   "views": 35
+   "views": 36
   },
   "72": {
    "date": "2026-12-17T11:22:41",
@@ -4723,7 +4754,7 @@
   "73": {
    "date": "2026-12-17T14:23:33",
    "text": "🇺🇿 🚦 Toshkentda AI svetofor ishga tushdi: tirbandlik kamaydimi? Uch Qahramon chorrahasida ",
-   "views": 30
+   "views": 31
   },
   "74": {
    "date": "2026-12-17T14:23:35",
@@ -4738,17 +4769,37 @@
   "76": {
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
-   "views": 28
+   "views": 30
   },
   "77": {
    "date": "2026-12-18T03:41:16",
    "text": "🇺🇿 🎓 Talabalarga ichki reyslarga 50% gacha chegirma Uzbekistan Airways talabalar va o'quvc",
-   "views": 25
+   "views": 29
   },
   "78": {
    "date": "2026-12-18T08:02:35",
    "text": "🇺🇿 ⛽️ Qishda gaz Xitoyga emas, uyларга! Eksport to'xtatildi Oʻzbekiston noyabr va dekabrda",
-   "views": 17
+   "views": 20
+  },
+  "79": {
+   "date": "2026-12-18T14:54:38",
+   "text": "🇺🇿 🎄 Toshkentda bosh archa 21 dekabrda ochiladi, 18 ta maydon 21 dekabrdan boshlab Toshken",
+   "views": 10
+  },
+  "80": {
+   "date": "2026-12-18T14:54:43",
+   "text": "🇺🇿 🚧 Samarqand atrofidan 75 km yangi yo'l qurilishi taklif qilindi Samarqand shahridagi ti",
+   "views": 10
+  },
+  "81": {
+   "date": "2026-12-18T14:54:47",
+   "text": "🇺🇿 👵 Pensiya oshishi uchun onlayn ariza — 5 daqiqada Pensiyani qayta hisoblashga ariza my.",
+   "views": 11
+  },
+  "82": {
+   "date": "2026-12-18T15:20:45",
+   "text": "🇺🇿 🌙 Kun yangiliklari 🎓 Talabalarga ichki reyslarga 50% gacha chegirma ⛽️ Qishda gaz aholi",
+   "views": 8
   }
  },
  "recent_stories": [
@@ -7099,6 +7150,10 @@
   [
    1797605327,
    1018
+  ],
+  [
+   1797609650,
+   1070
   ]
  ]
 }
