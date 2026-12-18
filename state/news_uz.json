@@ -245,9 +245,9 @@
    "drafts": 5,
    "ig_posts": 2,
    "left": 8,
-   "members": 95,
+   "members": 94,
    "published": 2,
-   "views": 71
+   "views": 90
   }
  },
  "drafts": {
@@ -1486,11 +1486,11 @@
      "voice": "Edge, 20 с"
     },
     "stats": {
-     "likes": 0,
-     "reach": 28,
+     "likes": 1,
+     "reach": 63,
      "saved": 0,
      "shares": 0,
-     "views": 49
+     "views": 71
     },
     "ts": 1797565410.393382,
     "video_url": "https://uyzo.github.io/agent-factory/img/5faa1201097b4f02.mp4"
@@ -3314,7 +3314,7 @@
   "need_per_day": 8.8,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 95,
+  "subscribers_now": 94,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -3459,7 +3459,7 @@
   "nudge_day": "2026-12-17"
  },
  "ig": {
-  "checked": 1797569130.5725234,
+  "checked": 1797572734.5610538,
   "followers": 82,
   "history": {
    "2026-12-15": 81,
@@ -3801,10 +3801,14 @@
   [
    1797569129,
    95
+  ],
+  [
+   1797572733,
+   94
   ]
  ],
  "metrics": {
-  "last": 1797569128.8833082
+  "last": 1797572732.5843291
  },
  "posts": [
   {
@@ -4362,7 +4366,7 @@
   "58": {
    "date": "2026-12-16T08:24:29",
    "text": "🇺🇿 ⛽️ Nogironlar va faxriylarga benzin pulи 252 ming so'mgacha oshishi mumkin Energetika v",
-   "views": 10
+   "views": 11
   },
   "59": {
    "date": "2026-12-16T08:24:31",
@@ -4432,32 +4436,32 @@
   "72": {
    "date": "2026-12-17T11:22:41",
    "text": "🇺🇿 ❄️ 18 dekabrda ba'zi viloyatlarda qor yog'ishi mumkin Juma kuni Toshkentda yomg'ir, kec",
-   "views": 34
+   "views": 35
   },
   "73": {
    "date": "2026-12-17T14:23:33",
    "text": "🇺🇿 🚦 Toshkentda AI svetofor ishga tushdi: tirbandlik kamaydimi? Uch Qahramon chorrahasida ",
-   "views": 29
+   "views": 30
   },
   "74": {
    "date": "2026-12-17T14:23:35",
    "text": "🇺🇿 🚌 18-dekabrdan talabalarga maxsus avtobuslar Qishki ta'tilda talabalarga Xorazm, Samarq",
-   "views": 29
+   "views": 30
   },
   "75": {
    "date": "2026-12-17T15:01:43",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚆 Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi 🏗 Chirchiq b",
-   "views": 30
+   "views": 33
   },
   "76": {
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
-   "views": 15
+   "views": 21
   },
   "77": {
    "date": "2026-12-18T03:41:16",
    "text": "🇺🇿 🎓 Talabalarga ichki reyslarga 50% gacha chegirma Uzbekistan Airways talabalar va o'quvc",
-   "views": 12
+   "views": 18
   }
  },
  "recent_stories": [
@@ -6569,6 +6573,10 @@
   [
    1797569130,
    956
+  ],
+  [
+   1797572734,
+   975
   ]
  ]
 }
