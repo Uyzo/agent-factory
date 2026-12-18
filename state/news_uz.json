@@ -241,12 +241,13 @@
    "views": 299
   },
   "2026-12-18": {
-   "community_tips": 1,
+   "community_tips": 2,
    "drafts": 8,
-   "ig_posts": 2,
+   "ig_posts": 3,
    "left": 9,
    "members": 93,
-   "published": 2,
+   "published": 3,
+   "rejected": 2,
    "views": 94
   }
  },
@@ -362,8 +363,8 @@
    "title": "🚔 В Ташкенте задержали участников группы, торговавшей наркотиками"
   },
   "0c6a6996442f": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 254,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 259,
    "cover": [
     "QISHKI TA'TIL 17 YANVARGACHA",
     "КАНИКУЛЫ ДО 17 ЯНВАРЯ"
@@ -375,7 +376,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgAD_mskviMgmmZKePGY-B2LLVZfdsghAAIfIGsbO3AoSWYiqbfa1I65AQADAgADeQADPQQ",
    "ru_text": "Зимние каникулы в вузах пройдут с 21 декабря по 17 января, учеба начнется 18 января. Экзамены проведут после 20 января, а у заочников занятия будут онлайн.",
    "score": 8,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>🎄 Qishki ta'til: 21 dekabr – 17 yanvar</b>\nQishki ta'til 21 dekabrdan 17 yanvargacha. 18 yanvarda dars boshlanadi, imtihonlar 20 yanvardan keyin. Sirtqi talabalarga dars onlayn bo'ladi.\n\n🇷🇺 <b>🎄 Зимние каникулы вузов: с 21 декабря по 17 января</b>\nЗимние каникулы в вузах пройдут с 21 декабря по 17 января, учеба начнется 18 января. Экзамены проведут после 20 января, а у заочников занятия будут онлайн.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/18/obyavlen-poryadok-raboty-vuzov-vo-vremya-zimnikh-kanikul-65378\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "🎄 Зимние каникулы вузов: с 21 декабря по 17 января"
   },
@@ -831,8 +832,8 @@
    "title": "📈 Цены не падают: люди чувствуют рост на 10,2%"
   },
   "84cf04f77508": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 253,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 260,
    "cover": [
     "AI SVETOFOR: 10,5% KO'P MASHINA",
     "ИИ СВЕТОФОРЫ: +10,5% МАШИН"
@@ -844,7 +845,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgAD_WskviInYhEs2YtsuJCf_nXGMvjdAAIeIGsbO3AoSUjgX8fiKIm8AQADAgADeQADPQQ",
    "ru_text": "На перекрёстке Уч-Кахрамон светофоры управляет ИИ, пока в тестовом режиме. Утром в час пик проехало на 10,5% больше машин, скорость не упала.",
    "score": 8,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>🚦 Uch qahramonda AI svetofor: mashina 10,5% ko'p o'tdi</b>\nUch qahramon chorrahasida svetoforlarni sun'iy intellekt boshqaryapti, hozircha sinovda. Ertalabki tiqinda 10,5% ko'proq mashina o'tyapti, tezlik tushmadi.\n\n🇷🇺 <b>🚦 ИИ управляет светофорами в Ташкенте: +10,5% машин</b>\nНа перекрёстке Уч-Кахрамон светофоры управляет ИИ, пока в тестовом режиме. Утром в час пик проехало на 10,5% больше машин, скорость не упала.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/18/toshkentda-ilk-bor-svetoforlar-boshqaruvi-suniy-intellektga-topshirildi-65382\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚦 ИИ управляет светофорами в Ташкенте: +10,5% машин"
   },
@@ -1390,20 +1391,34 @@
    "title": "🔥 16 декабря в Сергели 10 тысяч домов без газа"
   },
   "da85bd03ed7d": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 252,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 262,
+   "channel_msg_id": 78,
    "cover": [
     "GAZ ENDI UYLARGA YO'NALDI",
     "ГАЗ ЗИМОЙ — ДОМАМ"
    ],
    "created": 1797570081.1236656,
    "id": "da85bd03ed7d",
+   "ig": {
+    "id": "18147827530608784",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhFSCk7NQAV/",
+    "made": {
+     "music": "свой фоновый бит",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 15 с"
+    },
+    "ts": 1797581109.2190669,
+    "video_url": "https://uyzo.github.io/agent-factory/img/81573fea31840a5e.mp4"
+   },
    "image_prompt": "A cozy Uzbek family home at night with warm lights glowing from the windows, a gas stove flame visible in a kitchen in the foreground, with a quiet Tashkent street and winter sky behind. Soft warm lighting, medium-wide shot, main subject in the upper two-thirds of the frame, no text or letters.",
    "link": "https://www.spot.uz/ru/2026/12/18/gas-export/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgAD_GskviEuhgJQvD1Sunsm7Y1NtIbWAAIdIGsbO3AoSTe0tDkTxe5LAQADAgADeQADPQQ",
+   "published": 1797580956.0841384,
    "ru_text": "В ноябре и декабре Узбекистан остановил экспорт газа на восток, Китай больше не получает голубое топливо. Теперь его пустят в первую очередь на жилые дома и социальные объекты.",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>⛽️ Qishda gaz Xitoyga emas, uyларга! Eksport to'xtatildi</b>\nOʻzbekiston noyabr va dekabrda tabiiy gazni Xitoy tomonga eksport qilishni toʻxtatdi. Boʻshagan gaz asosan aholi va ijtimoiy obyektlarga yoʻnaltiriladi, chunki gaz zahiralari tez kamayib bormoqda.\n\n🇷🇺 <b>⛽️ Газ зимой — людям, а не в Китай</b>\nВ ноябре и декабре Узбекистан остановил экспорт газа на восток, Китай больше не получает голубое топливо. Теперь его пустят в первую очередь на жилые дома и социальные объекты.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/18/gas-export/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "⛽️ Газ зимой — людям, а не в Китай"
   },
@@ -1862,31 +1877,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➕ новый подписчик",
-   "ts": 1797351336
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка",
-   "ts": 1797351749
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка",
-   "ts": 1797351749
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка",
-   "ts": 1797351749
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка",
-   "ts": 1797351814
-  },
   {
    "agent": "analyst",
    "text": "➕ новый подписчик",
@@ -3361,6 +3351,31 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ⚡️ 19–20 декабря в горах возможны лавины",
    "ts": 1797580910
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🎄 Зимние каникулы вузов: с 21 декабря по 17 января",
+   "ts": 1797580952
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🚦 ИИ управляет светофорами в Ташкенте: +10,5% машин",
+   "ts": 1797580954
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⛽️ Газ зимой — людям, а не в Китай",
+   "ts": 1797580956
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: ⛽️ Газ зимой — людям, а не в Китай",
+   "ts": 1797580956
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): ⛽️ Газ зимой — людям, а не в Китай",
+   "ts": 1797581109
   }
  ],
  "goals": {
@@ -3522,7 +3537,7 @@
    "2026-12-18": 82
   },
   "media": 12,
-  "posts": 11,
+  "posts": 12,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -4224,6 +4239,14 @@
    "score": 8,
    "title": "🎓 Студентам скидка до 50% на внутренние авиарейсы",
    "ts": 1797565277.0786386
+  },
+  {
+   "id": "da85bd03ed7d",
+   "msg_id": 78,
+   "rubric": null,
+   "score": 9,
+   "title": "⛽️ Газ зимой — людям, а не в Китай",
+   "ts": 1797580956.0841413
   }
  ],
  "posts_stats": {
