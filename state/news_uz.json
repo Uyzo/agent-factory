@@ -246,7 +246,7 @@
    "ig_posts": 3,
    "left": 13,
    "members": 90,
-   "published": 6,
+   "published": 7,
    "rejected": 4,
    "views": 133
   }
@@ -1859,9 +1859,10 @@
    "title": "🌙 Главное за день"
   },
   "Вечер-2026-12-18": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 275,
-   "admin_photo_msg": 274,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 277,
+   "admin_photo_msg": 276,
+   "channel_msg_id": 82,
    "cover": [
     "Главное за день"
    ],
@@ -1870,9 +1871,10 @@
    "image_prompt": "Evening view of Tashkent, Uzbekistan, warm golden sunset light over modern city skyline and traditional domes, glowing street lamps and lit windows, a festive New Year atmosphere with a decorated Christmas tree in a city square, cozy warm tones, cinematic illustration, no text, no letters, no writing",
    "link": "#",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACARJrJUqng6ZNREREZwrblOWZ41RqOQACByNrGztwKEkbUVc_y9m51AEAAwIAA3kAAz0E",
+   "published": 1797607245.4621792,
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n🎓 <a href=\"https://t.me/uz_life_today/77\">Talabalarga ichki reyslarga 50% gacha chegirma</a>\n⛽️ <a href=\"https://t.me/uz_life_today/78\">Qishda gaz aholiga beriladi, Xitoyga emas</a>\n🚧 <a href=\"https://t.me/uz_life_today/80\">Samarqandni chetlab 75 km yangi yo'l qurilishi rejalashtirilmoqda</a>\n🎄 <a href=\"https://t.me/uz_life_today/79\">Toshkentda bosh archa 21-dekabr, 18 ta maydonda</a>\n👵 <a href=\"https://t.me/uz_life_today/81\">Pensiyani onlayn 5 daqiqada oshirish mumkin</a>\n\n💬 Qaysi yangilik sizni ko'proq qiziqtirdi? Pastda yozing!\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n🎓 <a href=\"https://t.me/uz_life_today/77\">Студентам скидка до 50% на внутренние рейсы</a>\n⛽️ <a href=\"https://t.me/uz_life_today/78\">Зимний газ пойдет людям, а не в Китай</a>\n🚧 <a href=\"https://t.me/uz_life_today/80\">В обход Самарканда хотят построить 75-км трассу</a>\n🎄 <a href=\"https://t.me/uz_life_today/79\">Ташкент: главная елка 21 декабря, 18 площадок</a>\n👵 <a href=\"https://t.me/uz_life_today/81\">Пенсию можно повысить онлайн за 5 минут</a>\n\n💬 Какая новость дня зацепила вас больше всего? Пишите в комментариях!\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
@@ -2016,11 +2018,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: ☀️ Доброе утро, Узбекистан!",
-   "ts": 1797391536
-  },
   {
    "agent": "growth",
    "text": "предложил переслать в чаты: ☀️ Доброе утро, Узбекистан!",
@@ -3515,6 +3512,11 @@
    "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797606456
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🌙 Главное за день",
+   "ts": 1797607245
   }
  ],
  "goals": {
@@ -4434,6 +4436,14 @@
    "score": 8,
    "title": "👵 Пенсию можно повысить онлайн за 5 минут",
    "ts": 1797605687.213444
+  },
+  {
+   "id": "Вечер-2026-12-18",
+   "msg_id": 82,
+   "rubric": "Вечер",
+   "score": 9,
+   "title": "🌙 Главное за день",
+   "ts": 1797607245.462182
   }
  ],
  "posts_stats": {
