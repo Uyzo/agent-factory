@@ -275,7 +275,7 @@
    "members": 88,
    "published": 7,
    "rejected": 5,
-   "views": 186
+   "views": 194
   }
  },
  "drafts": {
@@ -4136,10 +4136,14 @@
   [
    1797614142,
    88
+  ],
+  [
+   1797617743,
+   88
   ]
  ],
  "metrics": {
-  "last": 1797614141.3943405
+  "last": 1797617742.4024155
  },
  "posts": [
   {
@@ -4827,37 +4831,37 @@
   "76": {
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
-   "views": 30
+   "views": 31
   },
   "77": {
    "date": "2026-12-18T03:41:16",
    "text": "🇺🇿 🎓 Talabalarga ichki reyslarga 50% gacha chegirma Uzbekistan Airways talabalar va o'quvc",
-   "views": 29
+   "views": 30
   },
   "78": {
    "date": "2026-12-18T08:02:35",
    "text": "🇺🇿 ⛽️ Qishda gaz Xitoyga emas, uyларга! Eksport to'xtatildi Oʻzbekiston noyabr va dekabrda",
-   "views": 20
+   "views": 21
   },
   "79": {
    "date": "2026-12-18T14:54:38",
    "text": "🇺🇿 🎄 Toshkentda bosh archa 21 dekabrda ochiladi, 18 ta maydon 21 dekabrdan boshlab Toshken",
-   "views": 11
+   "views": 12
   },
   "80": {
    "date": "2026-12-18T14:54:43",
    "text": "🇺🇿 🚧 Samarqand atrofidan 75 km yangi yo'l qurilishi taklif qilindi Samarqand shahridagi ti",
-   "views": 10
+   "views": 11
   },
   "81": {
    "date": "2026-12-18T14:54:47",
    "text": "🇺🇿 👵 Pensiya oshishi uchun onlayn ariza — 5 daqiqada Pensiyani qayta hisoblashga ariza my.",
-   "views": 11
+   "views": 12
   },
   "82": {
    "date": "2026-12-18T15:20:45",
    "text": "🇺🇿 🌙 Kun yangiliklari 🎓 Talabalarga ichki reyslarga 50% gacha chegirma ⛽️ Qishda gaz aholi",
-   "views": 8
+   "views": 10
   }
  },
  "recent_stories": [
@@ -7244,6 +7248,10 @@
   [
    1797614147,
    1071
+  ],
+  [
+   1797617745,
+   1079
   ]
  ]
 }
