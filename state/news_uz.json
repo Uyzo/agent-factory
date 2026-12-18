@@ -248,7 +248,7 @@
    "members": 91,
    "published": 3,
    "rejected": 2,
-   "views": 131
+   "views": 132
   }
  },
  "drafts": {
@@ -1617,10 +1617,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 70,
+     "reach": 72,
      "saved": 0,
      "shares": 0,
-     "views": 82
+     "views": 83
     },
     "ts": 1797565410.393382,
     "video_url": "https://uyzo.github.io/agent-factory/img/5faa1201097b4f02.mp4"
@@ -3589,7 +3589,7 @@
   "nudge_day": "2026-12-18"
  },
  "ig": {
-  "checked": 1797593444.5776615,
+  "checked": 1797597939.251128,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -3955,10 +3955,14 @@
   [
    1797593442,
    91
+  ],
+  [
+   1797597936,
+   91
   ]
  ],
  "metrics": {
-  "last": 1797593441.6117406
+  "last": 1797597936.1082144
  },
  "posts": [
   {
@@ -4624,7 +4628,7 @@
   "78": {
    "date": "2026-12-18T08:02:35",
    "text": "🇺🇿 ⛽️ Qishda gaz Xitoyga emas, uyларга! Eksport to'xtatildi Oʻzbekiston noyabr va dekabrda",
-   "views": 16
+   "views": 17
   }
  },
  "recent_stories": [
@@ -6906,6 +6910,10 @@
   [
    1797593444,
    1016
+  ],
+  [
+   1797597939,
+   1017
   ]
  ]
 }
