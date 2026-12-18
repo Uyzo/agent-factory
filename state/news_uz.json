@@ -196,8 +196,8 @@
  "channel_id": "-1002557441427",
  "costs": {
   "2026-12": {
-   "calls": 166,
-   "usd": 0.423067
+   "calls": 167,
+   "usd": 0.424314
   }
  },
  "daily": {
@@ -1858,6 +1858,24 @@
    "text": "<b>🇺🇿 🌙 Kun yangiliklari</b>\n\n🚆 <a href=\"https://t.me/uz_life_today/70\">Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi</a>\n🏗 <a href=\"https://t.me/uz_life_today/69\">Chirchiq bo'yida 50 qavatli ikkita uy qurish taklif qilindi</a>\n⚡️ <a href=\"https://t.me/uz_life_today/71\">Chiqindi qarzi bo'lsa ham elektrga to'lash mumkin</a>\n❄️ <a href=\"https://t.me/uz_life_today/72\">18-dekabrda ba'zi viloyatlarda qor yog'ishi mumkin</a>\n⚡️ <a href=\"https://t.me/uz_life_today/67\">Chiqindi qarzi: elektr cheklovlari hozircha to'xtatildi</a>\n\nBugungi qaysi yangilik sizni ko'proq qiziqtirdi? Fikringizni izohda yozing 👇\n\n<b>🇷🇺 🌙 Главное за день</b>\n\n🚆 <a href=\"https://t.me/uz_life_today/70\">На зимние каникулы — больше поездов и вагонов</a>\n🏗 <a href=\"https://t.me/uz_life_today/69\">На Чирчике предложили построить два 50-этажных дома</a>\n⚡️ <a href=\"https://t.me/uz_life_today/71\">Электричество можно оплачивать даже с долгом за мусор</a>\n❄️ <a href=\"https://t.me/uz_life_today/72\">18 декабря в некоторых регионах возможен снег</a>\n⚡️ <a href=\"https://t.me/uz_life_today/67\">Долги за мусор: ограничения на свет пока приостановлены</a>\n\nКакая новость дня зацепила вас больше всего? Пишите в комментариях 👇\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
+  "Вечер-2026-12-18": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 275,
+   "admin_photo_msg": 274,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1797606054.4588897,
+   "id": "Вечер-2026-12-18",
+   "image_prompt": "Evening view of Tashkent, Uzbekistan, warm golden sunset light over modern city skyline and traditional domes, glowing street lamps and lit windows, a festive New Year atmosphere with a decorated Christmas tree in a city square, cozy warm tones, cinematic illustration, no text, no letters, no writing",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACARJrJUqng6ZNREREZwrblOWZ41RqOQACByNrGztwKEkbUVc_y9m51AEAAwIAA3kAAz0E",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n🎓 <a href=\"https://t.me/uz_life_today/77\">Talabalarga ichki reyslarga 50% gacha chegirma</a>\n⛽️ <a href=\"https://t.me/uz_life_today/78\">Qishda gaz aholiga beriladi, Xitoyga emas</a>\n🚧 <a href=\"https://t.me/uz_life_today/80\">Samarqandni chetlab 75 km yangi yo'l qurilishi rejalashtirilmoqda</a>\n🎄 <a href=\"https://t.me/uz_life_today/79\">Toshkentda bosh archa 21-dekabr, 18 ta maydonda</a>\n👵 <a href=\"https://t.me/uz_life_today/81\">Pensiyani onlayn 5 daqiqada oshirish mumkin</a>\n\n💬 Qaysi yangilik sizni ko'proq qiziqtirdi? Pastda yozing!\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n🎓 <a href=\"https://t.me/uz_life_today/77\">Студентам скидка до 50% на внутренние рейсы</a>\n⛽️ <a href=\"https://t.me/uz_life_today/78\">Зимний газ пойдет людям, а не в Китай</a>\n🚧 <a href=\"https://t.me/uz_life_today/80\">В обход Самарканда хотят построить 75-км трассу</a>\n🎄 <a href=\"https://t.me/uz_life_today/79\">Ташкент: главная елка 21 декабря, 18 площадок</a>\n👵 <a href=\"https://t.me/uz_life_today/81\">Пенсию можно повысить онлайн за 5 минут</a>\n\n💬 Какая новость дня зацепила вас больше всего? Пишите в комментариях!\n\n📲 @uz_life_today",
+   "title": "🌙 Главное за день"
+  },
   "Выходные-2026-12-17": {
    "admin_chat": "-1005642528094:108",
    "admin_msg_id": 222,
@@ -1998,16 +2016,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🏜 Красный каньон в Сурхандарье: пейзаж как на Марсе",
-   "ts": 1797386510
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ✈️ Новые Boeing для Узбекистана: сделки с США на $33 млрд",
-   "ts": 1797386511
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: ☀️ Доброе утро, Узбекистан!",
@@ -3497,6 +3505,16 @@
    "agent": "publisher",
    "text": "опубликовал: 👵 Пенсию можно повысить онлайн за 5 минут",
    "ts": 1797605687
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1797606054
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1797606056
   }
  ],
  "goals": {
@@ -6723,7 +6741,7 @@
   "ffe619a17088": 1797322565.1366267
  },
  "specials": {
-  "evening": "2026-12-17",
+  "evening": "2026-12-18",
   "morning": "2026-12-18",
   "weekend": "2026-12-17"
  },
