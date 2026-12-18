@@ -248,7 +248,7 @@
    "members": 91,
    "published": 3,
    "rejected": 2,
-   "views": 130
+   "views": 131
   }
  },
  "drafts": {
@@ -1465,10 +1465,10 @@
     },
     "stats": {
      "likes": 2,
-     "reach": 99,
+     "reach": 100,
      "saved": 0,
      "shares": 0,
-     "views": 144
+     "views": 146
     },
     "ts": 1797581109.2190669,
     "video_url": "https://uyzo.github.io/agent-factory/img/81573fea31840a5e.mp4"
@@ -1617,10 +1617,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 69,
+     "reach": 70,
      "saved": 0,
      "shares": 0,
-     "views": 80
+     "views": 82
     },
     "ts": 1797565410.393382,
     "video_url": "https://uyzo.github.io/agent-factory/img/5faa1201097b4f02.mp4"
@@ -3589,7 +3589,7 @@
   "nudge_day": "2026-12-18"
  },
  "ig": {
-  "checked": 1797588963.3883102,
+  "checked": 1797593444.5776615,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -3951,10 +3951,14 @@
   [
    1797588962,
    91
+  ],
+  [
+   1797593442,
+   91
   ]
  ],
  "metrics": {
-  "last": 1797588961.2580364
+  "last": 1797593441.6117406
  },
  "posts": [
   {
@@ -4620,7 +4624,7 @@
   "78": {
    "date": "2026-12-18T08:02:35",
    "text": "🇺🇿 ⛽️ Qishda gaz Xitoyga emas, uyларга! Eksport to'xtatildi Oʻzbekiston noyabr va dekabrda",
-   "views": 15
+   "views": 16
   }
  },
  "recent_stories": [
@@ -6898,6 +6902,10 @@
   [
    1797588963,
    1015
+  ],
+  [
+   1797593444,
+   1016
   ]
  ]
 }
