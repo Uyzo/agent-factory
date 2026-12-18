@@ -245,7 +245,7 @@
    "drafts": 5,
    "ig_posts": 2,
    "left": 9,
-   "members": 94,
+   "members": 93,
    "published": 2,
    "views": 90
   }
@@ -1487,10 +1487,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 63,
+     "reach": 65,
      "saved": 0,
      "shares": 0,
-     "views": 71
+     "views": 73
     },
     "ts": 1797565410.393382,
     "video_url": "https://uyzo.github.io/agent-factory/img/5faa1201097b4f02.mp4"
@@ -3314,7 +3314,7 @@
   "need_per_day": 8.8,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 94,
+  "subscribers_now": 93,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -3459,7 +3459,7 @@
   "nudge_day": "2026-12-18"
  },
  "ig": {
-  "checked": 1797572734.5610538,
+  "checked": 1797576342.4684944,
   "followers": 82,
   "history": {
    "2026-12-15": 81,
@@ -3805,10 +3805,14 @@
   [
    1797572733,
    94
+  ],
+  [
+   1797576341,
+   93
   ]
  ],
  "metrics": {
-  "last": 1797572732.5843291
+  "last": 1797576340.262139
  },
  "posts": [
   {
@@ -6576,6 +6580,10 @@
   ],
   [
    1797572734,
+   975
+  ],
+  [
+   1797576342,
    975
   ]
  ]
