@@ -246,8 +246,8 @@
    "ig_posts": 3,
    "left": 12,
    "members": 90,
-   "published": 3,
-   "rejected": 2,
+   "published": 6,
+   "rejected": 4,
    "views": 133
   }
  },
@@ -381,8 +381,9 @@
    "title": "🎄 Зимние каникулы вузов: с 21 декабря по 17 января"
   },
   "1ab12b1f7273": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 268,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 273,
+   "channel_msg_id": 81,
    "cover": [
     "PENSIYA ONLAYN 5 DAQIQADA",
     "ПЕНСИЯ ОНЛАЙН ЗА 5 МИНУТ"
@@ -392,15 +393,17 @@
    "image_prompt": "An elderly Uzbek woman with a warm smile sits at a bright kitchen table in a Tashkent apartment, typing on a laptop with a cup of green tea beside her. Soft morning light comes through a window, showing a calm spring day outside; the main subject fills the upper two-thirds of the frame, with empty space at the bottom. Realistic editorial illustration style, no text, no logos.",
    "link": "https://nuz.uz/2026/12/18/teper-pensionery-uzbekistana-mogut-podat-zayavlenie-na-uvelichenie-pensii-onlajn/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAQxrJTzNjhl-k2_7cgfz4np2SBCR1wAC2SJrGztwKEmZ83WAeaF7ngEAAwIAA3kAAz0E",
+   "published": 1797605687.2134418,
    "ru_text": "Перерасчёт пенсии теперь можно подать онлайн на my.gov.uz за 5 минут. Ответ придёт за 5 дней, а при повышении новая сумма начнёт поступать со следующего периода.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>👵 Pensiya oshishi uchun onlayn ariza — 5 daqiqada</b>\nPensiyani qayta hisoblashga ariza my.gov.uz da onlayn, 5 daqiqada beriladi. Javob 5 kunda keladi, summa oshsa, yangi to'lov keyingi davrdan boshlanadi.\n\n🇷🇺 <b>👵 Пенсию можно повысить онлайн за 5 минут</b>\nПерерасчёт пенсии теперь можно подать онлайн на my.gov.uz за 5 минут. Ответ придёт за 5 дней, а при повышении новая сумма начнёт поступать со следующего периода.\n\n🔗 <a href=\"https://nuz.uz/2026/12/18/teper-pensionery-uzbekistana-mogut-podat-zayavlenie-na-uvelichenie-pensii-onlajn/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "👵 Пенсию можно повысить онлайн за 5 минут"
   },
   "1c8689ac86f0": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 266,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 269,
+   "channel_msg_id": 79,
    "cover": [
     "BOSH ARCHA 21 DEKABRDA",
     "ЕЛКА 21 ДЕКАБРЯ"
@@ -410,9 +413,10 @@
    "image_prompt": "A large decorated New Year Christmas tree glowing with warm lights in a open square in front of a grand library building in Tashkent, Uzbekistan, at dusk in winter. The tree is the main subject in the upper two-thirds of the frame, with a few people in winter coats walking nearby and soft snowy ground. Cinematic wide shot, warm golden and blue evening light, festive but calm mood, no text, no letters, no logos.",
    "link": "https://podrobno.uz/cat/obchestvo/glavnaya-elka-kontserty-i-18-prazdnichnykh-ploshchadok-gde-v-tashkente-proydut-novogodnie-gulyanya/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAQprJTzLJd26rd3ZgcbhdLMKgFHc2gAC1yJrGztwKEkYLPBMfRB9gAEAAwIAA3kAAz0E",
+   "published": 1797605678.4511101,
    "ru_text": "Главная елка откроется 21 декабря у Национальной библиотеки, всего 18 площадок в районах. Большинство работают до 10 января.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🎄 Toshkentda bosh archa 21 dekabrda ochiladi, 18 ta maydon</b>\n21 dekabrdan boshlab Toshkentda 18 ta bayram maydonchasi ishlaydi. Bosh archa Milliy kutubxona oldida ochiladi. Aksariyati 10 yanvargacha ishlaydi.\n\n🇷🇺 <b>🎄 Ташкент: главная елка 21 декабря, 18 площадок</b>\nГлавная елка откроется 21 декабря у Национальной библиотеки, всего 18 площадок в районах. Большинство работают до 10 января.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/glavnaya-elka-kontserty-i-18-prazdnichnykh-ploshchadok-gde-v-tashkente-proydut-novogodnie-gulyanya/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🎄 Ташкент: главная елка 21 декабря, 18 площадок"
   },
@@ -484,8 +488,8 @@
    "title": "⚡ Отключения света: плановые и аварийные — что сказал министр"
   },
   "283eafdbad46": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 265,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 271,
    "cover": [
     "KESKIN SOVUQ KELMOQDA",
     "РЕЗКИЙ ХОЛОД И СНЕГ"
@@ -497,7 +501,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAQlrJRKdgyeg5KVT2Nj8YEya2RfVeQACwiFrGztwKEk5go4UNz01cQEAAwIAA3kAAz0E",
    "ru_text": "С 21 по 27 декабря ночью −8…−13, днём 0…−5, на севере ночью до −20. 21–22 декабря ждут снег, сильный ветер и гололедицу на дорогах.",
    "score": 9,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>❄️ Keyingi hafta tunda −13 gacha sovuq bo'ladi</b>\n21–27-dekabrda tunda −8…−13, kunduzi 0…−5 daraja, shimolda −20 gacha. 21–22-dekabrda qor, kuchli shamol va yo'llarda muzlash kutilmoqda.\n\n🇷🇺 <b>❄️ На неделе ударят морозы: ночью до −13 градусов</b>\nС 21 по 27 декабря ночью −8…−13, днём 0…−5, на севере ночью до −20. 21–22 декабря ждут снег, сильный ветер и гололедицу на дорогах.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/18/ozbekistonda-keyingi-haftada-havo-keskin-soviydi-65461\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "❄️ На неделе ударят морозы: ночью до −13 градусов"
   },
@@ -868,8 +872,9 @@
    "title": "🌨 Морозная ночь и тёплый день: погода в Узбекистане 15 декабря"
   },
   "8344b2b6fb16": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 264,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 270,
+   "channel_msg_id": 80,
    "cover": [
     "SAMARQAND ATROFIDAN 75 KM YO'L",
     "ОБХОД САМАРКАНДА 75 КМ"
@@ -879,9 +884,10 @@
    "image_prompt": "A wide four-lane highway bypassing a historic city in Uzbekistan, seen from a slight aerial angle, with light traffic of trucks and buses curving around the outskirts instead of entering the city. Golden afternoon sunlight, dry autumn landscape with distant blue mountains, main subject placed in the upper two-thirds of the frame.",
    "link": "https://nuz.uz/2026/12/18/v-obhod-samarkanda-predlagayut-postroit-75-kilometrovuyu-chetyryohpolosnuyu-trassu/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAQhrJRKcgxYusvj9gzYRHRCbHdLhfgACwSFrGztwKEmZ-qq55Zd-uAEAAwIAA3kAAz0E",
+   "published": 1797605683.5550025,
    "ru_text": "Чтобы разгрузить город, предлагают четырёхполосную объездную дорогу между Булунгурским и Акдарьинским районами. После открытия автовокзала «Чупаната» въезд в Самарканд уже сократился на 22%.",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🚧 Samarqand atrofidan 75 km yangi yo'l qurilishi taklif qilindi</b>\nSamarqand shahridagi tirbandlikni kamaytirish uchun Bulung'ur va Oqdaryo tumanlarini bog'laydigan 75 km uzunlikdagi to'rt qatorli aylanma yo'l loyihasi ko'rib chiqildi. Avtovokzal ochilgach shaharga kiruvchi mashinalar soni 22% ga kamaygan.\n\n🇷🇺 <b>🚧 В обход Самарканда хотят построить 75-км трассу</b>\nЧтобы разгрузить город, предлагают четырёхполосную объездную дорогу между Булунгурским и Акдарьинским районами. После открытия автовокзала «Чупаната» въезд в Самарканд уже сократился на 22%.\n\n🔗 <a href=\"https://nuz.uz/2026/12/18/v-obhod-samarkanda-predlagayut-postroit-75-kilometrovuyu-chetyryohpolosnuyu-trassu/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🚧 В обход Самарканда хотят построить 75-км трассу"
   },
@@ -922,8 +928,8 @@
    "title": "🚦 ИИ управляет светофорами в Ташкенте: +10,5% машин"
   },
   "85c18d19daba": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 267,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 272,
    "cover": [
     "TALABALAR CHIPTASI 50% ARZON",
     "СТУДЕНТАМ СКИДКА 50%"
@@ -935,7 +941,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAQtrJTzMdaPnUgABY1H4ucLnZHswU6wAAtgiaxs7cChJ3WozfuYxe-sBAAMCAAN5AAM9BA",
    "ru_text": "Студенты смогут купить билеты со скидкой 50% на «Шарк», «Насаф», «Узбекистон», а также на «Афросиаб» и «Джалолиддин Мангуберди». Льгота действует с 18 декабря 2026 по 21 января 2027 года, билеты в кассах или на eticket.railway.uz.",
    "score": 8,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>🚄 Talabalarga poyezd chiptasi 50% chegirma bilan</b>\nTalabalar «Shark», «Nasaf», «O'zbekiston» tezyurar poyezdlari va «Afrosiyob», «Jaloliddin Manguberdi» elektr poyezdlariga chiptani 50% chegirma bilan olishadi. Chegirma 18-dekabr 2026 dan 21-yanvar 2027 gacha amal qiladi. Chiptani kassadan yoki eticket.railway.uz saytidan oling.\n\n🇷🇺 <b>🚄 Студентам скидка 50% на билеты на скоростные поезда</b>\nСтуденты смогут купить билеты со скидкой 50% на «Шарк», «Насаф», «Узбекистон», а также на «Афросиаб» и «Джалолиддин Мангуберди». Льгота действует с 18 декабря 2026 по 21 января 2027 года, билеты в кассах или на eticket.railway.uz.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/18/studenty-poluchat-50-protsentnuyu-skidku-na-bilety-na-vysokoskorostnye-elektropoezda-65480\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "🚄 Студентам скидка 50% на билеты на скоростные поезда"
   },
@@ -1992,31 +1998,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "рубрика «Авиация»: ✈️ Новые Boeing для Узбекистана: сделки с США на $33 млрд",
-   "ts": 1797386486
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 3, пропустил пустых: 2",
-   "ts": 1797386486
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 3",
-   "ts": 1797386486
-  },
-  {
-   "agent": "writer",
-   "text": "рубрика «Утро» готова",
-   "ts": 1797386508
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 💸 В Москве начали платить долги узбекским строителям",
-   "ts": 1797386509
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🏜 Красный каньон в Сурхандарье: пейзаж как на Марсе",
@@ -3491,6 +3472,31 @@
    "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797605325
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🎄 Ташкент: главная елка 21 декабря, 18 площадок",
+   "ts": 1797605678
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚧 В обход Самарканда хотят построить 75-км трассу",
+   "ts": 1797605684
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: ❄️ На неделе ударят морозы: ночью до −13 градусов",
+   "ts": 1797605684
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🚄 Студентам скидка 50% на билеты на скоростные поезда",
+   "ts": 1797605685
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 👵 Пенсию можно повысить онлайн за 5 минут",
+   "ts": 1797605687
   }
  ],
  "goals": {
@@ -4386,6 +4392,30 @@
    "score": 9,
    "title": "⛽️ Газ зимой — людям, а не в Китай",
    "ts": 1797580956.0841413
+  },
+  {
+   "id": "1c8689ac86f0",
+   "msg_id": 79,
+   "rubric": null,
+   "score": 8,
+   "title": "🎄 Ташкент: главная елка 21 декабря, 18 площадок",
+   "ts": 1797605678.4511137
+  },
+  {
+   "id": "8344b2b6fb16",
+   "msg_id": 80,
+   "rubric": null,
+   "score": 9,
+   "title": "🚧 В обход Самарканда хотят построить 75-км трассу",
+   "ts": 1797605683.5550058
+  },
+  {
+   "id": "1ab12b1f7273",
+   "msg_id": 81,
+   "rubric": null,
+   "score": 8,
+   "title": "👵 Пенсию можно повысить онлайн за 5 минут",
+   "ts": 1797605687.213444
   }
  ],
  "posts_stats": {
