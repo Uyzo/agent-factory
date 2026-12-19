@@ -284,7 +284,7 @@
    "left": 2,
    "members": 86,
    "published": 5,
-   "views": 87
+   "views": 89
   }
  },
  "drafts": {
@@ -4519,10 +4519,14 @@
   [
    1797684336,
    86
+  ],
+  [
+   1797687939,
+   86
   ]
  ],
  "metrics": {
-  "last": 1797684335.5307417
+  "last": 1797687938.386456
  },
  "posts": [
   {
@@ -5305,7 +5309,7 @@
   "87": {
    "date": "2026-12-19T12:18:40",
    "text": "🇺🇿 ⛽ 22-dekabr: metan bekatlari 10–16 da ishlaydi — yolg'on Vazirlik 22-dekabrda metan bek",
-   "views": 5
+   "views": 7
   }
  },
  "recent_stories": [
@@ -7893,6 +7897,10 @@
   [
    1797684340,
    1166
+  ],
+  [
+   1797687940,
+   1168
   ]
  ]
 }
