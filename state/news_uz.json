@@ -520,10 +520,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 1,
+     "reach": 3,
      "saved": 0,
      "shares": 0,
-     "views": 3
+     "views": 5
     },
     "ts": 1797659174.258883,
     "video_url": "https://uyzo.github.io/agent-factory/img/d325e6879d2a10a6.mp4"
@@ -1808,10 +1808,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 3,
+     "reach": 107,
      "saved": 0,
      "shares": 0,
-     "views": 104
+     "views": 134
     },
     "ts": 1797659318.9033213,
     "video_url": "https://uyzo.github.io/agent-factory/img/f6f292acce1dea3e.mp4"
@@ -3933,7 +3933,7 @@
   "nudge_day": "2026-12-19"
  },
  "ig": {
-  "checked": 1797661847.2299278,
+  "checked": 1797666340.7648075,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
