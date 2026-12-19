@@ -281,10 +281,10 @@
    "community_tips": 2,
    "drafts": 9,
    "ig_posts": 2,
-   "left": 1,
-   "members": 87,
+   "left": 2,
+   "members": 86,
    "published": 3,
-   "views": 56
+   "views": 61
   }
  },
  "drafts": {
@@ -2337,11 +2337,6 @@
  ],
  "events": [
   {
-   "agent": "publisher",
-   "text": "опубликовал: 🗑 Вывоз мусора в Ташкенте подорожает до 11 200 сумов",
-   "ts": 1797424962
-  },
-  {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 57",
    "ts": 1797434144
@@ -3835,6 +3830,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🌨 На дорогах Навои может появиться гололедёд",
    "ts": 1797669102
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797670901
   }
  ],
  "goals": {
@@ -3842,7 +3842,7 @@
   "need_per_day": 9.0,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 87,
+  "subscribers_now": 86,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -4426,10 +4426,14 @@
   [
    1797667258,
    87
+  ],
+  [
+   1797670901,
+   86
   ]
  ],
  "metrics": {
-  "last": 1797667257.5178304
+  "last": 1797670900.8707783
  },
  "posts": [
   {
@@ -5136,12 +5140,12 @@
   "75": {
    "date": "2026-12-17T15:01:43",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚆 Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi 🏗 Chirchiq b",
-   "views": 38
+   "views": 39
   },
   "76": {
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
-   "views": 33
+   "views": 34
   },
   "77": {
    "date": "2026-12-18T03:41:16",
@@ -5156,7 +5160,7 @@
   "79": {
    "date": "2026-12-18T14:54:38",
    "text": "🇺🇿 🎄 Toshkentda bosh archa 21 dekabrda ochiladi, 18 ta maydon 21 dekabrdan boshlab Toshken",
-   "views": 17
+   "views": 18
   },
   "80": {
    "date": "2026-12-18T14:54:43",
@@ -5181,12 +5185,12 @@
   "84": {
    "date": "2026-12-19T05:43:41",
    "text": "🇺🇿 🌨 Toshkentda qor yog'ishi mumkin, tog'larda ko'chki xavfi Bugun Toshkentda vaqti-vaqti ",
-   "views": 7
+   "views": 8
   },
   "85": {
    "date": "2026-12-19T05:46:16",
    "text": "🇺🇿 🚆 Poyezdlarga 30 ta qo‘shimcha vagon ulandi Qishki ta’tilda talabalar uchun 6 ta yo‘nal",
-   "views": 6
+   "views": 7
   }
  },
  "recent_stories": [
@@ -7735,6 +7739,10 @@
   [
    1797667260,
    1135
+  ],
+  [
+   1797670903,
+   1140
   ]
  ]
 }
