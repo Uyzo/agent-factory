@@ -280,10 +280,10 @@
   "2026-12-19": {
    "community_tips": 2,
    "drafts": 9,
-   "ig_posts": 2,
+   "ig_posts": 3,
    "left": 2,
    "members": 86,
-   "published": 3,
+   "published": 4,
    "views": 61
   }
  },
@@ -453,20 +453,34 @@
    "title": "🚕 Таксистам и курьерам дадут зимние кредитные каникулы"
   },
   "15f325412138": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 299,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 301,
+   "channel_msg_id": 86,
    "cover": [
     "TAKSISTLARGA KREDIT KANIKULASI",
     "КАНИКУЛЫ ДЛЯ ТАКСИСТОВ"
    ],
    "created": 1797669099.725779,
    "id": "15f325412138",
+   "ig": {
+    "id": "18096518429232492",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhIKyWcAE0y/",
+    "made": {
+     "music": "свой фоновый бит",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 17 с"
+    },
+    "ts": 1797677968.4867427,
+    "video_url": "https://uyzo.github.io/agent-factory/img/e86a28a77d12a587.mp4"
+   },
    "image_prompt": "A tired taxi driver sitting in his parked yellow car at dusk, holding a steering wheel with a calm relieved expression, with a snowy Tashkent street and blurred city lights behind him. Soft winter evening light, medium shot, main subject in the upper two-thirds of the frame, space left empty at the bottom.",
    "link": "https://podrobno.uz/cat/obchestvo/taksistam-i-kureram-v-uzbekistane-razreshat-brat-kreditnye-kanikuly-kak-eto-budet-rabotat/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAStrJkDsOWIBUZ2aHqZCiEHwj0ahrgACwCxrG2qOMUl8k5LHLtlceQEAAwIAA3kAAz0E",
+   "published": 1797677800.9321716,
    "ru_text": "Центробанк поручил банкам дать таксистам, водителям пассажирского транспорта и курьерам зимние кредитные каникулы на 1, 2 или 3 месяца. Долг не спишут, платежи просто перенесут в конец графика.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🚗 Taksistlar va kuryerlar uchun kredit kanikulalari</b>\nMarkaziy bank tijorat banklariga avtomobil orqali daromad topayotganlarga qishki kredit kanikulalari berish imkonini yaratishni topshirdi. Bu taksistlar, yo'lovchi tashuvchilar va kuryerlar uchun, agar daromadi tushgan bo'lsa. To'lovlar 1, 2 yoki 3 oyga keyinga suriladi, qarz kechirilmaydi.\n\n🇷🇺 <b>🚗 Таксистам и курьерам дадут кредитные каникулы</b>\nЦентробанк поручил банкам дать таксистам, водителям пассажирского транспорта и курьерам зимние кредитные каникулы на 1, 2 или 3 месяца. Долг не спишут, платежи просто перенесут в конец графика.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/taksistam-i-kureram-v-uzbekistane-razreshat-brat-kreditnye-kanikuly-kak-eto-budet-rabotat/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🚗 Таксистам и курьерам дадут кредитные каникулы"
   },
@@ -2337,16 +2351,6 @@
  ],
  "events": [
   {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 57",
-   "ts": 1797434144
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 57, важных (≥7): 10",
-   "ts": 1797434161
-  },
-  {
    "agent": "writer",
    "text": "написал постов: 3, пропустил пустых: 1",
    "ts": 1797434208
@@ -3835,6 +3839,16 @@
    "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797670901
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚗 Таксистам и курьерам дадут кредитные каникулы",
+   "ts": 1797677801
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🚗 Таксистам и курьерам дадут кредитные каникулы",
+   "ts": 1797677968
   }
  ],
  "goals": {
@@ -3997,7 +4011,7 @@
    "2026-12-19": 83
   },
   "media": 15,
-  "posts": 14,
+  "posts": 15,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -4855,6 +4869,14 @@
    "score": 8,
    "title": "🚆 К поездам добавили 30 вагонов: +1620 мест",
    "ts": 1797659176.2550826
+  },
+  {
+   "id": "15f325412138",
+   "msg_id": 86,
+   "rubric": null,
+   "score": 8,
+   "title": "🚗 Таксистам и курьерам дадут кредитные каникулы",
+   "ts": 1797677800.9321744
   }
  ],
  "posts_stats": {
