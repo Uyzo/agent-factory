@@ -506,7 +506,7 @@
      "reach": 115,
      "saved": 1,
      "shares": 0,
-     "views": 152
+     "views": 153
     },
     "ts": 1797677968.4867427,
     "video_url": "https://uyzo.github.io/agent-factory/img/e86a28a77d12a587.mp4"
@@ -765,10 +765,10 @@
     "link": "https://www.instagram.com/reel/Dg_pCQ1PSf4/",
     "stats": {
      "likes": 2,
-     "reach": 108,
+     "reach": 109,
      "saved": 0,
      "shares": 0,
-     "views": 136
+     "views": 138
     },
     "ts": 1797391836.582848
    },
@@ -2412,7 +2412,7 @@
      "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 14
+     "views": 16
     },
     "ts": 1797391622.9542546
    },
@@ -2467,7 +2467,7 @@
      "reach": 3,
      "saved": 0,
      "shares": 0,
-     "views": 8
+     "views": 11
     },
     "ts": 1797565273.911568,
     "video_url": "https://uyzo.github.io/agent-factory/img/c03d19ec5cb51703.mp4"
@@ -4221,7 +4221,7 @@
   "nudge_day": "2026-12-19"
  },
  "ig": {
-  "checked": 1797710441.695954,
+  "checked": 1797714055.4898973,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
