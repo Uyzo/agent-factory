@@ -281,7 +281,7 @@
    "drafts": 3,
    "left": 1,
    "members": 87,
-   "views": 18
+   "views": 21
   }
  },
  "drafts": {
@@ -4255,10 +4255,14 @@
   [
    1797650144,
    87
+  ],
+  [
+   1797654636,
+   87
   ]
  ],
  "metrics": {
-  "last": 1797650143.1616244
+  "last": 1797654635.1688473
  },
  "posts": [
   {
@@ -4966,17 +4970,17 @@
   "80": {
    "date": "2026-12-18T14:54:43",
    "text": "🇺🇿 🚧 Samarqand atrofidan 75 km yangi yo'l qurilishi taklif qilindi Samarqand shahridagi ti",
-   "views": 13
+   "views": 14
   },
   "81": {
    "date": "2026-12-18T14:54:47",
    "text": "🇺🇿 👵 Pensiya oshishi uchun onlayn ariza — 5 daqiqada Pensiyani qayta hisoblashga ariza my.",
-   "views": 14
+   "views": 15
   },
   "82": {
    "date": "2026-12-18T15:20:45",
    "text": "🇺🇿 🌙 Kun yangiliklari 🎓 Talabalarga ichki reyslarga 50% gacha chegirma ⛽️ Qishda gaz aholi",
-   "views": 12
+   "views": 13
   }
  },
  "recent_stories": [
@@ -7415,6 +7419,10 @@
   [
    1797650145,
    1097
+  ],
+  [
+   1797654636,
+   1100
   ]
  ]
 }
