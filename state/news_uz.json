@@ -281,7 +281,7 @@
    "drafts": 6,
    "left": 1,
    "members": 87,
-   "views": 21
+   "views": 25
   }
  },
  "drafts": {
@@ -4313,10 +4313,14 @@
   [
    1797654636,
    87
+  ],
+  [
+   1797658263,
+   87
   ]
  ],
  "metrics": {
-  "last": 1797654635.1688473
+  "last": 1797658262.5039258
  },
  "posts": [
   {
@@ -5019,22 +5023,22 @@
   "79": {
    "date": "2026-12-18T14:54:38",
    "text": "🇺🇿 🎄 Toshkentda bosh archa 21 dekabrda ochiladi, 18 ta maydon 21 dekabrdan boshlab Toshken",
-   "views": 15
+   "views": 16
   },
   "80": {
    "date": "2026-12-18T14:54:43",
    "text": "🇺🇿 🚧 Samarqand atrofidan 75 km yangi yo'l qurilishi taklif qilindi Samarqand shahridagi ti",
-   "views": 14
+   "views": 15
   },
   "81": {
    "date": "2026-12-18T14:54:47",
    "text": "🇺🇿 👵 Pensiya oshishi uchun onlayn ariza — 5 daqiqada Pensiyani qayta hisoblashga ariza my.",
-   "views": 15
+   "views": 16
   },
   "82": {
    "date": "2026-12-18T15:20:45",
    "text": "🇺🇿 🌙 Kun yangiliklari 🎓 Talabalarga ichki reyslarga 50% gacha chegirma ⛽️ Qishda gaz aholi",
-   "views": 13
+   "views": 14
   }
  },
  "recent_stories": [
@@ -7516,6 +7520,10 @@
   [
    1797654636,
    1100
+  ],
+  [
+   1797658264,
+   1104
   ]
  ]
 }
