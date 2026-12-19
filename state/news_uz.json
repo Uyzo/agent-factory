@@ -284,7 +284,7 @@
    "left": 1,
    "members": 87,
    "published": 3,
-   "views": 47
+   "views": 56
   }
  },
  "drafts": {
@@ -4368,10 +4368,14 @@
   [
    1797662757,
    87
+  ],
+  [
+   1797667258,
+   87
   ]
  ],
  "metrics": {
-  "last": 1797662756.131805
+  "last": 1797667257.5178304
  },
  "posts": [
   {
@@ -5058,7 +5062,7 @@
   "71": {
    "date": "2026-12-17T11:22:36",
    "text": "🇺🇿 ⚡️ Elektr to'lovi cheklovi 15-yanvargacha to'xtatildi Chiqindi olish qarzi bor odamlarg",
-   "views": 37
+   "views": 38
   },
   "72": {
    "date": "2026-12-17T11:22:41",
@@ -5083,7 +5087,7 @@
   "76": {
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
-   "views": 32
+   "views": 33
   },
   "77": {
    "date": "2026-12-18T03:41:16",
@@ -5113,22 +5117,22 @@
   "82": {
    "date": "2026-12-18T15:20:45",
    "text": "🇺🇿 🌙 Kun yangiliklari 🎓 Talabalarga ichki reyslarga 50% gacha chegirma ⛽️ Qishda gaz aholi",
-   "views": 16
+   "views": 17
   },
   "83": {
    "date": "2026-12-19T05:43:39",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌨 Toshkentda hozir 1.1°C, kunduzi 4.8°C gacha, tunda -0.2°",
-   "views": 5
+   "views": 7
   },
   "84": {
    "date": "2026-12-19T05:43:41",
    "text": "🇺🇿 🌨 Toshkentda qor yog'ishi mumkin, tog'larda ko'chki xavfi Bugun Toshkentda vaqti-vaqti ",
-   "views": 5
+   "views": 7
   },
   "85": {
    "date": "2026-12-19T05:46:16",
    "text": "🇺🇿 🚆 Poyezdlarga 30 ta qo‘shimcha vagon ulandi Qishki ta’tilda talabalar uchun 6 ta yo‘nal",
-   "views": 4
+   "views": 6
   }
  },
  "recent_stories": [
@@ -7618,6 +7622,10 @@
   [
    1797662758,
    1126
+  ],
+  [
+   1797667260,
+   1135
   ]
  ]
 }
