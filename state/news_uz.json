@@ -311,6 +311,10 @@
    "members": 86,
    "published": 5,
    "views": 101
+  },
+  "2026-12-20": {
+   "members": 85,
+   "views": 2
   }
  },
  "drafts": {
@@ -4017,7 +4021,7 @@
   "need_per_day": 9.0,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 86,
+  "subscribers_now": 85,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -4693,10 +4697,14 @@
   [
    1797704140,
    86
+  ],
+  [
+   1797707744,
+   85
   ]
  ],
  "metrics": {
-  "last": 1797704140.0867534
+  "last": 1797707742.8859296
  },
  "posts": [
   {
@@ -5424,7 +5432,7 @@
   "76": {
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
-   "views": 35
+   "views": 36
   },
   "77": {
    "date": "2026-12-18T03:41:16",
@@ -5474,7 +5482,7 @@
   "86": {
    "date": "2026-12-19T10:56:40",
    "text": "🇺🇿 🚗 Taksistlar va kuryerlar uchun kredit kanikulalari Markaziy bank tijorat banklariga av",
-   "views": 12
+   "views": 13
   },
   "87": {
    "date": "2026-12-19T12:18:40",
@@ -8119,6 +8127,10 @@
   [
    1797704143,
    1180
+  ],
+  [
+   1797707746,
+   1182
   ]
  ]
 }
