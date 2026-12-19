@@ -472,11 +472,11 @@
      "voice": "Edge, 17 с"
     },
     "stats": {
-     "likes": 0,
-     "reach": 0,
-     "saved": 0,
+     "likes": 1,
+     "reach": 100,
+     "saved": 1,
      "shares": 0,
-     "views": 0
+     "views": 137
     },
     "ts": 1797677968.4867427,
     "video_url": "https://uyzo.github.io/agent-factory/img/e86a28a77d12a587.mp4"
@@ -577,7 +577,7 @@
     },
     "stats": {
      "likes": 2,
-     "reach": 4,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
      "views": 9
@@ -4062,7 +4062,7 @@
   "nudge_day": "2026-12-19"
  },
  "ig": {
-  "checked": 1797678051.758347,
+  "checked": 1797682544.7072868,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
