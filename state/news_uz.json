@@ -278,9 +278,12 @@
    "views": 194
   },
   "2026-12-19": {
+   "community_tips": 2,
    "drafts": 6,
+   "ig_posts": 2,
    "left": 1,
    "members": 87,
+   "published": 3,
    "views": 25
   }
  },
@@ -497,20 +500,34 @@
    "title": "🏷 В Ташкенте проверили 24 АЗС на искусственное завышение цен"
   },
   "20c7359b015e": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 289,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 295,
+   "channel_msg_id": 84,
    "cover": [
     "TOSHKENTDA QOR KUTILMOQDA",
     "В ТАШКЕНТЕ ВОЗМОЖЕН СНЕГ"
    ],
    "created": 1797657419.5400598,
    "id": "20c7359b015e",
+   "ig": {
+    "id": "18511278388096666",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhHm72ZqKD-/",
+    "made": {
+     "music": "свой фоновый бит",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 15 с"
+    },
+    "ts": 1797659174.258883,
+    "video_url": "https://uyzo.github.io/agent-factory/img/d325e6879d2a10a6.mp4"
+   },
    "image_prompt": "A quiet Tashkent street on a winter afternoon with soft snowflakes drifting down over traffic and old low-rise buildings, a single lone pedestrian with an umbrella in the foreground. In the background a snow-covered mountain range rises under overcast grey sky, with diffused cool natural light and a calm muted palette. No text, no letters, no logos, no recognizable people.",
    "link": "https://daryo.uz/ru/2026/12/19/segodnya-v-tashkente-i-ryade-regionov-vozmojen-sneg/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACASFrJhNMCId1JWhOb3uwnbH0jWma8QAC8ytrG2qOMUklLm8KOKYXcAEAAwIAA3kAAz0E",
+   "published": 1797659021.6313055,
    "ru_text": "Сегодня в Ташкенте временами дождь и снег, температура +2…+4. В горах сильный снег, на дорогах местами гололедица, будьте осторожнее в дороге.",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🌨 Toshkentda qor yog'ishi mumkin, tog'larda ko'chki xavfi</b>\nBugun Toshkentda vaqti-vaqti bilan yomg'ir va qor yog'adi, harorat +2…+4 daraja. Tog'larda qor kuchli, yo'llarda muz bor, ehtiyot bo'ling.\n\n🇷🇺 <b>🌨 Сегодня в Ташкенте возможен снег, в горах лавиноопасно</b>\nСегодня в Ташкенте временами дождь и снег, температура +2…+4. В горах сильный снег, на дорогах местами гололедица, будьте осторожнее в дороге.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/19/segodnya-v-tashkente-i-ryade-regionov-vozmojen-sneg/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🌨 Сегодня в Ташкенте возможен снег, в горах лавиноопасно"
   },
@@ -1764,20 +1781,34 @@
    "title": "⛽ Экспорт бензина закрыт, на АЗС снова наличные"
   },
   "e7fa885628f8": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 290,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 296,
+   "channel_msg_id": 85,
    "cover": [
     "POYEZDLARGA 30 VAGON",
     "+30 ВАГОНОВ К ПОЕЗДАМ"
    ],
    "created": 1797657420.6734686,
    "id": "e7fa885628f8",
+   "ig": {
+    "id": "18125633599953245",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhHnONmuKpY/",
+    "made": {
+     "music": "свой фоновый бит",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 15 с"
+    },
+    "ts": 1797659318.9033213,
+    "video_url": "https://uyzo.github.io/agent-factory/img/f6f292acce1dea3e.mp4"
+   },
    "image_prompt": "Students with backpacks boarding a long passenger train at a railway station in Uzbekistan on a crisp winter morning. The main subject, the train with its extra carriages stretching into the distance, sits in the upper two thirds of the frame, with soft natural light and light snow on the platform.",
    "link": "https://kun.uz/news/2026/12/19/qishki-tatil-munosabati-bilan-poezdlarga-30-ta-qoshimcha-vagon-ulandi-65528",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACASJrJhNNPHu93WKjw8ru9eBtIhE5ngAC9CtrG2qOMUn166dZvlZKkQEAAwIAA3kAAz0E",
+   "published": 1797659176.2550802,
    "ru_text": "На зимние каникулы к поездам на шести направлениях добавили 30 вагонов. Мест стало на 1620 больше, примерно на 10%.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🚆 Poyezdlarga 30 ta qo‘shimcha vagon ulandi</b>\nQishki ta’tilda talabalar uchun 6 ta yo‘nalishga 30 ta vagon qo‘shildi. Natijada 1620 ta qo‘shimcha joy paydo bo‘ldi, bu taxminan 10 foiz ko‘p.\n\n🇷🇺 <b>🚆 К поездам добавили 30 вагонов: +1620 мест</b>\nНа зимние каникулы к поездам на шести направлениях добавили 30 вагонов. Мест стало на 1620 больше, примерно на 10%.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/19/qishki-tatil-munosabati-bilan-poezdlarga-30-ta-qoshimcha-vagon-ulandi-65528\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚆 К поездам добавили 30 вагонов: +1620 мест"
   },
@@ -2205,8 +2236,9 @@
    "title": "☀️ Доброе утро, Узбекистан!"
   },
   "Утро-2026-12-19": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 288,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 293,
+   "channel_msg_id": 83,
    "cover": [
     "Доброе утро, Узбекистан!"
    ],
@@ -2215,9 +2247,10 @@
    "image_prompt": "Cozy winter morning in Tashkent, gentle snowfall over traditional Uzbek domed rooftops and a blue-tiled minaret at sunrise, soft pale golden light, snow-dusted trees, a few people in warm coats walking, muted cold blue and warm amber palette, flat illustration style, no text, no letters, no numbers",
    "link": "#",
    "photo": null,
+   "published": 1797659019.2265913,
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n🌨 Toshkentda hozir 1.1°C, kunduzi 4.8°C gacha, tunda -0.2°C gacha. Qor yog'adi, yog'in ehtimoli 72%. Issiq kurtka va etik kiying, soyabon olishni unutmang!\n💵 Markaziy bank kursi: USD 12 118,67 so'm ▼49,67; EUR 12 982,73 so'm ▼39,83; RUB 145,74 so'm ▼0,19\n⚡️ Tadbirkorlarni elektr o'chirishdan oldin kamida 3 ish kuni ogohlantirish taklif qilinmoqda. <a href=\"https://kun.uz/ru/news/2026/12/18/predlozheno-zapretit-otklyuchenie-predprinimateley-ot-elektrichestva-bez-preduprezhdeniya-65449\">batafsil</a>\n❤️ Bugun kuningiz xayrli va issiq o'tsin!\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n🌨 В Ташкенте сейчас 1.1°C, днём до 4.8°C, ночью до -0.2°C. Идёт снег, вероятность осадков 72%. Одевайтесь тепло, не забудьте куртку и обувь для снега, зонт тоже не помешает!\n💵 Курс ЦБ: USD 12 118,67 сум ▼49,67; EUR 12 982,73 сум ▼39,83; RUB 145,74 сум ▼0,19\n⚡️ Предлагают запретить отключать предпринимателей от электричества без предупреждения за 3 рабочих дня. <a href=\"https://daryo.uz/ru/2026/12/18/v-uzbekistane-zapretyat-otklyuchat-predprinimateley-ot-elektrichestva-bez-preduprejdeniya/\">подробнее</a>\n❤️ Хорошего дня и тёплых мыслей вам, соседи!\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -2235,41 +2268,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🌫 15–17 декабря в Ташкенте может быть грязный воздух",
-   "ts": 1797409006
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ⛽️ Льготный бензин для ветеранов и инвалидов могут поднять до 252 тысяч сумов",
-   "ts": 1797409008
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: ⛽️ Льготный бензин для ветеранов и инвалидов могут поднять до 252 тысяч сумов",
-   "ts": 1797409469
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🌫 15–17 декабря в Ташкенте может быть грязный воздух",
-   "ts": 1797409471
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 57",
-   "ts": 1797420649
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 57, важных (≥7): 11",
-   "ts": 1797420663
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 3, пропустил пустых: 0",
-   "ts": 1797420694
-  },
   {
    "agent": "artist",
    "text": "нарисовал иллюстраций: 3",
@@ -3734,6 +3732,41 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🌍 Узбекистан подписал соглашения о труде с 4 странами",
    "ts": 1797657427
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1797659019
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1797659020
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🌨 Сегодня в Ташкенте возможен снег, в горах лавиноопасно",
+   "ts": 1797659022
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: 🌨 Сегодня в Ташкенте возможен снег, в горах лавиноопасно",
+   "ts": 1797659022
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🌨 Сегодня в Ташкенте возможен снег, в горах лавиноопасно",
+   "ts": 1797659174
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚆 К поездам добавили 30 вагонов: +1620 мест",
+   "ts": 1797659176
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🚆 К поездам добавили 30 вагонов: +1620 мест",
+   "ts": 1797659319
   }
  ],
  "goals": {
@@ -3896,7 +3929,7 @@
    "2026-12-19": 83
   },
   "media": 13,
-  "posts": 12,
+  "posts": 14,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -4714,6 +4747,30 @@
    "score": 9,
    "title": "🌙 Главное за день",
    "ts": 1797607245.462182
+  },
+  {
+   "id": "Утро-2026-12-19",
+   "msg_id": 83,
+   "rubric": "Утро",
+   "score": 9,
+   "title": "☀️ Доброе утро, Узбекистан!",
+   "ts": 1797659019.226594
+  },
+  {
+   "id": "20c7359b015e",
+   "msg_id": 84,
+   "rubric": null,
+   "score": 9,
+   "title": "🌨 Сегодня в Ташкенте возможен снег, в горах лавиноопасно",
+   "ts": 1797659021.631308
+  },
+  {
+   "id": "e7fa885628f8",
+   "msg_id": 85,
+   "rubric": null,
+   "score": 8,
+   "title": "🚆 К поездам добавили 30 вагонов: +1620 мест",
+   "ts": 1797659176.2550826
   }
  ],
  "posts_stats": {
