@@ -283,7 +283,7 @@
    "ig_posts": 3,
    "left": 2,
    "members": 86,
-   "published": 4,
+   "published": 5,
    "views": 72
   }
  },
@@ -947,8 +947,9 @@
    "title": "🌫 В Ташкенте снова ухудшилось качество воздуха"
   },
   "5f05c8712b68": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 304,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 305,
+   "channel_msg_id": 87,
    "cover": [
     "METAN 10–16: YOLG'ON",
     "ОПРОВЕРЖЕНИЕ: ГАЗ 10–16"
@@ -958,9 +959,10 @@
    "image_prompt": "A close-up of a CNG methane fuel pump at a gas station in Tashkent, Uzbekistan, with a driver's hand resting on the nozzle, placed in the upper two-thirds of the frame. Winter dusk with soft warm streetlights and a pale blue-gray sky, realistic style. No text, letters, or logos visible.",
    "link": "https://www.spot.uz/ru/2026/12/19/cng-schedule/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACATBrJmsitiRR4hrfDYHG9doM-7yfygACeClrG2qOOUk9sRl4hc2G9wEAAwIAA3kAAz0E",
+   "published": 1797682721.0883102,
    "ru_text": "Минэнерго опроверг видео, что 22 декабря метан-заправки работают только с 10 до 16. Это про прошлый год. Режим задают хокимияты: смотрите его на их сайтах.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>⛽ 22-dekabr: metan bekatlari 10–16 da ishlaydi — yolg'on</b>\nVazirlik 22-dekabrda metan bekatlari faqat 10–16 da ishlashi haqidagi videoni rad etdi. Bu o'tgan yilgi sana. Jadvalni hokimlik saytidan biling.\n\n🇷🇺 <b>⛽ Заправки 22 декабря с 10 до 16 — Минэнерго опроверг</b>\nМинэнерго опроверг видео, что 22 декабря метан-заправки работают только с 10 до 16. Это про прошлый год. Режим задают хокимияты: смотрите его на их сайтах.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/19/cng-schedule/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "⛽ Заправки 22 декабря с 10 до 16 — Минэнерго опроверг"
   },
@@ -2411,11 +2413,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 📱 Номер можно переоформить на родных через my.gov.uz",
-   "ts": 1797434503
-  },
   {
    "agent": "publisher",
    "text": "опубликовал: 🌙 Главное за день",
@@ -3910,6 +3907,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ⛽ Заправки 22 декабря с 10 до 16 — Минэнерго опроверг",
    "ts": 1797679907
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⛽ Заправки 22 декабря с 10 до 16 — Минэнерго опроверг",
+   "ts": 1797682721
   }
  ],
  "goals": {
@@ -4942,6 +4944,14 @@
    "score": 8,
    "title": "🚗 Таксистам и курьерам дадут кредитные каникулы",
    "ts": 1797677800.9321744
+  },
+  {
+   "id": "5f05c8712b68",
+   "msg_id": 87,
+   "rubric": null,
+   "score": 8,
+   "title": "⛽ Заправки 22 декабря с 10 до 16 — Минэнерго опроверг",
+   "ts": 1797682721.0883133
   }
  ],
  "posts_stats": {
