@@ -223,8 +223,8 @@
  "channel_id": "-1002557441427",
  "costs": {
   "2026-12": {
-   "calls": 196,
-   "usd": 0.453271
+   "calls": 197,
+   "usd": 0.454324
   }
  },
  "daily": {
@@ -2303,6 +2303,24 @@
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n🎓 <a href=\"https://t.me/uz_life_today/77\">Talabalarga ichki reyslarga 50% gacha chegirma</a>\n⛽️ <a href=\"https://t.me/uz_life_today/78\">Qishda gaz aholiga beriladi, Xitoyga emas</a>\n🚧 <a href=\"https://t.me/uz_life_today/80\">Samarqandni chetlab 75 km yangi yo'l qurilishi rejalashtirilmoqda</a>\n🎄 <a href=\"https://t.me/uz_life_today/79\">Toshkentda bosh archa 21-dekabr, 18 ta maydonda</a>\n👵 <a href=\"https://t.me/uz_life_today/81\">Pensiyani onlayn 5 daqiqada oshirish mumkin</a>\n\n💬 Qaysi yangilik sizni ko'proq qiziqtirdi? Pastda yozing!\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n🎓 <a href=\"https://t.me/uz_life_today/77\">Студентам скидка до 50% на внутренние рейсы</a>\n⛽️ <a href=\"https://t.me/uz_life_today/78\">Зимний газ пойдет людям, а не в Китай</a>\n🚧 <a href=\"https://t.me/uz_life_today/80\">В обход Самарканда хотят построить 75-км трассу</a>\n🎄 <a href=\"https://t.me/uz_life_today/79\">Ташкент: главная елка 21 декабря, 18 площадок</a>\n👵 <a href=\"https://t.me/uz_life_today/81\">Пенсию можно повысить онлайн за 5 минут</a>\n\n💬 Какая новость дня зацепила вас больше всего? Пишите в комментариях!\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
+  "Вечер-2026-12-19": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 310,
+   "admin_photo_msg": 309,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1797692449.9437091,
+   "id": "Вечер-2026-12-19",
+   "image_prompt": "Evening view of Tashkent, Uzbekistan, at dusk: illuminated Amir Timur Square area and modern boulevards, warm street lights mixed with blue twilight sky, light snowflakes drifting in the cool air, subtle hints of Uzbek architecture with turquoise domes in the distance, cozy urban atmosphere, cinematic digital illustration style, no text, no letters, no signs with writing",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACATVrJpwicSea0oKgNf9j4Cz15GiMygACPSxrG2qOOUns0WBftiI4AAEBAAMCAAN5AAM9BA",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/84\">🌨 Bugun Toshkentda qor yog'ishi mumkin, tog'larda ko'chki xavfi</a>\n<a href=\"https://t.me/uz_life_today/85\">🚆 Poyezdlarga 30 ta vagon qo'shildi: +1620 o'rin</a>\n<a href=\"https://t.me/uz_life_today/86\">🚗 Taksistlar va kuryerlarga kredit ta'tili beriladi</a>\n<a href=\"https://t.me/uz_life_today/87\">⛽ 22-dekabrda yoqilg'i quyish shoxobchalari 10 dan 16 gacha: Energetika vazirligi rad etdi</a>\n\n<i>Bugungi qaysi yangilik sizni ko'proq qiziqtirdi? Izohda yozing 👇</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/84\">🌨 Сегодня в Ташкенте может пойти снег, в горах лавины</a>\n<a href=\"https://t.me/uz_life_today/85\">🚆 К поездам добавили 30 вагонов: +1620 мест</a>\n<a href=\"https://t.me/uz_life_today/86\">🚗 Таксистам и курьерам дадут кредитные каникулы</a>\n<a href=\"https://t.me/uz_life_today/87\">⛽ Заправки 22 декабря с 10 до 16: Минэнерго опроверг</a>\n\n<i>Какая новость дня зацепила вас больше всего? Пишите в комментариях 👇</i>\n\n📲 @uz_life_today",
+   "title": "🌙 Главное за день"
+  },
   "Выходные-2026-12-17": {
    "admin_chat": "-1005642528094:108",
    "admin_msg_id": 222,
@@ -2467,16 +2485,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "написал постов: 3, пропустил пустых: 0",
-   "ts": 1797472872
-  },
-  {
-   "agent": "writer",
-   "text": "рубрика «Утро» готова",
-   "ts": 1797472889
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🎒 Каникулы сдвинули: с 21 декабря по 17 января",
@@ -3966,6 +3974,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚨 В Ташкенте подростки избили несовершеннолетнего",
    "ts": 1797691598
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1797692450
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1797692451
   }
  ],
  "goals": {
@@ -7567,7 +7585,7 @@
   "ffe619a17088": 1797322565.1366267
  },
  "specials": {
-  "evening": "2026-12-18",
+  "evening": "2026-12-19",
   "morning": "2026-12-19",
   "weekend": "2026-12-17"
  },
