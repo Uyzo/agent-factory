@@ -473,10 +473,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 111,
+     "reach": 113,
      "saved": 1,
      "shares": 0,
-     "views": 148
+     "views": 149
     },
     "ts": 1797677968.4867427,
     "video_url": "https://uyzo.github.io/agent-factory/img/e86a28a77d12a587.mp4"
@@ -4136,7 +4136,7 @@
   "nudge_day": "2026-12-19"
  },
  "ig": {
-  "checked": 1797690642.8210816,
+  "checked": 1797695143.2569113,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
