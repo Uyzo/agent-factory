@@ -473,10 +473,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 100,
+     "reach": 109,
      "saved": 1,
      "shares": 0,
-     "views": 137
+     "views": 144
     },
     "ts": 1797677968.4867427,
     "video_url": "https://uyzo.github.io/agent-factory/img/e86a28a77d12a587.mp4"
@@ -577,10 +577,10 @@
     },
     "stats": {
      "likes": 2,
-     "reach": 5,
+     "reach": 6,
      "saved": 0,
      "shares": 0,
-     "views": 9
+     "views": 11
     },
     "ts": 1797659174.258883,
     "video_url": "https://uyzo.github.io/agent-factory/img/d325e6879d2a10a6.mp4"
@@ -1921,10 +1921,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 114,
+     "reach": 115,
      "saved": 0,
      "shares": 0,
-     "views": 143
+     "views": 144
     },
     "ts": 1797659318.9033213,
     "video_url": "https://uyzo.github.io/agent-factory/img/f6f292acce1dea3e.mp4"
@@ -4064,7 +4064,7 @@
   "nudge_day": "2026-12-19"
  },
  "ig": {
-  "checked": 1797682544.7072868,
+  "checked": 1797686154.8505785,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
