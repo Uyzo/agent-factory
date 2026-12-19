@@ -2151,6 +2151,8 @@
    "title": "☀️ Доброе утро, Узбекистан!"
   },
   "Утро-2026-12-19": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 288,
    "cover": [
     "Доброе утро, Узбекистан!"
    ],
@@ -2158,6 +2160,7 @@
    "id": "Утро-2026-12-19",
    "image_prompt": "Cozy winter morning in Tashkent, gentle snowfall over traditional Uzbek domed rooftops and a blue-tiled minaret at sunrise, soft pale golden light, snow-dusted trees, a few people in warm coats walking, muted cold blue and warm amber palette, flat illustration style, no text, no letters, no numbers",
    "link": "#",
+   "photo": null,
    "rubric": "Утро",
    "score": 9,
    "status": "pending",
