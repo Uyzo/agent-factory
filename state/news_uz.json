@@ -503,10 +503,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 115,
+     "reach": 117,
      "saved": 1,
      "shares": 0,
-     "views": 153
+     "views": 154
     },
     "ts": 1797677968.4867427,
     "video_url": "https://uyzo.github.io/agent-factory/img/e86a28a77d12a587.mp4"
@@ -2409,7 +2409,7 @@
     "link": "https://www.instagram.com/reel/Dg_ooKrhohp/",
     "stats": {
      "likes": 0,
-     "reach": 5,
+     "reach": 6,
      "saved": 0,
      "shares": 0,
      "views": 16
@@ -2464,7 +2464,7 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 3,
+     "reach": 4,
      "saved": 0,
      "shares": 0,
      "views": 11
@@ -4221,7 +4221,7 @@
   "nudge_day": "2026-12-19"
  },
  "ig": {
-  "checked": 1797714055.4898973,
+  "checked": 1797718549.8546903,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
