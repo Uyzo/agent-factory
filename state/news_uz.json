@@ -518,6 +518,13 @@
      "shots": "ИИ-кадры",
      "voice": "Edge, 15 с"
     },
+    "stats": {
+     "likes": 1,
+     "reach": 1,
+     "saved": 0,
+     "shares": 0,
+     "views": 3
+    },
     "ts": 1797659174.258883,
     "video_url": "https://uyzo.github.io/agent-factory/img/d325e6879d2a10a6.mp4"
    },
@@ -1798,6 +1805,13 @@
      "music": "свой фоновый бит",
      "shots": "ИИ-кадры",
      "voice": "Edge, 15 с"
+    },
+    "stats": {
+     "likes": 1,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "views": 104
     },
     "ts": 1797659318.9033213,
     "video_url": "https://uyzo.github.io/agent-factory/img/f6f292acce1dea3e.mp4"
@@ -3919,7 +3933,7 @@
   "nudge_day": "2026-12-19"
  },
  "ig": {
-  "checked": 1797657357.5848398,
+  "checked": 1797661847.2299278,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -3928,7 +3942,7 @@
    "2026-12-18": 83,
    "2026-12-19": 83
   },
-  "media": 13,
+  "media": 15,
   "posts": 14,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
