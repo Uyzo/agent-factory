@@ -315,6 +315,8 @@
     <div class="card"><h2>Взаимопиар</h2><div class="chips" id="growth-chips"></div><div id="partners" style="margin-top:10px"></div></div>
   </section>
 
+  <section class="card" data-view="tg"><h2>Откуда приходят подписчики <small>по пригласительным ссылкам · создать ссылку: /link имя в боте</small></h2><div id="sources"></div></section>
+
   <section class="card" data-view="drafts"><h2>Черновики <small>последние 30</small></h2><div id="drafts"></div></section>
 
   <section class="grid g-kpi" id="ig-kpis" data-view="ig"></section>
@@ -522,6 +524,7 @@ function derive(s) {
   const lastEv = {}; (s.events || []).forEach(e => lastEv[e.agent] = e);
   return { s, members, membersNow, daily, dToday: daily[t] || {}, posts, lastEv,
            pending: Object.values(s.drafts || {}).filter(d => d.status === "pending").length,
+           queued: Object.values(s.drafts || {}).filter(d => d.status === "queued").length,
            month: Object.values(s.costs || {}).pop() || {}, goals: s.goals || {}, cfg: s.cfg || {} };
 }
 // окно периода: дни и метка времени начала
@@ -534,17 +537,17 @@ function windowOf(D) {
 }
 
 function renderKpis(D) {
-  const g = D.goals, joined = D.dToday.joined || 0, left = D.dToday.left || 0;
+  const g = D.goals, joined = D.dToday.joined || 0, left = D.dToday.left || 0, added = D.dToday.added || 0;
   const avgViews = sum(D.posts.slice(0, 10), p => p.views) / Math.max(1, Math.min(10, D.posts.length));
   const tile = (label, value, sub, sp = "") => `<div class="card kpi"><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${sub}</div>${sp}</div>`;
   const pct = g.subscribers_target ? Math.round(100 * (D.membersNow || 0) / g.subscribers_target) : null;
   $("kpis").innerHTML =
     tile("👥 Подписчики сейчас", nf(D.membersNow ?? "—"), pct != null ? `${pct}% от цели ${nf(g.subscribers_target)}` : "", spark(D.members.slice(-48).map(m => m[1]))) +
-    tile("➕ Сегодня", `<span class="up">+${joined}</span> <span class="down" style="font-size:20px">−${left}</span>`,
-         g.new_per_day ? `цель +${g.new_per_day}/день${g.need_per_day ? ` · нужно ≈${g.need_per_day}` : ""}` : "по событиям Telegram") +
+    tile("➕ Пришли сами сегодня", `<span class="up">+${joined - added}</span> <span class="down" style="font-size:20px">−${left}</span>`,
+         (added ? `ещё добавил админ: ${added} (не рост) · ` : "") + (g.new_per_day ? `цель +${g.new_per_day}/день${g.need_per_day ? ` · нужно ≈${g.need_per_day}` : ""}` : "по событиям Telegram")) +
     tile("👁 Просмотры сегодня", nf(D.dToday.views || 0), "все посты канала", spark(daysBack(7).map(d => D.daily[d]?.views || 0))) +
-    tile("📊 Просмотров на пост", nf(Math.round(avgViews)), g.views_per_post ? `цель ${g.views_per_post} · последние 10` : "последние 10") +
-    tile("📰 Постов сегодня", nf(D.dToday.published || 0), `${g.posts_per_day ? `цель ${g.posts_per_day} · ` : ""}ждут вас: ${D.pending}`) +
+    tile("📊 Доля читающих", g.err_now != null ? `${g.err_now}%` : "—", `просмотры за 24 ч / подписчики${g.err_pct ? ` · цель ${g.err_pct}%` : ""} · в среднем ${nf(Math.round(avgViews))} на пост`) +
+    tile("📰 Постов сегодня", nf(D.dToday.published || 0), `${g.posts_per_day ? `цель ${g.posts_per_day} · ` : ""}ждут вас: ${D.pending}${D.queued ? ` · в очереди: ${D.queued}` : ""}`) +
     tile("💰 Расход за месяц", `$${(D.month.usd || 0).toFixed(3)}`, `${D.month.calls || 0} запросов к ИИ`);
 }
 
@@ -557,7 +560,7 @@ function renderPeriodKpis(D, W) {
   const t = (label, value, sub) => `<div class="card kpi"><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${sub}</div></div>`;
   $("pkpis").innerHTML =
     t("Δ подписчиков", `<span class="${delta >= 0 ? "up" : "down"}">${delta >= 0 ? "+" : ""}${delta}</span>`, `по замерам за ${W.n} дн`) +
-    t("Подписались", `+${joined}`, added ? `из них добавил админ: ${added}` : "по ссылке, поиску, репостам") +
+    t("Пришли сами", `+${joined - added}`, added ? `ещё добавил админ: ${added} — это не рост` : "по ссылкам, поиску, репостам") +
     t("Отписались", `−${left}`, joined ? `отток ${Math.round(100 * left / joined)}% от пришедших` : "—") +
     t("Просмотров", nf(views), `≈${nf(Math.round(views / W.n))} в день`) +
     t("Постов", nf(pub), `≈${(pub / W.n).toFixed(1)} в день`) +
@@ -683,9 +686,10 @@ function renderFeed(s) {
 function renderGoals(D) {
   const g = D.goals, items = [], avg = sum(D.posts.slice(0, 10), p => p.views) / Math.max(1, Math.min(10, D.posts.length));
   if (g.subscribers_target) items.push(["Подписчики", D.membersNow || 0, g.subscribers_target, `до ${(D.cfg.goals || {}).subscribers_by || "—"}${g.days_left ? ` · осталось ${g.days_left} дн · нужно ≈${g.need_per_day}/день` : ""}`]);
-  if (g.new_per_day) items.push(["Новых сегодня", D.dToday.joined || 0, g.new_per_day, ""]);
+  if (g.new_per_day) items.push(["Пришли сами сегодня", (D.dToday.joined || 0) - (D.dToday.added || 0), g.new_per_day, "добавленные админом не считаются"]);
   if (g.posts_per_day) items.push(["Постов сегодня", D.dToday.published || 0, g.posts_per_day, ""]);
-  if (g.views_per_post) items.push(["Просмотров на пост", Math.round(avg), g.views_per_post, "среднее за последние 10"]);
+  if (g.err_pct && g.err_now != null) items.push(["Доля читающих, %", g.err_now, g.err_pct, "просмотры поста за 24 ч / подписчики, последние 20 постов"]);
+  else if (g.views_per_post) items.push(["Просмотров на пост", Math.round(avg), g.views_per_post, "среднее за последние 10"]);
   $("goals").innerHTML = items.map(([name, v, t, note]) => { const p = Math.min(100, Math.round(100 * v / t)), [col, icon, word] = statusOf(p);
     return `<div class="goal"><div class="row"><span>${name}<span class="badge" style="color:${col}">${icon} ${word}</span></span><b>${nf(v)} / ${nf(t)}</b></div>
       <div class="bar"><div style="width:${p}%;background:${col};color:${col}"></div></div>${note ? `<div class="muted" style="font-size:12px;margin-top:3px">${note}</div>` : ""}</div>`; }).join("")
@@ -707,8 +711,17 @@ function renderGrowth(s) {
     .map(([u, c]) => `<div class="row-item"><span><a href="https://t.me/${u}" target="_blank">${esc(c.title)}</a> <span class="muted">· ${nf(c.members)}</span></span><span>${st[c.status] || c.status}</span></div>`).join("")
     || `<p class="muted">Агент роста ещё не запускался. Команда /growth в боте.</p>`;
 }
+function renderSources(s) {
+  const rows = Object.entries(s.sources || {}).map(([k, v]) => ({ k, j: v.joined || 0, l: v.left || 0, l7: v.left_7d || 0 }))
+    .sort((a, b) => (b.j - b.l) - (a.j - a.l));
+  const links = Object.keys(s.invites || {}).filter(k => !(s.sources || {})[k]);
+  $("sources").innerHTML = (rows.length ? `<div class="row-item muted"><span>Источник</span><span>пришли · ушли · остались · удержание</span></div>` +
+    rows.map(r => `<div class="row-item"><span>${esc(r.k)}</span><span class="num">+${r.j} · −${r.l} · <b>${r.j - r.l}</b> · ${r.j ? Math.round(100 * (r.j - r.l) / r.j) + "%" : "—"}</span></div>`).join("")
+    : `<p class="muted">Учёт источников начнётся со следующей подписки.</p>`) +
+    (links.length ? `<p class="muted" style="margin-top:8px">Ссылки без подписок пока: ${links.map(esc).join(", ")}</p>` : "");
+}
 function renderDrafts(s) {
-  const lab = { pending: "⏳ ждёт", published: "✅ в канале", rejected: "❌ отклонён" };
+  const lab = { pending: "⏳ ждёт", published: "✅ в канале", rejected: "❌ отклонён", queued: "🕒 в очереди", expired: "⌛ устарел" };
   $("drafts").innerHTML = Object.values(s.drafts || {}).sort((a, b) => b.created - a.created).slice(0, 30)
     .map(d => `<div class="row-item"><span><a href="${esc(d.link)}" target="_blank">${esc(d.title || "без заголовка")}</a>
       <span class="muted">· ${ago(d.created)} · ${d.score}/10${d.rubric ? ` · ${esc(d.rubric)}` : ""}</span></span><span>${lab[d.status] || d.status}</span></div>`).join("")
@@ -871,7 +884,7 @@ addEventListener("hashchange", () => showView(location.hash.slice(1)));
 function render(s) {
   S = s; const D = derive(s);
   $("updated").innerHTML = `данные ${s.metrics?.last ? ago(s.metrics.last) : "—"} · <a href="${ACTIONS}" target="_blank">запуски</a>`;
-  renderKpis(D); renderOffice(D); renderFeed(s); renderGoals(D); renderReport(s); renderGrowth(s); renderDrafts(s); renderIgTiles(s);
+  renderKpis(D); renderOffice(D); renderFeed(s); renderGoals(D); renderReport(s); renderGrowth(s); renderSources(s); renderDrafts(s); renderIgTiles(s);
   $("pend-badge").textContent = D.pending || "";
   if (VIEW === "tg") renderCharts(D); if (VIEW === "ig") renderIg(s);
   if (CAB) openCabinet(CAB);

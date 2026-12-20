@@ -243,8 +243,14 @@ def track(cfg, s):
         m = d.get("ig") or {}
         if not m.get("id") or time.time() - m.get("ts", 0) > 7 * 86400:
             continue
-        try:
-            data = _call("GET", f"{m['id']}/insights", metric="views,reach,likes,shares,saved")["data"]
-            m["stats"] = {x["name"]: (x.get("values") or [{}])[0].get("value", 0) for x in data}
-        except Exception as e:
-            m["stats_error"] = str(e)[:160]
+        base = "views,reach,likes,shares,saved"
+        # у роликов ещё и среднее время просмотра (мс): по нему видно, досматривают ли
+        extra = ",ig_reels_avg_watch_time" if "reel" in (m.get("kind") or "") else ""
+        for metric in ([base + extra, base] if extra else [base]):
+            try:
+                data = _call("GET", f"{m['id']}/insights", metric=metric)["data"]
+                m["stats"] = {x["name"]: (x.get("values") or [{}])[0].get("value", 0) for x in data}
+                m.pop("stats_error", None)
+                break
+            except Exception as e:
+                m["stats_error"] = str(e)[:160]
