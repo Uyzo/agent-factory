@@ -344,7 +344,7 @@
   "2026-12-20": {
    "community_tips": 2,
    "drafts": 9,
-   "expired": 37,
+   "expired": 38,
    "ig_posts": 3,
    "left": 2,
    "members": 83,
@@ -2366,7 +2366,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAUVrJ4_8SykPGWBVr2bny3k0Ap9CswAC2iVrG2qOQUm3MpksFUOVvQEAAwIAA3kAAz0E",
    "ru_text": "С 21 декабря резко похолодает, во многих регионах ожидается снег. На дорогах местами гололедица, поэтому осторожнее за рулем. Ночью в Ташкенте до 3 градусов мороза.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌨 Dushanbadan qor yog'adi, sovuq kuchayadi</b>\n21 dekabrdan respublikada keskin sovuq tushadi, ko'p viloyatlarda qor kutilmoqda. Yo'llarda muzlik bo'ladi, shuning uchun ehtiyot bo'ling.\n\n🇷🇺 <b>🌨 В понедельник в большинстве регионов пойдет снег</b>\nС 21 декабря резко похолодает, во многих регионах ожидается снег. На дорогах местами гололедица, поэтому осторожнее за рулем. Ночью в Ташкенте до 3 градусов мороза.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/20/v-nachale-nedeli-v-bolshinstve-regionov-uzbekistana-proydet-sneg/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🌨 В понедельник в большинстве регионов пойдет снег"
   },
@@ -2811,11 +2811,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
@@ -4310,6 +4305,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🔥 Села батарейка в газовом счетчике — жди долг",
    "ts": 1797775269
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1797777042
   }
  ],
  "goals": {
@@ -5068,10 +5068,14 @@
   [
    1797773440,
    83
+  ],
+  [
+   1797777040,
+   83
   ]
  ],
  "metrics": {
-  "last": 1797773439.8667617
+  "last": 1797777040.1597443
  },
  "posts": [
   {
@@ -9034,6 +9038,10 @@
   ],
   [
    1797773442,
+   1308
+  ],
+  [
+   1797777042,
    1308
   ]
  ],
