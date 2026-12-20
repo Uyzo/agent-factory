@@ -13,7 +13,7 @@ import time
 import requests
 import yaml
 
-from factory import analyst, crosspost, growth, hosting, images, instagram, llm, metrics, office
+from factory import analyst, crosspost, growth, hosting, images, instagram, invites, llm, metrics, office
 from factory import state as st
 from factory import telegram as tg
 try:  # 🎬 Студия сериалов; её поломка не должна останавливать новости
@@ -52,6 +52,9 @@ HELP = ("🏭 <b>Фабрика агентов</b>\n"
         "/welcome — приветственный пост (после публикации закрепится)\n"
         "/reel — пробный ролик для Instagram из последнего поста (только посмотреть)\n"
         "/tasks — задачи по росту с дедлайнами (сами приходят каждый день в 11:00)\n"
+        "/link имя — пригласительная ссылка для источника (instagram, партнёр, чат, реклама)\n"
+        "/links — какие источники приводят подписчиков и кто остаётся\n"
+        "/queue — очередь публикаций (посты выходят не чаще раза в 45 минут)\n"
         "/hub — (в группе с темами) сделать её редакцией: черновики, вышедшие, агенты — по темам\n"
         "/studio — (в другой группе с темами) сделать её «🎬 Студией сериалов»; /series — идеи сериалов\n"
         "Ответ на черновик: /img описание — перерисовать картинку\n"
@@ -220,7 +223,8 @@ def publish(dept, cfg, s, draft):
     draft["status"], draft["published"], draft["channel_msg_id"] = "published", time.time(), msg_id
     posts = s.setdefault("posts", [])
     posts.append({"id": draft["id"], "title": draft.get("title", ""), "ts": time.time(),
-                  "msg_id": msg_id, "rubric": draft.get("rubric"), "score": draft.get("score")})
+                  "msg_id": msg_id, "rubric": draft.get("rubric"), "score": draft.get("score"),
+                  "topic": draft.get("topic")})
     del posts[:-500]
     if draft.get("pin") and msg_id:  # приветственный пост — закрепляем
         try:
@@ -234,6 +238,82 @@ def publish(dept, cfg, s, draft):
     except Exception as e:
         print(f"[warn] подсказка для чатов: {e}")
     auto_instagram(cfg, s, draft, draft.get("photo") or photo)
+
+
+def hhmm(ts):
+    return time.strftime("%H:%M", time.gmtime(ts + st.TZ_OFFSET))
+
+
+def next_slot(cfg, s):
+    """Ближайшее время публикации: не раньше чем через gap после прошлого поста и последнего в очереди;
+    в тихие часы — переносим на утро."""
+    gap = cfg.get("queue", {}).get("gap_minutes", 45) * 60
+    last_pub = max([p["ts"] for p in s.get("posts", [])] or [0])
+    planned = [d["publish_at"] for d in s.get("drafts", {}).values() if d["status"] == "queued"]
+    t = max([time.time(), last_pub + gap] + [x + gap for x in planned])
+    q = cfg.get("schedule", {}).get("quiet_hours")
+    h = st.local_hour(t)
+    if q and (h >= q[0] or h < q[1]):
+        local = time.gmtime(t + st.TZ_OFFSET)
+        day_start = t - (local.tm_hour * 3600 + local.tm_min * 60 + local.tm_sec)
+        t = day_start + q[1] * 3600 + (86400 if h >= q[0] else 0)
+    return t
+
+
+def queued_buttons(dept, draft):
+    return [[{"text": f"🕒 В очереди · выйдет в {hhmm(draft['publish_at'])}", "callback_data": "noop"}],
+            [{"text": "⚡ Опубликовать сейчас", "callback_data": f"now:{dept}:{draft['id']}"},
+             {"text": "↩️ Убрать из очереди", "callback_data": f"unq:{dept}:{draft['id']}"}]]
+
+
+def enqueue(dept, cfg, s, draft):
+    """Ставит одобренный пост в очередь, если прошлый вышел меньше gap назад. False — публикуем сразу.
+    Посты подряд в одну минуту Telegram показывает одним уведомлением, и часть из них теряется."""
+    q = cfg.get("queue", {})
+    if not q.get("enabled") or draft.get("pin") or draft.get("score", 0) >= q.get("urgent_score", 10):
+        return False
+    t = next_slot(cfg, s)
+    if t - time.time() < 120:
+        return False
+    draft["status"], draft["publish_at"] = "queued", t
+    st.event(s, "publisher", f"поставил в очередь на {hhmm(t)}: {draft.get('title', '')}")
+    return True
+
+
+def publish_and_file(dept, cfg, s, draft):
+    """Публикация + перенос карточки в «Вышло» (или кнопки «Опубликовано»)."""
+    publish(dept, cfg, s, draft)
+    if not archive(dept, cfg, draft, "done") and not draft.get("ig"):
+        tg.set_buttons(dchat(draft), draft["admin_msg_id"], published_buttons(dept, cfg, draft))
+
+
+def publish_due(dept, cfg, s):
+    """Каждый запуск: выпускаем из очереди один пост, время которого подошло (так сохраняется интервал)."""
+    due = sorted((d for d in s.get("drafts", {}).values()
+                  if d["status"] == "queued" and d.get("publish_at", 0) <= time.time()),
+                 key=lambda d: d["publish_at"])
+    if due:
+        publish_and_file(dept, cfg, s, due[0])
+
+
+def expire_stale(cfg, s):
+    """Черновики, которые долго ждут решения, — уже не новости: закрываем и убираем из «На проверку»."""
+    ttl = cfg.get("draft_ttl_hours")
+    if not ttl:
+        return
+    n = 0
+    for draft in s.get("drafts", {}).values():
+        if draft["status"] != "pending" or time.time() - draft.get("created", time.time()) < ttl * 3600:
+            continue
+        draft["status"] = "expired"
+        n += 1
+        if not (HUB and draft.get("admin_msg_id") and tg.delete(dchat(draft), draft["admin_msg_id"])):
+            tg.set_buttons(dchat(draft), draft.get("admin_msg_id"), status_button("⌛ Устарело"))
+        if draft.get("admin_photo_msg"):
+            tg.delete(dchat(draft), draft.pop("admin_photo_msg"))
+    if n:
+        st.bump(s, "expired", n)
+        st.event(s, "publisher", f"закрыл устаревших черновиков (старше {ttl} ч): {n}")
 
 
 def goal_lines(cfg, s):
@@ -370,6 +450,20 @@ def handle_update(upd, bot, states, cfgs):
             except Exception as e:
                 tg.set_buttons(dchat(draft), draft["admin_msg_id"], published_buttons(d, cfgs[d], draft))
                 tg.send(here, f"📸 Instagram не принял пост: {tg.esc(redact(str(e))[:300])}")
+        elif data.startswith(("now:", "unq:")):
+            action, d, draft_id = data.split(":")
+            draft = states.get(d, {}).get("drafts", {}).get(draft_id)
+            if not draft or draft["status"] != "queued":
+                tg.answer(cb["id"], "Уже обработано")
+            elif action == "now":
+                tg.answer(cb["id"], "Публикую…")
+                tg.set_buttons(dchat(draft), draft["admin_msg_id"], status_button("⏳ Публикую…"))
+                publish_and_file(d, cfgs[d], states[d], draft)
+            else:
+                draft["status"] = "pending"
+                draft.pop("publish_at", None)
+                tg.set_buttons(dchat(draft), draft["admin_msg_id"], buttons(d, draft_id))
+                tg.answer(cb["id"], "Вернул на проверку")
         elif data.startswith("ag:"):
             bot["agent"] = data[3:]
             face, name, role = office.AGENTS[bot["agent"]]
@@ -380,12 +474,13 @@ def handle_update(upd, bot, states, cfgs):
             draft = states.get(d, {}).get("drafts", {}).get(draft_id)
             if not draft or draft["status"] != "pending":
                 tg.answer(cb["id"], "Уже обработано")
+            elif action == "pub" and enqueue(d, cfgs[d], states[d], draft):
+                tg.answer(cb["id"], f"В очереди, выйдет в {hhmm(draft['publish_at'])}")
+                tg.set_buttons(dchat(draft), draft["admin_msg_id"], queued_buttons(d, draft))
             elif action == "pub":
                 tg.answer(cb["id"], "Публикую…")
                 tg.set_buttons(dchat(draft), draft["admin_msg_id"], status_button("⏳ Публикую…"))
-                publish(d, cfgs[d], states[d], draft)
-                if not archive(d, cfgs[d], draft, "done") and not draft.get("ig"):
-                    tg.set_buttons(dchat(draft), draft["admin_msg_id"], published_buttons(d, cfgs[d], draft))
+                publish_and_file(d, cfgs[d], states[d], draft)
             else:
                 draft["status"] = "rejected"
                 st.bump(states[d], "rejected")
@@ -467,6 +562,33 @@ def handle_update(upd, bot, states, cfgs):
     elif cmd == "/tasks":
         FORCED["tasks"] = True
         tg.send(here, "⏰ Собираю задачи — пришлю в тему «🌱 Рост» через минуту.")
+    elif cmd == "/link":
+        name = text.split(maxsplit=1)[1] if len(text.split()) > 1 else ""
+        if not name:
+            tg.send(here, "Напишите имя источника: <code>/link instagram</code>, <code>/link чат Юнусабад</code>, "
+                          "<code>/link реклама Tashkent_Land</code>. У каждого источника — своя ссылка.")
+            return
+        try:
+            url = invites.create(cfgs[dept], states[dept], name)
+            tg.send(here, f"🔗 Ссылка «{tg.esc(invites.clean_name(name))}»:\n<code>{url}</code>\n\n"
+                          f"Ставьте её вместо @канала там, где размещаетесь. Кто придёт по ней — видно в /links и в пульте.",
+                    preview=False)
+        except RuntimeError as e:
+            tg.send(here, f"Не смог создать ссылку — дайте боту в канале право «Приглашать пользователей». "
+                          f"({tg.esc(redact(str(e))[:200])})")
+    elif cmd == "/links":
+        rows = invites.summary(states[dept])
+        lines = ["🔗 <b>Откуда приходят подписчики</b> (пришло / ушло / осталось)"]
+        lines += [f"• {tg.esc(r['source'])}: +{r['joined']} / −{r['left']} / <b>{r['stayed']}</b>" for r in rows] or ["пока пусто"]
+        links = states[dept].get("invites", {})
+        if links:
+            lines.append("\nСсылки: " + ", ".join(tg.esc(k) for k in links))
+        tg.send(here, "\n".join(lines), preview=False)
+    elif cmd == "/queue":
+        q = sorted((d for d in states[dept].get("drafts", {}).values() if d["status"] == "queued"),
+                   key=lambda d: d["publish_at"])
+        tg.send(here, "🕒 <b>Очередь публикаций</b>\n" + ("\n".join(
+            f"• {hhmm(d['publish_at'])} — {tg.esc(d.get('title', ''))}" for d in q) or "пусто"))
     elif cmd in ("/report", "/day"):
         FORCED[cmd[1:]] = True
         tg.send(here, "📈 Готовлю отчёт — 1–2 минуты.")
@@ -591,6 +713,11 @@ def run_department(dept, cfg, s, force):
             else:
                 tg.set_buttons(dchat(draft), draft.get("admin_msg_id"), status_button("➡️ Перенесено в редакцию"))
                 send_draft(dept, cfg, draft)
+    expire_stale(cfg, s)
+    try:
+        publish_due(dept, cfg, s)
+    except Exception as e:
+        report_error(s, e)
     due = time.time() - s.get("last_collect", 0) >= cfg["collect_every_hours"] * 3600
     pipeline = importlib.import_module(f"departments.{dept}.pipeline")
     drafts = []
@@ -617,7 +744,8 @@ def run_department(dept, cfg, s, force):
         draft.update(status="pending", created=time.time())
         s.setdefault("drafts", {})[draft["id"]] = draft
         if cfg.get("auto_publish"):
-            publish(dept, cfg, s, draft)
+            if not enqueue(dept, cfg, s, draft):
+                publish(dept, cfg, s, draft)
         else:
             send_draft(dept, cfg, draft)
             st.event(s, "publisher", f"прислал на одобрение: {draft.get('title', '')}")
@@ -682,10 +810,20 @@ def main():
                 s["goals"] = analyst.goal_status(cfgs[dept], s)  # для пульта
             except Exception as e:
                 report_error(s, e)
+            try:  # микс тем за неделю и доля читающих по темам — для пульта
+                pl = importlib.import_module(f"departments.{dept}.pipeline")
+                if hasattr(pl, "topic_perf"):
+                    week, cnt = time.time() - 7 * 86400, {}
+                    for p in s.get("posts", []):
+                        if p["ts"] >= week and p.get("topic"):
+                            cnt[p["topic"]] = cnt.get(p["topic"], 0) + 1
+                    s["content_mix"] = {"week": cnt, "perf": pl.topic_perf(s)}
+            except Exception as e:
+                report_error(s, e)
             c = cfgs[dept]
             s["cfg"] = {"name": c["name"], "channel": c["channel"], "sources": len(c["sources"]),
                         **{k: c.get(k) for k in ("collect_every_hours", "max_drafts_per_run", "min_score",
-                                                 "auto_publish", "models", "goals")},
+                                                 "auto_publish", "models", "goals", "queue", "draft_ttl_hours")},
                         "growth": {k: c.get("growth", {}).get(k) for k in ("every_days", "per_week", "per_request")},
                         "rubrics": [{k: r.get(k) for k in ("name", "days", "credit")} for r in c.get("rubrics", [])],
                         "daily_hour": c.get("analyst", {}).get("daily_hour", 21),

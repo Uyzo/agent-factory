@@ -2,7 +2,7 @@
 import json
 import time
 
-from factory import llm
+from factory import invites, llm
 from factory import state as st
 from factory import telegram as tg
 
@@ -25,8 +25,10 @@ SYSTEM = """Ты — аналитик Telegram-канала с новостям�
 - problems: до 3 пунктов, что тормозит рост.
 - actions: 3 конкретных действия на следующую неделю, которые владелец может сделать сам \
 (темы постов, время публикаций, взаимопиар, настройки фабрики: min_score, max_drafts_per_run и т.п.).
-Не выдумывай данные, которых нет (просмотров и реакций у нас нет — бот их не видит).
-Не советуй накрутку подписчиков."""
+Не выдумывай данные, которых нет (реакций и репостов у нас нет — бот их не видит).
+Главное для роста — живые подписчики: смотри, какие источники (пригласительные ссылки) их приводят и
+кто остаётся. Подписчиков, добавленных админом вручную, не считай ростом. Не советуй накрутку и
+ручное добавление людей; не советуй снижать min_score ради количества постов."""
 
 
 def collect_facts(cfg, s):
@@ -56,6 +58,11 @@ def collect_facts(cfg, s):
         "новостей_найдено": sum(r.get("fetched", 0) for r in runs),
         "пропущено_пустых": sum(r.get("skipped", 0) for r in runs),
         "взаимопиар_статусы": by_status,
+        "источники_подписчиков_всё_время": invites.summary(s),
+        "пришли_сами_за_неделю": sum(v.get("organic", 0) for k, v in s.get("daily", {}).items()
+                                     if k >= st.today(week)),
+        "добавлены_админом_за_неделю": sum(v.get("added", 0) for k, v in s.get("daily", {}).items()
+                                           if k >= st.today(week)),
         "расход_за_месяц_usd": st.month_cost(s).get("usd", 0),
         "настройки": {k: cfg.get(k) for k in ("collect_every_hours", "max_drafts_per_run", "min_score")},
     }
@@ -104,8 +111,10 @@ DAILY_SYSTEM = """Ты — аналитик Telegram-канала с новос�
 - worked: что получилось (с цифрами) — до 3.
 - failed: что не получилось и почему (с цифрами относительно цели) — до 3.
 - tomorrow: 2–3 конкретных действия на завтра, которые реально выполнить.
-- goal_tomorrow: одна измеримая цель на завтра (например «+8 подписчиков и 3 поста по 120+ просмотров»).
-Не выдумывай данных. Не советуй накрутку."""
+- goal_tomorrow: одна измеримая цель на завтра (например «+8 подписчиков, которые пришли сами, и доля читающих 35%»).
+Рост — только подписчики, которые пришли сами (по ссылкам и поиску); добавленные админом не считай.
+Просмотры сравнивай с долей читающих (err_now против err_pct в целях), а не с абсолютными числами.
+Не выдумывай данных. Не советуй накрутку и ручное добавление людей."""
 
 
 def goal_status(cfg, s):
@@ -120,9 +129,14 @@ def goal_status(cfg, s):
         left_days = max(1, (time.mktime(time.strptime(g["subscribers_by"], "%Y-%m-%d")) - time.time()) / 86400)
         out["need_per_day"] = round(max(0, g["subscribers"] - now_m) / left_days, 1)
         out["days_left"] = int(left_days)
-    for k in ("new_per_day", "views_per_post", "posts_per_day"):
+    for k in ("new_per_day", "views_per_post", "posts_per_day", "err_pct"):
         if k in g:
             out[k] = g[k]
+    if g.get("err_pct") and now_m:  # цель по просмотрам — от числа подписчиков, а не с потолка
+        out["views_per_post"] = max(1, round(now_m * g["err_pct"] / 100))
+    v24 = [p["v24"] for p in s.get("posts_stats", {}).values() if p.get("v24") is not None][-20:]
+    if v24 and now_m:
+        out["err_now"] = round(sum(v24) / len(v24) / now_m * 100)  # доля читающих по последним постам
     return out
 
 
@@ -136,6 +150,8 @@ def daily_facts(cfg, s):
         "дата": today,
         "цели": goal_status(cfg, s),
         "подписались": d.get("joined", 0), "отписались": d.get("left", 0),
+        "пришли_сами": d.get("organic", 0), "добавлены_админом": d.get("added", 0),
+        "источники_за_день": d.get("src", {}), "отписки_по_источникам": d.get("src_left", {}),
         "подписчиков_сейчас": (s.get("members") or [[0, None]])[-1][1],
         "просмотров_за_день": d.get("views", 0),
         "черновиков_за_день": d.get("drafts", 0),
@@ -145,6 +161,7 @@ def daily_facts(cfg, s):
             ({"тема": p["title"], "просмотры": stats.get(str(p.get("msg_id")), {}).get("views", 0)}
              for p in week_posts), key=lambda x: -x["просмотры"])[:8],
         "ждут_одобрения": sum(x["status"] == "pending" for x in s.get("drafts", {}).values()),
+        "темы_за_неделю_и_доля_читающих": s.get("content_mix", {}),
         "события_дня": [f"{e['agent']}: {e['text']}" for e in s.get("events", [])
                         if st.today(e["ts"]) == today][-25:],
         "расход_за_месяц_usd": st.month_cost(s).get("usd", 0),

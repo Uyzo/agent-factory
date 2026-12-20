@@ -7,7 +7,7 @@
 import re
 import time
 
-from factory import llm
+from factory import invites, llm
 from factory import state as st
 from factory import telegram as tg
 
@@ -92,8 +92,9 @@ def find(cfg, s, cost, me_members, want):
             model, SEARCH_SYSTEM,
             f"Наш канал: {cfg['channel']} — {g['niche']}. Сейчас у нас {me_members or 'мало'} подписчиков.\n"
             f"Найди не меньше {want * 3} публичных Telegram-каналов или групп с пересекающейся "
-            f"аудиторией: {g['targets']}.\nПредпочитай небольшие и средние (примерно до 50 000 "
-            f"подписчиков) — крупные на обмен с молодым каналом редко соглашаются. Для каждого: "
+            f"аудиторией: {g['targets']}.\nНужны каналы примерно нашего размера: от {g.get('min_members', 300)} "
+            f"до {g.get('max_members', 5000)} подписчиков. Крупные каналы на обмен с молодым каналом не соглашаются, "
+            f"их не предлагай. Для каждого: "
             f"username (t.me/...), тематика, примерный размер, контакт админа или рекламы.\n"
             f"Раунд поиска {round_no + 1}: ищи другие запросы и каталоги, чем обычно.\n"
             f"Уже известны, не предлагай: {exclude}.",
@@ -112,7 +113,8 @@ def find(cfg, s, cost, me_members, want):
                 members = tg.call("getChatMemberCount", chat_id=f"@{u}")
             except RuntimeError:
                 continue
-            if chat.get("type") not in ("channel", "supergroup") or members < g.get("min_members", 300):
+            if (chat.get("type") not in ("channel", "supergroup") or members < g.get("min_members", 300)
+                    or members > g.get("max_members", 5000)):  # крупные на обмен с маленьким не идут
                 continue
             c.update(username=chat.get("username") or u, title=chat.get("title", u), members=members)
             result.append(c)
@@ -123,10 +125,13 @@ def find(cfg, s, cost, me_members, want):
 
 def card_buttons(dept, c):
     u = c["username"]
-    return [
+    rows = [
         [{"text": "📢 Открыть канал", "url": f"https://t.me/{u}"}],
         [{"text": "📋 Текст RU", "copy_text": {"text": c["pitch_ru"][:256]}},
-         {"text": "📋 Текст UZ", "copy_text": {"text": c["pitch_uz"][:256]}}],
+         {"text": "📋 Текст UZ", "copy_text": {"text": c["pitch_uz"][:256]}}]]
+    if c.get("invite"):  # своя ссылка для партнёра — в /links видно, сколько он реально привёл
+        rows.append([{"text": "🔗 Ссылка для их поста", "copy_text": {"text": c["invite"]}}])
+    return rows + [
         [{"text": "✅ Написал", "callback_data": f"grw:{dept}:{u}:sent"},
          {"text": "🚫 Не подходит", "callback_data": f"grw:{dept}:{u}:skip"}],
     ]
@@ -153,13 +158,17 @@ def send_cards(admin, dept, cfg, s, cards, want):
                    f"⏰ <b>Дедлайн отправки: {fmt(_deadline(time.time()))}</b> — напомню, если не успеете.",
            preview=False)
     for c in cards:
+        try:
+            c["invite"] = invites.create(cfg, s, f"PR {c['username']}")
+        except Exception as e:  # нет права «Приглашать пользователей» — карточка всё равно уйдёт
+            print(f"[warn] ссылка для партнёра: {e}")
         text = (f"🤝 <b>{tg.esc(c['title'])}</b> · @{c['username']}\n"
                 f"👥 {c['members']:,} подписчиков".replace(",", " ") +
                 f"\n💡 {tg.esc(c['why'])}\n📮 {tg.esc(c['contact'])}\n\n"
                 f"🇷🇺 <i>{tg.esc(c['pitch_ru'])}</i>\n\n🇺🇿 <i>{tg.esc(c['pitch_uz'])}</i>")
         msg = tg.send(admin, text, card_buttons(dept, c), preview=False)
         contacts[c["username"]] = {"title": c["title"], "members": c["members"], "status": "new",
-                                   "why": c["why"], "pitch": c["pitch_ru"],
+                                   "why": c["why"], "pitch": c["pitch_ru"], "invite": c.get("invite"),
                                    "created": time.time(), "msg_id": msg["message_id"], "dialog": []}
         msg_map[str(msg["message_id"])] = c["username"]
     st.event(s, "growth", f"нашёл каналов для взаимопиара: {len(cards)}")
