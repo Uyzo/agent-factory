@@ -945,7 +945,7 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4927,
+     "ig_reels_avg_watch_time": 4869,
      "likes": 1,
      "reach": 100,
      "saved": 0,
@@ -1577,12 +1577,12 @@
      "voice": "Edge, 21 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4153,
+     "ig_reels_avg_watch_time": 4098,
      "likes": 0,
      "reach": 104,
      "saved": 0,
      "shares": 0,
-     "views": 120
+     "views": 121
     },
     "ts": 1797780054.7941093,
     "video_url": "https://uyzo.github.io/agent-factory/img/0338b58120cf0ffc.mp4"
@@ -2498,17 +2498,6 @@
    "status": "published",
    "text": "🇺🇿 <b>⚡️ Chiqindi qarzi: elektr cheklovlari to'xtatildi</b>\nChiqindi olish xizmati uchun qarzi borlarga elektr to'lovi bo'yicha cheklovlar 2027-yil 15-yanvargacha to'xtatildi. Sabab: isitish mavsumi va Yangi yil.\n\n🇷🇺 <b>⚡️ Долги за мусор: ограничения на свет пока приостановлены</b>\nДолжникам за вывоз мусора временно не ограничат оплату света до 15 января 2027 года. Это из-за отопительного сезона и Нового года.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/17/ogranicheniya-na-oplatu-elektroenergii-iz-za-dolgov-za-vyvoz-musora-vremenno-priostanovleny-65188\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "⚡️ Долги за мусор: ограничения на свет пока приостановлены"
-  },
-  "febe221a694b": {
-   "admin_msg_id": 9,
-   "created": 1797185329.1924593,
-   "id": "febe221a694b",
-   "link": "https://kun.uz/ru/news/2026/12/13/uzbekistan-ogranichivaet-eksport-benzina-i-uproshchaet-import-64621",
-   "photo": "AgACAgIAAxkDAAMJax7fMalCyFUByMVOPu6AAAEFGdzjAAKEJGsb_dLwSL-DhOw3edu7AQADAgADeQADPQQ",
-   "score": 9,
-   "status": "published",
-   "text": "🇺🇿 <b>⛽ Benzin eksporti to‘xtatiladi, importi osonlashadi</b>\nHukumat 2027-yil 1-aprelgacha avtomobil benzinini eksport qilishni to‘liq taqiqladi. Shu bilan birga import tartiboti soddalashtiriladi va benzin hamda suyultirilgan gazni yoqilg‘i quyish shoxobchalarida naqd pulga sotishga ruxsat beriladi.\n💬 <i>Endi benzinni naqd pulga olish osonroq bo‘ladi. Siz bu qarorni qanday baholaysiz? 🙂</i>\n\n🇷🇺 <b>⛽ Экспорт бензина запрещен, импорт упрощен</b>\nПравительство ввело полный запрет на экспорт автомобильного бензина до 1 апреля 2027 года. Одновременно упрощаются процедуры импорта, а на АЗС разрешена розничная продажа бензина и сжиженного газа за наличные.\n💬 <i>Теперь заправиться за наличные станет проще. Как думаете, почувствуем ли мы это на ценах? 🤔</i>\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/13/uzbekistan-ogranichivaet-eksport-benzina-i-uproshchaet-import-64621\">Manba / Источник: Kun.uz</a>\n📲 @tashkent_life_today",
-   "title": "⛽ Экспорт бензина запрещен, импорт упрощен"
   },
   "welcome-1797272873": {
    "admin_chat": "-1005642528094:108",
@@ -4585,7 +4574,7 @@
   "nudge_day": "2026-12-20"
  },
  "ig": {
-  "checked": 1797786942.389323,
+  "checked": 1797790549.7340186,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -8473,7 +8462,6 @@
   "e4279cc44e56": 1797420662.7331917,
   "e42ce8eff4c8": 1797434161.4282923,
   "e42ebbeb14ba": 1797506462.2404811,
-  "e443babc09af": 1797185317.2094572,
   "e467dc082425": 1797472848.5779824,
   "e488c788ee3e": 1797506462.2404811,
   "e497c11ab172": 1797333365.5299146,
@@ -8624,7 +8612,6 @@
   "fe3b77a6ce8c": 1797691560.5939178,
   "fe48dac5c1cc": 1797197444.608864,
   "fea994eaced8": 1797495371.518317,
-  "febe221a694b": 1797185317.2094572,
   "febec6509ccf": 1797743754.058851,
   "fed693c5585f": 1797310868.165711,
   "fee9154d37c1": 1797344161.5677948,
