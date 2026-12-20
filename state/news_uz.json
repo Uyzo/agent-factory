@@ -315,7 +315,7 @@
   "2026-12-20": {
    "drafts": 0,
    "members": 85,
-   "views": 2
+   "views": 4
   }
  },
  "drafts": {
@@ -4239,7 +4239,7 @@
   "nudge_day": "2026-12-19"
  },
  "ig": {
-  "checked": 1797736543.513119,
+  "checked": 1797741036.2352707,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -4747,10 +4747,14 @@
   [
    1797736542,
    85
+  ],
+  [
+   1797741035,
+   85
   ]
  ],
  "metrics": {
-  "last": 1797736541.2312467
+  "last": 1797741034.5296097
  },
  "posts": [
   {
@@ -5528,12 +5532,12 @@
   "86": {
    "date": "2026-12-19T10:56:40",
    "text": "🇺🇿 🚗 Taksistlar va kuryerlar uchun kredit kanikulalari Markaziy bank tijorat banklariga av",
-   "views": 13
+   "views": 14
   },
   "87": {
    "date": "2026-12-19T12:18:40",
    "text": "🇺🇿 ⛽ 22-dekabr: metan bekatlari 10–16 da ishlaydi — yolg'on Vazirlik 22-dekabrda metan bek",
-   "views": 11
+   "views": 12
   }
  },
  "recent_stories": [
@@ -8211,6 +8215,10 @@
   [
    1797736542,
    1182
+  ],
+  [
+   1797741036,
+   1184
   ]
  ]
 }
