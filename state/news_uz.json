@@ -529,17 +529,6 @@
    "text": "🇺🇿 <b>🌫 15–17 dekabrda Toshkentda havo iflos bo'lishi mumkin</b>\nSovuq va harorat inversiyasi sabab 15–17 dekabrda havoda zararli moddalar to'planishi mumkin. 18–19 dekabrda yomg'ir va qor yog'adi, havo yaxshilanishi mumkin.\n\n🇷🇺 <b>🌫 15–17 декабря в Ташкенте может быть грязный воздух</b>\nИз-за холода и инверсии вредные вещества могут копиться в воздухе 15–17 декабря. 18–19 декабря ожидаются дождь и снег, и воздух должен стать чище.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/16/v-vozdukhe-tashkenta-vozmozhno-nakoplenie-zagryaznyayushchikh-veshchestv-65070\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "🌫 15–17 декабря в Ташкенте может быть грязный воздух"
   },
-  "0c2a6287fcb6": {
-   "admin_msg_id": 15,
-   "created": 1797197462.9368093,
-   "id": "0c2a6287fcb6",
-   "link": "https://kun.uz/news/2026/12/14/toshkentda-giyohvandlik-va-kuchli-tasir-qiluvchi-dorilar-savdosi-bilan-shugullangan-guruh-azolari-ushlandi-64633",
-   "photo": "AgACAgIAAxkDAAMPax8OlzA2eZDZduBWxE4a89DI6-AAAkQhaxv90vhID8rF-Iv9Sf8BAAMCAAN5AAM9BA",
-   "score": 7,
-   "status": "published",
-   "text": "🇺🇿 <b>🚔 Toshkentda giyohvand modda tarqatgan guruh a'zolari ushlandi</b>\nToshkentda giyohvandlik va kuchli ta'sir qiluvchi dorilar savdosi bilan shug'ullangan guruhga chek qo'yildi. Olingan narsalar: 353 gramm hashish, 1 gramm opiy, 143 dona \"Pregabalin\" va elektron tarozi. Yana uch nafar a'zosi ushlandi.\n\n🇷🇺 <b>🚔 В Ташкенте задержали участников группы, торговавшей наркотиками</b>\nВ Ташкенте пресекли группу, сбывавшую наркотики и сильнодействующие препараты. Изъяты 353 г гашиша, 1 г опия, 143 таблетки «Прегабалина» и электронные весы. Ещё трое участников задержаны.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/14/toshkentda-giyohvandlik-va-kuchli-tasir-qiluvchi-dorilar-savdosi-bilan-shugullangan-guruh-azolari-ushlandi-64633\">Manba / Источник: Kun.uz (uz)</a>\n📲 @tashkent_life_today",
-   "title": "🚔 В Ташкенте задержали участников группы, торговавшей наркотиками"
-  },
   "0c5be8dc84b0": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 300,
@@ -2227,12 +2216,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3770,
+     "ig_reels_avg_watch_time": 3791,
      "likes": 1,
-     "reach": 112,
+     "reach": 113,
      "saved": 0,
      "shares": 0,
-     "views": 132
+     "views": 133
     },
     "ts": 1797754822.6480875,
     "video_url": "https://uyzo.github.io/agent-factory/img/f89c700d5be8b3d2.mp4"
@@ -2889,11 +2878,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
@@ -4388,6 +4372,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1797802243
+  },
+  {
+   "agent": "publisher",
+   "text": "проверка пробных Reels: Instagram: Application does not have permission for this action (код 10)",
+   "ts": 1797803139
   }
  ],
  "goals": {
@@ -4602,7 +4591,7 @@
   "nudge_day": "2026-12-20"
  },
  "ig": {
-  "checked": 1797798642.742837,
+  "checked": 1797803138.1532972,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -4619,6 +4608,12 @@
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
    "manual": "Instagram: Application does not have permission for this action (код 10)"
+  },
+  "trial_status": {
+   "checked": 1797803138.7694888,
+   "error": "Instagram: Application does not have permission for this action (код 10)",
+   "ok": false,
+   "retry_at": 1797889538.769491
   },
   "username": "uz_life_today"
  },
@@ -7139,11 +7134,9 @@
   "025e43ca34ea": 1797231653.5531917,
   "026836a12085": 1797254158.893365,
   "02d5e5d51026": 1797669068.4469938,
-  "02d81a3e4e53": 1797197444.608864,
   "02e4b6b9a808": 1797580872.5272415,
   "034baf98256d": 1797355855.6055582,
   "0377ffe68a92": 1797420662.7331917,
-  "039d5cedaf63": 1797197444.608864,
   "03a837ada58d": 1797344161.5677948,
   "03bab290b1b0": 1797420662.7331917,
   "03d03cce4fab": 1797231653.5531917,
@@ -7193,7 +7186,6 @@
   "0b80aba462f8": 1797208247.2680566,
   "0b98cef49ca9": 1797495371.518317,
   "0c20b1c54ced": 1797408970.9109495,
-  "0c2a6287fcb6": 1797197444.608864,
   "0c58d8a423a4": 1797333365.5299146,
   "0c5be8dc84b0": 1797669068.4469938,
   "0c6a6996442f": 1797570047.2745514,
@@ -7305,7 +7297,6 @@
   "20549aab0f6a": 1797408970.9109495,
   "20a4f1e73b0a": 1797602466.5342045,
   "20afb451a288": 1797472848.5779824,
-  "20b9d7d66ee6": 1797197444.608864,
   "20c7359b015e": 1797657383.6081522,
   "213eab199da2": 1797254158.893365,
   "21473b3ce435": 1797669068.4469938,
@@ -7506,7 +7497,6 @@
   "4219f2bf7a91": 1797669068.4469938,
   "421c6aae060a": 1797254158.893365,
   "424a79b81b35": 1797679874.8383622,
-  "424bf57c7901": 1797197444.608864,
   "430d0d1178a8": 1797570047.2745514,
   "433128062947": 1797355855.6055582,
   "437d35e33f05": 1797657383.6081522,
@@ -7604,7 +7594,6 @@
   "5232b59fc0a2": 1797322565.1366267,
   "5237f814d6d8": 1797754837.9913096,
   "52699d53d361": 1797570047.2745514,
-  "52b82d269f9d": 1797197444.608864,
   "52beb032fa91": 1797743754.058851,
   "52c3bd343221": 1797322565.1366267,
   "530a7531cd01": 1797788771.9536223,
@@ -7824,7 +7813,6 @@
   "737eaaf5430b": 1797775260.8673959,
   "739a41514c6a": 1797614175.0742195,
   "73a49fb4ac7a": 1797602466.5342045,
-  "73db04be3583": 1797197444.608864,
   "73fc9a320798": 1797408970.9109495,
   "744dfa579561": 1797691560.5939178,
   "74766f647580": 1797355855.6055582,
@@ -7976,7 +7964,6 @@
   "8dc8102d24e0": 1797657383.6081522,
   "8dd5119d4025": 1797506462.2404811,
   "8dd6393e3bf9": 1797779759.6348443,
-  "8e119cab0047": 1797197444.608864,
   "8e17bae05c49": 1797231653.5531917,
   "8e1b38161195": 1797580872.5272415,
   "8e3bd7f7c117": 1797231653.5531917,
@@ -8292,7 +8279,6 @@
   "c08da7f3670b": 1797231653.5531917,
   "c0b49c29134a": 1797517330.5849297,
   "c0d68dbb60bb": 1797559244.6394837,
-  "c0dbb1086320": 1797197444.608864,
   "c1036a55f998": 1797580872.5272415,
   "c14c72afaeb3": 1797264961.435144,
   "c178798dae81": 1797702626.3430827,
@@ -8365,7 +8351,6 @@
   "cd547680dfdb": 1797580872.5272415,
   "cdc02f8093a7": 1797591670.8165863,
   "cdc136d45678": 1797254158.893365,
-  "cdd052c22e30": 1797197444.608864,
   "ce1a2e6ecbea": 1797300060.7699223,
   "ce6f13b4f379": 1797517330.5849297,
   "ce8cec8ce4a6": 1797657383.6081522,
@@ -8387,7 +8372,6 @@
   "d0ab293d6c6d": 1797559244.6394837,
   "d0cb26f2ed59": 1797408970.9109495,
   "d11574ed6a3c": 1797398156.592111,
-  "d157ab260a95": 1797197444.608864,
   "d1a66d5987d2": 1797322565.1366267,
   "d1a6d5b4aeb0": 1797591670.8165863,
   "d1a704a17d6e": 1797254158.893365,
@@ -8478,7 +8462,6 @@
   "df039399c3d1": 1797408970.9109495,
   "df4996cdfb5f": 1797483655.688389,
   "df5f4dee1702": 1797602466.5342045,
-  "df6a3e500290": 1797197444.608864,
   "df6feea912cc": 1797398156.592111,
   "df74db67fcac": 1797602466.5342045,
   "df78decd4f5a": 1797231653.5531917,
@@ -8618,7 +8601,6 @@
   "f6370ea81458": 1797506462.2404811,
   "f65a5efc7fd4": 1797420662.7331917,
   "f674b219b4c8": 1797386451.4128087,
-  "f6a6c9ff76af": 1797197444.608864,
   "f6dcd22ddfce": 1797580872.5272415,
   "f6dcd41355dc": 1797264961.435144,
   "f71fb181c39a": 1797300060.7699223,
@@ -8657,7 +8639,6 @@
   "fe0d738ed871": 1797679874.8383622,
   "fe2dd0e54b7a": 1797483655.688389,
   "fe3b77a6ce8c": 1797691560.5939178,
-  "fe48dac5c1cc": 1797197444.608864,
   "fea994eaced8": 1797495371.518317,
   "febec6509ccf": 1797743754.058851,
   "fed693c5585f": 1797310868.165711,
