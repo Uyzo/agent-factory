@@ -402,7 +402,7 @@
    "views": 129
   },
   "2026-12-21": {
-   "expired": 1,
+   "expired": 3,
    "left": 1,
    "members": 82,
    "src_left": {
@@ -1079,7 +1079,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAVRrJ_FEU5tKqNA1CPNv1jn4a34W8wACKShrG5yrQEmmboHd4lm9CQEAAwIAA3kAAz0E",
    "ru_text": "33-летний Абдурафи Хошимов принимает не меньше 500 пациентов в месяц, а трудовых мигрантов лечит бесплатно. Вот у кого сердце на месте, причём в прямом смысле.",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏥 Tojikistonlik kardiolog Rossiyaning eng yaxshisi bo'ldi</b>\n33 yoshli Abdurafi Hoshimov oyiga kamida 500 bemorni qabul qiladi, mehnat migrantlarini esa tekin davolaydi. Mana sizga haqiqiy yurak egasi!\n\n🇷🇺 <b>🏥 Врач из Таджикистана — лучший кардиолог России</b>\n33-летний Абдурафи Хошимов принимает не меньше 500 пациентов в месяц, а трудовых мигрантов лечит бесплатно. Вот у кого сердце на месте, причём в прямом смысле.\n\n🔗 <a href=\"https://nuz.uz/2026/12/20/s-trudovyh-migrantov-ya-ne-beru-ni-kopejki-istoriya-uspeha-vracha-iz-tadzhikistana/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🏥 Врач из Таджикистана — лучший кардиолог России",
    "topic": "people"
@@ -2024,7 +2024,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAVVrJ_FFDoTVuhDOvC2LBnXvtkt9EwACKihrG5yrQEksAtQx8Yq3FQEAAwIAA3kAAz0E",
    "ru_text": "С 1 января 2027 года появятся тарифы «трамвай — автобус» и «троллейбус — автобус». Сколько они будут стоить, пока не сказано. Копилку готовим заранее?",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚋 Samarqand va Urganchda 1 yanvardan yagona chipta</b>\n2027-yil 1-yanvardan «tramvay — avtobus» va «trolleybus — avtobus» birlashtirilgan tariflari joriy etiladi. Narxi hali aytilmagan, hamyonni tayyorlab turamizmi?\n\n🇷🇺 <b>🚋 В Самарканде и Ургенче будут единые тарифы с пересадкой</b>\nС 1 января 2027 года появятся тарифы «трамвай — автобус» и «троллейбус — автобус». Сколько они будут стоить, пока не сказано. Копилку готовим заранее?\n\n🔗 <a href=\"https://nuz.uz/2026/12/20/v-samarkande-i-urgenche-vvedut-edinye-tarify-dlya-poezdok-s-peresadkami/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🚋 В Самарканде и Ургенче будут единые тарифы с пересадкой",
    "topic": "transport"
@@ -2889,11 +2889,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
@@ -4388,6 +4383,11 @@
    "agent": "analyst",
    "text": "➖ отписка · неизвестно (пришли до учёта)",
    "ts": 1797800672
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1797802243
   }
  ],
  "goals": {
