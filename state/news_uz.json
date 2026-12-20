@@ -404,7 +404,7 @@
   "2026-12-21": {
    "expired": 3,
    "left": 1,
-   "members": 82,
+   "members": 81,
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
@@ -4386,9 +4386,9 @@
   "need_per_day": 9.2,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 82,
+  "subscribers_now": 81,
   "subscribers_target": 1000,
-  "views_per_post": 29
+  "views_per_post": 28
  },
  "growth": {
   "contacts": {
@@ -5176,10 +5176,14 @@
   [
    1797800439,
    82
+  ],
+  [
+   1797804045,
+   81
   ]
  ],
  "metrics": {
-  "last": 1797800438.815369
+  "last": 1797804044.064574
  },
  "posts": [
   {
@@ -9197,6 +9201,10 @@
   ],
   [
    1797800440,
+   1345
+  ],
+  [
+   1797804046,
    1345
   ]
  ],
