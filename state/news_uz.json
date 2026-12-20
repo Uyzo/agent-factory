@@ -317,10 +317,10 @@
    "drafts": 5,
    "ig_posts": 3,
    "left": 1,
-   "members": 85,
+   "members": 84,
    "published": 3,
    "rejected": 1,
-   "views": 4
+   "views": 62
   }
  },
  "drafts": {
@@ -902,6 +902,13 @@
      "shots": "ИИ-кадры",
      "voice": "Edge, 14 с"
     },
+    "stats": {
+     "likes": 1,
+     "reach": 1,
+     "saved": 0,
+     "shares": 0,
+     "views": 57
+    },
     "ts": 1797755117.8985422,
     "video_url": "https://uyzo.github.io/agent-factory/img/353c85cfe41af9b7.mp4"
    },
@@ -1018,6 +1025,13 @@
      "music": "свой фоновый бит",
      "shots": "ИИ-кадры",
      "voice": "Edge, 16 с"
+    },
+    "stats": {
+     "likes": 1,
+     "reach": 20,
+     "saved": 0,
+     "shares": 0,
+     "views": 87
     },
     "ts": 1797754592.7228699,
     "video_url": "https://uyzo.github.io/agent-factory/img/d13aaec4c83c597e.mp4"
@@ -2056,6 +2070,13 @@
      "music": "свой фоновый бит",
      "shots": "ИИ-кадры",
      "voice": "Edge, 16 с"
+    },
+    "stats": {
+     "likes": 1,
+     "reach": 18,
+     "saved": 0,
+     "shares": 0,
+     "views": 94
     },
     "ts": 1797754822.6480875,
     "video_url": "https://uyzo.github.io/agent-factory/img/f89c700d5be8b3d2.mp4"
@@ -4176,7 +4197,7 @@
   "need_per_day": 9.1,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 85,
+  "subscribers_now": 84,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -4381,7 +4402,7 @@
   "nudge_day": "2026-12-20"
  },
  "ig": {
-  "checked": 1797753642.1981227,
+  "checked": 1797757245.6068487,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -4391,7 +4412,7 @@
    "2026-12-19": 83,
    "2026-12-20": 83
   },
-  "media": 16,
+  "media": 19,
   "posts": 18,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
@@ -4905,10 +4926,14 @@
   [
    1797753640,
    85
+  ],
+  [
+   1797757244,
+   84
   ]
  ],
  "metrics": {
-  "last": 1797753639.4635208
+  "last": 1797757243.2286408
  },
  "posts": [
   {
@@ -5635,87 +5660,102 @@
   "71": {
    "date": "2026-12-17T11:22:36",
    "text": "🇺🇿 ⚡️ Elektr to'lovi cheklovi 15-yanvargacha to'xtatildi Chiqindi olish qarzi bor odamlarg",
-   "views": 38
+   "views": 39
   },
   "72": {
    "date": "2026-12-17T11:22:41",
    "text": "🇺🇿 ❄️ 18 dekabrda ba'zi viloyatlarda qor yog'ishi mumkin Juma kuni Toshkentda yomg'ir, kec",
-   "views": 38
+   "views": 39
   },
   "73": {
    "date": "2026-12-17T14:23:33",
    "text": "🇺🇿 🚦 Toshkentda AI svetofor ishga tushdi: tirbandlik kamaydimi? Uch Qahramon chorrahasida ",
-   "views": 32
+   "views": 34
   },
   "74": {
    "date": "2026-12-17T14:23:35",
    "text": "🇺🇿 🚌 18-dekabrdan talabalarga maxsus avtobuslar Qishki ta'tilda talabalarga Xorazm, Samarq",
-   "views": 33
+   "views": 35
   },
   "75": {
    "date": "2026-12-17T15:01:43",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚆 Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi 🏗 Chirchiq b",
-   "views": 39
+   "views": 41
   },
   "76": {
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
-   "views": 36
+   "views": 38
   },
   "77": {
    "date": "2026-12-18T03:41:16",
    "text": "🇺🇿 🎓 Talabalarga ichki reyslarga 50% gacha chegirma Uzbekistan Airways talabalar va o'quvc",
-   "views": 31
+   "views": 33
   },
   "78": {
    "date": "2026-12-18T08:02:35",
    "text": "🇺🇿 ⛽️ Qishda gaz Xitoyga emas, uyларга! Eksport to'xtatildi Oʻzbekiston noyabr va dekabrda",
-   "views": 22
+   "views": 24
   },
   "79": {
    "date": "2026-12-18T14:54:38",
    "text": "🇺🇿 🎄 Toshkentda bosh archa 21 dekabrda ochiladi, 18 ta maydon 21 dekabrdan boshlab Toshken",
-   "views": 18
+   "views": 20
   },
   "80": {
    "date": "2026-12-18T14:54:43",
    "text": "🇺🇿 🚧 Samarqand atrofidan 75 km yangi yo'l qurilishi taklif qilindi Samarqand shahridagi ti",
-   "views": 18
+   "views": 20
   },
   "81": {
    "date": "2026-12-18T14:54:47",
    "text": "🇺🇿 👵 Pensiya oshishi uchun onlayn ariza — 5 daqiqada Pensiyani qayta hisoblashga ariza my.",
-   "views": 18
+   "views": 21
   },
   "82": {
    "date": "2026-12-18T15:20:45",
    "text": "🇺🇿 🌙 Kun yangiliklari 🎓 Talabalarga ichki reyslarga 50% gacha chegirma ⛽️ Qishda gaz aholi",
-   "views": 17
+   "views": 20
   },
   "83": {
    "date": "2026-12-19T05:43:39",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌨 Toshkentda hozir 1.1°C, kunduzi 4.8°C gacha, tunda -0.2°",
-   "views": 12
+   "views": 14
   },
   "84": {
    "date": "2026-12-19T05:43:41",
    "text": "🇺🇿 🌨 Toshkentda qor yog'ishi mumkin, tog'larda ko'chki xavfi Bugun Toshkentda vaqti-vaqti ",
-   "views": 13
+   "views": 15
   },
   "85": {
    "date": "2026-12-19T05:46:16",
    "text": "🇺🇿 🚆 Poyezdlarga 30 ta qo‘shimcha vagon ulandi Qishki ta’tilda talabalar uchun 6 ta yo‘nal",
-   "views": 12
+   "views": 14
   },
   "86": {
    "date": "2026-12-19T10:56:40",
    "text": "🇺🇿 🚗 Taksistlar va kuryerlar uchun kredit kanikulalari Markaziy bank tijorat banklariga av",
-   "views": 14
+   "views": 17
   },
   "87": {
    "date": "2026-12-19T12:18:40",
    "text": "🇺🇿 ⛽ 22-dekabr: metan bekatlari 10–16 da ishlaydi — yolg'on Vazirlik 22-dekabrda metan bek",
-   "views": 12
+   "views": 15
+  },
+  "88": {
+   "date": "2026-12-20T08:13:52",
+   "text": "🇺🇿 🏫 Maktablarda qishki ta'til 4 haftaga cho'zildi Qishki ta'til 21-dekabrdan boshlanib, 2",
+   "views": 8
+  },
+  "89": {
+   "date": "2026-12-20T08:16:35",
+   "text": "🇺🇿 🧊 Yo'llarda muzlik, ertalab tuman bo'ladi Toshkentda yog'insiz, +5 gacha, ertalab tuman",
+   "views": 6
+  },
+  "90": {
+   "date": "2026-12-20T08:22:41",
+   "text": "🇺🇿 🔌 Elektromobillar arzonlashishi mumkin Energetika vazirligi elektromobillar uchun utili",
+   "views": 8
   }
  },
  "recent_stories": [
@@ -8435,6 +8475,10 @@
   [
    1797753642,
    1184
+  ],
+  [
+   1797757245,
+   1242
   ]
  ]
 }
