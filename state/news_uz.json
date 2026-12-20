@@ -320,7 +320,7 @@
    "members": 84,
    "published": 3,
    "rejected": 1,
-   "views": 62
+   "views": 68
   }
  },
  "drafts": {
@@ -527,10 +527,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 118,
+     "reach": 119,
      "saved": 1,
      "shares": 0,
-     "views": 157
+     "views": 159
     },
     "ts": 1797677968.4867427,
     "video_url": "https://uyzo.github.io/agent-factory/img/e86a28a77d12a587.mp4"
@@ -904,10 +904,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 1,
+     "reach": 98,
      "saved": 0,
      "shares": 0,
-     "views": 57
+     "views": 127
     },
     "ts": 1797755117.8985422,
     "video_url": "https://uyzo.github.io/agent-factory/img/353c85cfe41af9b7.mp4"
@@ -1028,10 +1028,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 20,
+     "reach": 107,
      "saved": 0,
      "shares": 0,
-     "views": 87
+     "views": 130
     },
     "ts": 1797754592.7228699,
     "video_url": "https://uyzo.github.io/agent-factory/img/d13aaec4c83c597e.mp4"
@@ -2073,10 +2073,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 18,
+     "reach": 108,
      "saved": 0,
      "shares": 0,
-     "views": 94
+     "views": 126
     },
     "ts": 1797754822.6480875,
     "video_url": "https://uyzo.github.io/agent-factory/img/f89c700d5be8b3d2.mp4"
@@ -4402,7 +4402,7 @@
   "nudge_day": "2026-12-20"
  },
  "ig": {
-  "checked": 1797757245.6068487,
+  "checked": 1797761743.9436216,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -4930,10 +4930,14 @@
   [
    1797757244,
    84
+  ],
+  [
+   1797761742,
+   84
   ]
  ],
  "metrics": {
-  "last": 1797757243.2286408
+  "last": 1797761741.0234258
  },
  "posts": [
   {
@@ -5745,17 +5749,17 @@
   "88": {
    "date": "2026-12-20T08:13:52",
    "text": "🇺🇿 🏫 Maktablarda qishki ta'til 4 haftaga cho'zildi Qishki ta'til 21-dekabrdan boshlanib, 2",
-   "views": 8
+   "views": 10
   },
   "89": {
    "date": "2026-12-20T08:16:35",
    "text": "🇺🇿 🧊 Yo'llarda muzlik, ertalab tuman bo'ladi Toshkentda yog'insiz, +5 gacha, ertalab tuman",
-   "views": 6
+   "views": 8
   },
   "90": {
    "date": "2026-12-20T08:22:41",
    "text": "🇺🇿 🔌 Elektromobillar arzonlashishi mumkin Energetika vazirligi elektromobillar uchun utili",
-   "views": 8
+   "views": 10
   }
  },
  "recent_stories": [
@@ -8479,6 +8483,10 @@
   [
    1797757245,
    1242
+  ],
+  [
+   1797761743,
+   1248
   ]
  ]
 }
