@@ -374,13 +374,13 @@
    "expired": 38,
    "ig_posts": 3,
    "left": 3,
-   "members": 83,
+   "members": 82,
    "published": 7,
    "rejected": 1,
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
-   "views": 121
+   "views": 129
   }
  },
  "drafts": {
@@ -2898,11 +2898,6 @@
   },
   {
    "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
-  {
-   "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797499118
   },
@@ -4360,16 +4355,21 @@
    "agent": "analyst",
    "text": "➖ отписка · неизвестно (пришли до учёта)",
    "ts": 1797789041
+  },
+  {
+   "agent": "growth",
+   "text": "создал пригласительную ссылку «instagram»",
+   "ts": 1797793185
   }
  ],
  "goals": {
   "days_left": 100,
-  "err_now": 22,
+  "err_now": 23,
   "err_pct": 35,
   "need_per_day": 9.2,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 83,
+  "subscribers_now": 82,
   "subscribers_target": 1000,
   "views_per_post": 29
  },
@@ -4592,6 +4592,12 @@
    "manual": "Instagram: Application does not have permission for this action (код 10)"
   },
   "username": "uz_life_today"
+ },
+ "invites": {
+  "instagram": {
+   "created": 1797793185,
+   "url": "https://t.me/+-zMxTlKdrnkwNDYy"
+  }
  },
  "last_collect": 1797788756.3708637,
  "members": [
@@ -5134,10 +5140,14 @@
   [
    1797788755,
    83
+  ],
+  [
+   1797793185,
+   82
   ]
  ],
  "metrics": {
-  "last": 1797788754.2493517
+  "last": 1797793184.8606384
  },
  "posts": [
   {
@@ -5982,7 +5992,7 @@
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
    "v24": null,
-   "views": 41
+   "views": 42
   },
   "77": {
    "date": "2026-12-18T03:41:16",
@@ -6063,27 +6073,27 @@
   "90": {
    "date": "2026-12-20T08:22:41",
    "text": "🇺🇿 🔌 Elektromobillar arzonlashishi mumkin Energetika vazirligi elektromobillar uchun utili",
-   "views": 19
+   "views": 20
   },
   "91": {
    "date": "2026-12-20T11:32:41",
    "text": "🇺🇿 🏠 Moskvada 150 nafar özbekistonlik hostelga joylashtirildi Moskvadagi Ant Yapı obyektid",
-   "views": 12
+   "views": 13
   },
   "92": {
    "date": "2026-12-20T11:32:43",
    "text": "🇺🇿 🚌 Avtobus marshrutlari endi Google Maps'da ko'rinadi O'zbekiston bo'ylab jamoat transpo",
-   "views": 13
+   "views": 14
   },
   "93": {
    "date": "2026-12-20T12:48:57",
    "text": "🇺🇿 💸 Qashqadaryoda 2,5 ming kishilik to'y uchun 4,4 mln so'm jarima Kasan tumanida bir fuq",
-   "views": 10
+   "views": 11
   },
   "94": {
    "date": "2026-12-20T15:17:48",
    "text": "🇺🇿 🌙 Kun yangiliklari 🔌 Elektromobillar arzonlashishi mumkin: imtiyozlar tayyorlanmoqda 🏫 ",
-   "views": 10
+   "views": 13
   }
  },
  "recent_stories": [
@@ -9158,6 +9168,10 @@
   [
    1797788756,
    1327
+  ],
+  [
+   1797793187,
+   1335
   ]
  ],
  "views_last": {
@@ -9219,7 +9233,7 @@
   "73": 34,
   "74": 35,
   "75": 41,
-  "76": 41,
+  "76": 42,
   "77": 34,
   "78": 25,
   "79": 20,
@@ -9233,10 +9247,10 @@
   "87": 17,
   "88": 16,
   "89": 13,
-  "90": 19,
-  "91": 12,
-  "92": 13,
-  "93": 10,
-  "94": 10
+  "90": 20,
+  "91": 13,
+  "92": 14,
+  "93": 11,
+  "94": 13
  }
 }
