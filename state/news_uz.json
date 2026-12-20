@@ -278,8 +278,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 225,
-   "usd": 0.635296
+   "calls": 226,
+   "usd": 0.654032
   }
  },
  "daily": {
@@ -2628,6 +2628,24 @@
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/84\">🌨 Bugun Toshkentda qor yog'ishi mumkin, tog'larda ko'chki xavfi</a>\n<a href=\"https://t.me/uz_life_today/85\">🚆 Poyezdlarga 30 ta vagon qo'shildi: +1620 o'rin</a>\n<a href=\"https://t.me/uz_life_today/86\">🚗 Taksistlar va kuryerlarga kredit ta'tili beriladi</a>\n<a href=\"https://t.me/uz_life_today/87\">⛽ 22-dekabrda yoqilg'i quyish shoxobchalari 10 dan 16 gacha: Energetika vazirligi rad etdi</a>\n\n<i>Bugungi qaysi yangilik sizni ko'proq qiziqtirdi? Izohda yozing 👇</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/84\">🌨 Сегодня в Ташкенте может пойти снег, в горах лавины</a>\n<a href=\"https://t.me/uz_life_today/85\">🚆 К поездам добавили 30 вагонов: +1620 мест</a>\n<a href=\"https://t.me/uz_life_today/86\">🚗 Таксистам и курьерам дадут кредитные каникулы</a>\n<a href=\"https://t.me/uz_life_today/87\">⛽ Заправки 22 декабря с 10 до 16: Минэнерго опроверг</a>\n\n<i>Какая новость дня зацепила вас больше всего? Пишите в комментариях 👇</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
+  "Вечер-2026-12-20": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 339,
+   "admin_photo_msg": 338,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1797778857.144963,
+   "id": "Вечер-2026-12-20",
+   "image_prompt": "Cozy evening in Tashkent, soft blue twilight sky, warm glowing street lamps, a modern city street with a bus and a few parked electric cars, light mist in the air, distant illuminated landmarks and a minaret silhouette, calm and warm atmosphere, digital illustration, no text, no letters",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAVJrJ-2qJPtuA8RMBPqDSHsF_cTbnQACEyhrG5yrQEk7oQScOddxmAEAAwIAA3kAAz0E",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/90\">🔌 Elektromobillar arzonlashishi mumkin: imtiyozlar tayyorlanmoqda</a>\n<a href=\"https://t.me/uz_life_today/88\">🏫 Maktablarda qishki ta'til 4 haftagacha uzaytirildi</a>\n<a href=\"https://t.me/uz_life_today/89\">🧊 Yo'llarda yaxmalak, Toshkentda ertalab tuman</a>\n<a href=\"https://t.me/uz_life_today/92\">🚌 Butun mamlakat avtobuslari Google Maps'da paydo bo'ladi</a>\n<a href=\"https://t.me/uz_life_today/91\">🏠 Moskvada 150 nafar o'zbekistonlik xostelga joylashtirildi</a>\n\n<i>Sizni nima ko'proq hayron qoldirdi — uzaytirilgan ta'tilmi yoki Google Maps'dagi avtobuslarmi? 😄</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/90\">🔌 Электромобили могут подешеветь: готовят новые льготы</a>\n<a href=\"https://t.me/uz_life_today/88\">🏫 Зимние каникулы в школах продлили до четырёх недель</a>\n<a href=\"https://t.me/uz_life_today/89\">🧊 Гололедица на дорогах, а утром в Ташкенте туман</a>\n<a href=\"https://t.me/uz_life_today/92\">🚌 Автобусы по всей стране появятся в Google Maps</a>\n<a href=\"https://t.me/uz_life_today/91\">🏠 В Москве 150 узбекистанцев поселили в хостел</a>\n\n<i>Что удивило больше — продлённые каникулы или автобусы в Google Maps? 😄</i>\n\n📲 @uz_life_today",
+   "title": "🌙 Главное за день"
+  },
   "Выходные-2026-12-17": {
    "admin_chat": "-1005642528094:108",
    "admin_msg_id": 222,
@@ -2811,16 +2829,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
@@ -4310,6 +4318,16 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1797777042
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1797778857
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1797778859
   }
  ],
  "goals": {
@@ -8527,7 +8545,7 @@
   "ffe619a17088": 1797322565.1366267
  },
  "specials": {
-  "evening": "2026-12-19",
+  "evening": "2026-12-20",
   "morning": "2026-12-20",
   "weekend": "2026-12-17"
  },
