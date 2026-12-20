@@ -320,7 +320,7 @@
    "members": 84,
    "published": 3,
    "rejected": 1,
-   "views": 68
+   "views": 71
   }
  },
  "drafts": {
@@ -527,10 +527,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 119,
+     "reach": 120,
      "saved": 1,
      "shares": 0,
-     "views": 159
+     "views": 160
     },
     "ts": 1797677968.4867427,
     "video_url": "https://uyzo.github.io/agent-factory/img/e86a28a77d12a587.mp4"
@@ -904,7 +904,7 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 98,
+     "reach": 99,
      "saved": 0,
      "shares": 0,
      "views": 127
@@ -1028,7 +1028,7 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 107,
+     "reach": 108,
      "saved": 0,
      "shares": 0,
      "views": 130
@@ -2073,10 +2073,10 @@
     },
     "stats": {
      "likes": 1,
-     "reach": 108,
+     "reach": 109,
      "saved": 0,
      "shares": 0,
-     "views": 126
+     "views": 127
     },
     "ts": 1797754822.6480875,
     "video_url": "https://uyzo.github.io/agent-factory/img/f89c700d5be8b3d2.mp4"
@@ -4402,7 +4402,7 @@
   "nudge_day": "2026-12-20"
  },
  "ig": {
-  "checked": 1797761743.9436216,
+  "checked": 1797765344.6714947,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -4934,10 +4934,14 @@
   [
    1797761742,
    84
+  ],
+  [
+   1797765343,
+   84
   ]
  ],
  "metrics": {
-  "last": 1797761741.0234258
+  "last": 1797765342.3230112
  },
  "posts": [
   {
@@ -5749,17 +5753,17 @@
   "88": {
    "date": "2026-12-20T08:13:52",
    "text": "🇺🇿 🏫 Maktablarda qishki ta'til 4 haftaga cho'zildi Qishki ta'til 21-dekabrdan boshlanib, 2",
-   "views": 10
+   "views": 11
   },
   "89": {
    "date": "2026-12-20T08:16:35",
    "text": "🇺🇿 🧊 Yo'llarda muzlik, ertalab tuman bo'ladi Toshkentda yog'insiz, +5 gacha, ertalab tuman",
-   "views": 8
+   "views": 9
   },
   "90": {
    "date": "2026-12-20T08:22:41",
    "text": "🇺🇿 🔌 Elektromobillar arzonlashishi mumkin Energetika vazirligi elektromobillar uchun utili",
-   "views": 10
+   "views": 11
   }
  },
  "recent_stories": [
@@ -8487,6 +8491,10 @@
   [
    1797761743,
    1248
+  ],
+  [
+   1797765344,
+   1251
   ]
  ]
 }
