@@ -6,15 +6,114 @@ from factory import images, llm, sources
 from factory import state as st
 from factory.telegram import esc
 
+TOPICS = ["energy", "weather", "transport", "money", "law", "education", "holidays", "travel", "people",
+          "places", "curious", "culture", "sport", "tech", "health", "incidents", "society", "other"]
+
 SCORE_SCHEMA = {
     "type": "object",
     "properties": {"items": {"type": "array", "items": {
         "type": "object",
         "properties": {"id": {"type": "string"}, "score": {"type": "integer"},
-                       "story_key": {"type": "string"}},
-        "required": ["id", "score", "story_key"], "additionalProperties": False}}},
+                       "story_key": {"type": "string"}, "topic": {"type": "string", "enum": TOPICS}},
+        "required": ["id", "score", "story_key", "topic"], "additionalProperties": False}}},
     "required": ["items"], "additionalProperties": False,
 }
+
+TOPIC_HELP = ("Темы (topic): energy — свет, газ, топливо, отключения; weather — погода; transport — дороги, поезда, "
+              "авиа, такси; money — цены, тарифы, налоги, зарплаты, кредиты, курс; law — законы, штрафы, документы, "
+              "госуслуги; education — школы, вузы, каникулы; holidays — праздники, выходные, ёлки; travel — визы, "
+              "путешествия, туризм; people — истории людей; places — город, места, архитектура, стройки; curious — "
+              "необычное, рекорды, животные, забавное; culture — афиша, кино, музыка; sport; tech; health; "
+              "incidents — ЧП, криминал, аварии; society — общество, миграция; other.")
+
+
+# ---------- Микс тем: не повторяться, держать лёгкий контент, учиться на своих просмотрах ----------
+
+def _today_topics(state):
+    """Сколько постов каждой темы уже вышло, в очереди или на проверке сегодня."""
+    today, out = st.today(), {}
+    for d in state.get("drafts", {}).values():
+        if d.get("topic") and d["status"] in ("published", "queued", "pending") and st.today(d.get("created")) == today:
+            out[d["topic"]] = out.get(d["topic"], 0) + 1
+    return out
+
+
+def _recent(state, days=3):
+    """Что публиковали за последние дни — отборщик снижает оценку повторам."""
+    cut = time.time() - days * 86400
+    return [p for p in state.get("posts", []) if p["ts"] >= cut and p.get("rubric") not in ("Утро", "Вечер", "Приветствие")]
+
+
+def topic_perf(state, days=14):
+    """Какие темы у нас читают лучше: медиана просмотров поста / подписчики (%) по теме, если постов ≥ 3."""
+    members, stats, cut, by = state.get("members", []), state.get("posts_stats", {}), time.time() - days * 86400, {}
+    for p in state.get("posts", []):
+        st_ = stats.get(str(p.get("msg_id")), {})
+        v = st_.get("v24") if st_.get("v24") is not None else st_.get("views")
+        m = [n for t, n in members if t <= p["ts"]]
+        if p.get("topic") and p["ts"] >= cut and v is not None and m and m[-1]:
+            by.setdefault(p["topic"], []).append(100 * v / m[-1])
+    return {t: round(sorted(v)[len(v) // 2]) for t, v in by.items() if len(v) >= 3}
+
+
+def mix_context(cfg, state):
+    """Подсказка отборщику: что уже было, какие темы перегружены, что у нас читают."""
+    c = cfg.get("content", {})
+    recent = _recent(state)
+    lines = []
+    if recent:
+        lines.append("Уже публиковали за 3 дня (повтор той же темы без нового важного факта — оценка не выше 5):")
+        lines += [f"- [{p.get('topic', '?')}] {p['title']}" for p in recent[-30:]]
+    today = _today_topics(state)
+    caps = c.get("caps_per_day", {})
+    full = [t for t, n in today.items() if n >= caps.get(t, caps.get("default", 2))]
+    if full:
+        lines.append("Темы, по которым сегодня лимит уже исчерпан: " + ", ".join(full))
+    perf = topic_perf(state)
+    if perf:
+        lines.append("Доля читающих по нашим темам за 2 недели, %: " +
+                     ", ".join(f"{t} {v}" for t, v in sorted(perf.items(), key=lambda kv: -kv[1])))
+    return "\n".join(lines)
+
+
+def pick(cfg, state, scored, by_id, stories):
+    """Отбор кандидатов: порог важности, лимиты тем в день, разнообразие и квота лёгкого контента."""
+    c = cfg.get("content", {})
+    caps, light = c.get("caps_per_day", {}), set(c.get("light_topics", []))
+    today = _today_topics(state)
+    light_today = sum(n for t, n in today.items() if t in light)
+    recent = {}
+    for p in _recent(state):
+        recent[p.get("topic")] = recent.get(p.get("topic"), 0) + 1
+    def adjusted(s):  # чем больше таких тем сегодня и за 3 дня, тем ниже; лёгкое — выше, пока квота не набрана
+        a = s["score"] - 1.5 * today.get(s["topic"], 0) - 0.3 * recent.get(s["topic"], 0)
+        if s["topic"] in light and light_today < c.get("light_per_day", 0):
+            a += 1.5
+        return a
+    out = []
+    for s in sorted(scored, key=adjusted, reverse=True):
+        light_ok = s["topic"] in light and s["score"] >= c.get("light_min_score", cfg["min_score"])
+        if (s["score"] < cfg["min_score"] and not light_ok) or s["id"] not in by_id or s["story_key"] in stories:
+            continue
+        cap = caps.get(s["topic"], caps.get("default", 2))
+        if today.get(s["topic"], 0) >= cap and s["score"] < c.get("cap_override_score", 10):
+            continue  # тема на сегодня исчерпана (срочное важности 10 — всё равно берём)
+        stories.add(s["story_key"])
+        today[s["topic"]] = today.get(s["topic"], 0) + 1
+        if s["topic"] in light:
+            light_today += 1
+        out.append((by_id[s["id"]], s["score"], s["topic"]))
+    return out
+
+
+def tone(cfg, topic):
+    """Можно ли шутить: в лёгких и нейтральных темах — да, в тяжёлых — никогда."""
+    h = cfg.get("content", {}).get("humor", {})
+    if not h.get("enabled") or topic in h.get("no_joke_topics", []):
+        return "\n\nТон: серьёзно и бережно, без шуток и без вопросов к читателю."
+    if topic in h.get("joke_topics", []):
+        return "\n\n" + h.get("note", "")
+    return "\n\n" + h.get("neutral_note", "")
 
 POST_FIELDS = ("uz_title", "uz_text", "uz_cover", "ru_title", "ru_text", "ru_cover", "image_prompt")
 POST_SCHEMA = {
@@ -55,7 +154,9 @@ def collect(cfg, state, cost, dry_run=False):
         # 1. Отборщик (дешёвая модель): оценка важности и группировка одинаковых историй
         listing = "\n".join(f"{i['id']} | {i['source']} | {i['title']} | {i['summary'][:200]}"
                             for i in fresh)
-        scored = llm.ask_json(cfg["models"]["scorer_model"], cfg["scorer_prompt"],
+        context = mix_context(cfg, state)
+        scored = llm.ask_json(cfg["models"]["scorer_model"], cfg["scorer_prompt"] + "\n" + TOPIC_HELP,
+                              (f"{context}\n\n" if context else "") +
                               f"Новости (id | источник | заголовок | анонс):\n{listing}",
                               SCORE_SCHEMA, cost)["items"]
         now = time.time()
@@ -64,23 +165,19 @@ def collect(cfg, state, cost, dry_run=False):
 
         by_id = {i["id"]: i for i in fresh}
         stories = set(state.get("recent_stories", []))
-        for s in sorted(scored, key=lambda s: s["score"], reverse=True):
-            if s["score"] < cfg["min_score"] or s["id"] not in by_id or s["story_key"] in stories:
-                continue
-            stories.add(s["story_key"])
-            candidates.append((by_id[s["id"]], s["score"]))
+        candidates = pick(cfg, state, scored, by_id, stories)
         state["recent_stories"] = list(stories)[-200:]
         remember_for_rubrics(cfg, state, fresh, {s["id"]: s["score"] for s in scored})
         stats["candidates"] = len(candidates)
-        st.event(state, "scorer", f"оценил {len(scored)}, важных (≥{cfg['min_score']}): {len(candidates)}")
+        st.event(state, "scorer", f"оценил {len(scored)}, отобрал с учётом микса тем: {len(candidates)}")
     print(f"[info] кандидатов: {len(candidates)}")
 
     # 2. Автор: пост на двух языках; пустые материалы пропускает и берёт следующий
     drafts = []
-    for item, score in candidates:
+    for item, score, topic in candidates:
         if len(drafts) >= cfg["max_drafts_per_run"]:
             break
-        draft = write(cfg, item, score, cost, stats)
+        draft = write(cfg, item, score, cost, stats, extra=tone(cfg, topic), topic=topic)
         if draft:
             drafts.append(draft)
     rubric = rubric_draft(cfg, state, cost, stats, {d["id"] for d in drafts})
@@ -98,7 +195,7 @@ def collect(cfg, state, cost, dry_run=False):
     return drafts
 
 
-def write(cfg, item, score, cost, stats, extra="", credit=""):
+def write(cfg, item, score, cost, stats, extra="", credit="", topic=None):
     """Автор + художник: один материал → черновик (или None, если писать не о чем)."""
     body = sources.article_text(item["link"]) or item["summary"]
     material = json.dumps({"title": item["title"], "source": item["source"],
@@ -116,7 +213,8 @@ def write(cfg, item, score, cost, stats, extra="", credit=""):
         return None
     draft = {"id": item["id"], "text": render(post, item, cfg, credit), "score": score,
              "link": item["link"], "title": post["ru_title"], "cover": [post["uz_cover"], post["ru_cover"]],
-             "image_prompt": post["image_prompt"], "ru_text": post["ru_text"]}  # — для Reels
+             "image_prompt": post["image_prompt"], "ru_text": post["ru_text"],  # — для Reels
+             "topic": topic}
     img_cfg = cfg.get("images", {})
     if img_cfg.get("enabled") and images.available():
         draft["image"] = images.make(post["image_prompt"], img_cfg,  # bytes или None

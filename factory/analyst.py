@@ -161,6 +161,7 @@ def daily_facts(cfg, s):
             ({"тема": p["title"], "просмотры": stats.get(str(p.get("msg_id")), {}).get("views", 0)}
              for p in week_posts), key=lambda x: -x["просмотры"])[:8],
         "ждут_одобрения": sum(x["status"] == "pending" for x in s.get("drafts", {}).values()),
+        "темы_за_неделю_и_доля_читающих": s.get("content_mix", {}),
         "события_дня": [f"{e['agent']}: {e['text']}" for e in s.get("events", [])
                         if st.today(e["ts"]) == today][-25:],
         "расход_за_месяц_usd": st.month_cost(s).get("usd", 0),

@@ -223,7 +223,8 @@ def publish(dept, cfg, s, draft):
     draft["status"], draft["published"], draft["channel_msg_id"] = "published", time.time(), msg_id
     posts = s.setdefault("posts", [])
     posts.append({"id": draft["id"], "title": draft.get("title", ""), "ts": time.time(),
-                  "msg_id": msg_id, "rubric": draft.get("rubric"), "score": draft.get("score")})
+                  "msg_id": msg_id, "rubric": draft.get("rubric"), "score": draft.get("score"),
+                  "topic": draft.get("topic")})
     del posts[:-500]
     if draft.get("pin") and msg_id:  # приветственный пост — закрепляем
         try:
@@ -807,6 +808,16 @@ def main():
             s = states[dept]
             try:
                 s["goals"] = analyst.goal_status(cfgs[dept], s)  # для пульта
+            except Exception as e:
+                report_error(s, e)
+            try:  # микс тем за неделю и доля читающих по темам — для пульта
+                pl = importlib.import_module(f"departments.{dept}.pipeline")
+                if hasattr(pl, "topic_perf"):
+                    week, cnt = time.time() - 7 * 86400, {}
+                    for p in s.get("posts", []):
+                        if p["ts"] >= week and p.get("topic"):
+                            cnt[p["topic"]] = cnt.get(p["topic"], 0) + 1
+                    s["content_mix"] = {"week": cnt, "perf": pl.topic_perf(s)}
             except Exception as e:
                 report_error(s, e)
             c = cfgs[dept]

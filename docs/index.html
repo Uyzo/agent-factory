@@ -315,6 +315,8 @@
     <div class="card"><h2>Взаимопиар</h2><div class="chips" id="growth-chips"></div><div id="partners" style="margin-top:10px"></div></div>
   </section>
 
+  <section class="card" data-view="tg"><h2>Темы за 7 дней <small>сколько постов и как их читают (просмотры за 24 ч / подписчики) · лимиты тем — config.yaml → content</small></h2><div id="topics"></div></section>
+
   <section class="card" data-view="tg"><h2>Откуда приходят подписчики <small>по пригласительным ссылкам · создать ссылку: /link имя в боте</small></h2><div id="sources"></div></section>
 
   <section class="card" data-view="drafts"><h2>Черновики <small>последние 30</small></h2><div id="drafts"></div></section>
@@ -711,6 +713,17 @@ function renderGrowth(s) {
     .map(([u, c]) => `<div class="row-item"><span><a href="https://t.me/${u}" target="_blank">${esc(c.title)}</a> <span class="muted">· ${nf(c.members)}</span></span><span>${st[c.status] || c.status}</span></div>`).join("")
     || `<p class="muted">Агент роста ещё не запускался. Команда /growth в боте.</p>`;
 }
+const TOPIC_RU = { energy: "⚡ свет, газ, топливо", weather: "🌤 погода", transport: "🚌 транспорт и дороги", money: "💸 деньги и цены",
+  law: "⚖️ законы и госуслуги", education: "🎓 школы и вузы", holidays: "🎄 праздники", travel: "✈️ путешествия и визы", people: "🙂 истории людей",
+  places: "🏙 город и места", curious: "🤯 необычное", culture: "🎭 культура и афиша", sport: "⚽ спорт", tech: "📱 технологии", health: "🏥 здоровье",
+  incidents: "🚨 происшествия", society: "👥 общество", other: "📰 другое" };
+function renderTopics(s) {
+  const m = s.content_mix || {}, week = m.week || {}, perf = m.perf || {};
+  const rows = Object.keys({ ...week, ...perf }).sort((a, b) => (week[b] || 0) - (week[a] || 0));
+  $("topics").innerHTML = rows.length ? `<div class="row-item muted"><span>Тема</span><span>постов за неделю · доля читающих</span></div>` +
+    rows.map(t => `<div class="row-item"><span>${esc(TOPIC_RU[t] || t)}</span><span class="num">${week[t] || 0} · ${perf[t] != null ? perf[t] + "%" : "—"}</span></div>`).join("")
+    : `<p class="muted">Темы начнут считаться с новых постов.</p>`;
+}
 function renderSources(s) {
   const rows = Object.entries(s.sources || {}).map(([k, v]) => ({ k, j: v.joined || 0, l: v.left || 0, l7: v.left_7d || 0 }))
     .sort((a, b) => (b.j - b.l) - (a.j - a.l));
@@ -884,7 +897,7 @@ addEventListener("hashchange", () => showView(location.hash.slice(1)));
 function render(s) {
   S = s; const D = derive(s);
   $("updated").innerHTML = `данные ${s.metrics?.last ? ago(s.metrics.last) : "—"} · <a href="${ACTIONS}" target="_blank">запуски</a>`;
-  renderKpis(D); renderOffice(D); renderFeed(s); renderGoals(D); renderReport(s); renderGrowth(s); renderSources(s); renderDrafts(s); renderIgTiles(s);
+  renderKpis(D); renderOffice(D); renderFeed(s); renderGoals(D); renderReport(s); renderGrowth(s); renderTopics(s); renderSources(s); renderDrafts(s); renderIgTiles(s);
   $("pend-badge").textContent = D.pending || "";
   if (VIEW === "tg") renderCharts(D); if (VIEW === "ig") renderIg(s);
   if (CAB) openCabinet(CAB);
