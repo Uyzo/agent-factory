@@ -2571,11 +2571,6 @@
  "events": [
   {
    "agent": "growth",
-   "text": "напомнил о задачах: не отправлено 5, молчат 0",
-   "ts": 1797488134
-  },
-  {
-   "agent": "growth",
    "text": "@tashkenttodayuz: ✉️ Написали — ждём ответа",
    "ts": 1797488676
   },
@@ -4068,6 +4063,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🧊 Гололедица на дорогах, утром туман в Ташкенте",
    "ts": 1797743783
+  },
+  {
+   "agent": "growth",
+   "text": "напомнил о задачах: не отправлено 5, молчат 1",
+   "ts": 1797746438
   }
  ],
  "goals": {
@@ -4083,6 +4083,7 @@
   "contacts": {
    "Tashkent_Land": {
     "created": 1797706961.9213812,
+    "deadline": 1797775200.3961904,
     "dialog": [],
     "members": 34327,
     "msg_id": 314,
@@ -4123,6 +4124,7 @@
    },
    "ferganauzbekistan": {
     "created": 1797706962.389114,
+    "deadline": 1797775200.3961904,
     "dialog": [],
     "members": 692,
     "msg_id": 315,
@@ -4166,6 +4168,7 @@
    },
    "relocationuzbekistan": {
     "created": 1797706962.8399906,
+    "deadline": 1797775200.3961904,
     "dialog": [],
     "members": 315,
     "msg_id": 316,
@@ -4176,6 +4179,7 @@
    },
    "samarqandyangiliklari": {
     "created": 1797706966.3187408,
+    "deadline": 1797775200.3961904,
     "dialog": [],
     "members": 647,
     "msg_id": 317,
@@ -4186,6 +4190,7 @@
    },
    "snostashkent": {
     "created": 1797706961.5063334,
+    "deadline": 1797775200.3961904,
     "dialog": [],
     "members": 1463,
     "msg_id": 313,
@@ -4272,7 +4277,7 @@
    "45": "Tashkent_SkyNews",
    "47": "Tashkent_SkyNews"
   },
-  "nudge_day": "2026-12-19"
+  "nudge_day": "2026-12-20"
  },
  "ig": {
   "checked": 1797744652.5954916,
