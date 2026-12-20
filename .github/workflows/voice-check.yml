@@ -1,0 +1,28 @@
+name: voice-check
+
+# Проверка озвучки без публикаций: собирает mp3 «как было / как стало» и кладёт их в артефакт запуска.
+on:
+  workflow_dispatch:
+  push:
+    branches: [instagram-select-voice-trials]
+    paths: ["factory/speech.py", "factory/reels.py", "tools/voice_check.py", ".github/workflows/voice-check.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python tools/voice_check.py voice_check
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: voice-check
+          path: voice_check/
