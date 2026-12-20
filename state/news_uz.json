@@ -348,7 +348,7 @@
    "ig_posts": 3,
    "left": 2,
    "members": 83,
-   "published": 5,
+   "published": 6,
    "rejected": 1,
    "views": 106
   }
@@ -1524,8 +1524,9 @@
    "title": "🏠 Каждое третье обращение о насилии над детьми связано с семьёй"
   },
   "9ea25a4b9192": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 335,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 336,
+   "channel_msg_id": 93,
    "cover": [
     "TO'Y UCHUN 4,4 MLN JARIMA",
     "ШТРАФ 4,4 МЛН ЗА СВАДЬБУ"
@@ -1535,10 +1536,11 @@
    "image_prompt": "A large festive Uzbek wedding feast in a village courtyard in Kashkadarya, with huge steaming cauldrons (kazans) in the foreground and long tables full of guests in the background. In the upper part of the frame, a wooden gavel resting on a stack of Uzbek banknotes beside the cauldrons to hint at the fine. Warm late-autumn daylight, no text, no logos, no recognizable people.",
    "link": "https://kun.uz/ru/news/2026/12/19/v-kashkadare-oshtrafovali-grazhdanina-organizovavshego-svadbu-na-25-tysyachi-chelovek-65516",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAU9rJ85SEt_dbbgl8NfmV-FOXy4tQAACRSdrG5yrQEnfJ040tan-GgEAAwIAA3kAAz0E",
+   "published": 1797770937.572564,
    "ru_text": "В Касанском районе мужчину оштрафовали на 10 БРВ, то есть 4,4 млн сумов, за свадьбу на 2,5 тысячи гостей. На праздник ушло 2,5 тонны мяса. Знали о правилах?",
    "rubric": "Регионы",
    "score": 6,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>💸 Qashqadaryoda 2,5 ming kishilik to'y uchun 4,4 mln so'm jarima</b>\nKasan tumanida bir fuqaro 2,5 ming kishi qatnashgan to'y o'tkazgani uchun 10 BHM, ya'ni 4,4 mln so'm jarimaga tortildi. To'yda 2,5 tonna go'sht ishlatilgan.\n\n🇷🇺 <b>💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн</b>\nВ Касанском районе мужчину оштрафовали на 10 БРВ, то есть 4,4 млн сумов, за свадьбу на 2,5 тысячи гостей. На праздник ушло 2,5 тонны мяса. Знали о правилах?\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/19/v-kashkadare-oshtrafovali-grazhdanina-organizovavshego-svadbu-na-25-tysyachi-chelovek-65516\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн",
    "topic": null
@@ -2778,11 +2780,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
@@ -4277,6 +4274,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн",
    "ts": 1797770834
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн",
+   "ts": 1797770938
   }
  ],
  "goals": {
@@ -5507,6 +5509,15 @@
    "score": 8,
    "title": "🚌 Автобусы по всей стране появятся в Google Maps",
    "ts": 1797766363.5465586
+  },
+  {
+   "id": "9ea25a4b9192",
+   "msg_id": 93,
+   "rubric": "Регионы",
+   "score": 6,
+   "title": "💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн",
+   "topic": null,
+   "ts": 1797770937.572567
   }
  ],
  "posts_stats": {
