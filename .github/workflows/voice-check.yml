@@ -4,7 +4,7 @@ name: voice-check
 on:
   workflow_dispatch:
   push:
-    branches: [instagram-select-voice-trials]
+    branches: [instagram-select-voice-trials, voice-fixes-2]
     paths: ["factory/speech.py", "factory/reels.py", "tools/voice_check.py", ".github/workflows/voice-check.yml"]
 
 permissions:

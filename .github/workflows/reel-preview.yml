@@ -1,0 +1,36 @@
+name: reel-preview
+
+# Тестовый ролик в редакцию Telegram (не в каналы и не в Instagram), state не меняется.
+on:
+  workflow_dispatch:
+  push:
+    branches: [voice-fixes-2]
+    paths: ["factory/speech.py", "factory/reels.py", "tools/reel_preview.py"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: reel-preview
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: sudo apt-get install -y -qq ffmpeg
+      - name: Reel preview
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ADMIN_CHAT_ID: ${{ secrets.ADMIN_CHAT_ID }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python tools/reel_preview.py

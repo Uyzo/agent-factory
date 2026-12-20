@@ -29,6 +29,13 @@ SHOTS = BASE
 XF = 0.35                   # длительность перехода, с
 PHRASES = []                # субтитры по словам: [[(начало, конец, слово), …], …] во времени ролика
 RATE = "+5%"                # скорость диктора (edge-tts)
+QUESTION_PITCH = ""         # тон для вопроса в конце, отдельным куском ("+12Hz"); "" — без смены тона
+QUESTION_RATE = ""          # скорость для вопроса ("" — как у текста)
+QUESTION_MODE = "ask"       # voice — читать как написано; ask — отдельным куском после паузы, начиная с «А вы…»;
+                            # text — не озвучивать, показать вопрос крупно на последней сцене
+QTEXT = ""                  # вопрос, который показываем текстом (режим text)
+ASK_WORDS = ("как", "что", "кто", "где", "когда", "почему", "зачем", "сколько", "какой", "какая", "какое", "какие",
+             "а", "ну", "вы", "разве", "неужели", "куда", "откуда", "чей", "чья", "чьё", "чьи", "стоит", "хотели")
 LAST = {}                   # что вошло в последний ролик: голос, музыка, кадры, обложка (для отчётов)
 # Своя фоновая музыка, если в assets/music нет треков: ритм 120 BPM + мягкие аккорды (ffmpeg, без скачиваний)
 BED = ("0.5*sin(2*PI*52*mod(t,0.5)*(1+1.5*exp(-25*mod(t,0.5))))*exp(-9*mod(t,0.5))"
@@ -152,7 +159,18 @@ def _frame(t, hook_lines, caps, cta, total):
             lw = d.textlength(line, font=F[56])
             d.text(((W - lw) / 2, y), line, font=F[56], fill=WHITE + (int(255 * a),))
             y += 70
-    elif t >= s3 and cta:                         # сцена 3: пульсирующий призыв
+    if t >= s3 and QTEXT:                         # сцена 3: вопрос к зрителю крупно (режим text)
+        a = _ease((t - s3 - 0.15) / 0.3)
+        lines = images._wrap(d, QTEXT, F[72], W - 2 * pad)[:3]
+        bh = len(lines) * 88 + 50
+        y0 = 260 + 20 * (1 - a)
+        d.rounded_rectangle((pad - 10, y0, W - pad + 10, y0 + bh), 30, fill=(10, 14, 28, int(205 * a)))
+        y = y0 + 25
+        for line in lines:
+            lw = d.textlength(line, font=F[72])
+            d.text(((W - lw) / 2, y), line, font=F[72], fill=YELLOW + (int(255 * a),))
+            y += 88
+    if t >= s3 and cta:                           # сцена 3: пульсирующий призыв
         a = _ease((t - s3 - 0.3) / 0.3)
         size = int(54 * (1 + 0.05 * math.sin((t - s3) * 7)))
         lines = images._wrap(d, cta, F[size], W - 2 * pad)
@@ -203,18 +221,29 @@ def speakable(text):
     return re.sub(r"@(\w+)", lambda m: " ".join(_say_word(x) for x in m.group(1).split("_")), text)
 
 
-def tts(text, path, voice):
-    """Озвучка: бесплатные нейроголоса Microsoft Edge (edge-tts), запасной — Google (gTTS).
-    Возвращает длительность, с."""
-    import asyncio
-    errs = []
+def _duration(path):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                       capture_output=True, text=True, check=True)
+    return float(r.stdout.strip())
 
-    async def edge():
-        import edge_tts
+
+def split_question(text):
+    """«Текст. Знали о правилах?» → («Текст.», «Знали о правилах?»); вопроса в конце нет — (text, "")."""
+    m = re.match(r"^(.*[.!…:;])\s+([^.!?…]+\?)\s*$", text.strip(), flags=re.S)
+    return (m.group(1), m.group(2)) if m else (text, "")
+
+
+def _edge_once(text, path, voice, pitch="+0Hz", rate=None):
+    """Один запрос к Edge: пишет mp3, возвращает тайминги слов [(начало, конец, слово), …]."""
+    import asyncio
+    import edge_tts
+
+    async def run():
+        kw = dict(rate=rate or RATE, pitch=pitch)
         try:  # edge-tts 7+: тайминги слов включаются явно
-            c = edge_tts.Communicate(text, voice, rate=RATE, boundary="WordBoundary")
+            c = edge_tts.Communicate(text, voice, boundary="WordBoundary", **kw)
         except TypeError:
-            c = edge_tts.Communicate(text, voice, rate=RATE)
+            c = edge_tts.Communicate(text, voice, **kw)
         words = []
         with open(path, "wb") as f:
             async for ch in c.stream():
@@ -222,18 +251,55 @@ def tts(text, path, voice):
                     f.write(ch["data"])
                 elif ch["type"] == "WordBoundary":
                     words.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
-        LAST["words"] = words
+        return words
+    words = asyncio.run(run())
+    if os.path.getsize(path) < 2000:
+        raise RuntimeError("пустой файл")
+    return words
 
+
+def ask_form(question):
+    """«Знали о правилах?» → «А вы знали о правилах?»: с вопросительного слова диктор задаёт вопрос живее."""
+    words = question.split()
+    if not words or words[0].lower().strip(",") in ASK_WORDS or not re.match(r"[А-ЯЁа-яё]", words[0]):
+        return question
+    return "А вы " + question[0].lower() + question[1:]
+
+
+def _edge(text, path, voice):
+    """Озвучка Edge. Вопрос в конце («Знали о правилах?») диктор читает ровно, как утверждение, а свою
+    разметку (SSML) бесплатный Edge не принимает. Поэтому вопрос озвучиваем отдельным куском с поднятым
+    тоном (QUESTION_PITCH) и склеиваем с основным текстом через короткую паузу."""
+    body, question = split_question(text)
+    if not question or QUESTION_MODE != "ask":
+        return _edge_once(text, path, voice)
+    if voice.lower().startswith("ru"):
+        question = ask_form(question)
+    d = os.path.dirname(path)
+    p1, p2 = os.path.join(d, "body.mp3"), os.path.join(d, "question.mp3")
+    w1 = _edge_once(body, p1, voice)
+    w2 = _edge_once(question, p2, voice, pitch=QUESTION_PITCH or "+0Hz", rate=QUESTION_RATE or RATE)
+    pause = 0.45
+    shift = _duration(p1) + pause
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", p1, "-i", p2, "-filter_complex",
+                    f"[0:a]apad=pad_dur={pause}[a];[a][1:a]concat=n=2:v=0:a=1[out]", "-map", "[out]",
+                    "-c:a", "libmp3lame", "-q:a", "3", path], check=True, capture_output=True)
+    LAST["question"] = f"отдельно после паузы: «{question}»" + (f", тон {QUESTION_PITCH}" if QUESTION_PITCH else "")
+    return w1 + [(st_ + shift, en + shift, w) for st_, en, w in w2]
+
+
+def tts(text, path, voice):
+    """Озвучка: бесплатные нейроголоса Microsoft Edge (edge-tts), запасной — Google (gTTS).
+    Возвращает длительность, с."""
     import time
+    errs = []
     for attempt in range(4):  # сервис Edge иногда рвёт соединение — ждём и пробуем снова, а не сразу Google
         if attempt:
             time.sleep(3 * attempt)
         try:
-            asyncio.run(edge())
-            if os.path.getsize(path) > 2000:
-                LAST["voice_engine"] = "Edge"
-                break
-            errs.append("edge: пустой файл")
+            LAST["words"] = _edge(text, path, voice)
+            LAST["voice_engine"] = "Edge"
+            break
         except Exception as e:
             errs.append(f"edge: {str(e)[:120]}")
     else:
@@ -244,17 +310,16 @@ def tts(text, path, voice):
             LAST["voice_engine"] = "Google"
         except Exception as e:
             raise RuntimeError("; ".join(errs + [f"google: {str(e)[:120]}"]))
-    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
-                       capture_output=True, text=True, check=True)
-    return float(r.stdout.strip())
+    return _duration(path)
 
 
-def make(card, prompt, hook, text="", cta="", voice="", pronounce=None, stress=False, rate="+5%"):
+def make(card, prompt, hook, text="", cta="", voice="", pronounce=None, stress=False, rate="+5%",
+         question_pitch="", question_mode="ask"):
     """card — картинка поста (bytes), prompt — описание сцены для ИИ, voice — голос диктора
     (например ru-RU-DmitryNeural; пусто — без озвучки). pronounce/stress — правки произношения
     (config → instagram.pronounce, instagram.stress_marks). Возвращает mp4 (bytes)."""
-    global SHOTS, PHRASES, RATE
-    RATE = rate
+    global SHOTS, PHRASES, RATE, QUESTION_PITCH, QUESTION_MODE, QTEXT
+    RATE, QUESTION_PITCH, QUESTION_MODE, QTEXT = rate, question_pitch, question_mode, ""
     PHRASES = []
     if not shutil.which("ffmpeg"):
         subprocess.run(["sudo", "apt-get", "install", "-y", "-qq", "ffmpeg"], check=True, capture_output=True)
@@ -276,6 +341,8 @@ def make(card, prompt, hook, text="", cta="", voice="", pronounce=None, stress=F
         if voice:
             try:  # диктор читает заголовок и текст; ролик растягиваем под озвучку
                 say = hook_say if text.lower().strip(" .!") in hook_say.lower() else f"{hook_say.rstrip(' .!?')}. {text}"
+                if QUESTION_MODE == "text":  # вопрос не озвучиваем — покажем крупно на последней сцене
+                    say, QTEXT = split_question(say.strip(" ."))
                 say = speech.prepare(speakable(say.strip(" .")), voice, pronounce, stress)
                 LAST["said"] = say
                 dur = tts(say, vo, voice)  # без повтора, если текст = заголовок
