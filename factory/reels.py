@@ -21,13 +21,14 @@ import tempfile
 
 from PIL import Image, ImageDraw
 
-from factory import images
+from factory import images, speech
 
 W, H, FPS = 1080, 1920, 30
 BASE = (3.6, 3.6, 3.5)      # длительность сцен, с (растягивается под длину озвучки)
 SHOTS = BASE
 XF = 0.35                   # длительность перехода, с
 PHRASES = []                # субтитры по словам: [[(начало, конец, слово), …], …] во времени ролика
+RATE = "+5%"                # скорость диктора (edge-tts)
 LAST = {}                   # что вошло в последний ролик: голос, музыка, кадры, обложка (для отчётов)
 # Своя фоновая музыка, если в assets/music нет треков: ритм 120 BPM + мягкие аккорды (ffmpeg, без скачиваний)
 BED = ("0.5*sin(2*PI*52*mod(t,0.5)*(1+1.5*exp(-25*mod(t,0.5))))*exp(-9*mod(t,0.5))"
@@ -74,7 +75,7 @@ def _phrases(words, delay):
         if cur and (len(cur) >= 3 or st_ + delay - cur[-1][1] > 0.35):
             out.append(cur)
             cur = []
-        cur.append((st_ + delay, en + delay, w))
+        cur.append((st_ + delay, en + delay, w.replace("\u0301", "")))  # знак ударения в субтитрах не нужен
     return out + ([cur] if cur else [])
 
 
@@ -211,9 +212,9 @@ def tts(text, path, voice):
     async def edge():
         import edge_tts
         try:  # edge-tts 7+: тайминги слов включаются явно
-            c = edge_tts.Communicate(text, voice, rate="+5%", boundary="WordBoundary")
+            c = edge_tts.Communicate(text, voice, rate=RATE, boundary="WordBoundary")
         except TypeError:
-            c = edge_tts.Communicate(text, voice, rate="+5%")
+            c = edge_tts.Communicate(text, voice, rate=RATE)
         words = []
         with open(path, "wb") as f:
             async for ch in c.stream():
@@ -245,10 +246,12 @@ def tts(text, path, voice):
     return float(r.stdout.strip())
 
 
-def make(card, prompt, hook, text="", cta="", voice=""):
+def make(card, prompt, hook, text="", cta="", voice="", pronounce=None, stress=False, rate="+5%"):
     """card — картинка поста (bytes), prompt — описание сцены для ИИ, voice — голос диктора
-    (например ru-RU-DmitryNeural; пусто — без озвучки). Возвращает mp4 (bytes)."""
-    global SHOTS, PHRASES
+    (например ru-RU-DmitryNeural; пусто — без озвучки). pronounce/stress — правки произношения
+    (config → instagram.pronounce, instagram.stress_marks). Возвращает mp4 (bytes)."""
+    global SHOTS, PHRASES, RATE
+    RATE = rate
     PHRASES = []
     if not shutil.which("ffmpeg"):
         subprocess.run(["sudo", "apt-get", "install", "-y", "-qq", "ffmpeg"], check=True, capture_output=True)
@@ -263,13 +266,16 @@ def make(card, prompt, hook, text="", cta="", voice=""):
         w, h = base.size
         shots = [base, base.crop((int(w * .15), int(h * .08), int(w * .85), int(h * .78))).resize((1024, 1024))]
         LAST["shots"] = "картинка поста"
-    hook, text, cta = clean(hook).upper(), clean(text), clean(cta)
+    hook_say = clean(hook)        # диктору — как написано (с заглавными в названиях и аббревиатурах)
+    hook, text, cta = hook_say.upper(), clean(text), clean(cta)
     with tempfile.TemporaryDirectory() as tmp:
         vo, dur = os.path.join(tmp, "voice.mp3"), 0
         if voice:
             try:  # диктор читает заголовок и текст; ролик растягиваем под озвучку
-                say = hook.capitalize() if text.lower().strip(" .!") in hook.lower() else f"{hook.capitalize()}. {text}"
-                dur = tts(speakable(say.strip(" .")), vo, voice)  # без повтора, если текст = заголовок
+                say = hook_say if text.lower().strip(" .!") in hook_say.lower() else f"{hook_say.rstrip(' .!?')}. {text}"
+                say = speech.prepare(speakable(say.strip(" .")), voice, pronounce, stress)
+                LAST["said"] = say
+                dur = tts(say, vo, voice)  # без повтора, если текст = заголовок
                 LAST["voice"] = f"{LAST.get('voice_engine')}, {dur:.0f} с"
                 PHRASES = _phrases(LAST.get("words") or [], 0.35)   # 0.35 с — задержка голоса в миксе
                 LAST["captions"] = f"по словам ({len(PHRASES)} фраз)" if PHRASES else "по фразам"

@@ -1,8 +1,8 @@
 """Instagram-агент: публикует одобренные посты в Instagram канала через Instagram Graph API.
 
-Формат (config.yaml → instagram.format): "reels" — короткий ролик из картинки (плавный зум,
-вертикально 9:16), с trial: true — пробный Reels (его показывают только неподписанным);
-"photo" — обычный пост-картинка.
+Формат (config.yaml → instagram.format): "reels" — короткий ролик (вертикально 9:16);
+"photo" — обычный пост-картинка. Пробные Reels (показ только неподписанным) — блок instagram.trials:
+каждый ролик ещё раз пробным с другим началом, и один ролик в день — 4 пробных варианта.
 
 Токен — маркер системного пользователя бизнес-портфолио (срок «Никогда»), лежит только
 в секрете GitHub INSTAGRAM_TOKEN. Картинку Instagram забирает по публичной ссылке —
@@ -28,6 +28,7 @@ from factory import state as st
 TOKEN = os.environ.get("INSTAGRAM_TOKEN", "")
 API = "https://graph.facebook.com/v23.0"
 PROBE_VIDEO = "https://uyzo.github.io/agent-factory/img/df6056da708a20b9.mp4"  # уже выложенный ролик
+RUN = {"reels": 0}  # сколько роликов собрали за этот запуск: пробный не собираем в тот же запуск (лимит 10 мин)
 
 
 def available(cfg):
@@ -141,46 +142,75 @@ def _wait(box, what, tries=15, pause=3):
     raise RuntimeError(f"Instagram слишком долго обрабатывает {what}")
 
 
+VARIANTS = {  # чем пробный вариант отличается от обычного ролика (разные первые 2 секунды, голос, длина)
+    "cover": "начало — короткая надпись с обложки вместо заголовка",
+    "male": "мужской голос и заголовок",
+    "short": "только заголовок, без текста — короткий ролик",
+    "fact": "начало — первая фраза новости, диктор быстрее",
+}
+
+
+def variant_args(cfg, draft, variant=None):
+    """Аргументы для reels.make: обычный ролик или пробный вариант (см. VARIANTS)."""
+    ig_cfg = cfg["instagram"]
+    title = re.sub(r"^\W+", "", draft.get("title", "")).strip()
+    text = draft.get("ru_text") or (draft.get("cover") or [""])[-1]
+    a = dict(hook=title, text=text, cta=ig_cfg.get("reel_cta", ""), voice=ig_cfg.get("voice", ""),
+             pronounce=ig_cfg.get("pronounce") or {}, stress=bool(ig_cfg.get("stress_marks")), rate="+5%")
+    cover = ((draft.get("cover") or ["", ""])[-1] or "").strip()
+    if variant == "cover" and cover:
+        a["hook"] = cover.capitalize()
+    elif variant in ("male", "cover"):  # без обложки «cover» = другой голос
+        a["voice"] = (ig_cfg.get("trials") or {}).get("alt_voice", "ru-RU-DmitryNeural") if a["voice"] else ""
+    elif variant == "short":
+        a["text"] = ""
+    elif variant == "fact" and text:
+        first = re.split(r"(?<=[.!?])\s", text)[0].strip(" .")
+        a["hook"], a["text"], a["rate"] = first[:90], title, "+12%"
+    return a
+
+
+def build_reel(cfg, s, draft, photo, variant=None):
+    """Собирает ролик и кладёт его по публичной ссылке. → (url, вид, что вошло, кадр обложки, мс)."""
+    RUN["reels"] += 1
+    card = hosting._bytes(photo)
+    video, cover_ms, made, kind_v = None, None, {}, "v2"
+    if draft.get("image_prompt"):
+        try:  # v3: три сцены, переходы, текст по словам (импорт здесь: сбой модуля не трогает остальное)
+            from factory import reels
+            video = reels.make(card, draft["image_prompt"], **variant_args(cfg, draft, variant))
+            kind_v, made = "v3", dict(reels.LAST)
+            cover_ms = made.get("cover_ms")
+        except Exception as e:
+            st.event(s, "publisher", f"ролик v3 не собрался, делаю простой: {str(e)[:160]}")
+    if not video:
+        a = variant_args(cfg, draft, variant)
+        video = reel_video(card, a["hook"], a["cta"])
+    url = hosting.publish_file(video, "mp4")
+    if not url:
+        raise RuntimeError("не удалось выложить ролик по публичной ссылке")
+    return url, kind_v, made, cover_ms
+
+
+def _container(acc, url, text, cover_ms, trial=None):
+    params = dict(media_type="REELS", video_url=url, caption=text, share_to_feed="true")
+    if cover_ms:  # обложка в ленте — кадр с полным заголовком, а не первый кадр со вспышкой
+        params["thumb_offset"] = str(cover_ms)
+    if trial:  # пробный Reels: видят только неподписанные; MANUAL — подписчикам сам не уйдёт
+        params["trial_params"] = json.dumps({"graduation_strategy": trial})
+    return _call("POST", f"{acc}/media", **params)["id"]
+
+
 def publish(cfg, s, draft, photo):
     """Публикует пост (Reels или фото — по config). Возвращает ссылку на пост."""
     ig_cfg = cfg["instagram"]
     acc, text = ig_cfg["account_id"], caption(draft["text"], cfg)
-    kind = "photo"
+    kind, made = "photo", {}
     if ig_cfg.get("format") == "reels":
         try:
-            card = hosting._bytes(photo)
-            hook = re.sub(r"^\W+", "", draft.get("title", "")).strip()
-            video, cover_ms, made = None, None, {}
-            if draft.get("image_prompt"):
-                try:  # v3: три сцены, переходы, текст по словам (импорт здесь: сбой модуля не трогает остальное)
-                    from factory import reels
-                    video = reels.make(card, draft["image_prompt"], hook,
-                                       draft.get("ru_text") or (draft.get("cover") or [""])[-1],
-                                       ig_cfg.get("reel_cta", ""), ig_cfg.get("voice", ""))
-                    kind_v, made = "v3", dict(reels.LAST)
-                    cover_ms = made.get("cover_ms")
-                except Exception as e:
-                    st.event(s, "publisher", f"ролик v3 не собрался, делаю простой: {str(e)[:160]}")
-            if not video:
-                video, kind_v = reel_video(card, hook, ig_cfg.get("reel_cta", "")), "v2"
-            url = hosting.publish_file(video, "mp4")
-            if not url:
-                raise RuntimeError("не удалось выложить ролик по публичной ссылке")
-            params = dict(media_type="REELS", video_url=url, caption=text, share_to_feed="true")
-            if cover_ms:  # обложка в ленте — кадр с полным заголовком, а не первый кадр со вспышкой
-                params["thumb_offset"] = str(cover_ms)
-            if ig_cfg.get("trial"):
-                params["trial_params"] = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
-            try:
-                box = _call("POST", f"{acc}/media", **params)["id"]
-                kind = ("trial reel" if ig_cfg.get("trial") else "reel") + " " + kind_v
-            except RuntimeError as e:
-                if not params.pop("trial_params", None):
-                    raise
-                s.setdefault("ig", {})["trial_error"] = str(e)[:300]  # причину видно в state и в отчёте
-                st.event(s, "publisher", f"пробный Reels не принят: {str(e)[:160]}")
-                box = _call("POST", f"{acc}/media", **params)["id"]
-                kind = "reel " + kind_v
+            url, kind_v, made, cover_ms = build_reel(cfg, s, draft, photo)
+            box = _container(acc, url, text, cover_ms)
+            kind = "reel " + kind_v
             _wait(box, "ролик", tries=40, pause=5)
         except Exception as e:  # не вышло с роликом — публикуем картинкой, пост не теряем
             print(f"[warn] Reels не получился: {e} — публикую фото")
@@ -198,11 +228,116 @@ def publish(cfg, s, draft, photo):
     if kind != "photo":
         draft["ig"]["video_url"] = url
         if made:
-            draft["ig"]["made"] = {k: made.get(k) for k in ("voice", "music", "shots")}
+            draft["ig"]["made"] = {k: made.get(k) for k in ("voice", "music", "shots", "said")}
+        plan_trials(cfg, s, draft, ["cover"], gap_min=(ig_cfg.get("trials") or {}).get("copy_gap_minutes", 20))
     ig = s.setdefault("ig", {})
     ig["posts"] = ig.get("posts", 0) + 1
     st.event(s, "publisher", f"опубликовал в Instagram ({kind}): {draft.get('title', '')}")
     return link
+
+
+# ---------- пробные Reels: каждый ролик ещё раз пробным + один ролик в день — 4 пробных варианта ----------
+
+def trial_cfg(cfg):
+    t = cfg.get("instagram", {}).get("trials") or {}
+    return t if t.get("enabled") else None
+
+
+def trials_allowed(cfg, s):
+    """Пробные Reels включены и Instagram их принимает (иначе ждём новой проверки раз в сутки)."""
+    if not trial_cfg(cfg):
+        return False
+    t = s.get("ig", {}).get("trial_status") or {}
+    return t.get("ok") is not False or time.time() > t.get("retry_at", 0)
+
+
+def plan_trials(cfg, s, draft, variants, gap_min=20, step_min=0):
+    """Ставит пробные варианты в очередь: первый через gap_min минут, следующие — через step_min."""
+    t = trial_cfg(cfg)
+    if not t or not trials_allowed(cfg, s) or (variants == ["cover"] and not t.get("copy_each", True)):
+        return 0
+    q = s.setdefault("ig", {}).setdefault("trial_queue", [])
+    now = time.time()
+    for i, v in enumerate(variants):
+        q.append({"draft": draft["id"], "variant": v, "due": now + 60 * (gap_min + i * step_min),
+                  "test": len(variants) > 1})
+    return len(variants)
+
+
+def take_as_test(cfg, s, draft, topic_ok):
+    """Один ролик в день — только пробными Reels, 4 разных варианта с паузой test_gap_minutes.
+    Берём лёгкую/вечную тему (topic_ok) или любую после test_fallback_hour. → True, если взяли."""
+    t = trial_cfg(cfg)
+    if not t or not trials_allowed(cfg, s) or not draft.get("photo") or not draft.get("image_prompt"):
+        return False
+    day = st.day(s)
+    hour = st.local_hour()
+    if day.get("ig_tests", 0) >= t.get("test_per_day", 1) or hour > t.get("test_last_hour", 17):
+        return False
+    if not (topic_ok or hour >= t.get("test_fallback_hour", 14)):
+        return False
+    names = list(VARIANTS)[: max(1, min(4, t.get("test_variants", 4)))]
+    plan_trials(cfg, s, draft, names, gap_min=0, step_min=t.get("test_gap_minutes", 90))
+    st.bump(s, "ig_tests")
+    draft["ig_test"] = {"variants": names, "ts": time.time()}
+    st.event(s, "publisher", f"ролик дня для теста: {len(names)} пробных варианта — {draft.get('title', '')}")
+    return True
+
+
+def _trial_error(cfg, s, e):
+    msg = str(e)[:300]
+    ts = s.setdefault("ig", {}).setdefault("trial_status", {})
+    if "(код 10)" in msg or "permission" in msg.lower():  # нет права у приложения — ждём сутки
+        ts.update(ok=False, error=msg, checked=time.time(), retry_at=time.time() + 86400)
+        s["ig"]["trial_queue"] = []
+    st.event(s, "publisher", f"пробный Reels не принят: {msg[:160]}")
+
+
+def process_trials(cfg, s):
+    """Один пробный ролик за запуск (сборка видео занимает пару минут). → True, если что-то выложили."""
+    q = s.get("ig", {}).get("trial_queue") or []
+    t = trial_cfg(cfg)
+    if not q or not t or not available(cfg):
+        return False
+    now = time.time()
+    drafts = s.get("drafts", {})
+    max_age = t.get("max_age_hours", 12) * 3600
+    q[:] = [j for j in q if j["draft"] in drafts and now - drafts[j["draft"]].get("published", now) < max_age]
+    due = sorted((j for j in q if j["due"] <= now), key=lambda j: j["due"])
+    if not due or not trials_allowed(cfg, s) or RUN["reels"]:
+        return False
+    job = due[0]
+    q.remove(job)
+    draft = drafts[job["draft"]]
+    acc = cfg["instagram"]["account_id"]
+    try:
+        url, kind_v, made, cover_ms = build_reel(cfg, s, draft, draft["photo"], job["variant"])
+        box = _container(acc, url, caption(draft["text"], cfg), cover_ms, trial=t.get("graduation", "MANUAL"))
+        _wait(box, "пробный ролик", tries=40, pause=5)
+        media_id = _call("POST", f"{acc}/media_publish", creation_id=box)["id"]
+    except Exception as e:
+        _trial_error(cfg, s, e)
+        return False
+    link = _call("GET", media_id, fields="permalink").get("permalink", "")
+    s["ig"].setdefault("trial_status", {}).update(ok=True, checked=now, error="")
+    draft.setdefault("ig_trials", []).append({"id": media_id, "link": link, "ts": time.time(), "variant": job["variant"],
+                                              "test": job.get("test", False), "video_url": url,
+                                              "said": (made or {}).get("said")})
+    st.bump(s, "ig_trials")
+    st.event(s, "publisher", f"пробный Reels ({VARIANTS.get(job['variant'], job['variant'])}): {draft.get('title', '')}")
+    return True
+
+
+def _insights(m):
+    base = "views,reach,likes,shares,saved"
+    for metric in (base + ",ig_reels_avg_watch_time", base):  # среднее время просмотра (мс) — досматривают ли
+        try:
+            data = _call("GET", f"{m['id']}/insights", metric=metric)["data"]
+            m["stats"] = {x["name"]: (x.get("values") or [{}])[0].get("value", 0) for x in data}
+            m.pop("stats_error", None)
+            return
+        except Exception as e:
+            m["stats_error"] = str(e)[:160]
 
 
 def track(cfg, s):
@@ -220,37 +355,23 @@ def track(cfg, s):
     for k in sorted(hist)[:-120]:
         del hist[k]
 
-    # разовая проверка пробных Reels: создаём контейнеры (НЕ публикуем — неопубликованные
-    # Instagram сам удаляет через сутки) в двух вариантах и записываем ответ как есть
-    if not ig.get("trial_probe"):
+    # пробные Reels: проверяем раз в сутки, пока Instagram отвечает «нет разрешения» (код 10).
+    # Контейнер НЕ публикуем — неопубликованные Instagram сам удаляет через сутки.
+    ts = ig.setdefault("trial_status", {})
+    if trial_cfg(cfg) and ts.get("ok") is not True and time.time() > ts.get("retry_at", 0):
         url = next((m["ig"].get("video_url") for m in s.get("drafts", {}).values()
                     if (m.get("ig") or {}).get("video_url")), None) or PROBE_VIDEO
-        res = {}
-        for name, extra in (("feed_true", {"share_to_feed": "true"}), ("feed_false", {"share_to_feed": "false"}),
-                            ("manual", {"share_to_feed": "false", "grad": "MANUAL"})):
-            grad = extra.pop("grad", "SS_PERFORMANCE")
-            try:
-                box = _call("POST", f"{cfg['instagram']['account_id']}/media", media_type="REELS", video_url=url,
-                            caption="test", trial_params=json.dumps({"graduation_strategy": grad}), **extra)
-                res[name] = "ok " + box.get("id", "")
-            except Exception as e:
-                res[name] = str(e)[:300]
-        ig["trial_probe"] = res
-        st.event(s, "publisher", f"проверка пробных Reels: {res}")
+        try:
+            box = _container(cfg["instagram"]["account_id"], url, "test", None,
+                             trial=trial_cfg(cfg).get("graduation", "MANUAL"))
+            ts.update(ok=True, checked=time.time(), error="", probe=box)
+            st.event(s, "publisher", "проверка: пробные Reels через API разрешены")
+        except Exception as e:
+            ts.update(ok=False, checked=time.time(), error=str(e)[:300], retry_at=time.time() + 86400)
+            st.event(s, "publisher", f"проверка пробных Reels: {str(e)[:160]}")
 
     # просмотры и охват роликов за последние 7 дней — чтобы сравнивать форматы цифрами
     for d in s.get("drafts", {}).values():
-        m = d.get("ig") or {}
-        if not m.get("id") or time.time() - m.get("ts", 0) > 7 * 86400:
-            continue
-        base = "views,reach,likes,shares,saved"
-        # у роликов ещё и среднее время просмотра (мс): по нему видно, досматривают ли
-        extra = ",ig_reels_avg_watch_time" if "reel" in (m.get("kind") or "") else ""
-        for metric in ([base + extra, base] if extra else [base]):
-            try:
-                data = _call("GET", f"{m['id']}/insights", metric=metric)["data"]
-                m["stats"] = {x["name"]: (x.get("values") or [{}])[0].get("value", 0) for x in data}
-                m.pop("stats_error", None)
-                break
-            except Exception as e:
-                m["stats_error"] = str(e)[:160]
+        for m in [d.get("ig") or {}] + (d.get("ig_trials") or []):
+            if m.get("id") and time.time() - m.get("ts", 0) <= 7 * 86400:
+                _insights(m)

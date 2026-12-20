@@ -13,7 +13,7 @@ import time
 import requests
 import yaml
 
-from factory import analyst, crosspost, growth, hosting, images, instagram, invites, llm, metrics, office
+from factory import analyst, crosspost, growth, hosting, igselect, images, instagram, invites, llm, metrics, office
 from factory import state as st
 from factory import telegram as tg
 try:  # 🎬 Студия сериалов; её поломка не должна останавливать новости
@@ -351,13 +351,28 @@ def community_tip(cfg, s, draft, msg_id):
 
 
 def auto_instagram(cfg, s, draft, photo):
-    """Автопостинг: сразу после Telegram — в Instagram (не больше max_per_day в сутки)."""
+    """Автопостинг: сразу после Telegram — в Instagram, если пост проходит отбор (factory/igselect.py)."""
     ig = cfg.get("instagram", {})
-    if not (ig.get("auto") and instagram.available(cfg) and photo) or draft.get("pin") \
-            or draft.get("rubric") in ig.get("skip_rubrics", []) or draft.get("score", 10) < ig.get("min_score", 0):
+    if not (ig.get("auto") and instagram.available(cfg) and photo):
         return
-    if st.day(s).get("ig_posts", 0) >= ig.get("max_per_day", 6):
-        return  # лимит на сегодня — остальное можно отправить кнопкой
+    ok, why = igselect.decide(cfg, s, draft)
+    igselect.stamp(draft, ok, why)
+    if not ok:
+        st.event(s, "publisher", f"в Instagram не беру: {why} — {draft.get('title', '')}"[:200])
+        return
+    draft["photo"] = draft.get("photo") or photo
+    topic_ok = draft.get("topic") in (ig.get("trials") or {}).get("test_topics", []) or \
+        draft.get("rubric") in igselect._cfg(cfg)[0]["priority_rubrics"]
+    if instagram.take_as_test(cfg, s, draft, topic_ok):  # ролик дня: только 4 пробных варианта
+        st.bump(s, "ig_posts")
+        if draft.get("admin_msg_id"):
+            tg.set_buttons(dchat(draft), draft["admin_msg_id"],
+                           status_button("✅ Опубликовано · 🧪 Instagram: 4 пробных варианта в течение дня"))
+        return
+    ig_publish(cfg, s, draft, photo)
+
+
+def ig_publish(cfg, s, draft, photo):
     try:
         link = instagram.publish(cfg, s, draft, photo)
         st.bump(s, "ig_posts")
@@ -366,10 +381,23 @@ def auto_instagram(cfg, s, draft, photo):
                            status_button("✅ Опубликовано") + [[{"text": "📸 В Instagram — открыть", "url": link}]]
                            if link else status_button("✅ Опубликовано · 📸 в Instagram"))
     except Exception as e:
+        draft["ig_tried"] = True  # при доборе этот пост больше не пробуем
         report_error(s, RuntimeError(f"Instagram: {e}"))
         return
     for e in crosspost.publish(cfg, s, draft):  # тот же ролик — в Threads и YouTube Shorts
         report_error(s, e)
+
+
+def instagram_extra(cfg, s):
+    """Каждый запуск: добор до min_per_day к вечеру и один пробный Reels из очереди."""
+    if not (cfg.get("instagram", {}).get("auto") and instagram.available(cfg)):
+        return
+    d = igselect.topup_candidate(cfg, s)
+    if d:
+        igselect.stamp(d, True, "добор до " + str(cfg["instagram"].get("min_per_day", 5)) + " в день")
+        st.event(s, "publisher", f"добираю в Instagram: {d.get('title', '')}")
+        ig_publish(cfg, s, d, d["photo"])
+    instagram.process_trials(cfg, s)
 
 
 def handle_updates(states, cfgs):
@@ -610,7 +638,7 @@ def handle_update(upd, bot, states, cfgs):
 
 def reel_preview(cfg, s):
     """Собирает ролик v3 из последнего опубликованного поста и шлёт его в «Руководитель» (не в Instagram)."""
-    s["reel_preview"] = 7  # один раз на версию, даже если не вышло — без бесконечных повторов
+    s["reel_preview"] = 8  # один раз на версию, даже если не вышло — без бесконечных повторов
     skip = cfg["instagram"].get("skip_rubrics", [])  # берём пост, который реально ушёл бы в Instagram
     d = max((x for x in s.get("drafts", {}).values() if x.get("status") == "published" and x.get("photo")
              and x.get("rubric") not in skip and not x.get("pin")),
@@ -620,13 +648,11 @@ def reel_preview(cfg, s):
     from factory import reels
     prompt = d.get("image_prompt") or f"Photorealistic news illustration about: {d.get('title', '')}, Uzbekistan"
     try:
-        video = reels.make(hosting._bytes(d["photo"]), prompt, d.get("title", ""),
-                           d.get("ru_text") or (d.get("cover") or [""])[-1], cfg["instagram"].get("reel_cta", ""),
-                           cfg["instagram"].get("voice", ""))
+        video = reels.make(hosting._bytes(d["photo"]), prompt, **instagram.variant_args(cfg, d))
         m = reels.LAST
         tg.send_video(room("manager"), video,
                       f"🎬 Пробный ролик для Instagram (не опубликован): {tg.esc(d.get('title', ''))}\n"
-                      f"🔊 Голос: {tg.esc(str(m.get('voice', 'выключен')))}\n🎵 Музыка: {tg.esc(str(m.get('music')))}\n"
+                      f"🔊 Голос: {tg.esc(str(m.get('voice', 'выключен')))}\n🗣 Диктор читает: {tg.esc(str(m.get('said', ''))[:300])}\n🎵 Музыка: {tg.esc(str(m.get('music')))}\n"
                       f"🖼 Кадры: {tg.esc(str(m.get('shots')))}\n💬 Субтитры: {tg.esc(str(m.get('captions', 'по фразам')))}\n<i>Звук в Telegram включается нажатием на видео.</i>")
     except Exception as e:
         tg.send(room("errors"), tg.esc(redact(f"Пробный ролик v3 не собрался: {e}"))[:500])
@@ -636,7 +662,7 @@ def run_agents(dept, cfg, s):
     """Агент роста (раз в неделю / /growth), недельный отчёт (/report) и итог дня (вечером / /day)."""
     cost = st.month_cost(s)
     jobs = []
-    if HUB and ("reelpreview" in FORCED or s.get("reel_preview") != 7):  # пробный ролик v3 — только в редакцию
+    if HUB and ("reelpreview" in FORCED or s.get("reel_preview") != 8):  # пробный ролик v3 — только в редакцию
         jobs.append(("publisher", lambda: reel_preview(cfg, s)))
     g = cfg.get("growth", {})
     if g.get("enabled"):
@@ -716,6 +742,10 @@ def run_department(dept, cfg, s, force):
     expire_stale(cfg, s)
     try:
         publish_due(dept, cfg, s)
+    except Exception as e:
+        report_error(s, e)
+    try:
+        instagram_extra(cfg, s)
     except Exception as e:
         report_error(s, e)
     due = time.time() - s.get("last_collect", 0) >= cfg["collect_every_hours"] * 3600
