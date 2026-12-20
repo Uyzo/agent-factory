@@ -313,12 +313,12 @@
    "views": 101
   },
   "2026-12-20": {
-   "community_tips": 1,
+   "community_tips": 2,
    "drafts": 7,
    "ig_posts": 3,
    "left": 1,
    "members": 84,
-   "published": 3,
+   "published": 5,
    "rejected": 1,
    "views": 71
   }
@@ -1682,8 +1682,9 @@
    "title": "🛂 Оман: безвиз для узбекистанцев до 30 дней за поездку"
   },
   "b81f2a48c500": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 330,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 334,
+   "channel_msg_id": 92,
    "cover": [
     "AVTOBUSLAR GOOGLE MAPS'DA",
     "АВТОБУСЫ В GOOGLE MAPS"
@@ -1693,9 +1694,10 @@
    "image_prompt": "A young foreign tourist standing on a sunny Tashkent street holding a phone with a map open, a city bus waiting at a stop behind them. Bright daytime lighting, warm spring weather, wide-angle urban composition with the main subject in the upper two thirds of the frame.",
    "link": "https://www.gazeta.uz/ru/2026/12/20/google-maps/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAUprJ7yREVCQGy8IQNY7k6D6BednOQAC4SZrG2qOQUkKpx4wz17hYwEAAwIAA3kAAz0E",
+   "published": 1797766363.546555,
    "ru_text": "Маршруты общественного транспорта по всему Узбекистану добавят в Google Maps. Уже сейчас можно построить путь на автобусе, а с января начнут показывать, где автобус находится в реальном времени. Метро пока не отображается.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🚌 Avtobus marshrutlari endi Google Maps'da ko'rinadi</b>\nO'zbekiston bo'ylab jamoat transporti marshrutlari Google Maps'ga qo'shiladi. Hozircha avtobus va Xorazmda troleybus yo'nalishlarini ko'rish mumkin, yanvardan esa avtobuslarning joriy joylashuvi ham ko'rinadi. Metro hali yo'q.\n\n🇷🇺 <b>🚌 Автобусы по всей стране появятся в Google Maps</b>\nМаршруты общественного транспорта по всему Узбекистану добавят в Google Maps. Уже сейчас можно построить путь на автобусе, а с января начнут показывать, где автобус находится в реальном времени. Метро пока не отображается.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/20/google-maps/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🚌 Автобусы по всей стране появятся в Google Maps"
   },
@@ -2128,8 +2130,9 @@
    "title": "🎒 Каникулы сдвинули: с 21 декабря по 17 января"
   },
   "e373e694338c": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 331,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 332,
+   "channel_msg_id": 91,
    "cover": [
     "150 NAFAR HOSTELGA JOYLANDI",
     "150 УЗБЕКИСТАНЦЕВ В ХОСТЕЛЕ"
@@ -2139,9 +2142,10 @@
    "image_prompt": "A group of migrant construction workers with small bags stands calmly near the entrance of a modest hostel building, with a tall construction crane and snowy Moscow buildings softly visible behind them at dusk. Cold winter evening light with warm window glows, wide composition with the main figures in the upper two-thirds of the frame, faces not clearly visible, no text, no logos.",
    "link": "https://kun.uz/news/2026/12/20/moskvada-kochada-qolgan-150-nafar-ozbekistonlik-migrant-hostelga-joylashtirildi-65669",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAUtrJ7ySoZhKrVnCYEhvoCqxHgzXwwAC4iZrG2qOQUliQuz7zs9qpgEAAwIAA3kAAz0E",
+   "published": 1797766361.7592444,
    "ru_text": "Рабочих Ant Yapı в Москве не пускали в хостел. 17 декабря 150 узбекистанцев поселили после вмешательства представительства агентства миграции.",
    "score": 7,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🏠 Moskvada 150 nafar özbekistonlik hostelga joylashtirildi</b>\nMoskvadagi Ant Yapı obyektida ishlaydigan 150 o‘zbekistonlik 17-dekabr kuni hostelga joylashtirildi. Sabab: vaqtincha ro‘yxat hujjatlari kechikkan edi.\n\n🇷🇺 <b>🏠 В Москве 150 узбекистанцев поселили в хостел</b>\nРабочих Ant Yapı в Москве не пускали в хостел. 17 декабря 150 узбекистанцев поселили после вмешательства представительства агентства миграции.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/20/moskvada-kochada-qolgan-150-nafar-ozbekistonlik-migrant-hostelga-joylashtirildi-65669\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🏠 В Москве 150 узбекистанцев поселили в хостел"
   },
@@ -2727,21 +2731,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
@@ -4226,6 +4215,21 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏠 В Москве 150 узбекистанцев поселили в хостел",
    "ts": 1797766291
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏠 В Москве 150 узбекистанцев поселили в хостел",
+   "ts": 1797766362
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚌 Автобусы по всей стране появятся в Google Maps",
+   "ts": 1797766364
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: 🚌 Автобусы по всей стране появятся в Google Maps",
+   "ts": 1797766364
   }
  ],
  "goals": {
@@ -5435,6 +5439,22 @@
    "score": 8,
    "title": "🔌 Электромобили могут подешеветь: готовят льготы",
    "ts": 1797754961.307435
+  },
+  {
+   "id": "e373e694338c",
+   "msg_id": 91,
+   "rubric": null,
+   "score": 7,
+   "title": "🏠 В Москве 150 узбекистанцев поселили в хостел",
+   "ts": 1797766361.759248
+  },
+  {
+   "id": "b81f2a48c500",
+   "msg_id": 92,
+   "rubric": null,
+   "score": 8,
+   "title": "🚌 Автобусы по всей стране появятся в Google Maps",
+   "ts": 1797766363.5465586
   }
  ],
  "posts_stats": {
