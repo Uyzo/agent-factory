@@ -189,14 +189,15 @@
  "cfg": {
   "auto_publish": false,
   "channel": "@uz_life_today",
-  "collect_every_hours": 3,
+  "collect_every_hours": 1,
   "daily_hour": 21,
+  "draft_ttl_hours": 6,
   "goals": {
+   "err_pct": 35,
    "new_per_day": 10,
    "posts_per_day": 3,
    "subscribers": 1000,
-   "subscribers_by": "2027-03-31",
-   "views_per_post": 150
+   "subscribers_by": "2027-03-31"
   },
   "growth": {
    "every_days": 3,
@@ -204,14 +205,19 @@
    "per_week": 5
   },
   "instagram": true,
-  "max_drafts_per_run": 3,
-  "min_score": 7,
+  "max_drafts_per_run": 2,
+  "min_score": 8,
   "models": {
    "scorer_model": "claude-haiku-5-5",
    "writer_effort": "medium",
-   "writer_model": "claude-haiku-5-5"
+   "writer_model": "claude-sonnet-5-5"
   },
   "name": "Новости UZ",
+  "queue": {
+   "enabled": true,
+   "gap_minutes": 45,
+   "urgent_score": 10
+  },
   "rubrics": [
    {
     "credit": "✈️ Больше об авиации — @Tashkent_SkyNews",
@@ -221,6 +227,25 @@
      "fri"
     ],
     "name": "Авиация"
+   },
+   {
+    "credit": "",
+    "days": [
+     "tue",
+     "thu",
+     "sat"
+    ],
+    "name": "Что изменится"
+   },
+   {
+    "credit": "",
+    "days": [
+     "mon",
+     "wed",
+     "fri",
+     "sun"
+    ],
+    "name": "Регионы"
    }
   ],
   "schedule": {
@@ -247,10 +272,14 @@
   "sources": 9
  },
  "channel_id": "-1002557441427",
+ "content_mix": {
+  "perf": {},
+  "week": {}
+ },
  "costs": {
   "2026-12": {
-   "calls": 221,
-   "usd": 0.613756
+   "calls": 223,
+   "usd": 0.624063
   }
  },
  "daily": {
@@ -314,7 +343,8 @@
   },
   "2026-12-20": {
    "community_tips": 2,
-   "drafts": 7,
+   "drafts": 8,
+   "expired": 37,
    "ig_posts": 3,
    "left": 2,
    "members": 83,
@@ -356,7 +386,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAQJrJOhtRRamLBLL_SQXilGkai7zpQAC2yBrGztwKEky-iYXbV-ldwEAAwIAA3kAAz0E",
    "ru_text": "Узгидромет предупредил о лавинах 19 и 20 декабря в горах Бостанлыка, Ахангарана и Паркента из-за осадков. Едете в горы — будьте осторожны.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⚡️ 19–20 dekabrda tog'larda ko'chki xavfi</b>\nUzgidromet 19–20 dekabrda yog'ingarchilik sababli Bo'stonliq, Ohangaron va Parkent tog'larida ko'chki xavfi borligini aytdi. Ehtiyot bo'ling!\n\n🇷🇺 <b>⚡️ 19–20 декабря в горах возможны лавины</b>\nУзгидромет предупредил о лавинах 19 и 20 декабря в горах Бостанлыка, Ахангарана и Паркента из-за осадков. Едете в горы — будьте осторожны.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-gorakh-tashkentskoy-oblasti-na-vykhodnykh-vozmozhen-skhod-lavin/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "⚡️ 19–20 декабря в горах возможны лавины"
   },
@@ -466,7 +496,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACASxrJkDtOXrm2cFvbSuVfhl61H0pfwACwSxrG2qOMUmcjtP2q40suAEAAwIAA3kAAz0E",
    "ru_text": "Служба безопасности движения Навоийской области просит водителей быть осторожнее. Из-за снегопада на перевале Коракарга возможна гололедица. Снизьте скорость и проверьте шины перед поездкой.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌨 Navoiy yo'llarida muzlik xavfi — ehtiyot bo'ling</b>\nNavoiy viloyati YHXBB haydovchilarni yo'lda ehtiyotkor bo'lishga chaqirdi. Qorli ob-havo tufayli Korakarga dovonida muzlik paydo bo'lishi mumkin. Tezlikni kamaytiring va shinalaringizni qishki yo'lga yaroqliligini tekshiring.\n\n🇷🇺 <b>🌨 На дорогах Навои может появиться гололедёд</b>\nСлужба безопасности движения Навоийской области просит водителей быть осторожнее. Из-за снегопада на перевале Коракарга возможна гололедица. Снизьте скорость и проверьте шины перед поездкой.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/uzbekistantsev-predupredili-o-vozmozhnoy-gololeditse-na-dorogakh-navoiyskoy-oblasti-video/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🌨 На дорогах Навои может появиться гололедёд"
   },
@@ -502,7 +532,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAR1rJeWnJx18QilZh9a8XRKHZcjHSwACuyhrG2qOMUlo1X1k9rgoUQEAAwIAA3kAAz0E",
    "ru_text": "ЦБ разрешил банкам давать таксистам, водителям пассажирских перевозок и курьерам отсрочку по автокредитам, если доходы упали. Долг не отменяют, платежи просто переносятся, а срок кредита продлевается на один-три месяца.",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚕 Taksi va kuryerlarga zimnij kredit ta'tili beriladi</b>\nMarkaziy bank taksi, yo'lovchi tashish va kuryer xizmatidagi qarzdorlarga vaqtincha to'lovni kechiktirish imkonini beradi. Ta'til to'lovlarni yo'q qilmaydi, faqat kredit muddatini uzaytiradi: bir, ikki yoki uch oyga.\n\n🇷🇺 <b>🚕 Таксистам и курьерам дадут зимние кредитные каникулы</b>\nЦБ разрешил банкам давать таксистам, водителям пассажирских перевозок и курьерам отсрочку по автокредитам, если доходы упали. Долг не отменяют, платежи просто переносятся, а срок кредита продлевается на один-три месяца.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/18/loan-payment-holiday/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🚕 Таксистам и курьерам дадут зимние кредитные каникулы"
   },
@@ -663,7 +693,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgAD9msklANQYRdT2DOvbB1fqPojyH76AAKSJ2sbO3AgSYQCOmUjAAEDiQEAAwIAA3kAAz0E",
    "ru_text": "Бизнес сможет сам выбирать стандарт или писать свой, главное — безопасность товара. Обязательную проверку приборов сократят с 289 категорий до 87.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>📋 Standart buzgani uchun jarima bekor qilinadi</b>\nBiznes standartni o'zi tanlaydi yoki o'zinikini yozadi, xavfsizlik talabi qoladi. Tekshiriladigan o'lchov asboblari 289 tadan 87 taga kamayadi.\n\n🇷🇺 <b>📋 Штрафы за стандарты отменят, проверок станет меньше</b>\nБизнес сможет сам выбирать стандарт или писать свой, главное — безопасность товара. Обязательную проверку приборов сократят с 289 категорий до 87.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/17/standards-amendments/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "📋 Штрафы за стандарты отменят, проверок станет меньше"
   },
@@ -681,13 +711,12 @@
   "28374645b031": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 121,
-   "admin_photo_msg": 120,
    "created": 1797254208.376481,
    "id": "28374645b031",
    "link": "https://www.spot.uz/ru/2026/12/14/electricity-limits/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADGGshYhTQnDD6UQS6ZVEZF71xGYVAAAKqJ2sbBl0BSU4pLh09tW8dAQADAgADeQADPQQ",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⚡ Elektr o‘chishi: rejali va avariya cheklovlari — vazir izohi</b>\nEnergetika vaziri Sherzod Xodjayev Uzbekistonda elektr o‘chishi avariya tufayli emas, balki rejali cheklovlar sababli ham bo‘lishini aytdi. Har bir viloyatga soatlik iste’mol limiti belgilangan, unga rioya qilish energotizim barqarorligi uchun zarur. Qayta ulanish 8–10 soatgacha cho‘zilishi mumkin.\n💬 <i>Demak, bu ‘tasodifiy’ emas ekan-da 😅 Sizning hududingizda tez-tez o‘chadimi?</i>\n\n🇷🇺 <b>⚡ Отключения света: плановые и аварийные — что сказал министр</b>\nМинистр энергетики Шерзод Ходжаев заявил, что в Узбекистане бывают не только аварийные, но и плановые отключения света. Для каждой области установлен почасовой лимит потребления, его нельзя превышать. Восстановление света в горах или там, где нужна спецтехника, может занять 8–10 часов.\n💬 <i>Значит, это не просто совпадение, что свет гаснет в один и тот же час 😅 А у вас как часто пропадает?</i>\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/14/electricity-limits/\">Manba / Источник: Spot.uz</a>\n📲 @tashkent_life_today",
    "title": "⚡ Отключения света: плановые и аварийные — что сказал министр"
   },
@@ -733,7 +762,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAS5rJmshNzk7sxR6Xy00ZJKJC0gpZwACdilrG2qOOUnHwWH3IL70SAEAAwIAA3kAAz0E",
    "ru_text": "С 1 января 2027 года в Самарканде и Ургенче появятся комбинированные тарифы «трамвай – автобус» и «троллейбус – автобус». Сколько стоит проезд и условия пересадок пока не объявили.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚌 Samarqand va Urganchda transport tarifi o'zgaradi</b>\n2027-yil 1-yanvardan Samarqand va Urganchda trамvay-avtobus hamda troleybus-avtobus uchun foydali kombinatsiyalangan tarif rejalari joriy etiladi. Narxlar va o'tish shartlari hujjatda ko'rsatilmagan.\n\n🇷🇺 <b>🚌 В Самарканде и Ургенче меняют тарифы на транспорт</b>\nС 1 января 2027 года в Самарканде и Ургенче появятся комбинированные тарифы «трамвай – автобус» и «троллейбус – автобус». Сколько стоит проезд и условия пересадок пока не объявили.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-dvukh-gorodakh-uzbekistana-obnovyat-tarify-dlya-obshchestvennogo-transporta/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🚌 В Самарканде и Ургенче меняют тарифы на транспорт"
   },
@@ -751,7 +780,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACARlrJWqHS39QH_Qe5_wonPvs_BMU3QAC_CNrGztwKElFbZ1vtvnKrQEAAwIAA3kAAz0E",
    "ru_text": "Для студентов пустят доп. поезд Ташкент — Ургенч. Выезд 19 декабря в 17:54, обратно 20 декабря в 12:47. Билеты в кассах и на eticket.railway.uz",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚆 Talabalar uchun qo‘shimcha poyezd: 19-dekabr</b>\nTalabalar uchun Toshkent — Urganch qo‘shimcha poyezdi. Jo‘nash 19-dekabr, soat 17:54, Shimoliy vokzaldan. Chiptalar kassada va eticket.railway.uz da.\n\n🇷🇺 <b>🚆 Доп. поезд для студентов: Ташкент — Ургенч</b>\nДля студентов пустят доп. поезд Ташкент — Ургенч. Выезд 19 декабря в 17:54, обратно 20 декабря в 12:47. Билеты в кассах и на eticket.railway.uz\n\n🔗 <a href=\"https://nuz.uz/2026/12/18/mezhdu-tashkentom-i-urgenchem-zapustyat-dopolnitelnyj-poezd-dlya-studentov/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🚆 Доп. поезд для студентов: Ташкент — Ургенч"
   },
@@ -879,7 +908,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACASprJkDrkwABtcu2JDt7PjTPvKQIqOwAAr8saxtqjjFJljjpMoiGp5QBAAMCAAN5AAM9BA",
    "ru_text": "В бюджете на 2027 год пособия получат 504 тысячи семей вместо 912 тысяч. Расходы на управление вырастут с 21,5 до 32 трлн сумов.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>💸 Nafaqa oladigan oilalar soni 45% ga kamayadi</b>\n2027 yil budjet loyihasida yordam oladigan oilalar 912 mingdan 504 mingga tushadi. Boshqaruv xarajatlari esa 21,5 trln so'mdan 32 trln so'mga oshadi.\n\n🇷🇺 <b>💸 Пособия получат 504 тысячи семей вместо 912</b>\nВ бюджете на 2027 год пособия получат 504 тысячи семей вместо 912 тысяч. Расходы на управление вырастут с 21,5 до 32 трлн сумов.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/19/bednym-pomenshe-chinovnikam-i-monopoliyam-pobolshe-obsuzhdenie-byudzheta-2027-goda-65592\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "💸 Пособия получат 504 тысячи семей вместо 912"
   },
@@ -936,7 +965,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACARtrJeWd4F5CLUI4poabTl5okOcoUwACuShrG2qOMUlBvrAyfHmnEAEAAwIAA3kAAz0E",
    "ru_text": "С 19 по 21 декабря между Ташкентом и Бухарой добавят электрички ЭП3Д № 170/169 из-за каникул и праздников. Билеты в кассах и на eticket.railway.uz.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚆 Toshkent — Buxoro: 19–21 dekabrda qo‘shimcha poyezd</b>\n19–21 dekabrda Toshkent–Buxoro o‘rtasida qo‘shimcha elektropoyezdlar yuradi (ЭП3Д № 170/169). Chiptani kassadan yoki eticket.railway.uz dan oling.\n\n🇷🇺 <b>🚆 Ташкент — Бухара: доп. поезда 19–21 декабря</b>\nС 19 по 21 декабря между Ташкентом и Бухарой добавят электрички ЭП3Д № 170/169 из-за каникул и праздников. Билеты в кассах и на eticket.railway.uz.\n\n🔗 <a href=\"https://nuz.uz/2026/12/19/eshhyo-odin-poezd-dlya-studentov-naznachen-dopolnitelnyj-rejs-tashkent-urgench-tashkent/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🚆 Ташкент — Бухара: доп. поезда 19–21 декабря"
   },
@@ -970,7 +999,7 @@
    "photo": null,
    "ru_text": "С 16 декабря на 9-м блоке Ташкентской ТЭС жгут мазут. Причина: зимой газа меньше, давление падает. Цель — не допустить перебоев со светом.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏭 Toshkent IES 9-blokida mazut yoqila boshladi</b>\n16-dekabrdan Toshkent IESning 9-blokida mazut yoqilmoqda. Sabab: qishda tabiiy gaz kamaydi, bosim tushdi. Maqsad aholi va korxonalarga elektr uzilmasligi.\n\n🇷🇺 <b>🏭 Ташкентская ТЭС перешла на мазут</b>\nС 16 декабря на 9-м блоке Ташкентской ТЭС жгут мазут. Причина: зимой газа меньше, давление падает. Цель — не допустить перебоев со светом.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/17/toshkent-iesda-mazut-yoqish-boshlandi-65276\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🏭 Ташкентская ТЭС перешла на мазут"
   },
@@ -1074,7 +1103,7 @@
    "link": "https://uza.uz/ru/posts/tashkent-snova-stolknulsya-s-uxudsheniem-kachestva-vozduxa_959141",
    "photo": "AgACAgIAAxkDAAM1ayFiFNFlUnM5gT-zPBkkUomCJpgAAt8oaxsGXQFJkqYoSk-8Nt0BAAMCAAN5AAM9BA",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌫 Toshkentda havo sifati yana yomonlashdi</b>\nEkologiya qo'mitasi ma'lumotiga ko'ra, 14-dekabr kuni ertalab shaharda havo sifati AQI bo'yicha sezgir guruhlar uchun zararli darajaga tushgan. Tushga yaqin u yana o'rtacha darajaga qaytdi.\n💬 <i>Ertalab derazadan qarab nafas olishdan oldin o'ylaysizmi? Sizda havo qanday bo'ldi? 👇</i>\n\n🇷🇺 <b>🌫 В Ташкенте снова ухудшилось качество воздуха</b>\nПо данным Комитета по экологии, 14 декабря утром воздух в столице по индексу AQI временно стал вреден для чувствительных групп. Позже он вернулся к умеренному уровню, а вечером ожидается новое ухудшение.\n💬 <i>Ночью ветер почти не дул, и смог просто завис над городом. А вы в такие дни форточки открываете? 👇</i>\n\n🔗 <a href=\"https://uza.uz/ru/posts/tashkent-snova-stolknulsya-s-uxudsheniem-kachestva-vozduxa_959141\">Manba / Источник: UzA</a>\n📲 @tashkent_life_today",
    "title": "🌫 В Ташкенте снова ухудшилось качество воздуха"
   },
@@ -1112,7 +1141,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACASNrJhNSHHu0kekDM5fsWdolDyuqugAC9itrG2qOMUmBmuLvgIq_PwEAAwIAA3kAAz0E",
    "ru_text": "Узбекистан подписал соглашения о трудовой миграции со Швецией, Австрией, Сербией и Беларусью. Всего таких соглашений теперь 25.",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌍 O‘zbekiston 4 ta yangi mehnat bozoriga yo‘l ochdi</b>\nShvetsiya, Avstriya, Serbiya va Belarus bilan mehnat migratsiyasi bo‘yicha hukumatlararo bitim imzolandi. Shu bilan bunday bitimlar soni endi 25 taga yetdi.\n\n🇷🇺 <b>🌍 Узбекистан подписал соглашения о труде с 4 странами</b>\nУзбекистан подписал соглашения о трудовой миграции со Швецией, Австрией, Сербией и Беларусью. Всего таких соглашений теперь 25.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/19/ozbekiston-tortta-yangi-mehnat-bozoriga-yol-ochdi-65536\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🌍 Узбекистан подписал соглашения о труде с 4 странами"
   },
@@ -1130,7 +1159,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgAD9GskHJ07ubyueGjvoaNZkpsWVbVNAAIXJmsbO3AgSUsdlu16T6FtAQADAgADeQADPQQ",
    "ru_text": "Зимние каникулы почти месяц, поэтому для студентов вузов Ташкента запустят дополнительные автобусы в регионы. Билеты от 65 до 340 тысяч сумов, отправление с 18 декабря с 14:00 от стадиона «Бунёдкор» и Студенческого городка. Зарегистрироваться можно в боте @talaba_toshkent_bot.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚌 Talabalar uchun Toshkentdan viloyatlarga maxsus avtobuslar</b>\nQishki ta'til deyarli bir oy davom etadi, shu sababli Toshkent oliy o'quv yurtlari talabalari uchun viloyatlarga maxsus avtobus reyslari ishga tushiriladi. Chiptalarni jo'nash punktlaridagi kassalardan olish mumkin, 18-dekabrdan boshlab Bunyodkor stadioni va Talabalar shaharchasidan ham yuradi. Narxi 65 ming dan 340 ming so'mgacha. Ro'yxatdan o'tish uchun @talaba_toshkent_bot ga yozing.\n\n🇷🇺 <b>🚌 Для студентов запустят автобусы из Ташкента в регионы</b>\nЗимние каникулы почти месяц, поэтому для студентов вузов Ташкента запустят дополнительные автобусы в регионы. Билеты от 65 до 340 тысяч сумов, отправление с 18 декабря с 14:00 от стадиона «Бунёдкор» и Студенческого городка. Зарегистрироваться можно в боте @talaba_toshkent_bot.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/17/buses/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🚌 Для студентов запустят автобусы из Ташкента в регионы"
   },
@@ -1212,7 +1241,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAQABayToaxlH6bYMPy0XwicbF74IMeIAAtkgaxs7cChJCafGG3XD-Y4BAAMCAAN5AAM9BA",
    "ru_text": "В Ташкенте на пяти заправках временно закончился АИ-92 из-за резкого роста спроса. Поставки уже восстановили, а проверку провела Прокуратура. Если не нашли бензин, попробуйте соседнюю АЗС.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⛽️ AI-92 yo'qolgan edi: Toshkentda 5 ta AYOQSHOXBEKATDA benzin tugadi</b>\nToshkentda besh ta yoqilg'i quyish shoxobchasida AI-92 vaqtincha tugab qolgan. Prokuratura Departamenti ta'minot tiklanganini aytdi: talab oshgani sabab bo'lgan, endi benzin yana bor.\n\n🇷🇺 <b>⛽️ АИ-92 пропал: на 5 заправках Ташкента закончился бензин</b>\nВ Ташкенте на пяти заправках временно закончился АИ-92 из-за резкого роста спроса. Поставки уже восстановили, а проверку провела Прокуратура. Если не нашли бензин, попробуйте соседнюю АЗС.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/kuda-propal-ai-92-v-tashkente-proverili-zapravki-posle-zhalob-voditeley-video/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "⛽️ АИ-92 пропал: на 5 заправках Ташкента закончился бензин"
   },
@@ -1349,7 +1378,7 @@
    "link": "https://kun.uz/news/2026/12/16/elga-kelgan-osh-bekobod-shahri-hokimi-haydovchilarni-sabr-qilishga-chaqirdi-65120",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADpmsidpaaZCukPLuCb0VDsrQv5Q42AAKYI2sbqykYScJe-rgL8ud9AQADAgADeQADPQQ",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⛽ Bekobodda gaz navbati: hokim sabr qilishni so‘radi</b>\nBekobodda gaz quyish shoxobchalari oldida mashinalar 3–4 qator navbatda turibdi. Hokim haydovchilarni sabr qilishga chaqirdi, chiqindi mashinalariga esa navbatsiz gaz quyish buyurildi.\n\n🇷🇺 <b>⛽ Бекабад: очереди на газ в 3–4 ряда, хоким просит терпеть</b>\nВ Бекабаде машины стоят в очереди на газ в 3–4 ряда. Хоким попросил водителей потерпеть, а мусоровозам велел заправляться без очереди.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/16/elga-kelgan-osh-bekobod-shahri-hokimi-haydovchilarni-sabr-qilishga-chaqirdi-65120\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "⛽ Бекабад: очереди на газ в 3–4 ряда, хоким просит терпеть"
   },
@@ -1387,13 +1416,12 @@
   "8e3d492421c5": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 125,
-   "admin_photo_msg": 124,
    "created": 1797300123.355128,
    "id": "8e3d492421c5",
    "link": "https://podrobno.uz/cat/economic/v-uzbekistane-nachnut-otslezhivat-postavki-benzina-v-rezhime-onlayn-video/",
    "photo": "AgACAgIAAxkDAAM8ayCfnJHZ1Rk7jgF3ygdnTNIviYgAAvocaxsGXQlJve0t5AMWpaYBAAMCAAN5AAM9BA",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⛽ Benzin yetkazib berish onlayn nazorat ostiga olinadi</b>\nO‘zbekistonda neft bazalaridan va zavodlardan benzin chiqarilishi ustidan nazorat kuchaytiriladi. Kunlik hajmlar “Energonazorat” platformasi orqali onlayn kuzatiladi, bu sun’iy tanqislikning oldini olishga qaratilgan. Import qiluvchilar uchun QQS hisobga olish imkoniyati ham kiritilmoqda.\n💬 <i>Endi benzin qayerga ketayotganini ham kuzatib turishadi-ya 😄 Sizcha, bu narxlarga ta’sir qiladimi?</i>\n\n🇷🇺 <b>⛽ Поставки бензина в Узбекистане будут отслеживать онлайн</b>\nВ Узбекистане усилят контроль за отгрузкой бензина с нефтебаз и НПЗ. Ежедневные объемы поставок будут отслеживать онлайн через платформу «Energonazorat», чтобы не допустить искусственного дефицита. Импортеры получат послабления по НДС.\n💬 <i>Теперь каждый литр будет на виду 😄 Как думаете, это реально поможет сбить цены на заправках?</i>\n\n🔗 <a href=\"https://podrobno.uz/cat/economic/v-uzbekistane-nachnut-otslezhivat-postavki-benzina-v-rezhime-onlayn-video/\">Manba / Источник: Podrobno.uz</a>\n📲 @tashkent_life_today",
    "title": "⛽ Поставки бензина в Узбекистане будут отслеживать онлайн"
   },
@@ -1467,7 +1495,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgAD82skHJw5OomyDt-bE-rQs3eLcU67AAIWJmsbO3AgST45dXpCn7bAAQADAgADeQADPQQ",
    "ru_text": "Президент подписал законы о безопасности продукции и рыночном надзоре. Опасный товар уберут с полок за 15 рабочих дней, а маркетплейсы обязаны будут удалять его объявления.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⚡️ Xavfli tovarlar 15 kundan keyin bozordan olib tashlanadi</b>\nPrezident xavfsizlik va bozor nazorati haqidagi qonunlarni imzoladi. Endi xavfli mahsulotlar 15 ish kunida sotuvdan olinadi, marketplace'lar esa ularning e'lonlarini o'chirishi shart bo'ladi.\n\n🇷🇺 <b>⚡️ Опасные товары будут изыматься за 15 рабочих дней</b>\nПрезидент подписал законы о безопасности продукции и рыночном надзоре. Опасный товар уберут с полок за 15 рабочих дней, а маркетплейсы обязаны будут удалять его объявления.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/17/standards-laws/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "⚡️ Опасные товары будут изыматься за 15 рабочих дней"
   },
@@ -1494,6 +1522,26 @@
    "status": "published",
    "text": "🇺🇿 <b>🏠 Bolalarga zo'ravonlik: murojaatlarning har uchinchisi oilada</b>\nBolalarga zo'ravonlik bo'yicha murojaatlarning taxminan 35 foizi oila ichidagi zo'ravonlikka oid. Xabar berish: 102 yoki 1246 issiq liniyasi.\n💬 <i>Atrofingizda shubhali holat bo'lsa, sukut saqlamang.</i>\n\n🇷🇺 <b>🏠 Каждое третье обращение о насилии над детьми связано с семьёй</b>\nПо данным омбудсмена Сурайё Рахмоновой, около 35% обращений о насилии над детьми касаются семьи. Сообщить можно по номеру 102 или на горячую линию 1246.\n💬 <i>Если видите, что ребёнку плохо дома, не проходите мимо.</i>\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/kazhdoe-trete-obrashchenie-o-nasilii-nad-detmi-v-uzbekistane-svyazano-s-izdevatelstvami-v-seme/\">Manba / Источник: Podrobno.uz</a>\n📲 @tashkent_life_today",
    "title": "🏠 Каждое третье обращение о насилии над детьми связано с семьёй"
+  },
+  "9ea25a4b9192": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 335,
+   "cover": [
+    "TO'Y UCHUN 4,4 MLN JARIMA",
+    "ШТРАФ 4,4 МЛН ЗА СВАДЬБУ"
+   ],
+   "created": 1797770833.6310742,
+   "id": "9ea25a4b9192",
+   "image_prompt": "A large festive Uzbek wedding feast in a village courtyard in Kashkadarya, with huge steaming cauldrons (kazans) in the foreground and long tables full of guests in the background. In the upper part of the frame, a wooden gavel resting on a stack of Uzbek banknotes beside the cauldrons to hint at the fine. Warm late-autumn daylight, no text, no logos, no recognizable people.",
+   "link": "https://kun.uz/ru/news/2026/12/19/v-kashkadare-oshtrafovali-grazhdanina-organizovavshego-svadbu-na-25-tysyachi-chelovek-65516",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAU9rJ85SEt_dbbgl8NfmV-FOXy4tQAACRSdrG5yrQEnfJ040tan-GgEAAwIAA3kAAz0E",
+   "ru_text": "В Касанском районе мужчину оштрафовали на 10 БРВ, то есть 4,4 млн сумов, за свадьбу на 2,5 тысячи гостей. На праздник ушло 2,5 тонны мяса. Знали о правилах?",
+   "rubric": "Регионы",
+   "score": 6,
+   "status": "pending",
+   "text": "🇺🇿 <b>💸 Qashqadaryoda 2,5 ming kishilik to'y uchun 4,4 mln so'm jarima</b>\nKasan tumanida bir fuqaro 2,5 ming kishi qatnashgan to'y o'tkazgani uchun 10 BHM, ya'ni 4,4 mln so'm jarimaga tortildi. To'yda 2,5 tonna go'sht ishlatilgan.\n\n🇷🇺 <b>💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн</b>\nВ Касанском районе мужчину оштрафовали на 10 БРВ, то есть 4,4 млн сумов, за свадьбу на 2,5 тысячи гостей. На праздник ушло 2,5 тонны мяса. Знали о правилах?\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/19/v-kashkadare-oshtrafovali-grazhdanina-organizovavshego-svadbu-na-25-tysyachi-chelovek-65516\">Kun.uz</a>\n📲 @uz_life_today",
+   "title": "💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн",
+   "topic": null
   },
   "9eff602cdb93": {
    "admin_msg_id": 77,
@@ -1565,7 +1613,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACATRrJpjNVNBIBCneLWNaO94Xo5OFAAMoLGsbao45STiujMwUq99UAQADAgADeQADPQQ",
    "ru_text": "В Яшнабаде группа подростков избила ребенка в очереди в кафе. Юнусабадское УВД возбудило уголовное дело, омбудсмен по детским правам взяла ситуацию на контроль.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚨 Toshkentda o‘smirlar bolani kaltakladi</b>\nYashnobodda ovqat shoxobchasi navbatida o‘smirlar guruhi bolani kaltakladi. Yunusobod IIB jinoyat ishi ochdi, Bolalar ombudsmani esa holatni nazoratga oldi.\n\n🇷🇺 <b>🚨 В Ташкенте подростки избили несовершеннолетнего</b>\nВ Яшнабаде группа подростков избила ребенка в очереди в кафе. Юнусабадское УВД возбудило уголовное дело, омбудсмен по детским правам взяла ситуацию на контроль.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/19/toshkentda-bir-guruh-osmirlar-14-yashar-bolani-kaltakladi-65639\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚨 В Ташкенте подростки избили несовершеннолетнего"
   },
@@ -1733,7 +1781,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgADr2siq2y2XTevlNMH29pCRdSFJBI1AALQJGsbqykYSWrrq-uTTTjeAQADAgADeQADPQQ",
    "ru_text": "Закон о новом узбекском алфавите подписан, он вступит в силу 22 апреля 2027 года. Старые документы и деньги остаются в силе, домены и товарные знаки менять не нужно.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🔤 Yangi alifbo: 22-aprel 2027 dan kuchga kiradi</b>\nYangi alifbo qonuni imzolandi, u 2027-yil 22-aprelda kuchga kiradi. Eski hujjatlar, pul va brendlar o‘z holicha qoladi, domenlarni almashtirish shart emas.\n\n🇷🇺 <b>🔤 Новый алфавит: с 22 апреля 2027 года</b>\nЗакон о новом узбекском алфавите подписан, он вступит в силу 22 апреля 2027 года. Старые документы и деньги остаются в силе, домены и товарные знаки менять не нужно.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/16/new-uzb/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "🔤 Новый алфавит: с 22 апреля 2027 года"
   },
@@ -1751,7 +1799,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAQFrJOhsDU3fCUoVuh7ZZqpZFg-xdgAC2iBrGztwKEl3-0gDx52sfQEAAwIAA3kAAz0E",
    "ru_text": "Зимние каникулы действуют для школ и вузов, а детсады продолжат работать по обычному графику. А вот годичные подготовительные группы при школах приостановят с 21 декабря по 17 января.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>👶 Bog'chalar qishki ta'tilda ham ishlaydi</b>\nQishki ta'til maktab va universitetlarga beriladi, bog'chalarga emas. Davlat, xususiy va oilaviy bog'chalar odatdagi jadval bo'yicha ishlashda davom etadi. Maktabdagi tayyorlov guruhlari esa 21 dekabrdan 17 yanvargacha to'xtaydi.\n\n🇷🇺 <b>👶 Детсады в каникулы работают как обычно</b>\nЗимние каникулы действуют для школ и вузов, а детсады продолжат работать по обычному графику. А вот годичные подготовительные группы при школах приостановят с 21 декабря по 17 января.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/18/detskie-sadi-v-uzbekistane-prodoljat-rabotat-v-obichnom-rejime-vo-vremya-zimnix-kanikul/\">Daryo</a>\n📲 @uz_life_today",
    "title": "👶 Детсады в каникулы работают как обычно"
   },
@@ -1769,7 +1817,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACARxrJeWloMi_Ven5jx1lalHt9hCkVAACuihrG2qOMUl7I0XN8q9eigEAAwIAA3kAAz0E",
    "ru_text": "Центробанк опубликовал список банков, которые будут работать в выходные. В их отделениях можно обменять валюту и отправить переводы. Часы работы уточняйте в своем банке заранее.",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏦 19–20 dekabrda 24 ta bank ishlaydi</b>\nMarkaziy bank dam olish kunlari ishlaydigan banklar ro'yxatini e'lon qildi. 24 ta bank bo'limida valyuta almashtirish va pul o'tkazmalarini amalga oshirish mumkin. Vaqtini oldindan bank bilan aniqlab oling.\n\n🇷🇺 <b>🏦 19–20 декабря работают 24 банка</b>\nЦентробанк опубликовал список банков, которые будут работать в выходные. В их отделениях можно обменять валюту и отправить переводы. Часы работы уточняйте в своем банке заранее.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/19/banks-weekend/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "🏦 19–20 декабря работают 24 банка"
   },
@@ -1872,7 +1920,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACATJrJpjLs9NE3EodKXTKYXhu_n4otgACJixrG2qOOUl02NtM9zYFnQEAAwIAA3kAAz0E",
    "ru_text": "Газ по регионам теперь лимитируют, экспорт остановлен. За 10 месяцев добыча упала на 16%, а импорт вырос на 62,3%.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⚡️ Gaz 12% kamaydi: viloyatlarga limit qo'yildi</b>\nHukumat birinchi marta gazga viloyatlar bo'yicha limit qo'yib, eksportni to'xtatdi. 10 oyda gaz qazib olish 16% ga tushdi, import 62,3% ga oshdi.\n\n🇷🇺 <b>⚡️ Газа стало на 12% меньше: лимиты по регионам</b>\nГаз по регионам теперь лимитируют, экспорт остановлен. За 10 месяцев добыча упала на 16%, а импорт вырос на 62,3%.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/19/energycrisis/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "⚡️ Газа стало на 12% меньше: лимиты по регионам"
   },
@@ -1901,7 +1949,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgAD9WskHJ46ebw6Ojd_ahduvxU7gz9bAAIYJmsbO3AgSRUYNStkNAKaAQADAgADeQADPQQ",
    "ru_text": "В автобусах Ташкента больше 177 тысяч пассажиров оштрафовали за проезд без билета. Не забывайте оплачивать поездку.",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚌 177 ming+ yo'lovchi chiptasiz yurgani uchun jarimalandi</b>\nToshkent avtobuslarida chiptasiz yurgani uchun 177 mingdan ortiq yo'lovchi jarimalandi. Chipta olishni unutmang!\n\n🇷🇺 <b>🚌 Больше 177 тысяч оштрафовали за безбилет в Ташкенте</b>\nВ автобусах Ташкента больше 177 тысяч пассажиров оштрафовали за проезд без билета. Не забывайте оплачивать поездку.\n\n🔗 <a href=\"https://upl.uz/obshestvo/69131-news.html\">UPL</a>\n📲 @uz_life_today",
    "title": "🚌 Больше 177 тысяч оштрафовали за безбилет в Ташкенте"
   },
@@ -1919,7 +1967,7 @@
    "photo": null,
    "ru_text": "Если маркетплейс приостановят, новые заказы перестанут принимать, но уже оформленные покупки всё равно должны доставить по договору. Уведомление о приостановке дают на десять дней.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🛒 Marketplace to'xtasa, to'langan buyurtmalar-chi?</b>\nMarketplace faoliyati to'xtatilsa ham, oldin qilingan buyurtmalar yetkazib berilishi shart. Yangi buyurtma qabul qilish 10 kun ichida to'xtatiladi. Sizning pulingiz va buyurtmangiz himoyalangan.\n\n🇷🇺 <b>🛒 Маркетплейс остановят, а что с оплаченным?</b>\nЕсли маркетплейс приостановят, новые заказы перестанут принимать, но уже оформленные покупки всё равно должны доставить по договору. Уведомление о приостановке дают на десять дней.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/chto-budet-s-oplachennymi-zakazami-esli-marketpleys-priostanovit-rabotu-v-uzbekistane/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🛒 Маркетплейс остановят, а что с оплаченным?"
   },
@@ -1937,7 +1985,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAQdrJRKbdN0AAXJGVnlN6McROUzm5ygAAsAhaxs7cChJ-kW4Sxb9pjcBAAMCAAN5AAM9BA",
    "ru_text": "В субботу на большей части Узбекистана пройдут дождь и снег, ночью на севере до −15. В воскресенье осадков не ждут, но 19–20 декабря на дорогах будет гололедица.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌨 Shanba kuni qor va yomg'ir, tunda −15 gacha</b>\nShanba kuni ko'p joyda yomg'ir va qor yog'adi, shimolda tunda −15 gacha sovuq. Yakshanba yog'in kutilmaydi, lekin 19–20 dekabrda yo'llarda muz qotadi.\n\n🇷🇺 <b>🌨 В субботу снег и дождь, ночью до −19</b>\nВ субботу на большей части Узбекистана пройдут дождь и снег, ночью на севере до −15. В воскресенье осадков не ждут, но 19–20 декабря на дорогах будет гололедица.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/18/v-kontse-nedeli-ozhidaetsya-sneg-65465\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "🌨 В субботу снег и дождь, ночью до −19"
   },
@@ -1984,7 +2032,7 @@
    "link": "https://podrobno.uz/cat/proisshestviya/bolee-10-tysyach-semey-v-sergeli-na-ves-den-ostanutsya-bez-gaza/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADj2sheXrjaEMurPic3hJC_UmKYopwAAK2KWsbFP8RSSJFDcSAfqIJAQADAgADeQADPQQ",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🔥 16-dekabr: Sergelida 10 mingdan ortiq uy gazsiz qoladi</b>\nSergeli tumanida 16-dekabr kuni soat 09:00 dan 19:00 gacha gaz o'chadi, chunki eski uskuna almashtiriladi. 8 334 ta xususiy uy va 2 128 ta xonadon ta'sirlanadi.\n\n🇷🇺 <b>🔥 16 декабря в Сергели 10 тысяч домов без газа</b>\nС 09:00 до 19:00 16 декабря в Сергели отключат газ: меняют старое оборудование на улице Дадаходжаева. Без газа останутся 8 334 частных дома и 2 128 квартир.\n\n🔗 <a href=\"https://podrobno.uz/cat/proisshestviya/bolee-10-tysyach-semey-v-sergeli-na-ves-den-ostanutsya-bez-gaza/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🔥 16 декабря в Сергели 10 тысяч домов без газа"
   },
@@ -2002,7 +2050,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACATNrJpjMoPwF9YtXqjvLgAEDSDyaugACJyxrG2qOOUnvl7E0FjPuYgEAAwIAA3kAAz0E",
    "ru_text": "Если товар без обязательного сертификата или декларации о соответствии продали, штраф составит 50% от его стоимости, а при повторе за год — до 100%. Закон вступит в силу 20 июня 2027 года.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>💸 Sertifikatsiz tovar sotsa, jarima tovar narxining 50%i</b>\nTovar uchun majburiy sertifikat yoki moslik deklaratsiyasi bo‘lmasa, sotilgan mahsulot narxining 50%i miqdorida jarima solinadi. Qoidabuzarlik bir yil ichida takrorlansa, jarima 100%gacha oshadi. Qonun 2027-yil 20-iyunda kuchga kiradi.\n\n🇷🇺 <b>💸 Продашь без сертификата — заплатишь 50% стоимости</b>\nЕсли товар без обязательного сертификата или декларации о соответствии продали, штраф составит 50% от его стоимости, а при повторе за год — до 100%. Закон вступит в силу 20 июня 2027 года.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/19/standards-law/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "💸 Продашь без сертификата — заплатишь 50% стоимости"
   },
@@ -2068,7 +2116,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACARhrJWqHTLlEDOPa3SLWjnTgc0katQAC-yNrGztwKEkMrQVMUPae5wEAAwIAA3kAAz0E",
    "ru_text": "19 и 20 декабря в Ташкенте: премьера «Дюны: Часть третья», концерт Ани Лорак, GeekCon и шахматный турнир. Есть и детское шоу в Планетарии. Куда идёте?",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🎬 Toshkentda dam olish: «Dyuna 3», Ani Lorak va GeekCon</b>\n19–20 dekabrda: «Dyuna: Uchinchi qism», Ani Lorak konserti, GeekCon va shaxmat turniri. Planetariyda bolalar shousi ham bor. Qayerga borasiz?\n\n🇷🇺 <b>🎬 Выходные в Ташкенте: «Дюна 3», Ани Лорак и GeekCon</b>\n19 и 20 декабря в Ташкенте: премьера «Дюны: Часть третья», концерт Ани Лорак, GeekCon и шахматный турнир. Есть и детское шоу в Планетарии. Куда идёте?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/18/afisha/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🎬 Выходные в Ташкенте: «Дюна 3», Ани Лорак и GeekCon"
   },
@@ -2125,7 +2173,7 @@
    "photo": null,
    "ru_text": "Каникулы теперь с 21 декабря по 17 января, раньше были с 28 декабря по 10 января. Студентам скидка 50% на внутренние поезда и самолёты.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🎒 Qishki ta'til 21 dekabrdan 17 yanvargacha</b>\nTa'til 21 dekabrdan 17 yanvargacha davom etadi, avval 28 dekabr–10 yanvar edi. Talabalarga ichki poyezd va samolyot chiptalariga 50% chegirma beriladi.\n\n🇷🇺 <b>🎒 Каникулы сдвинули: с 21 декабря по 17 января</b>\nКаникулы теперь с 21 декабря по 17 января, раньше были с 28 декабря по 10 января. Студентам скидка 50% на внутренние поезда и самолёты.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/17/v-uzbekistane-izmenili-dati-zimnix-kanikul-dlya-shkolnikov-i-studentov/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🎒 Каникулы сдвинули: с 21 декабря по 17 января"
   },
@@ -2161,7 +2209,7 @@
    "link": "https://kun.uz/news/2026/12/15/benzin-taqchilligiga-qarshi-choralar-importda-byurokratiya-qisqaradi-64768",
    "photo": "AgACAgIAAyEGAAMBUFIlXgADjWsheXnjX2L5JC9U4bvVL_VcGwsUAAK0KWsbFP8RSW1ozROmQ0jUAQADAgADeQADPQQ",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⛽ Benzin eksporti cheklandi, naqd pulga savdo qaytdi</b>\nBenzin eksporti 2027-yil 1-aprelgacha vaqtincha cheklandi. AZSlarda benzin va propanni naqd pulga olish yana mumkin bo'ldi.\n\n🇷🇺 <b>⛽ Экспорт бензина закрыт, на АЗС снова наличные</b>\nЭкспорт бензина ограничат до 1 апреля 2027 года. На АЗС снова можно платить наличными за бензин и пропан.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/15/benzin-taqchilligiga-qarshi-choralar-importda-byurokratiya-qisqaradi-64768\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "⛽ Экспорт бензина закрыт, на АЗС снова наличные"
   },
@@ -2212,7 +2260,7 @@
    "link": "https://nuz.uz/2026/12/15/za-god-ili-dva-problemu-ne-reshit-ministr-energetiki-uzbekistana-obyasnil-pochemu-pereboi-so-svetom-i-gazom-sohranyayutsya/",
    "photo": "AgACAgIAAxkDAANKayEhn_F-z0tH7G6843TQozWoopkAAicjaxsGXQlJv3oQNKO1vRcBAAMCAAN5AAM9BA",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⚡ Svet va gaz muammolari bir-ikki yilda hal bo'lmaydi</b>\nEnergetika vaziri Sherzod Xodjayev: elektr va gaz muammolari bir-ikki yilda hal bo'lmaydi, tarmoqlarning 40%dan ortig'i eskirgan. Qishda uzilishlar kamaydi, gazda esa og'irlashdi.\n💬 <i>Demak, shamlarni zaxirada tutish kerak ekan 😅 Sizlarda-chi, svet barqarormi?</i>\n\n🇷🇺 <b>⚡ Перебои со светом и газом не решить за год-два, — Минэнерго</b>\nМинистр энергетики Шерзод Ходжаев считает, что быстро решить проблемы со светом и газом не получится: более 40% сетей изношены. Зимой отключений стало меньше, но с газом сложнее.\n💬 <i>Значит, свечи в запасе держать ещё долго 😅 У вас как со светом?</i>\n\n🔗 <a href=\"https://nuz.uz/2026/12/15/za-god-ili-dva-problemu-ne-reshit-ministr-energetiki-uzbekistana-obyasnil-pochemu-pereboi-so-svetom-i-gazom-sohranyayutsya/\">Manba / Источник: Nuz.uz</a>\n📲 @tashkent_life_today",
    "title": "⚡ Перебои со светом и газом не решить за год-два, — Минэнерго"
   },
@@ -2224,7 +2272,7 @@
    "link": "https://www.gazeta.uz/ru/2026/12/14/byd-uzbekistan/",
    "photo": "AgACAgIAAxkDAANAayCfnyPIRDQFIhgr0GizDXf9LLcAAvwcaxsGXQlJqti8hQABMlXFAQADAgADeQADPQQ",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏭 BYD Uzbekistan: ishlab chiqarish 2,1 barobar oshdi</b>\nPrezident Xitoy rahbari Si Szinpin bilan kelishib, BYD zavodini Uzbekistonda ochganini aytdi. Jizzaxdagi zavod 2026-yil yanvar–oktyabrda 31 541 ta avto ishlab chiqardi, bu o‘tgan yilgiga nisbatan 2,1 barobar ko‘p.\n💬 <i>Jizzax endi jahon avtosanoatining xaritasida 😎 Siz ham BYD haydaysizmi?</i>\n\n🇷🇺 <b>🏭 BYD в Узбекистане: производство выросло в 2,1 раза</b>\nМирзиёев рассказал, что лично попросил Си Цзиньпина разрешить завод BYD в Узбекистане. За январь–октябрь 2026 года в Джизаке выпущено 31 541 авто, это в 2,1 раза больше.\n💬 <i>Вот это поворот: Джизак в мировом автопроме 😎 Вы уже ездите на BYD?</i>\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/14/byd-uzbekistan/\">Manba / Источник: Gazeta.uz</a>\n📲 @tashkent_life_today",
    "title": "🏭 BYD в Узбекистане: производство выросло в 2,1 раза"
   },
@@ -2258,7 +2306,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgADrmsiq2uiATgnWiP-EoxlkQW6PEPgAALPJGsbqykYSVGbQrHSByAiAQADAgADeQADPQQ",
    "ru_text": "В проекте «Daryo bo'yi» на Чирчике предлагают разрешить дома до 50 этажей в Бектемире и до 25 в других районах. Пока это только предложение.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏙 Chirchiq bo'yida 50 qavatgacha uy qurish taklif qilindi</b>\n«Daryo bo'yi» loyihasida Bektemirda 50 qavatgacha, boshqa tumanlarda 25 qavatgacha uy qurish taklif qilindi. Hozircha bu faqat taklif, qaror emas.\n\n🇷🇺 <b>🏙 На Чирчике предлагают строить дома до 50 этажей</b>\nВ проекте «Daryo bo'yi» на Чирчике предлагают разрешить дома до 50 этажей в Бектемире и до 25 в других районах. Пока это только предложение.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/16/toshkentdan-oqib-otuvchi-chirchiq-daryosi-boyida-50-qavatgacha-binolar-qurilishi-mumkin-65153\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🏙 На Чирчике предлагают строить дома до 50 этажей"
   },
@@ -2270,7 +2318,7 @@
    "link": "https://podrobno.uz/cat/obchestvo/v-sotssetyakh-poyavilis-grafiki-otklyucheniya-sveta-v-trekh-oblastyakh-uzbekistana/",
    "photo": "AgACAgIAAxkDAANGayD3cb8jwiTyCINTIy6r-ll1sUsAAu8faxsGXQlJevpv1zRy8dUBAAMCAAN5AAM9BA",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⚡ Uch viloyatda elektr o'chirish jadvallari paydo bo'ldi</b>\nIjtimoiy tarmoqlarda Jizzax, Farg'ona va Surxondaryo viloyatlari tumanlari uchun elektr energiyasini navbatma-navbat o'chirish jadvallari tarqatildi. Jadval o'zgarishi mumkin.\n💬 <i>Sizning tumanda elektr qachon o'chadi? Yozib qoldiring 👇</i>\n\n🇷🇺 <b>⚡ В трех областях появились графики отключения света</b>\nВ соцсетях появились графики веерных отключений света для районов Джизакской, Ферганской и Сурхандарьинской областей. Расписание может меняться.\n💬 <i>А у вас свет отключают по графику или внезапно? Пишите в комментариях 👇</i>\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-sotssetyakh-poyavilis-grafiki-otklyucheniya-sveta-v-trekh-oblastyakh-uzbekistana/\">Manba / Источник: Podrobno.uz</a>\n📲 @tashkent_life_today",
    "title": "⚡ В трех областях появились графики отключения света"
   },
@@ -2355,7 +2403,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAS9rJmsh1ip9LsaG1VOp0i9BTX7FmgACdylrG2qOOUnswjwE4ZpjnAEAAwIAA3kAAz0E",
    "ru_text": "Перед зимними каникулами из Ташкента пустили дополнительные автобусы для студентов. Почти 60% опрошенных хотят в Кашкадарью, билет стоит 165 тысяч сумов. В Самарканд — 85 тысяч, но многие ждут автобус часами.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚌 Talabalar uchun qo'shimcha avtobuslar: Qashqadaryo birinchi o'rinda</b>\nQishki ta'til oldidan Toshkentdan viloyatlarga qo'shimcha avtobuslar qo'yildi. Eng ko'p talab Qashqadaryoga, taxminan 60 foiz so'rovnomada qatnashganlar shu yerga borishni xohlagan. Chipta Qashqadaryoga 165 ming so'm, Samarqandga 85 ming so'm.\n\n🇷🇺 <b>🚌 Доп. автобусы для студентов: больше всего едут в Кашкадарью</b>\nПеред зимними каникулами из Ташкента пустили дополнительные автобусы для студентов. Почти 60% опрошенных хотят в Кашкадарью, билет стоит 165 тысяч сумов. В Самарканд — 85 тысяч, но многие ждут автобус часами.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/19/bolshe-vsego-passazhirov-v-kashkadaryu-kak-studenty-vozvrashchayutsya-domoy-65607\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "🚌 Доп. автобусы для студентов: больше всего едут в Кашкадарью"
   },
@@ -2535,7 +2583,6 @@
   "Вечер-2026-12-19": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 310,
-   "admin_photo_msg": 309,
    "cover": [
     "Главное за день"
    ],
@@ -2546,7 +2593,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACATVrJpwicSea0oKgNf9j4Cz15GiMygACPSxrG2qOOUns0WBftiI4AAEBAAMCAAN5AAM9BA",
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/84\">🌨 Bugun Toshkentda qor yog'ishi mumkin, tog'larda ko'chki xavfi</a>\n<a href=\"https://t.me/uz_life_today/85\">🚆 Poyezdlarga 30 ta vagon qo'shildi: +1620 o'rin</a>\n<a href=\"https://t.me/uz_life_today/86\">🚗 Taksistlar va kuryerlarga kredit ta'tili beriladi</a>\n<a href=\"https://t.me/uz_life_today/87\">⛽ 22-dekabrda yoqilg'i quyish shoxobchalari 10 dan 16 gacha: Energetika vazirligi rad etdi</a>\n\n<i>Bugungi qaysi yangilik sizni ko'proq qiziqtirdi? Izohda yozing 👇</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/84\">🌨 Сегодня в Ташкенте может пойти снег, в горах лавины</a>\n<a href=\"https://t.me/uz_life_today/85\">🚆 К поездам добавили 30 вагонов: +1620 мест</a>\n<a href=\"https://t.me/uz_life_today/86\">🚗 Таксистам и курьерам дадут кредитные каникулы</a>\n<a href=\"https://t.me/uz_life_today/87\">⛽ Заправки 22 декабря с 10 до 16: Минэнерго опроверг</a>\n\n<i>Какая новость дня зацепила вас больше всего? Пишите в комментариях 👇</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
@@ -2713,7 +2760,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAT5rJzb98b3fTvSrluCqibwqofmExgACBC9rG2qOOUkDunr9dk0lTwEAAwIAA3kAAz0E",
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n🌡 Toshkentda hozir -1.5°C, kunduz eng yuqori 4.0°C, tunda -1.6°C. 🌫 Tuman, yog'in ehtimoli 7%. Issiq kiyining, tuman bo'lgani uchun yo'lda ehtiyot bo'ling!\n💵 Valyuta kursi (MB): USD 12 118.67 so'm ▼49.67 | EUR 12 982.73 so'm ▼39.83 | RUB 145.74 so'm ▼0.19\nKuningiz xayrli o'tsin!\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n🌡 В Ташкенте сейчас -1.5°C, днём до 4.0°C, ночью -1.6°C. 🌫 Туман, осадки маловероятны (7%). Одевайтесь тепло и будьте осторожны за рулём!\n💵 Курс ЦБ: USD 12 118.67 сум ▼49.67 | EUR 12 982.73 сум ▼39.83 | RUB 145.74 сум ▼0.19\nХорошего дня!\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -2731,41 +2778,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
@@ -4230,16 +4242,52 @@
    "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797766601
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 37",
+   "ts": 1797770806
+  },
+  {
+   "agent": "collector",
+   "text": "прочитал источники: новых материалов 3",
+   "ts": 1797770815
+  },
+  {
+   "agent": "scorer",
+   "text": "оценил 3, отобрал с учётом микса тем: 0",
+   "ts": 1797770818
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Регионы»: 💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн",
+   "ts": 1797770834
+  },
+  {
+   "agent": "writer",
+   "text": "написал постов: 1, пропустил пустых: 0",
+   "ts": 1797770834
+  },
+  {
+   "agent": "artist",
+   "text": "нарисовал иллюстраций: 1",
+   "ts": 1797770834
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн",
+   "ts": 1797770834
   }
  ],
  "goals": {
   "days_left": 100,
+  "err_pct": 35,
   "need_per_day": 9.1,
   "new_per_day": 10,
   "posts_per_day": 3,
   "subscribers_now": 83,
   "subscribers_target": 1000,
-  "views_per_post": 150
+  "views_per_post": 29
  },
  "growth": {
   "contacts": {
@@ -4461,7 +4509,7 @@
   },
   "username": "uz_life_today"
  },
- "last_collect": 1797766254.9902048,
+ "last_collect": 1797770806.134934,
  "members": [
   [
    1797185305.388206,
@@ -5837,206 +5885,206 @@
   }
  },
  "recent_stories": [
-  "andijan-fog-crash",
-  "green-card-dv2027",
-  "tashkent-snow-weather",
-  "university-rating",
-  "fuel-compensation",
-  "chirchik_high_rise",
-  "product_safety_law",
-  "cold-snap",
-  "ev-import-tax-benefits",
-  "kelez-substation",
-  "gasoline-market",
-  "navoi-school-coal",
-  "fx_rate_dec18",
-  "energy-outages",
-  "ai-traffic-lights",
-  "extra-intercity-buses",
-  "lufthansa-flights",
-  "methane-stations-schedule",
-  "gas_decline",
-  "tashkent-teen-beating",
+  "mental-health-reform",
+  "university-winter-break",
+  "new_alphabet_law",
   "tax_cut_entrepreneurs",
-  "red_canyon_surkhandarya",
-  "weather_frost",
-  "teacher_holiday_salary",
-  "bus_tracking",
-  "weather_dec15",
-  "methane_queues_bekabad",
-  "weather_today",
-  "inflation-cb",
-  "fireworks-eye-safety",
-  "gas-shortage-week-digest",
-  "bank_weekend_hours",
-  "weather-cold-week",
-  "bloggers-registration",
-  "tax_cuts_districts",
-  "winter_extra_trains",
-  "gas-meter-telegram",
-  "gasoline-online-tracking",
-  "school_categories",
-  "pension_recalc_online",
+  "tashkent-waste-tariff",
+  "winter_holiday_transport",
+  "swiss-flights",
+  "oman-visa-free",
+  "school_unified_exam",
+  "first-cold-weather",
+  "name-change-fees",
   "petrol_payments",
-  "baymak-checkpoint",
-  "teacher_pay",
-  "gasoline-subsidy-veterans",
+  "winter-holiday-students-travel",
+  "navoi-school-coal",
+  "lufthansa-flights",
+  "garbage-debt-power",
+  "uz-weather-warming",
+  "student-tickets",
+  "navoi_border_reopening",
+  "hemp-plantation-tashkent",
   "south-weather-warm",
-  "kindergarten-winter",
+  "urgench-extra-train-students",
+  "ai_education",
+  "operator_ads_consent",
+  "tech-regulation-law",
+  "fake-call-center-seized",
+  "tashkent-air-pollution",
+  "fuel-cash-sales",
+  "kelez-substation",
+  "winter_extra_trains",
+  "winter_tourism",
+  "kids_500usd",
+  "self-employed",
+  "energy-outages",
+  "nurafshan-lights",
+  "weather-tashkent",
   "tashkent_air_quality",
   "pension_online",
-  "tashkent-air-pollution",
-  "usd_rate_rise",
-  "bus-routes-tashkent",
-  "tashkent-street-closure",
-  "gas_export_halt",
-  "tashkent_ai_traffic_lights",
-  "newyear-scams",
-  "landfills_closing",
-  "marketplace_suspension",
-  "weather-tashkent",
-  "fake_methane_schedule",
-  "charity-fraud-550",
-  "weather-forecast-today",
-  "baymak-border",
-  "ai_education",
-  "tashkent_tpp_mazut",
-  "winter_tourism",
-  "notary-utility-debts",
-  "fuel-export-ban",
-  "fuel-shortage",
-  "rebar-marking",
-  "gmaps_buses",
-  "chirchik-towers",
-  "migrant-pension-stazh",
-  "business-inspections-kpi",
-  "samarkand_bypass_road",
-  "winter-holiday-students-travel",
-  "school_unified_exam",
-  "central_bank_rate",
-  "gas-shortage",
-  "operator_ads_consent",
-  "tashkent-newyear-events",
-  "garbage-debt-power",
-  "online-sales-rules",
-  "babur-street-house",
-  "byd-factory",
-  "tashkent-ai-traffic-lights",
-  "navoi-checkpoint",
-  "energy-tariffs",
-  "personalized_prices",
-  "taxi_credit_holidays",
-  "recycling-fee-cancel",
-  "fuel_prices_check",
-  "power-outage-schedules",
-  "fx-rates-dec16",
-  "utility_debts_notaries",
-  "education_salary_advance",
-  "cb-floating-rate",
-  "garbage-tariff",
-  "lufthansa",
-  "gasoline-supply-problems",
-  "new_year_holidays",
-  "newbuild_families",
-  "gas-limits-winter",
-  "matiz-son",
+  "gas-meter-telegram",
   "ev-incentives",
-  "winter_holiday_transport",
-  "gas-shortage-jan",
-  "gas_station_raids",
-  "winter_credit_holidays",
-  "unified_exams",
-  "utility-debt-notary",
-  "new_uzbek_alphabet",
-  "scam-officials-messages",
-  "currency_rates_dec15",
-  "migrant_pension",
-  "fergana_fog_flights",
-  "trafficking_turkey",
-  "weather_dec14_17",
-  "drug-dealers-tashkent",
-  "social_benefits_cut",
-  "gas-shortage-limits",
-  "fuel_shortage",
-  "oman-visa-free",
-  "moscow-migrants-hostel",
-  "standards_fines_cancel",
-  "kids_500usd",
-  "student_flight_discount",
-  "first-cold-weather",
-  "fuel-cash-sales",
-  "tashkent-tes-mazut",
-  "tashkent-air-quality",
-  "transport_tariffs",
-  "student_buses_dec18",
-  "nurafshan-lights",
-  "personal-data-law",
-  "tashkent-air",
-  "new_alphabet_law",
-  "tashkent-drug-gang-arrest",
-  "marketplace-price-discrimination",
-  "tashkent_newyear",
-  "tashkent_bus_fines",
-  "urgench-extra-train-students",
-  "navoi_border_reopening",
-  "labor-migration-agreements-2026",
-  "tech-regulation-law",
-  "winter_holidays_schools",
-  "hemp-plantation-tashkent",
-  "navoi_black_ice",
-  "currency-rates-dec15",
+  "school_categories",
   "cold-snap-snow-weather",
-  "swiss-flights",
-  "winter-holidays",
-  "uz-weather-warming",
-  "weather_frost_dec",
-  "pension_app",
-  "samarkand-bypass",
-  "weather-uz-today",
-  "tashkent_bus_extra",
-  "procurement-preferences",
-  "name-change-fees",
-  "student_buses",
-  "tashkent-street-closures",
-  "bus_143_route",
-  "tashkent_garbage_tariff",
-  "kashkadarya-wedding-fine",
-  "zangiota-warehouse-fire",
-  "sergeli-gas-outage",
-  "yashnabad_outage",
-  "student_train_discount",
-  "auto_loan_holiday",
-  "self-employed",
   "business_power_disconnect",
-  "fuel_prices",
-  "children_500_usd",
-  "budget_2027",
-  "university-winter-break",
-  "fake-call-center-seized",
+  "weather_dec14_17",
+  "trafficking_turkey",
+  "standards_fines_cancel",
+  "bus_143_route",
+  "teacher_holiday_salary",
+  "online-sales-rules",
+  "tashkent_garbage_tariff",
+  "tashkent-snow-weather",
   "bus_no_ticket_fines",
+  "tashkent_newyear",
   "ai_schools",
-  "oncology_queues",
-  "gas_stations",
   "gas-saving-households",
-  "fergana_industrial_zone",
+  "charity-fraud-550",
+  "fuel-export-ban",
+  "weather-forecast-today",
+  "tashkent_tpp_mazut",
+  "usd_rate_rise",
+  "product-recall-law",
+  "gasoline-subsidy-veterans",
   "google-maps-transit-uz",
-  "winter_holiday_2026",
+  "mobile_number_transfer",
+  "gas-shortage-jan",
+  "samarkand-bypass",
+  "scam-officials-messages",
+  "education_salary_advance",
+  "tashkent-street-closures",
+  "bus_tracking",
+  "personalized_prices",
+  "tashkent-tes-mazut",
+  "gas_export_halt",
+  "chirchik-towers",
+  "weather_dec15",
+  "gmaps_buses",
+  "tashkent_bus_extra",
+  "train_wagons",
+  "bus-routes-tashkent",
+  "weekly_digest",
+  "oncology_queues",
+  "kindergarten-winter",
+  "winter-holidays",
+  "gas-shortage-limits",
+  "fake_methane_schedule",
+  "ai92-fuel-shortage",
+  "tashkent-street-closure",
+  "fuel_shortage",
+  "gasoline-market",
+  "tashkent_bus_fines",
+  "gas-shortage",
+  "weather-uz-today",
+  "methane-stations-schedule",
+  "tashkent-air",
+  "fireworks-eye-safety",
+  "unified_exams",
+  "personal-data-law",
+  "tashkent-teen-beating",
+  "gasoline-online-tracking",
+  "navoi-checkpoint",
+  "gas-limits-winter",
+  "navoi_black_ice",
+  "red_canyon_surkhandarya",
+  "student_buses",
+  "newyear_flights",
+  "pension_app",
+  "marketplace-price-discrimination",
+  "procurement-preferences",
+  "tashkent-air-quality",
+  "cold-snap",
+  "teacher_pay",
+  "marketplace_suspension",
+  "andijan-fog-crash",
+  "sms-ads-optout",
+  "tashkent-newyear-events",
+  "fx-rates-dec16",
+  "product_safety_laws",
+  "university-rating",
+  "extra-intercity-buses",
+  "moscow-migrants-hostel",
+  "tashkent-ai-traffic-lights",
+  "winter_holidays_schools",
+  "social_benefits_cut",
+  "rebar-marking",
+  "chirchik_high_rise",
+  "bloggers-registration",
+  "gas-shortage-week-digest",
+  "drug-dealers-tashkent",
+  "weather_today",
+  "student_flight_discount",
+  "gas_station_raids",
+  "taxi_credit_holidays",
+  "inflation-cb",
+  "pension_recalc_online",
+  "gas_stations",
+  "methane_queues_bekabad",
+  "business-inspections-kpi",
+  "transport_tariffs",
+  "garbage-tariff",
+  "ai-traffic-lights",
+  "tashkent-drug-gang-arrest",
+  "utility-debt-notary",
+  "byd-factory",
+  "weather_frost_dec",
+  "matiz-son",
+  "samarkand_bypass_road",
   "rail_tickets",
   "fuel-shortage-weekly-digest",
-  "ai92-fuel-shortage",
-  "sms-ads-optout",
+  "weather_frost",
+  "ev-import-tax-benefits",
+  "fuel_prices_check",
+  "children_500_usd",
+  "tax_cuts_districts",
+  "weather-cold-week",
+  "utility_debts_notaries",
+  "bank_weekend_hours",
+  "auto_loan_holiday",
+  "winter_holiday_2026",
+  "baymak-border",
   "ai_traffic_lights",
-  "product_safety_laws",
-  "student-tickets",
-  "weekly_digest",
-  "tashkent-waste-tariff",
-  "newyear_flights",
-  "mental-health-reform",
-  "mobile_number_transfer",
-  "product-recall-law",
-  "bekabad_methane_queues",
+  "sergeli-gas-outage",
+  "notary-utility-debts",
+  "gas_decline",
+  "zangiota-warehouse-fire",
+  "power-outage-schedules",
+  "currency-rates-dec15",
+  "fergana_fog_flights",
+  "student_buses_dec18",
   "weather-snow-dec18",
-  "train_wagons"
+  "labor-migration-agreements-2026",
+  "babur-street-house",
+  "lufthansa",
+  "baymak-checkpoint",
+  "budget_2027",
+  "tashkent_ai_traffic_lights",
+  "central_bank_rate",
+  "fx_rate_dec18",
+  "winter_credit_holidays",
+  "new_uzbek_alphabet",
+  "currency_rates_dec15",
+  "migrant_pension",
+  "student_train_discount",
+  "green-card-dv2027",
+  "recycling-fee-cancel",
+  "migrant-pension-stazh",
+  "landfills_closing",
+  "energy-tariffs",
+  "bekabad_methane_queues",
+  "fuel-shortage",
+  "fuel_prices",
+  "fuel-compensation",
+  "gasoline-supply-problems",
+  "newyear-scams",
+  "fergana_industrial_zone",
+  "newbuild_families",
+  "kashkadarya-wedding-fine",
+  "new_year_holidays",
+  "product_safety_law",
+  "cb-floating-rate",
+  "yashnabad_outage"
  ],
  "reel_preview": 7,
  "reminders_sent": [
@@ -6161,11 +6209,242 @@
     "title": "В США хотят передать искусственному интеллекту часть функций авиадиспетчеров",
     "ts": 1797766269.234446
    }
-  ]
+  ],
+  "Регионы": [
+   {
+    "id": "15a8faf5af5d",
+    "link": "https://kun.uz/news/2026/12/19/buxoro-va-fargonada-soliq-boshqarmalarining-qator-mansabdorlari-ishdan-olindi-65641",
+    "score": 6,
+    "source": "Kun.uz (uz)",
+    "summary": "Har ikkala viloyat soliq boşqarmasi boşliqlariga nisbatan hayfsan eʼlon qilindi.",
+    "title": "Buxoro va Farğonada soliq boşqarmalarining qator mansabdorlari işdan olindi",
+    "ts": 1797770825.9204974
+   },
+   {
+    "id": "14b278c2ef13",
+    "link": "https://daryo.uz/ru/2026/12/19/v-fergane-sozdadut-spetsialnuyu-promishlennuyu-zonu-uzbekistan-turtsiya/",
+    "score": 6,
+    "source": "Daryo",
+    "summary": "Промышленную зону построят на участке площадью 26 гектаров в Кувинском районе. До конца 2028 года в район планируется привлечь $350 млн прямых иностранных инвестиций.",
+    "title": "В Фергане создадут специальную промышленную зону «Узбекистан-Турция»",
+    "ts": 1797770825.920498
+   },
+   {
+    "id": "9b3c835a423a",
+    "link": "https://daryo.uz/ru/2026/12/19/v-sirdare-sozdayut-23-kilometrovuyu-zelyonuyu-zashitnuyu-zonu-dlya-borbi-s-pilyu-i-vetrom/",
+    "score": 6,
+    "source": "Daryo",
+    "summary": "На общей площади 68,32 гектара уже высадили около 45 тысяч саженцев. Для озеленения выбрали виды деревьев, устойчивые к местным климатическим условиям: берёзу, ясень, лох и японскую софору.",
+    "title": "В Сырдарье создают 23-километровую зелёную защитную зону для борьбы с пылью и ветром",
+    "ts": 1797770825.9204981
+   },
+   {
+    "id": "b33eaa4d64fd",
+    "link": "https://daryo.uz/ru/2026/12/18/stalo-izvestno-gde-v-tashkente-proydut-novogodnie-prazdniki-spisok/",
+    "score": 6,
+    "source": "Daryo",
+    "summary": "В столице с 21 декабря 2026 года по 10 января 2027 года организуют праздничные мероприятия по случаю Нового года. Главной площадкой станет территория перед Национальной библиотекой Узбекистана имени Алишера Навои.",
+    "title": "Стало известно, где в Ташкенте пройдут новогодние праздники (список)",
+    "ts": 1797770825.9204984
+   },
+   {
+    "id": "32865519a899",
+    "link": "https://daryo.uz/ru/2026/12/18/vokrug-samarkanda-mogut-postroit-75-kilometrovuyu-avtodorogu/",
+    "score": 6,
+    "source": "Daryo",
+    "summary": "Четырехполосная автомобильная дорога соединит Булунгурский и Акдарьинский районы, чтобы транзитный транспорт мог объезжать город Самарканд.",
+    "title": "Вокруг Самарканда могут построить 75-километровую автодорогу",
+    "ts": 1797770825.9204986
+   },
+   {
+    "id": "070d153676f5",
+    "link": "https://podrobno.uz/cat/proisshestviya/neskolko-tysyach-tabletok-silnodeystvuyushchego-preparata-marikhuanu-i-opiy-izyali-v-ferganskoy-obla/",
+    "score": 6,
+    "source": "Podrobno.uz",
+    "summary": "",
+    "title": "Несколько тысяч таблеток сильнодействующего препарата, марихуану и опий изъяли в Ферганской области",
+    "ts": 1797770825.920499
+   },
+   {
+    "id": "4a6fa9e5671c",
+    "link": "https://podrobno.uz/cat/proisshestviya/v-dzhizake-gostinitsa-nezakonno-ispolzovala-gaz-pochti-na-6-8-milliarda-sumov/",
+    "score": 6,
+    "source": "Podrobno.uz",
+    "summary": "",
+    "title": "В Джизаке гостиница незаконно использовала газ почти на 6,8 миллиарда сумов",
+    "ts": 1797770825.920499
+   },
+   {
+    "id": "eec1a5f3e7e4",
+    "link": "https://www.spot.uz/ru/2026/12/18/trains-discounts/",
+    "score": 6,
+    "source": "Spot.uz",
+    "summary": "С 19 по 21 декабря будут выполнены три дополнительных рейса Ташкент — Бухара.",
+    "title": "Скидки на билеты для студентов действуют также для высокоскоростных поездов — «Узжелдорпасс»",
+    "ts": 1797770825.9204998
+   },
+   {
+    "id": "acab56a0eb23",
+    "link": "https://uza.uz/ru/posts/duxovno-prosvetitelskaya-ekskursiya-dlya-voennosluzhaschix_961684",
+    "score": 6,
+    "source": "UzA",
+    "summary": "Для военнослужащих, проходящих службу в воинских частях Пограничных войск Службы государственной безопасности в Шараф-Рашидовском и Зааминском районах Джизакской области, была организована историко-культурная экскурсия.",
+    "title": "Духовно-просветительская экскурсия для военнослужащих",
+    "ts": 1797770825.9205
+   },
+   {
+    "id": "fc1547ffff90",
+    "link": "https://uza.uz/ru/posts/prezidentskie-podarki-dostavleny-v-navoiyskuyu-oblast_961681",
+    "score": 6,
+    "source": "UzA",
+    "summary": "В преддверии Нового года в Навоийскую область доставлены праздничные подарки от имени Президента для 421 ребенка.",
+    "title": "«Президентские подарки» доставлены в Навоийскую область",
+    "ts": 1797770825.9205003
+   },
+   {
+    "id": "8b97e35f3bfa",
+    "link": "https://uza.uz/ru/posts/v-syrdare-sozdan-pitomnik-dlya-dikix-zhivotnyx_961472",
+    "score": 6,
+    "source": "UzA",
+    "summary": "В Сырдарьинском районе начал работу питомник по содержанию и разведению диких животных и птиц. В настоящее время здесь находятся 95 представителей животного мира, для которых созданы условия, соответствующие их природным потребностям.",
+    "title": "В Сырдарье создан питомник для диких животных",
+    "ts": 1797770825.9205005
+   },
+   {
+    "id": "02d5e5d51026",
+    "link": "https://uza.uz/ru/posts/v-kashkadare-rasshiryayutsya-vozmozhnosti-lecheniya-serdechno-sosudistyx-zabolevaniy_961455",
+    "score": 6,
+    "source": "UzA",
+    "summary": "По инициативе Кашкадарьинского областного управления здравоохранения для представителей средств массовой информации был организован пресс-тур в Каршинский филиал Республиканского специализированного научно-практического медицинского центра кардиологии.",
+    "title": "В Кашкадарье расширяются возможности лечения сердечно-сосудистых заболеваний",
+    "ts": 1797770825.9205008
+   },
+   {
+    "id": "8b3006ccb024",
+    "link": "https://uza.uz/ru/posts/v-surxandarinskoy-oblasti-podveli-itogi-raboty-v-sfere-kadastra_961439",
+    "score": 6,
+    "source": "UzA",
+    "summary": "В Сурхандарьинской области состоялась пресс-конференция, посвященная итогам деятельности организаций кадастровой системы за 11 месяцев текущего года.",
+    "title": "В Сурхандарьинской области подвели итоги работы в сфере кадастра",
+    "ts": 1797770825.920501
+   },
+   {
+    "id": "a279674d9d5a",
+    "link": "https://uza.uz/ru/posts/prednovogodnee-izobilie-na-rynkax-horezmskoy-oblasti_961436",
+    "score": 6,
+    "source": "UzA",
+    "summary": "В Хорезмской области в преддверии Нового года организованы торговые ярмарки, направленные на обеспечение населения качественными и доступными по цене продуктами питания.",
+    "title": "Предновогоднее изобилие на рынках Хорезмской области",
+    "ts": 1797770825.9205012
+   },
+   {
+    "id": "62de9508b490",
+    "link": "https://nuz.uz/2026/12/19/novyj-god-v-tashkente-kogda-otkroyut-glavnuyu-yolku-i-gde-projdut-prazdnichnye-gulyaniya/",
+    "score": 6,
+    "source": "Nuz.uz",
+    "summary": "С 21 декабря по 10 января во всех 12 районах Ташкента пройдут новогодние гуляния. Для жителей и гостей столицы подготовили 18 праздничных площадок. Главную новогоднюю ёлку откроют 21 декабря на площади перед Национальной библиотекой имени Алишера Навои. Кроме того, 25 декабря здесь состоятся торжественная церемония и большой праздничный концерт. Адреса и время работы новогодних площадок […] Сообщение Новый год в Ташкенте: когда откроют главную ёлку и где пройдут праздничные гуляния появились сна",
+    "title": "Новый год в Ташкенте: когда откроют главную ёлку и где пройдут праздничные гуляния",
+    "ts": 1797770825.9205015
+   },
+   {
+    "id": "c4b1a2590dd8",
+    "link": "https://nuz.uz/2026/12/19/v-syrdarinskoj-oblasti-sozdali-23-kilometrovyj-zelyonyj-barer-protiv-pylnyh-bur/",
+    "score": 6,
+    "source": "Nuz.uz",
+    "summary": "Почти 45 тыс. деревьев высадили в приграничных районах Сырдарьинской области. Зелёные насаждения помогут снизить скорость ветра и ослабить пыльные бури. Работы провели в рамках проекта Yashil himoya Агентство по лесу, хокимият Сырдарьинской области и Фонд Zamin. Посадки заняли 68,32 гектара в Хавастском и Акалтынском районах, граничащих с Таджикистаном и Казахстаном. Общая протяжённость пятиполосных насаждений составила […] Сообщение В Сырдарьинской области создали 23-километровый зелёный барьер",
+    "title": "В Сырдарьинской области создали 23-километровый зелёный барьер против пыльных бурь",
+    "ts": 1797770825.9205015
+   },
+   {
+    "id": "a13f9a6b1eb5",
+    "link": "https://nuz.uz/2026/12/19/na-shesti-zheleznodorozhnyh-napravleniyah-dobavili-30-vagonov-k-zimnim-kanikulam/",
+    "score": 6,
+    "source": "Nuz.uz",
+    "summary": "В связи с ростом пассажиропотока в период зимних каникул к поездам добавили 30 вагонов. Это позволило увеличить количество пассажирских мест на 1 620, сообщили в Министерстве транспорта. С 18 декабря дополнительные вагоны курсируют по следующим направлениям: Ташкент — Хива/Шават — 432 дополнительных места; Андижан — Ташкент — Хива — 324 места; Ташкент — Кунград — […] Сообщение На шести железнодорожных направлениях добавили 30 вагонов к зимним каникулам появились сначала на Новости Узбекистана се",
+    "title": "На шести железнодорожных направлениях добавили 30 вагонов к зимним каникулам",
+    "ts": 1797770825.920502
+   },
+   {
+    "id": "8715e43c685c",
+    "link": "https://nuz.uz/2026/12/18/zelyonye-pokrovy-na-dne-aralskogo-morya-i-zelyonye-poyasa-vokrug-nukusa-sozdadut-k-2030-godu/",
+    "score": 6,
+    "source": "Nuz.uz",
+    "summary": "Об этом сообщило Агентство лесного хозяйства при Комитете по экологии на пресс-конференции на тему «Работы, проведённые по созданию лесов и борьбе с опустыниванием, а также приоритетные задачи на перспективу», состоявшейся 18 декабря в Ташкенте. Заместитель директора Агентства Галибжон Курбоновподробно проинформировал о работах, проведённых в последние годы в сфере лесного хозяйства страны, а также о целях и задачах […] Сообщение «Зелёные покровы» на дне Аральского моря и «зелёные пояса» вокруг ",
+    "title": "«Зелёные покровы» на дне Аральского моря и «зелёные пояса» вокруг Нукуса создадут к 2030 году",
+    "ts": 1797770825.9205022
+   },
+   {
+    "id": "6fd6a8f4745a",
+    "link": "https://nuz.uz/2026/12/18/malye-modulnye-reaktory-uzbekistan-sredi-stran-nachavshih-stroitelstvo-novyh-proektov-v-2026-godu/",
+    "score": 6,
+    "source": "Nuz.uz",
+    "summary": "Узбекистан вошел в число стран, где в 2026 году началось строительство малых модульных реакторов (ММР). В международном докладе World Nuclear Industry Status Report 2026, отмечается, что в первой половине года строительство новых ММР началось в Канаде и Узбекистане. В нашей стране речь идет о первом малом энергоблоке интегрированной АЭС в Джизакской области. Авторы доклада отмечают, […] Сообщение Малые модульные реакторы: Узбекистан среди стран, начавших строительство новых проектов в 2026 году ",
+    "title": "Малые модульные реакторы: Узбекистан среди стран, начавших строительство новых проектов в 2026 году",
+    "ts": 1797770825.9205024
+   },
+   {
+    "id": "ef66c9dc8727",
+    "link": "https://upl.uz/incidents/69175-news.html",
+    "score": 6,
+    "source": "UPL",
+    "summary": "Выявлен факт хищения природного газа - сообщает пресс-служба Узэнергоинспекции. Сотрудниками Узэнергоинспекции, совместно с сотрудниками \"Худудгаз Андижан\", были проведены контрольные мероприятия на территории Алтынкульского района. В ходе мероприятий удалось выявить местного жителя, который осуществил незаконное подключение к газоснабжению для своей мини-фабрики по переработке молочной продукции. Злоумышленник в скрытом месте организовал врезку в газопровод, используя для этого обычный резиновы",
+    "title": "Резиновый шланг и изолента: Мужчина из Андижана воровал природный газ опасным способом",
+    "ts": 1797770825.920503
+   },
+   {
+    "id": "a4b12f8ca5f8",
+    "link": "https://upl.uz/incidents/69174-news.html",
+    "score": 6,
+    "source": "UPL",
+    "summary": "Приняты меры в отношении правонарушителей - сообщает пресс-служба СБДД ДОБ МВД. В социальных сетях распространился видеоролик, на котором двое блогеров рекламировали точку общественного питания, при этом надев на себя форму сотрудников ДПС. Инцидент произошёл 17 декабря текущего года в Уйчинском районе Наманганской области. По данному факту на правонарушителей был составлен административный протокол по статье \"Незаконное ношение форменной одежды сотрудников министерств, ведомств и организаций\" К",
+    "title": "Блогеров из Намангана наказали за рекламный видеоролик",
+    "ts": 1797770825.920503
+   },
+   {
+    "id": "ac73c9e238ef",
+    "link": "https://upl.uz/incidents/69173-news.html",
+    "score": 6,
+    "source": "UPL",
+    "summary": "Возбуждено уголовное дело по факту дачи взятки - сообщает пресс-служба МВД. Сотрудниками органов внутренних дел на стационарном посту ДПС \"Сайхун\" в Сырдарьинской области был остановлен и проверен автомобиль \"Damas\". При проверке выяснилось, что в автомобиле перевозили более 121 килограмма мяса, без соответствующих документов. Согласно заключению экспертизы, мясная продукция была признана непригодной к употреблению. Однако гражданин, который перевозил мясо, стал предлагать сотрудникам правоохран",
+    "title": "В Сырдарье мясник дал взятку сотруднику органов внутренних дел",
+    "ts": 1797770825.9205031
+   },
+   {
+    "id": "b0fb8e190734",
+    "link": "https://upl.uz/incidents/69172-news.html",
+    "score": 6,
+    "source": "UPL",
+    "summary": "Пресечено распространение запрещённых веществ - сообщает пресс-служба СГБ. Сотрудниками СГБ, совместно с сотрудниками органов внутренних дел и таможенного управления, были проведены несколько специальных оперативных мероприятий на территории Ферганской области. В частности, в городе Коканде был остановлен и проверен автомобиль \"Lacetti\", за рулём которого находился гражданин, 1988 года рождения. При осмотре автомобиля удалось выявить 3 639 единиц сильнодействующего лекарственного препарата \"Рега",
+    "title": "Запрещённые вещества изъяты у двух жителей Коканда",
+    "ts": 1797770825.9205034
+   },
+   {
+    "id": "4ad6c344a9c6",
+    "link": "https://upl.uz/incidents/69170-news.html",
+    "score": 6,
+    "source": "UPL",
+    "summary": "Пресечено распространение запрещённых предметов - сообщает пресс-служба УТК по Ферганской области. Сообщается, что сотрудниками отдела по борьбе с контрабандой Ферганского областного таможенного управления, совместно с сотрудниками других правоохранительных органов, было проведено специальное оперативное мероприятие на территории Куштепинского района. В ходе мероприятия был остановлен и проверен грузовой автомобиль \"Volkswagen Crafter\", следовавший по маршруту \"Фергана-Ташкент\". При проверке выя",
+    "title": "Женщина перевозила мебель из Ферганы в Ташкент, спрятав внутри запрещённый товар",
+    "ts": 1797770825.9205036
+   },
+   {
+    "id": "b3702483e25a",
+    "link": "https://upl.uz/incidents/69165-news.html",
+    "score": 6,
+    "source": "UPL",
+    "summary": "В пресс-службе СБДД ДОБ МВД опубликовано информационное сообщение. 8 декабря текущего года на территории Сурхандарьинской области произошла интересная ситуация с водителем автомобиля \"Nexia\". Его остановили на стационарном посту ДПС для проверки документов, которых у гражданина при себе не оказалось. Кроме того выяснилось, что автомобиль гражданина находился в розыске. Более того, сам водитель не имел водительского удостоверения и доверенности на управление данным транспортным средством. Несмотр",
+    "title": "Интересно получается: В Сурхандарье водитель без прав так и не понял своей ошибки",
+    "ts": 1797770825.9205039
+   }
+  ],
+  "Что изменится": []
  },
  "rubrics": {
   "Авиация": {
    "last": "2026-12-18"
+  },
+  "Регионы": {
+   "last": "2026-12-20"
   }
  },
  "runs": [
@@ -6496,6 +6775,14 @@
    "skipped": 1,
    "ts": 1797766288.8976128,
    "written": 2
+  },
+  {
+   "candidates": 0,
+   "fetched": 3,
+   "images": 1,
+   "skipped": 0,
+   "ts": 1797770833.6284657,
+   "written": 1
   }
  ],
  "seen": {
@@ -6555,6 +6842,7 @@
   "07fcb2fdaade": 1797254158.893365,
   "08024a124c7e": 1797398156.592111,
   "08c0fc6b0d9c": 1797355855.6055582,
+  "08d0523a13e2": 1797770818.230181,
   "090ccc6eda68": 1797386451.4128087,
   "09147b7da177": 1797408970.9109495,
   "09750043d104": 1797420662.7331917,
@@ -7605,6 +7893,7 @@
   "b1e4aac9b267": 1797691560.5939178,
   "b1f2921141e6": 1797580872.5272415,
   "b229ba91590d": 1797420662.7331917,
+  "b242497576a6": 1797770818.230181,
   "b265e20188b1": 1797231653.5531917,
   "b2a5836cc87d": 1797242462.8792465,
   "b2daa1fa52e6": 1797517330.5849297,
@@ -7894,6 +8183,7 @@
   "df78decd4f5a": 1797231653.5531917,
   "dfac923a598d": 1797602466.5342045,
   "dfbde6427c45": 1797182957.4581828,
+  "dfd40b73302d": 1797770818.230181,
   "dff7ffe72fe1": 1797434161.4282923,
   "e04fa613c5cc": 1797495371.518317,
   "e08c250d8c03": 1797517330.5849297,
