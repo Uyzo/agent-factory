@@ -402,6 +402,7 @@
    "views": 129
   },
   "2026-12-21": {
+   "expired": 1,
    "members": 82,
    "views": 7
   }
@@ -2310,7 +2311,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAVFrJ9-kcDMSxTZ-EEW3EZm_A_hcKgACjCdrG5yrQElK8fmVZsfEEgEAAwIAA3kAAz0E",
    "ru_text": "Если батарейка связи села, счетчик не передает данные, но газ считает. После восстановления связи начислят за весь период. Проверяйте показания в приложении.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🔥 Gaz hisoblagich batareyasi tugasa, qarz chiqishi mumkin</b>\nBatareya tugasa, hisoblagich ma'lumot yubormaydi, lekin gazni sanayveradi. Aloqa tiklangach, shu davr uchun hisob-kitob qilinadi. Ko'rsatkichlarni ilovada tekshirib turing.\n\n🇷🇺 <b>🔥 Села батарейка в газовом счетчике — жди долг</b>\nЕсли батарейка связи села, счетчик не передает данные, но газ считает. После восстановления связи начислят за весь период. Проверяйте показания в приложении.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/20/pochemu-posle-zameni-batareyki-gazovogo-schetchika-u-potrebiteley-mojet-poyavitsya-zadoljennost/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🔥 Села батарейка в газовом счетчике — жди долг",
    "topic": "energy"
@@ -2884,11 +2885,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
@@ -4383,6 +4379,11 @@
    "agent": "analyst",
    "text": "прислал недельный отчёт",
    "ts": 1797794169
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1797797736
   }
  ],
  "goals": {
