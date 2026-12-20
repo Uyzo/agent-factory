@@ -3,6 +3,7 @@
 import asyncio
 import os
 import sys
+import time
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from factory import speech  # noqa: E402
@@ -42,11 +43,19 @@ def main(out):
                     variants["3-stalo-udarenie"] = speech.prepare(speakable(p), v, stress_marks=True)
                 for tag, text in variants.items():
                     name = f"{lang}-{v.split('-')[2].replace('Neural', '')}-{i:02d}-{tag}.mp3"
-                    asyncio.run(say(text, v, os.path.join(out, name)))
-                    lines.append(f"{name}\t{text}")
+                    for attempt in range(3):
+                        try:
+                            asyncio.run(say(text, v, os.path.join(out, name)))
+                            lines.append(f"{name}\t{text}")
+                            break
+                        except Exception as e:
+                            err = f"{type(e).__name__}: {str(e)[:120]}"
+                            time.sleep(3)
+                    else:
+                        lines.append(f"{name}\tОШИБКА {err}\t{text}")
+                    print(lines[-1], flush=True)
     with open(os.path.join(out, "texts.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    print("\n".join(lines))
 
 
 if __name__ == "__main__":
