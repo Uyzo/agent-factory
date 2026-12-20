@@ -393,9 +393,12 @@ def _uz_numbers(text):
     t = re.sub(r"\b(\d{1,2})\s+(" + MONTHS_UZ + r")", lambda m: uz_ordinal(m.group(1)) + " " + m.group(2), t,
                flags=re.I)
     # vaqt: «soat 8:00» / «8:30»
-    t = re.sub(r"(\bsoat\s+)?\b([01]?\d|2[0-3]):([0-5]\d)\b",
-               lambda m: "soat " + uz_cardinal(m.group(2)) + ("" if m.group(3) == "00" else " " + uz_cardinal(m.group(3))),
-               t)
+    def clock(m):
+        said = uz_cardinal(m.group(2)) + ("" if m.group(3) == "00" else " " + uz_cardinal(m.group(3)))
+        recent = t[max(0, m.start() - 30):m.start()]  # «soat 9:00 dan 18:00 gacha» — второй «soat» не нужен
+        lead = "soat " if (m.group(1) or "soat" not in recent) else ""
+        return lead + said + (m.group(4) or "")
+    t = re.sub(r"(\bsoat\s+)?\b([01]?\d|2[0-3]):([0-5]\d)\b(?:\s+(dan|gacha|da|ga)\b)?", clock, t)
     t = re.sub(r"(^|[\s(])\+(?=\d)", r"\1plyus ", t)
     t = re.sub(r"(^|[\s(])-(?=\d)", r"\1minus ", t)
 
