@@ -404,7 +404,7 @@
   "2026-12-21": {
    "expired": 1,
    "members": 82,
-   "views": 7
+   "views": 10
   }
  },
  "drafts": {
@@ -5173,10 +5173,14 @@
   [
    1797796837,
    82
+  ],
+  [
+   1797800439,
+   82
   ]
  ],
  "metrics": {
-  "last": 1797796837.1228783
+  "last": 1797800438.815369
  },
  "posts": [
   {
@@ -6063,7 +6067,7 @@
    "date": "2026-12-19T05:43:39",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌨 Toshkentda hozir 1.1°C, kunduzi 4.8°C gacha, tunda -0.2°",
    "v24": null,
-   "views": 15
+   "views": 16
   },
   "84": {
    "date": "2026-12-19T05:43:41",
@@ -6117,12 +6121,12 @@
   "93": {
    "date": "2026-12-20T12:48:57",
    "text": "🇺🇿 💸 Qashqadaryoda 2,5 ming kishilik to'y uchun 4,4 mln so'm jarima Kasan tumanida bir fuq",
-   "views": 13
+   "views": 14
   },
   "94": {
    "date": "2026-12-20T15:17:48",
    "text": "🇺🇿 🌙 Kun yangiliklari 🔌 Elektromobillar arzonlashishi mumkin: imtiyozlar tayyorlanmoqda 🏫 ",
-   "views": 15
+   "views": 16
   }
  },
  "recent_stories": [
@@ -9205,6 +9209,10 @@
   [
    1797796838,
    1342
+  ],
+  [
+   1797800440,
+   1345
   ]
  ],
  "views_last": {
@@ -9273,7 +9281,7 @@
   "80": 20,
   "81": 21,
   "82": 21,
-  "83": 15,
+  "83": 16,
   "84": 16,
   "85": 15,
   "86": 20,
@@ -9283,7 +9291,7 @@
   "90": 20,
   "91": 15,
   "92": 15,
-  "93": 13,
-  "94": 15
+  "93": 14,
+  "94": 16
  }
 }
