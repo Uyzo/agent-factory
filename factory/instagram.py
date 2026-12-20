@@ -156,7 +156,8 @@ def variant_args(cfg, draft, variant=None):
     title = re.sub(r"^\W+", "", draft.get("title", "")).strip()
     text = draft.get("ru_text") or (draft.get("cover") or [""])[-1]
     a = dict(hook=title, text=text, cta=ig_cfg.get("reel_cta", ""), voice=ig_cfg.get("voice", ""),
-             pronounce=ig_cfg.get("pronounce") or {}, stress=bool(ig_cfg.get("stress_marks")), rate="+5%")
+             pronounce=ig_cfg.get("pronounce") or {}, stress=bool(ig_cfg.get("stress_marks")), rate="+5%",
+             question_pitch=ig_cfg.get("question_pitch", "+12Hz"))
     cover = ((draft.get("cover") or ["", ""])[-1] or "").strip()
     if variant == "cover" and cover:
         a["hook"] = cover.capitalize()
