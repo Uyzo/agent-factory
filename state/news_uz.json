@@ -317,10 +317,10 @@
    "drafts": 7,
    "ig_posts": 3,
    "left": 2,
-   "members": 84,
+   "members": 83,
    "published": 5,
    "rejected": 1,
-   "views": 71
+   "views": 106
   }
  },
  "drafts": {
@@ -4237,7 +4237,7 @@
   "need_per_day": 9.1,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 84,
+  "subscribers_now": 83,
   "subscribers_target": 1000,
   "views_per_post": 150
  },
@@ -4442,7 +4442,7 @@
   "nudge_day": "2026-12-20"
  },
  "ig": {
-  "checked": 1797765344.6714947,
+  "checked": 1797768951.5922856,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -4978,10 +4978,14 @@
   [
    1797765343,
    84
+  ],
+  [
+   1797768948,
+   83
   ]
  ],
  "metrics": {
-  "last": 1797765342.3230112
+  "last": 1797768947.0946703
  },
  "posts": [
   {
@@ -5749,7 +5753,7 @@
   "76": {
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
-   "views": 38
+   "views": 39
   },
   "77": {
    "date": "2026-12-18T03:41:16",
@@ -5784,42 +5788,52 @@
   "83": {
    "date": "2026-12-19T05:43:39",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌨 Toshkentda hozir 1.1°C, kunduzi 4.8°C gacha, tunda -0.2°",
-   "views": 14
+   "views": 15
   },
   "84": {
    "date": "2026-12-19T05:43:41",
    "text": "🇺🇿 🌨 Toshkentda qor yog'ishi mumkin, tog'larda ko'chki xavfi Bugun Toshkentda vaqti-vaqti ",
-   "views": 15
+   "views": 16
   },
   "85": {
    "date": "2026-12-19T05:46:16",
    "text": "🇺🇿 🚆 Poyezdlarga 30 ta qo‘shimcha vagon ulandi Qishki ta’tilda talabalar uchun 6 ta yo‘nal",
-   "views": 14
+   "views": 15
   },
   "86": {
    "date": "2026-12-19T10:56:40",
    "text": "🇺🇿 🚗 Taksistlar va kuryerlar uchun kredit kanikulalari Markaziy bank tijorat banklariga av",
-   "views": 17
+   "views": 19
   },
   "87": {
    "date": "2026-12-19T12:18:40",
    "text": "🇺🇿 ⛽ 22-dekabr: metan bekatlari 10–16 da ishlaydi — yolg'on Vazirlik 22-dekabrda metan bek",
-   "views": 15
+   "views": 17
   },
   "88": {
    "date": "2026-12-20T08:13:52",
    "text": "🇺🇿 🏫 Maktablarda qishki ta'til 4 haftaga cho'zildi Qishki ta'til 21-dekabrdan boshlanib, 2",
-   "views": 11
+   "views": 15
   },
   "89": {
    "date": "2026-12-20T08:16:35",
    "text": "🇺🇿 🧊 Yo'llarda muzlik, ertalab tuman bo'ladi Toshkentda yog'insiz, +5 gacha, ertalab tuman",
-   "views": 9
+   "views": 12
   },
   "90": {
    "date": "2026-12-20T08:22:41",
    "text": "🇺🇿 🔌 Elektromobillar arzonlashishi mumkin Energetika vazirligi elektromobillar uchun utili",
-   "views": 11
+   "views": 15
+  },
+  "91": {
+   "date": "2026-12-20T11:32:41",
+   "text": "🇺🇿 🏠 Moskvada 150 nafar özbekistonlik hostelga joylashtirildi Moskvadagi Ant Yapı obyektid",
+   "views": 8
+  },
+  "92": {
+   "date": "2026-12-20T11:32:43",
+   "text": "🇺🇿 🚌 Avtobus marshrutlari endi Google Maps'da ko'rinadi O'zbekiston bo'ylab jamoat transpo",
+   "views": 8
   }
  },
  "recent_stories": [
@@ -8576,6 +8590,10 @@
   [
    1797765344,
    1251
+  ],
+  [
+   1797768951,
+   1286
   ]
  ]
 }
