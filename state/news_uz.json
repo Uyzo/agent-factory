@@ -556,6 +556,7 @@
      "voice": "Edge, 17 с"
     },
     "stats": {
+     "ig_reels_avg_watch_time": 5183,
      "likes": 1,
      "reach": 120,
      "saved": 1,
@@ -660,6 +661,7 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
+     "ig_reels_avg_watch_time": 5616,
      "likes": 2,
      "reach": 8,
      "saved": 0,
@@ -817,6 +819,7 @@
     "kind": "reel",
     "link": "https://www.instagram.com/reel/Dg_pCQ1PSf4/",
     "stats": {
+     "ig_reels_avg_watch_time": 3517,
      "likes": 2,
      "reach": 109,
      "saved": 0,
@@ -932,6 +935,7 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
+     "ig_reels_avg_watch_time": 4927,
      "likes": 1,
      "reach": 99,
      "saved": 0,
@@ -1056,11 +1060,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
+     "ig_reels_avg_watch_time": 5649,
      "likes": 1,
-     "reach": 108,
+     "reach": 109,
      "saved": 0,
      "shares": 0,
-     "views": 130
+     "views": 133
     },
     "ts": 1797754592.7228699,
     "video_url": "https://uyzo.github.io/agent-factory/img/d13aaec4c83c597e.mp4"
@@ -2006,6 +2011,7 @@
     "kind": "reel",
     "link": "https://www.instagram.com/reel/Dg_2zyUhzVr/",
     "stats": {
+     "ig_reels_avg_watch_time": 3767,
      "likes": 1,
      "reach": 8,
      "saved": 0,
@@ -2076,6 +2082,7 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
+     "ig_reels_avg_watch_time": 7832,
      "likes": 3,
      "reach": 102,
      "saved": 0,
@@ -2142,11 +2149,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
+     "ig_reels_avg_watch_time": 3774,
      "likes": 1,
-     "reach": 109,
+     "reach": 111,
      "saved": 0,
      "shares": 0,
-     "views": 127
+     "views": 129
     },
     "ts": 1797754822.6480875,
     "video_url": "https://uyzo.github.io/agent-factory/img/f89c700d5be8b3d2.mp4"
@@ -2235,6 +2243,7 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
+     "ig_reels_avg_watch_time": 6338,
      "likes": 2,
      "reach": 117,
      "saved": 0,
@@ -2362,6 +2371,7 @@
      "voice": "Edge, 20 с"
     },
     "stats": {
+     "ig_reels_avg_watch_time": 4322,
      "likes": 1,
      "reach": 105,
      "saved": 0,
@@ -2656,6 +2666,7 @@
     "kind": "reel",
     "link": "https://www.instagram.com/reel/Dg_ooKrhohp/",
     "stats": {
+     "ig_reels_avg_watch_time": 7596,
      "likes": 0,
      "reach": 6,
      "saved": 0,
@@ -2711,6 +2722,7 @@
      "voice": "Edge, 3 с"
     },
     "stats": {
+     "ig_reels_avg_watch_time": 7493,
      "likes": 1,
      "reach": 4,
      "saved": 0,
@@ -4283,6 +4295,7 @@
  ],
  "goals": {
   "days_left": 100,
+  "err_now": 22,
   "err_pct": 35,
   "need_per_day": 9.1,
   "new_per_day": 10,
@@ -4492,7 +4505,7 @@
   "nudge_day": "2026-12-20"
  },
  "ig": {
-  "checked": 1797768951.5922856,
+  "checked": 1797773442.3374863,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -5032,10 +5045,14 @@
   [
    1797768948,
    83
+  ],
+  [
+   1797773440,
+   83
   ]
  ],
  "metrics": {
-  "last": 1797768947.0946703
+  "last": 1797773439.8667617
  },
  "posts": [
   {
@@ -5524,374 +5541,449 @@
   "1": {
    "date": "2025-04-06T09:52:53",
    "text": "Channel created",
+   "v24": null,
    "views": 0
   },
   "13": {
    "date": "2026-02-25T17:01:46",
    "text": "Привет! Здесь — всё лучшее о Ташкенте 🔥 : ✅ где поесть ✅ куда сходить ✅ скидки ✅ вакансии ",
+   "v24": null,
    "views": 18
   },
   "14": {
    "date": "2026-02-25T18:17:45",
    "text": "✨ “Хочешь начинать день красиво и вкусно? Тогда Socials Minor — то, что нужно! 🥑 ☕ Большой",
+   "v24": null,
    "views": 22
   },
   "16": {
    "date": "2026-03-02T18:05:26",
    "text": "🔥 Лайфхак: как найти лучшее кафе за 30 секунд Не нужно спрашивать друзей и листать Instagr",
+   "v24": null,
    "views": 21
   },
   "17": {
    "date": "2026-03-10T11:08:47",
    "text": "🏰 MAGIC CITY — бесплатный «Диснейленд» в Ташкенте Если ещё не были — вот что нужно знать: ",
+   "v24": null,
    "views": 51
   },
   "20": {
    "date": "2026-12-13T18:24:43",
    "text": "🇺🇿 ⛽ Benzin eksporti to‘xtatiladi, importi osonlashadi Hukumat 2027-yil 1-aprelgacha avtom",
+   "v24": null,
    "views": 8
   },
   "21": {
    "date": "2026-12-13T18:48:34",
    "text": "🇺🇿 🔇 11 dekabrdan yangi shovqin qoidalari: jarima 2,2 mln so'mgacha 11 dekabrdan shovqinga",
+   "v24": null,
    "views": 8
   },
   "22": {
    "date": "2026-12-14T03:47:38",
    "text": "🇺🇿 🚔 Toshkentda giyohvand modda tarqatgan guruh a'zolari ushlandi Toshkentda giyohvandlik ",
+   "v24": null,
    "views": 8
   },
   "23": {
    "date": "2026-12-14T04:14:32",
    "text": "🇺🇿 ❄️ Toshkentdagi 30 ta mehmonxona qishda 50% gacha chegirma taklif qiladi Turizm qo'mita",
+   "v24": null,
    "views": 9
   },
   "24": {
    "date": "2026-12-14T07:08:30",
    "text": "🇺🇿 ❄️ −13 gacha sovuq va qor: 14–21 dekabrda ob-havo 14–21 dekabrda Oʻzbekistonda sovuq ob",
+   "v24": null,
    "views": 9
   },
   "25": {
    "date": "2026-12-14T07:09:45",
    "text": "🇺🇿 ⚡ Yashnobod tumanida elektr vaqtincha o'chirildi Yashnobod tumanida bir qism aholi vaqt",
+   "v24": null,
    "views": 9
   },
   "26": {
    "date": "2026-12-14T07:09:47",
+   "v24": null,
    "views": 9
   },
   "27": {
    "date": "2026-12-14T07:09:48",
    "text": "🇺🇿 🎓 Maktablar uchun yagona baholash va imtihon tizimi joriy etiladi Yagona baholash va im",
+   "v24": null,
    "views": 12
   },
   "28": {
    "date": "2026-12-14T10:03:36",
+   "v24": null,
    "views": 7
   },
   "29": {
    "date": "2026-12-14T10:03:39",
    "text": "🇺🇿 🏫 Ustozlarga 30 million so'mgacha mukofot va ustamalar joriy etiladi Har bir tumanda va",
+   "v24": null,
    "views": 7
   },
   "30": {
    "date": "2026-12-14T14:24:35",
    "text": "🇺🇿 ⚡ Vazir elektr bo'yicha rejali cheklovlar borligini tan oldi Energetika vaziri Sherzod ",
+   "v24": null,
    "views": 5
   },
   "31": {
    "date": "2026-12-14T14:24:36",
    "text": "🇺🇿 🗓 Yangi yilda kimlar 4 kun dam oladi? 5 kunlik ish haftasidagilar yangi yilda 4 kun dam",
+   "v24": null,
    "views": 9
   },
   "32": {
    "date": "2026-12-14T14:30:36",
    "text": "🇺🇿 💵 Dollar kursi 12 200 so'mga yaqinlashdi — apreldan beri birinchi marta Amerika dollari",
+   "v24": null,
    "views": 8
   },
   "33": {
    "date": "2026-12-14T15:05:35",
    "text": "🇺🇿 ✈️ Uzbekistan Airways va My Freighter Boeing samolyotlarini buyurtma qildi Boeing o'zbe",
+   "v24": null,
    "views": 7
   },
   "34": {
    "date": "2026-12-14T16:15:40",
    "text": "🇺🇿 🌙 Kun yangiliklari 🗓 Yangi yil bayramlarida kim 4 kun dam oladi? 💵 Dollar kursi 12 200 ",
+   "v24": null,
    "views": 7
   },
   "35": {
    "date": "2026-12-15T03:18:30",
    "text": "🇺🇿 ☀️ Xayrli tong, Toshkent! 🌡 Hozir -4.6°C, kunduzi 4.1°C gacha, tunda -4.9°C gacha. Bulu",
+   "v24": null,
    "views": 5
   },
   "36": {
    "date": "2026-12-15T03:50:35",
    "text": "🇺🇿 🚧 Toshkent markazida 3 ko'chada harakat deyarli oy davomida cheklanadi 14-dekabrdan 12-",
+   "v24": null,
    "views": 7
   },
   "37": {
    "date": "2026-12-15T05:35:40",
    "text": "🇺🇿 🏷 Toshkentda 24 ta yoqilg'i quyish shoxobchasi narxlari tekshirildi Toshkentda 24 ta yo",
+   "v24": null,
    "views": 5
   },
   "38": {
    "date": "2026-12-15T05:35:55",
    "text": "🇺🇿 💸 Ayrim tadbirkorlar uchun soliq stavkasi 1 foizga tushiriladi Texnikum o‘quvchisini is",
+   "v24": null,
    "views": 4
   },
   "39": {
    "date": "2026-12-15T08:18:35",
    "text": "🇺🇿 🚦 Toshkentda 3 ta markaziy ko‘chada 12 yanvargacha avtomobil harakati cheklanadi 14 dek",
+   "v24": null,
    "views": 6
   },
   "40": {
    "date": "2026-12-15T08:18:50",
    "text": "🇺🇿 ⛽ Hududlarga gaz iste'moli limitlari belgilandi Bu yil ilk bor hududlar kesimida gaz is",
+   "v24": null,
    "views": 9
   },
   "41": {
    "date": "2026-12-15T11:17:32",
    "text": "🇺🇿 🛂 AQŞ sudi grin-karta lotereyasi ro'yxatini ochishni buyurdi AQŞ federal sudi Davlat de",
+   "v24": null,
    "views": 9
   },
   "42": {
    "date": "2026-12-15T11:17:33",
    "text": "🇺🇿 🛂 Ummon: o'zbekistonliklar uchun 30 kungacha vizasiz rejim Ummon va O'zbekiston bitim i",
+   "v24": null,
    "views": 12
   },
   "43": {
    "date": "2026-12-15T14:39:32",
    "text": "🇺🇿 🏷 Toshkentda chiqindi olib ketish tarifi 2027 yil 1 yanvardan oshadi Toshkent shahar Ke",
+   "v24": null,
    "views": 12
   },
   "44": {
    "date": "2026-12-15T14:39:37",
    "text": "🇺🇿 ⚖️ Bbahsiz qarzlar bo'yicha sud ishlari soddalashtirildi: 440 mln so'mgacha bo'lgan sum",
+   "v24": null,
    "views": 97
   },
   "45": {
    "date": "2026-12-15T14:39:38",
    "text": "🇺🇿 🏠 Bolalarga zo'ravonlik: murojaatlarning har uchinchisi oilada Bolalarga zo'ravonlik bo",
+   "v24": null,
    "views": 24
   },
   "46": {
    "date": "2026-12-15T15:24:37",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚧 Markazda uchta ko'chada deyarli oy davomida harakat cheklanadi 🏷 T",
+   "v24": null,
    "views": 27
   },
   "50": {
    "date": "2026-12-15T16:48:40",
    "text": "🇺🇿 👋 UZ Life Today'ga xush kelibsiz! O'zbekistondagi eng muhim yangiliklar — qisqa va tush",
+   "v24": null,
    "views": 19
   },
   "51": {
    "date": "2026-12-15T16:48:40",
    "text": "UZ Life Today · Новости Узбекистана pinned a photo",
+   "v24": null,
    "views": 0
   },
   "52": {
    "date": "2026-12-16T03:25:35",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌤 Toshkent: hozir -4,2°, kunduzi +1,2° gacha, tunda -4,4° ",
+   "v24": null,
    "views": 12
   },
   "53": {
    "date": "2026-12-16T03:28:44",
    "text": "🇺🇿 ✈️ AQSh bilan $33 mlrd paketda yangi Boeing samolyotlari Uzbekiston va AQSh Mayamida $3",
+   "v24": null,
    "views": 11
   },
   "54": {
    "date": "2026-12-16T03:28:46",
    "text": "🇺🇿 💸 Moskvada o'zbek qurilochilarga oylik to'lana boshladi Moskvadagi qurilish obyektida b",
+   "v24": null,
    "views": 12
   },
   "55": {
    "date": "2026-12-16T03:28:49",
    "text": "🇺🇿 ⚡️ Gaz 12% kamaydi: viloyatlarga limit qo'yildi Ichki bozorga gaz 12% ga kamaydi, gazga",
+   "v24": null,
    "views": 15
   },
   "56": {
    "date": "2026-12-16T05:29:30",
    "text": "🇺🇿 🌫 Toshkentda havo ifloslanishi mumkin 15–17-dekabrda sovuq va tungi inversiya tufayli z",
+   "v24": null,
    "views": 12
   },
   "57": {
    "date": "2026-12-16T05:30:58",
    "text": "🇺🇿 📈 Narxlar hali ham yuqori: odamlar 10,2% zam sezmoqda Markaziy bank ma'lumotiga ko'ra, ",
+   "v24": null,
    "views": 14
   },
   "58": {
    "date": "2026-12-16T08:24:29",
    "text": "🇺🇿 ⛽️ Nogironlar va faxriylarga benzin pulи 252 ming so'mgacha oshishi mumkin Energetika v",
+   "v24": null,
    "views": 11
   },
   "59": {
    "date": "2026-12-16T08:24:31",
    "text": "🇺🇿 🌫 15–17 dekabrda Toshkentda havo iflos bo'lishi mumkin Sovuq va harorat inversiyasi sab",
+   "v24": null,
    "views": 11
   },
   "60": {
    "date": "2026-12-16T12:42:33",
    "text": "🇺🇿 🏜 Surxondaryoda Qizil kanyon: Marsga o'xshash manzara Baysun yaqinidagi Qizil kanyon Ma",
+   "v24": null,
    "views": 17
   },
   "61": {
    "date": "2026-12-16T12:42:39",
    "text": "🇺🇿 ⛽ Samarqandda yashirin bunkerda 27 tonna gaz o'g'irlandi Guruh aholiga mo'ljallangan ba",
+   "v24": null,
    "views": 15
   },
   "62": {
    "date": "2026-12-16T12:42:41",
    "text": "🇺🇿 🗑 Toshkentda chiqindi tashish narxi 11 200 so'mga oshadi 2027-yil 1-yanvardan Toshkentd",
+   "v24": null,
    "views": 16
   },
   "63": {
    "date": "2026-12-16T15:21:42",
    "text": "🇺🇿 📱 Raqamni my.gov.uz orqali boshqaga o'tkazish mumkin bo'ladi Raqamni ota-ona, er-xotin,",
+   "v24": null,
    "views": 14
   },
   "64": {
    "date": "2026-12-16T15:21:47",
    "text": "🇺🇿 🌙 Kun yangiliklari ⚡️ Gaz 12% ga kamaydi: viloyatlarda limitlar joriy etildi 📈 Narxlar ",
+   "v24": null,
    "views": 19
   },
   "65": {
    "date": "2026-12-17T05:22:37",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -5.7°C, kunduzi 5.7°C gacha, tunda -6.3",
+   "v24": null,
    "views": 20
   },
   "66": {
    "date": "2026-12-17T05:23:33",
    "text": "🇺🇿 📈 Inflyatsiya kutilmasi 9% ga yetdi, o'zgarmadi Markaziy bank noyabr so'rovida aholi va",
+   "v24": null,
    "views": 17
   },
   "67": {
    "date": "2026-12-17T05:23:36",
    "text": "🇺🇿 ⚡️ Chiqindi qarzi: elektr cheklovlari to'xtatildi Chiqindi olish xizmati uchun qarzi bo",
+   "v24": null,
    "views": 19
   },
   "68": {
    "date": "2026-12-17T08:44:34",
    "text": "🇺🇿 🧠 1 fevraldan yangi psixiatriya markazi ishlaydi Prezident qarori bilan psixiatriya va ",
+   "v24": null,
    "views": 19
   },
   "69": {
    "date": "2026-12-17T08:44:37",
    "text": "🇺🇿 🏗 Chirchiq bo'yida 50 qavatli 2 ta bino qurilishi taklif qilindi Toshkentda Chirchiq da",
+   "v24": null,
    "views": 26
   },
   "70": {
    "date": "2026-12-17T08:44:39",
    "text": "🇺🇿 🚆 Qishki ta'tilda poyezdlar ko'payadi 20-dekabrdan 21-yanvargacha Buxoro, Andijon va Ur",
+   "v24": null,
    "views": 31
   },
   "71": {
    "date": "2026-12-17T11:22:36",
    "text": "🇺🇿 ⚡️ Elektr to'lovi cheklovi 15-yanvargacha to'xtatildi Chiqindi olish qarzi bor odamlarg",
+   "v24": null,
    "views": 39
   },
   "72": {
    "date": "2026-12-17T11:22:41",
    "text": "🇺🇿 ❄️ 18 dekabrda ba'zi viloyatlarda qor yog'ishi mumkin Juma kuni Toshkentda yomg'ir, kec",
+   "v24": null,
    "views": 39
   },
   "73": {
    "date": "2026-12-17T14:23:33",
    "text": "🇺🇿 🚦 Toshkentda AI svetofor ishga tushdi: tirbandlik kamaydimi? Uch Qahramon chorrahasida ",
+   "v24": null,
    "views": 34
   },
   "74": {
    "date": "2026-12-17T14:23:35",
    "text": "🇺🇿 🚌 18-dekabrdan talabalarga maxsus avtobuslar Qishki ta'tilda talabalarga Xorazm, Samarq",
+   "v24": null,
    "views": 35
   },
   "75": {
    "date": "2026-12-17T15:01:43",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚆 Qishki ta'tilga ko'proq poyezd va vagonlar qo'shiladi 🏗 Chirchiq b",
+   "v24": null,
    "views": 41
   },
   "76": {
    "date": "2026-12-18T03:38:51",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! ☁️ Toshkent: hozir -4.4°, kunduzi 5.5° gacha, tunda -4.6° ",
-   "views": 39
+   "v24": null,
+   "views": 40
   },
   "77": {
    "date": "2026-12-18T03:41:16",
    "text": "🇺🇿 🎓 Talabalarga ichki reyslarga 50% gacha chegirma Uzbekistan Airways talabalar va o'quvc",
-   "views": 33
+   "v24": null,
+   "views": 34
   },
   "78": {
    "date": "2026-12-18T08:02:35",
    "text": "🇺🇿 ⛽️ Qishda gaz Xitoyga emas, uyларга! Eksport to'xtatildi Oʻzbekiston noyabr va dekabrda",
+   "v24": null,
    "views": 24
   },
   "79": {
    "date": "2026-12-18T14:54:38",
    "text": "🇺🇿 🎄 Toshkentda bosh archa 21 dekabrda ochiladi, 18 ta maydon 21 dekabrdan boshlab Toshken",
+   "v24": null,
    "views": 20
   },
   "80": {
    "date": "2026-12-18T14:54:43",
    "text": "🇺🇿 🚧 Samarqand atrofidan 75 km yangi yo'l qurilishi taklif qilindi Samarqand shahridagi ti",
+   "v24": null,
    "views": 20
   },
   "81": {
    "date": "2026-12-18T14:54:47",
    "text": "🇺🇿 👵 Pensiya oshishi uchun onlayn ariza — 5 daqiqada Pensiyani qayta hisoblashga ariza my.",
+   "v24": null,
    "views": 21
   },
   "82": {
    "date": "2026-12-18T15:20:45",
    "text": "🇺🇿 🌙 Kun yangiliklari 🎓 Talabalarga ichki reyslarga 50% gacha chegirma ⛽️ Qishda gaz aholi",
+   "v24": null,
    "views": 20
   },
   "83": {
    "date": "2026-12-19T05:43:39",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌨 Toshkentda hozir 1.1°C, kunduzi 4.8°C gacha, tunda -0.2°",
+   "v24": null,
    "views": 15
   },
   "84": {
    "date": "2026-12-19T05:43:41",
    "text": "🇺🇿 🌨 Toshkentda qor yog'ishi mumkin, tog'larda ko'chki xavfi Bugun Toshkentda vaqti-vaqti ",
+   "v24": null,
    "views": 16
   },
   "85": {
    "date": "2026-12-19T05:46:16",
    "text": "🇺🇿 🚆 Poyezdlarga 30 ta qo‘shimcha vagon ulandi Qishki ta’tilda talabalar uchun 6 ta yo‘nal",
+   "v24": null,
    "views": 15
   },
   "86": {
    "date": "2026-12-19T10:56:40",
    "text": "🇺🇿 🚗 Taksistlar va kuryerlar uchun kredit kanikulalari Markaziy bank tijorat banklariga av",
-   "views": 19
+   "v24": 20,
+   "views": 20
   },
   "87": {
    "date": "2026-12-19T12:18:40",
    "text": "🇺🇿 ⛽ 22-dekabr: metan bekatlari 10–16 da ishlaydi — yolg'on Vazirlik 22-dekabrda metan bek",
+   "v24": 17,
    "views": 17
   },
   "88": {
    "date": "2026-12-20T08:13:52",
    "text": "🇺🇿 🏫 Maktablarda qishki ta'til 4 haftaga cho'zildi Qishki ta'til 21-dekabrdan boshlanib, 2",
-   "views": 15
+   "views": 16
   },
   "89": {
    "date": "2026-12-20T08:16:35",
    "text": "🇺🇿 🧊 Yo'llarda muzlik, ertalab tuman bo'ladi Toshkentda yog'insiz, +5 gacha, ertalab tuman",
-   "views": 12
+   "views": 13
   },
   "90": {
    "date": "2026-12-20T08:22:41",
    "text": "🇺🇿 🔌 Elektromobillar arzonlashishi mumkin Energetika vazirligi elektromobillar uchun utili",
-   "views": 15
+   "views": 17
   },
   "91": {
    "date": "2026-12-20T11:32:41",
    "text": "🇺🇿 🏠 Moskvada 150 nafar özbekistonlik hostelga joylashtirildi Moskvadagi Ant Yapı obyektid",
-   "views": 8
+   "views": 11
   },
   "92": {
    "date": "2026-12-20T11:32:43",
    "text": "🇺🇿 🚌 Avtobus marshrutlari endi Google Maps'da ko'rinadi O'zbekiston bo'ylab jamoat transpo",
+   "views": 12
+  },
+  "93": {
+   "date": "2026-12-20T12:48:57",
+   "text": "🇺🇿 💸 Qashqadaryoda 2,5 ming kishilik to'y uchun 4,4 mln so'm jarima Kasan tumanida bir fuq",
    "views": 8
   }
  },
@@ -8895,6 +8987,88 @@
   [
    1797768951,
    1286
+  ],
+  [
+   1797773442,
+   1308
   ]
- ]
+ ],
+ "views_last": {
+  "1": 0,
+  "13": 18,
+  "14": 22,
+  "16": 21,
+  "17": 51,
+  "20": 8,
+  "21": 8,
+  "22": 8,
+  "23": 9,
+  "24": 9,
+  "25": 9,
+  "26": 9,
+  "27": 12,
+  "28": 7,
+  "29": 7,
+  "30": 5,
+  "31": 9,
+  "32": 8,
+  "33": 7,
+  "34": 7,
+  "35": 5,
+  "36": 7,
+  "37": 5,
+  "38": 4,
+  "39": 6,
+  "40": 9,
+  "41": 9,
+  "42": 12,
+  "43": 12,
+  "44": 97,
+  "45": 24,
+  "46": 27,
+  "50": 19,
+  "51": 0,
+  "52": 12,
+  "53": 11,
+  "54": 12,
+  "55": 15,
+  "56": 12,
+  "57": 14,
+  "58": 11,
+  "59": 11,
+  "60": 17,
+  "61": 15,
+  "62": 16,
+  "63": 14,
+  "64": 19,
+  "65": 20,
+  "66": 17,
+  "67": 19,
+  "68": 19,
+  "69": 26,
+  "70": 31,
+  "71": 39,
+  "72": 39,
+  "73": 34,
+  "74": 35,
+  "75": 41,
+  "76": 40,
+  "77": 34,
+  "78": 24,
+  "79": 20,
+  "80": 20,
+  "81": 21,
+  "82": 20,
+  "83": 15,
+  "84": 16,
+  "85": 15,
+  "86": 20,
+  "87": 17,
+  "88": 16,
+  "89": 13,
+  "90": 17,
+  "91": 11,
+  "92": 12,
+  "93": 8
+ }
 }
