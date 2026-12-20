@@ -400,6 +400,10 @@
     "неизвестно (пришли до учёта)": 1
    },
    "views": 129
+  },
+  "2026-12-21": {
+   "members": 82,
+   "views": 7
   }
  },
  "drafts": {
@@ -5164,10 +5168,14 @@
   [
    1797793185,
    82
+  ],
+  [
+   1797796837,
+   82
   ]
  ],
  "metrics": {
-  "last": 1797793184.8606384
+  "last": 1797796837.1228783
  },
  "posts": [
   {
@@ -6098,22 +6106,22 @@
   "91": {
    "date": "2026-12-20T11:32:41",
    "text": "🇺🇿 🏠 Moskvada 150 nafar özbekistonlik hostelga joylashtirildi Moskvadagi Ant Yapı obyektid",
-   "views": 13
+   "views": 15
   },
   "92": {
    "date": "2026-12-20T11:32:43",
    "text": "🇺🇿 🚌 Avtobus marshrutlari endi Google Maps'da ko'rinadi O'zbekiston bo'ylab jamoat transpo",
-   "views": 14
+   "views": 15
   },
   "93": {
    "date": "2026-12-20T12:48:57",
    "text": "🇺🇿 💸 Qashqadaryoda 2,5 ming kishilik to'y uchun 4,4 mln so'm jarima Kasan tumanida bir fuq",
-   "views": 11
+   "views": 13
   },
   "94": {
    "date": "2026-12-20T15:17:48",
    "text": "🇺🇿 🌙 Kun yangiliklari 🔌 Elektromobillar arzonlashishi mumkin: imtiyozlar tayyorlanmoqda 🏫 ",
-   "views": 13
+   "views": 15
   }
  },
  "recent_stories": [
@@ -9192,6 +9200,10 @@
   [
    1797793187,
    1335
+  ],
+  [
+   1797796838,
+   1342
   ]
  ],
  "views_last": {
@@ -9268,9 +9280,9 @@
   "88": 16,
   "89": 13,
   "90": 20,
-  "91": 13,
-  "92": 14,
-  "93": 11,
-  "94": 13
+  "91": 15,
+  "92": 15,
+  "93": 13,
+  "94": 15
  }
 }
