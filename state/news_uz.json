@@ -315,9 +315,11 @@
   "2026-12-20": {
    "community_tips": 1,
    "drafts": 5,
-   "ig_posts": 2,
+   "ig_posts": 3,
+   "left": 1,
    "members": 85,
-   "published": 2,
+   "published": 3,
+   "rejected": 1,
    "views": 4
   }
  },
@@ -404,8 +406,8 @@
    "title": "⚡️ Электричество можно оплачивать даже с долгом за мусор"
   },
   "0a8500a00899": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 326,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 328,
    "cover": [
     "BENZIN 2027-YILGACHA CHIQMAYDI",
     "БЕНЗИН НЕ ВЫВОЗИМ ДО 2027"
@@ -417,7 +419,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAUZrJ4_-jGFbRqtQ9_hAJiZaGN1eGgAC2yVrG2qOQUkB73Pjdq7PcgEAAwIAA3kAAz0E",
    "ru_text": "Вывоз автобензина запретили до 1 апреля 2027 года. Импорт топлива упростили, а на заправках теперь можно платить за бензин наличными.",
    "score": 9,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>⛽ Benzin chetga chiqarish 2027-yil 1-aprelgacha taqiqlandi</b>\nAvtobenzinni chetga chiqarish 2027-yil 1-aprelgacha taqiqlandi. Import osonlashdi, zapravkalarda endi naqd pulga benzin olish mumkin.\n\n🇷🇺 <b>⛽ Бензин запретили вывозить до 1 апреля 2027</b>\nВывоз автобензина запретили до 1 апреля 2027 года. Импорт топлива упростили, а на заправках теперь можно платить за бензин наличными.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/20/defitsit-topliva-gromkie-ugolovnye-dela-i-uzbekistan-na-g20-novosti-nedeli-65659\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "⛽ Бензин запретили вывозить до 1 апреля 2027"
   },
@@ -882,20 +884,34 @@
    "title": "💸 Пособия получат 504 тысячи семей вместо 912"
   },
   "3e83ed368d21": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 327,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 329,
+   "channel_msg_id": 90,
    "cover": [
     "ELEKTROMOBIL ARZONLASHI MUMKIN",
     "ЭЛЕКТРОМОБИЛИ МОГУТ ПОДЕШЕВЕТЬ"
    ],
    "created": 1797754879.127705,
    "id": "3e83ed368d21",
+   "ig": {
+    "id": "17880764931636509",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhKd725PDWG/",
+    "made": {
+     "music": "свой фоновый бит",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 14 с"
+    },
+    "ts": 1797755117.8985422,
+    "video_url": "https://uyzo.github.io/agent-factory/img/353c85cfe41af9b7.mp4"
+   },
    "image_prompt": "A modern electric car plugged into a charging station on a clean Tashkent street at dusk, with the car placed in the upper two-thirds of the frame. Soft evening light, shallow depth of field, and blurred Uzbek city buildings in the background, with no text, letters or logos.",
    "link": "https://nuz.uz/2026/12/20/v-uzbekistane-mogut-snizit-stoimost-elektromobilej-za-schyot-tamozhennyh-lgot/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAUdrJ5AAAeEMgtP8NLrphygIq0AmwxcAAtwlaxtqjkFJxg5SakcXdGEBAAMCAAN5AAM9BA",
+   "published": 1797754961.3074317,
    "ru_text": "Минэнергетики планирует снизить утильсбор и таможенные платежи на электромобили, сначала на бюджетные модели. Размеры и сроки пока не назвали.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🔌 Elektromobillar arzonlashishi mumkin</b>\nEnergetika vazirligi elektromobillar uchun utilizatsiya yig'imi va bojxona to'lovlarini kamaytirmoqchi. Aniq summa va muddat hali aniqlanmagan.\n\n🇷🇺 <b>🔌 Электромобили могут подешеветь: готовят льготы</b>\nМинэнергетики планирует снизить утильсбор и таможенные платежи на электромобили, сначала на бюджетные модели. Размеры и сроки пока не назвали.\n\n🔗 <a href=\"https://nuz.uz/2026/12/20/v-uzbekistane-mogut-snizit-stoimost-elektromobilej-za-schyot-tamozhennyh-lgot/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🔌 Электромобили могут подешеветь: готовят льготы"
   },
@@ -2655,26 +2671,6 @@
  ],
  "events": [
   {
-   "agent": "growth",
-   "text": "подготовил ответ партнёру @my_tash",
-   "ts": 1797497073
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🧠 С 1 февраля 2027 года меняется помощь при психике",
-   "ts": 1797497075
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🏗 На Чирчике в Ташкенте предложили построить два 50-этажных дома",
-   "ts": 1797497077
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🚆 На зимние каникулы — больше поездов и вагонов",
-   "ts": 1797497079
-  },
-  {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
    "ts": 1797498873
@@ -4153,6 +4149,26 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🔌 Электромобили могут подешеветь: готовят льготы",
    "ts": 1797754880
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797754959
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: ⛽ Бензин запретили вывозить до 1 апреля 2027",
+   "ts": 1797754959
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🔌 Электромобили могут подешеветь: готовят льготы",
+   "ts": 1797754961
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🔌 Электромобили могут подешеветь: готовят льготы",
+   "ts": 1797755118
   }
  ],
  "goals": {
@@ -4376,7 +4392,7 @@
    "2026-12-20": 83
   },
   "media": 16,
-  "posts": 17,
+  "posts": 18,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -5342,6 +5358,14 @@
    "score": 8,
    "title": "🧊 Гололедица на дорогах, утром туман в Ташкенте",
    "ts": 1797754595.9362743
+  },
+  {
+   "id": "3e83ed368d21",
+   "msg_id": 90,
+   "rubric": null,
+   "score": 8,
+   "title": "🔌 Электромобили могут подешеветь: готовят льготы",
+   "ts": 1797754961.307435
   }
  ],
  "posts_stats": {
