@@ -316,7 +316,7 @@
    "community_tips": 2,
    "drafts": 7,
    "ig_posts": 3,
-   "left": 1,
+   "left": 2,
    "members": 84,
    "published": 5,
    "rejected": 1,
@@ -2923,11 +2923,6 @@
   },
   {
    "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797498873
-  },
-  {
-   "agent": "analyst",
    "text": "➖ отписка",
    "ts": 1797499118
   },
@@ -4230,6 +4225,11 @@
    "agent": "growth",
    "text": "предложил переслать в чаты: 🚌 Автобусы по всей стране появятся в Google Maps",
    "ts": 1797766364
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка",
+   "ts": 1797766601
   }
  ],
  "goals": {
