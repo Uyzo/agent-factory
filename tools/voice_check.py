@@ -24,7 +24,7 @@ UZ = [
     "Qashqadaryoda to'y uchun 4,4 mln so'm jarima, 2,5 ming mehmon",
     "Yunusobod, Chilonzor, Mirzo Ulug'bek tumanlarida soat 9:00 dan 18:00 gacha",
 ]
-VOICES = {"ru": ["ru-RU-SvetlanaNeural", "ru-RU-DmitryNeural"], "uz": ["uz-UZ-MadinaNeural"]}
+VOICES = {"ru": ["ru-RU-SvetlanaNeural"], "uz": ["uz-UZ-MadinaNeural"]}
 
 
 async def say(text, voice, path):
@@ -43,17 +43,19 @@ def main(out):
                     variants["3-stalo-udarenie"] = speech.prepare(speakable(p), v, stress_marks=True)
                 for tag, text in variants.items():
                     name = f"{lang}-{v.split('-')[2].replace('Neural', '')}-{i:02d}-{tag}.mp3"
-                    for attempt in range(3):
+                    for attempt in range(5):
                         try:
                             asyncio.run(say(text, v, os.path.join(out, name)))
                             lines.append(f"{name}\t{text}")
                             break
                         except Exception as e:
                             err = f"{type(e).__name__}: {str(e)[:120]}"
-                            time.sleep(3)
+                            time.sleep(4 + 4 * attempt)
                     else:
                         lines.append(f"{name}\tОШИБКА {err}\t{text}")
                     print(lines[-1], flush=True)
+                    with open(os.path.join(out, "texts.txt"), "w", encoding="utf-8") as f:
+                        f.write("\n".join(lines) + "\n")
     with open(os.path.join(out, "texts.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 

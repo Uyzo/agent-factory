@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [instagram-select-voice-trials]
-    paths: ["factory/speech.py", "tools/voice_check.py", ".github/workflows/voice-check.yml"]
+    paths: ["factory/speech.py", "factory/reels.py", "tools/voice_check.py", ".github/workflows/voice-check.yml"]
 
 permissions:
   contents: read
@@ -13,7 +13,7 @@ permissions:
 jobs:
   voice:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -21,7 +21,8 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python tools/voice_check.py voice_check
-      - uses: actions/upload-artifact@v4
+      - if: always()
+        uses: actions/upload-artifact@v4
         with:
           name: voice-check
           path: voice_check/

@@ -224,7 +224,10 @@ def tts(text, path, voice):
                     words.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
         LAST["words"] = words
 
-    for _ in range(2):
+    import time
+    for attempt in range(4):  # сервис Edge иногда рвёт соединение — ждём и пробуем снова, а не сразу Google
+        if attempt:
+            time.sleep(3 * attempt)
         try:
             asyncio.run(edge())
             if os.path.getsize(path) > 2000:
