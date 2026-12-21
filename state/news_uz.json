@@ -1444,9 +1444,9 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3688,
+     "ig_reels_avg_watch_time": 3614,
      "likes": 0,
-     "reach": 35,
+     "reach": 36,
      "saved": 0,
      "shares": 0,
      "views": 44
@@ -2277,7 +2277,7 @@
      "reach": 120,
      "saved": 0,
      "shares": 0,
-     "views": 166
+     "views": 169
     },
     "ts": 1797830806.5252602,
     "video_url": "https://uyzo.github.io/agent-factory/img/64e889747529d183.mp4"
@@ -2971,20 +2971,6 @@
    "status": "published",
    "text": "🇺🇿 <b>👋 UZ Life Today'ga xush kelibsiz!</b>\nO'zbekistondagi eng muhim yangiliklar — qisqa va tushunarli:\n⚡ Mamlakatning asosiy yangiliklari: Toshkent va viloyatlar\n💸 Narxlar, tariflar va valyuta kursi\n🚇 Transport, yo'llar va aviareyslar\n⚖️ Har kimga tegishli qonunlar va jarimalar\n🌤 Ob-havo va o'chirishlar\n🎉 Qayerga borish va chegirmalar\n💬 Izohlarda muhokama qilamiz. Bildirishnomalarni yoqing 🔔\n\n🇷🇺 <b>👋 Добро пожаловать в UZ Life Today!</b>\nВсё важное в Узбекистане — коротко и понятно:\n⚡ Главные новости страны: Ташкент и регионы\n💸 Цены, тарифы и курс валют\n🚇 Транспорт, дороги и авиарейсы\n⚖️ Законы и штрафы, которые касаются каждого\n🌤 Погода и отключения\n🎉 Куда сходить и где скидки\n💬 Обсуждаем в комментариях. Включите уведомления 🔔\n\n📲 @uz_life_today",
    "title": "📌 Приветственный пост"
-  },
-  "Вечер-2026-12-14": {
-   "admin_msg_id": 49,
-   "channel_msg_id": 34,
-   "created": 1797263152.1549616,
-   "id": "Вечер-2026-12-14",
-   "link": "#",
-   "photo": "AgACAgIAAxkDAAMwayAPMXc2IhMlV8uuXpN55D4gbe4AArEoaxsGXQFJFzCteUsBKGIBAAMCAAN5AAM9BA",
-   "published": 1797264940.885213,
-   "rubric": "Вечер",
-   "score": 9,
-   "status": "published",
-   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n🗓 <a href=\"https://t.me/tashkent_life_today/31\">Yangi yil bayramlarida kim 4 kun dam oladi?</a>\n💵 <a href=\"https://t.me/tashkent_life_today/32\">Dollar kursi 12 200 so'mga yaqinlashdi — apreldan beri birinchi marta</a>\n⚡ <a href=\"https://t.me/tashkent_life_today/30\">Vazir qish uchun rejali elektr cheklovlari borligini tan oldi</a>\n✈️ <a href=\"https://t.me/tashkent_life_today/33\">Uzbekistan Airways va My Freighter 52 ta Boeing samolyoti buyurtma qildi</a>\n\nQaysi yangilik bugun sizni ko'proq qiziqtirdi? 👇\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n🗓 <a href=\"https://t.me/tashkent_life_today/31\">Кто отдохнёт четыре дня на новогодних праздниках</a>\n💵 <a href=\"https://t.me/tashkent_life_today/32\">Курс доллара приблизился к 12 200 сумов впервые с апреля</a>\n⚡ <a href=\"https://t.me/tashkent_life_today/30\">Министр признал плановые ограничения электроэнергии этой зимой</a>\n✈️ <a href=\"https://t.me/tashkent_life_today/33\">Uzbekistan Airways и My Freighter заказали 52 самолета Boeing</a>\n\nКакая новость дня зацепила вас больше всего? 👇\n\n📲 @tashkent_life_today",
-   "title": "🌙 Главное за день"
   },
   "Вечер-2026-12-15": {
    "admin_msg_id": 82,
@@ -5038,7 +5024,7 @@
   "nudge_day": "2026-12-21"
  },
  "ig": {
-  "checked": 1797864347.846051,
+  "checked": 1797867957.436893,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
