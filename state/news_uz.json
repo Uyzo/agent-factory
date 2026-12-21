@@ -1424,9 +1424,10 @@
    "image_prompt": "A close-up of a smartphone held in a hand, its screen showing abstract colorful sliders and toggles like a custom plan builder, with no text or letters. Cozy Tashkent apartment or street background softly blurred, warm daylight. The phone and hand are placed in the upper two thirds of the frame, leaving the bottom area clear.",
    "link": "https://nuz.uz/2026/12/21/bolshe-ne-nuzhno-platit-za-lishnie-minuty-i-sms-komitet-po-konkurenczii-gotovit-novye-pravila-dlya-mobilnyh/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAW5rKMTRGjk9z-lY7BHgznDnLx697QACbyZrG5yrSEnTvjWYaHRHogEAAwIAA3kAAz0E",
+   "publish_at": 1797839142.825678,
    "ru_text": "Комитет по конкуренции предлагает, чтобы у каждого оператора был тариф, где минуты, интернет и SMS выбираешь с нуля. Остатки хотят переносить на следующий месяц.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>📱 Operatorlar \"o'zingiz tuzing\" tarifini joriy qilishi mumkin</b>\nRaqobat qo'mitasi har bir operator kamida bitta tarif joriy qilishini taklif qilmoqda: daqiqa, internet va SMS'ni noldan o'zingiz tanlaysiz. Qoldiqlar keyingi oyga o'tishi ham mumkin.\n\n🇷🇺 <b>📱 Тариф «собери сам»: операторов могут обязать его ввести</b>\nКомитет по конкуренции предлагает, чтобы у каждого оператора был тариф, где минуты, интернет и SMS выбираешь с нуля. Остатки хотят переносить на следующий месяц.\n\n🔗 <a href=\"https://nuz.uz/2026/12/21/bolshe-ne-nuzhno-platit-za-lishnie-minuty-i-sms-komitet-po-konkurenczii-gotovit-novye-pravila-dlya-mobilnyh/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "📱 Тариф «собери сам»: операторов могут обязать его ввести",
    "topic": "money"
@@ -3210,11 +3211,6 @@
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
-   "ts": 1797521855
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
    "ts": 1797522032
   },
   {
@@ -4631,6 +4627,11 @@
    "agent": "publisher",
    "text": "поставил в очередь на 12:00: 🥇 Турабоев снова выиграл «Мастерс»",
    "ts": 1797834044
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 12:45: 📱 Тариф «собери сам»: операторов могут обязать его ввести",
+   "ts": 1797834106
   }
  ],
  "goals": {
