@@ -331,8 +331,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 262,
-   "usd": 0.88441
+   "calls": 263,
+   "usd": 0.894376
   }
  },
  "daily": {
@@ -459,20 +459,6 @@
    "status": "expired",
    "text": "🇺🇿 <b>⚡️ 19–20 dekabrda tog'larda ko'chki xavfi</b>\nUzgidromet 19–20 dekabrda yog'ingarchilik sababli Bo'stonliq, Ohangaron va Parkent tog'larida ko'chki xavfi borligini aytdi. Ehtiyot bo'ling!\n\n🇷🇺 <b>⚡️ 19–20 декабря в горах возможны лавины</b>\nУзгидромет предупредил о лавинах 19 и 20 декабря в горах Бостанлыка, Ахангарана и Паркента из-за осадков. Едете в горы — будьте осторожны.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-gorakh-tashkentskoy-oblasti-na-vykhodnykh-vozmozhen-skhod-lavin/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "⚡️ 19–20 декабря в горах возможны лавины"
-  },
-  "0791b13b8642": {
-   "admin_msg_id": 43,
-   "channel_msg_id": 33,
-   "created": 1797260282.4656858,
-   "id": "0791b13b8642",
-   "link": "https://kun.uz/ru/news/2026/12/14/uzbekistan-zakazal-52-samoleta-boeing-64764",
-   "photo": "AgACAgIAAxkDAAMqayAFj0IzASsWMV0NCoP5HYJ3oFcAAmwoaxsGXQFJbacoWQ2VqpQBAAMCAAN5AAM9BA",
-   "published": 1797260735.386888,
-   "rubric": "Авиация",
-   "score": 6,
-   "status": "published",
-   "text": "🇺🇿 <b>✈️ Uzbekistan Airways va My Freighter Boeing samolyotlarini buyurtma qildi</b>\nBoeing o'zbekistonlik aviakompaniyalar bilan yangi kelishuvlar e'lon qildi: Uzbekistan Airways 22 ta Boeing 787 va 25 ta 737 MAX buyurtma qildi, My Freighter 5 ta 777-8F oladi. Yetkazib berish muddatlari hali aytilmagan.\n💬 <i>Toshkentliklar, yangi samolyotlarda uchishni xohlaysizmi? Fikringizni izohda yozing ✈️</i>\n\n🇷🇺 <b>✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing</b>\nBoeing объявила о соглашениях с узбекистанскими авиакомпаниями: Uzbekistan Airways заказала 22 Boeing 787 и 25 Boeing 737 MAX, грузовая My Freighter — 5 Boeing 777-8F. Сроки поставок не названы.\n💬 <i>Ташкентцы, какой самолет Boeing хотели бы увидеть в своем следующем рейсе? ✈️</i>\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/14/uzbekistan-zakazal-52-samoleta-boeing-64764\">Manba / Источник: Kun.uz</a>\n✈️ Больше об авиации — @Tashkent_SkyNews\n📲 @tashkent_life_today",
-   "title": "✈️ Uzbekistan Airways и My Freighter заказали 52 самолета Boeing"
   },
   "0a6f06ab6bfd": {
    "admin_chat": "-1005642528094:106",
@@ -3114,6 +3100,24 @@
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/90\">🔌 Elektromobillar arzonlashishi mumkin: imtiyozlar tayyorlanmoqda</a>\n<a href=\"https://t.me/uz_life_today/88\">🏫 Maktablarda qishki ta'til 4 haftagacha uzaytirildi</a>\n<a href=\"https://t.me/uz_life_today/89\">🧊 Yo'llarda yaxmalak, Toshkentda ertalab tuman</a>\n<a href=\"https://t.me/uz_life_today/92\">🚌 Butun mamlakat avtobuslari Google Maps'da paydo bo'ladi</a>\n<a href=\"https://t.me/uz_life_today/91\">🏠 Moskvada 150 nafar o'zbekistonlik xostelga joylashtirildi</a>\n\n<i>Sizni nima ko'proq hayron qoldirdi — uzaytirilgan ta'tilmi yoki Google Maps'dagi avtobuslarmi? 😄</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/90\">🔌 Электромобили могут подешеветь: готовят новые льготы</a>\n<a href=\"https://t.me/uz_life_today/88\">🏫 Зимние каникулы в школах продлили до четырёх недель</a>\n<a href=\"https://t.me/uz_life_today/89\">🧊 Гололедица на дорогах, а утром в Ташкенте туман</a>\n<a href=\"https://t.me/uz_life_today/92\">🚌 Автобусы по всей стране появятся в Google Maps</a>\n<a href=\"https://t.me/uz_life_today/91\">🏠 В Москве 150 узбекистанцев поселили в хостел</a>\n\n<i>Что удивило больше — продлённые каникулы или автобусы в Google Maps? 😄</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
+  "Вечер-2026-12-21": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 388,
+   "admin_photo_msg": 387,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1797865260.343916,
+   "id": "Вечер-2026-12-21",
+   "image_prompt": "Cozy evening in Tashkent: warm golden lights turning on across the city at dusk, a softly lit modern boulevard with trees, a tram line and distant skyline with a deep blue-purple sky and the first stars, calm and friendly mood, illustrated news-channel style, no text, no letters",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAYNrKT8tZZ4N35yhA1QiJjAf9O6zawACxilrG5yrSEkPpNHqZjAXmgEAAwIAA3kAAz0E",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/97\">✈️ Bayramlarga 13 ta qo'shimcha aviareys qo'shildi</a>\n<a href=\"https://t.me/uz_life_today/102\">🪨 60 tonnalik meteorit tushdi, lekin krater yo'q</a>\n<a href=\"https://t.me/uz_life_today/96\">🚋 Samarqand tramvaylariga kilometr uchun to'lanadi</a>\n<a href=\"https://t.me/uz_life_today/98\">📺 Galina Melnikova efirda 60 yil: uning hikoyasi</a>\n<a href=\"https://t.me/uz_life_today/101\">📱 «O'zing tuz» tarifi: operatorlar majbur bo'lishi mumkin</a>\n\n<i>Nima ko'proq hayratga soldi — kratersiz meteoritmi yoki «o'zing tuz» tarifmi? 😄</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/97\">✈️ На каникулы добавили 13 авиарейсов</a>\n<a href=\"https://t.me/uz_life_today/102\">🪨 Метеорит в 60 тонн упал, а кратера нет</a>\n<a href=\"https://t.me/uz_life_today/96\">🚋 Самаркандские трамваи: платить будут за километры</a>\n<a href=\"https://t.me/uz_life_today/98\">📺 60 лет в эфире: история Галины Мельниковой</a>\n<a href=\"https://t.me/uz_life_today/101\">📱 Тариф «собери сам»: операторов могут обязать его ввести</a>\n\n<i>Что удивило больше — метеорит без кратера или тариф «собери сам»? 😄</i>\n\n📲 @uz_life_today",
+   "title": "🌙 Главное за день"
+  },
   "Выходные-2026-12-17": {
    "admin_chat": "-1005642528094:108",
    "admin_msg_id": 222,
@@ -3321,16 +3325,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🎄 Зимние каникулы вузов: с 21 декабря по 17 января",
-   "ts": 1797570083
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка",
-   "ts": 1797572159
-  },
   {
    "agent": "growth",
    "text": "напомнил о задачах: не отправлено 0, молчат 1",
@@ -4820,6 +4814,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚰 Водопровод в Бухаре за $452,5 млн сильно отстаёт",
    "ts": 1797863471
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1797865260
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1797865262
   }
  ],
  "goals": {
@@ -9583,7 +9587,7 @@
   }
  },
  "specials": {
-  "evening": "2026-12-20",
+  "evening": "2026-12-21",
   "morning": "2026-12-21",
   "weekend": "2026-12-17"
  },
