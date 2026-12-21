@@ -412,13 +412,13 @@
    "expired": 3,
    "ig_posts": 6,
    "left": 4,
-   "members": 79,
+   "members": 78,
    "published": 8,
    "rejected": 1,
    "src_left": {
     "неизвестно (пришли до учёта)": 4
    },
-   "views": 47
+   "views": 53
   }
  },
  "drafts": {
@@ -4755,12 +4755,12 @@
   "days_left": 99,
   "err_now": 23,
   "err_pct": 35,
-  "need_per_day": 9.2,
+  "need_per_day": 9.3,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 79,
+  "subscribers_now": 78,
   "subscribers_target": 1000,
-  "views_per_post": 28
+  "views_per_post": 27
  },
  "growth": {
   "contacts": {
@@ -5588,10 +5588,14 @@
   [
    1797840950,
    79
+  ],
+  [
+   1797845465,
+   78
   ]
  ],
  "metrics": {
-  "last": 1797840948.0136926
+  "last": 1797845464.2046556
  },
  "posts": [
   {
@@ -6172,7 +6176,12 @@
   "101": {
    "date": "2026-12-21T08:01:06",
    "text": "🇺🇿 📱 Operatorlar \"o'zingiz tuzing\" tarifini joriy qilishi mumkin Raqobat qo'mitasi har bir",
-   "views": 5
+   "views": 7
+  },
+  "102": {
+   "date": "2026-12-21T08:30:52",
+   "text": "🇺🇿 🪨 60 tonnali meteorit tushdi, krater esa yo'q Namibiyadagi Goba — dunyodagi eng yirik m",
+   "views": 7
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -6595,11 +6604,13 @@
   "89": {
    "date": "2026-12-20T08:16:35",
    "text": "🇺🇿 🧊 Yo'llarda muzlik, ertalab tuman bo'ladi Toshkentda yog'insiz, +5 gacha, ertalab tuman",
+   "v24": 15,
    "views": 15
   },
   "90": {
    "date": "2026-12-20T08:22:41",
    "text": "🇺🇿 🔌 Elektromobillar arzonlashishi mumkin Energetika vazirligi elektromobillar uchun utili",
+   "v24": 21,
    "views": 21
   },
   "91": {
@@ -6615,17 +6626,17 @@
   "93": {
    "date": "2026-12-20T12:48:57",
    "text": "🇺🇿 💸 Qashqadaryoda 2,5 ming kishilik to'y uchun 4,4 mln so'm jarima Kasan tumanida bir fuq",
-   "views": 16
+   "views": 18
   },
   "94": {
    "date": "2026-12-20T15:17:48",
    "text": "🇺🇿 🌙 Kun yangiliklari 🔌 Elektromobillar arzonlashishi mumkin: imtiyozlar tayyorlanmoqda 🏫 ",
-   "views": 18
+   "views": 19
   },
   "95": {
    "date": "2026-12-21T03:02:39",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌨 Toshkentda ob-havo: hozir -0,2°, kunduzi +3,6°, kechasi ",
-   "views": 12
+   "views": 13
   },
   "96": {
    "date": "2026-12-21T04:00:42",
@@ -9932,12 +9943,17 @@
   [
    1797840951,
    1418
+  ],
+  [
+   1797845466,
+   1431
   ]
  ],
  "views_last": {
   "1": 0,
   "100": 4,
-  "101": 5,
+  "101": 7,
+  "102": 7,
   "13": 18,
   "14": 22,
   "16": 21,
@@ -10012,9 +10028,9 @@
   "90": 21,
   "91": 16,
   "92": 16,
-  "93": 16,
-  "94": 18,
-  "95": 12,
+  "93": 18,
+  "94": 19,
+  "95": 13,
   "96": 10,
   "97": 11,
   "98": 11,
