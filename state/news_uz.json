@@ -320,7 +320,9 @@
  "channel_id": "-1002557441427",
  "content_mix": {
   "perf": {},
-  "week": {}
+  "week": {
+   "people": 1
+  }
  },
  "costs": {
   "2026-12": {
@@ -405,10 +407,11 @@
    "community_tips": 2,
    "drafts": 5,
    "expired": 3,
-   "ig_posts": 2,
+   "ig_posts": 3,
    "left": 2,
    "members": 80,
-   "published": 3,
+   "published": 4,
+   "rejected": 1,
    "src_left": {
     "неизвестно (пришли до учёта)": 2
    },
@@ -570,8 +573,8 @@
    "title": "🎄 Зимние каникулы вузов: с 21 декабря по 17 января"
   },
   "155061ea6ac1": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 361,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 362,
    "cover": [
     "ISSIQDA 1 YOSH QARIYSIZ",
     "ЖАРА ДОБАВЛЯЕТ ГОД"
@@ -583,7 +586,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAWlrKLYmy2Zlqt40VsRHeZKzQ18foQAC5iprG5yrQEmGHClwL6wPpAEAAwIAA3kAAz0E",
    "ru_text": "Учёные изучили 1,2 млн записей: при росте температуры на 5 градусов люди ходят медленнее, как на год старше. Это не старение, лишь скорость шага. Идеал: +15.",
    "score": 6,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>🌡 Issiqda yurish 1 yilga qariydi</b>\nOlimlar 1,2 million qaydni tahlil qildi: havo 5 darajaga isisa, odam bir yosh katta kishidek sekin yuradi. Bu qarish emas, faqat qadam tezligi. Eng qulay harorat +15.\n\n🇷🇺 <b>🌡 Жара «состарила» походку на год</b>\nУчёные изучили 1,2 млн записей: при росте температуры на 5 градусов люди ходят медленнее, как на год старше. Это не старение, лишь скорость шага. Идеал: +15.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/21/issiq-havo-odamning-yurishini-bir-yilga-qaritdi-65725\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🌡 Жара «состарила» походку на год",
    "topic": "curious"
@@ -1290,9 +1293,10 @@
    "image_prompt": "A fantastical prehistoric sea creature with five mushroom-like eyes and a flexible trunk-like proboscis, shown close up swimming above a Cambrian seabed, next to a spiral buzzsaw-shaped jaw of an ancient shark relative. Colorful underwater scene with glowing sunbeams from above, detailed and slightly cartoonish. Main subjects in the upper two thirds of the frame, empty seabed at the bottom. No text, no letters, no logos.",
    "link": "https://kun.uz/news/2026/12/21/erda-dinozavrlardan-ham-garoyib-7-ta-jonzot-yashagan-65734",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAWhrKLYleki8oUHiEBPrxF0cJnOyEAAC5SprG5yrQEk9vgSVMtwvNwEAAwIAA3kAAz0E",
+   "publish_at": 1797832960.1192932,
    "ru_text": "Среди окаменелостей нашли зверя с пятью глазами, акулу с зубами как у дисковой пилы и хищника с 16 тысячами линз в каждом глазу. Динозавры бы удивились.",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🦖 Dinozavrdan ham ajoyib 7 ta qadimgi jonzot</b>\nOlimlar qazilmalar orasidan besh ko'zli, jag'i diskli arraga o'xshash va 16 mingdan ortiq linzali ko'z egasi jonzotlarni topgan. Dinozavrlar ham hasad qilarmidi?\n\n🇷🇺 <b>🦖 7 древних существ диковиннее динозавров</b>\nСреди окаменелостей нашли зверя с пятью глазами, акулу с зубами как у дисковой пилы и хищника с 16 тысячами линз в каждом глазу. Динозавры бы удивились.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/21/erda-dinozavrlardan-ham-garoyib-7-ta-jonzot-yashagan-65734\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🦖 7 древних существ диковиннее динозавров",
    "topic": "curious"
@@ -2134,21 +2138,41 @@
    "title": "🌨 В субботу снег и дождь, ночью до −19"
   },
   "d1dd356dca83": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 358,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 363,
+   "channel_msg_id": 98,
    "cover": [
     "60 YIL EFIRDA",
     "60 ЛЕТ В ЭФИРЕ"
    ],
    "created": 1797825864.36205,
    "id": "d1dd356dca83",
+   "ig": {
+    "id": "18402284791165575",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhMuTS_tJYv/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "шестьдесят лет в эфире: история Галины Мельниковой. Галина Мельникова проработала на узбекском ТВ ровно шестьдесят лет. Мечтала стать врачом, но встреча в парке всё изменила. От Москвы отказалась и осталась в Узбекистане",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 16 с"
+    },
+    "ts": 1797830806.5252602,
+    "video_url": "https://uyzo.github.io/agent-factory/img/64e889747529d183.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1797830623,
+    "why": "тема people"
+   },
    "image_prompt": "A warm vintage-style illustration of a smiling elderly woman TV announcer sitting in front of an old retro television set and studio microphone, in a 1950s Soviet-era Tashkent television studio. Main subject large in the upper two thirds of the frame, soft golden studio lighting, nostalgic atmosphere. No text, no letters, no logos.",
    "link": "https://podrobno.uz/cat/calche/ya-vsegda-sluzhu-svoey-strane-galina-melnikova-o-televidenii-vstrechakh-s-izvestnymi-lyudmi-i-lyubvi/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAWZrKKVIqjE6kZogLrC8ptJHJCdoSQACtiprG5yrQEkIHCTkLXEylAEAAwIAA3kAAz0E",
    "publish_at": 1797830260.1192932,
+   "published": 1797830622.987455,
    "ru_text": "Галина Мельникова проработала на узбекском ТВ ровно 60 лет. Мечтала стать врачом, но встреча в парке всё изменила. От Москвы отказалась и осталась в Узбекистане.",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>📺 60 yil efirda: Galina Melnikova hikoyasi</b>\nGalina Melnikova o'zbek televideniesida roppa-rosa 60 yil ishladi. Shifokor bo'lmoqchi edi, bog'dagi tasodifiy uchrashuv hayotini o'zgartirdi. Moskvaga bormadi, O'zbekistonda qoldi.\n\n🇷🇺 <b>📺 60 лет в эфире: история Галины Мельниковой</b>\nГалина Мельникова проработала на узбекском ТВ ровно 60 лет. Мечтала стать врачом, но встреча в парке всё изменила. От Москвы отказалась и осталась в Узбекистане.\n\n🔗 <a href=\"https://podrobno.uz/cat/calche/ya-vsegda-sluzhu-svoey-strane-galina-melnikova-o-televidenii-vstrechakh-s-izvestnymi-lyudmi-i-lyubvi/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "📺 60 лет в эфире: история Галины Мельниковой",
    "topic": "people"
@@ -3032,26 +3056,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797521855
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797521855
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797521855
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797521855
-  },
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
@@ -4531,6 +4535,26 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🌡 Жара «состарила» походку на год",
    "ts": 1797830182
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 11:02: 🦖 7 древних существ диковиннее динозавров",
+   "ts": 1797830621
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🌡 Жара «состарила» походку на год",
+   "ts": 1797830622
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 📺 60 лет в эфире: история Галины Мельниковой",
+   "ts": 1797830623
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 📺 60 лет в эфире: история Галины Мельниковой",
+   "ts": 1797830807
   }
  ],
  "goals": {
@@ -4757,7 +4781,7 @@
    "2026-12-21": 83
   },
   "media": 21,
-  "posts": 21,
+  "posts": 22,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -5880,6 +5904,15 @@
    "title": "✈️ На каникулы добавили 13 авиарейсов",
    "topic": null,
    "ts": 1797827769.9514074
+  },
+  {
+   "id": "d1dd356dca83",
+   "msg_id": 98,
+   "rubric": null,
+   "score": 6,
+   "title": "📺 60 лет в эфире: история Галины Мельниковой",
+   "topic": "people",
+   "ts": 1797830622.9874573
   }
  ],
  "posts_stats": {
