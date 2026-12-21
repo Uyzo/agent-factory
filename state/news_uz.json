@@ -322,7 +322,7 @@
   "perf": {},
   "week": {
    "curious": 2,
-   "money": 1,
+   "money": 2,
    "people": 1,
    "sport": 1,
    "travel": 1
@@ -414,7 +414,7 @@
    "ig_posts": 6,
    "left": 4,
    "members": 78,
-   "published": 9,
+   "published": 10,
    "rejected": 2,
    "src_left": {
     "неизвестно (пришли до учёта)": 4
@@ -901,21 +901,28 @@
    "title": "🚆 Доп. поезд для студентов: Ташкент — Ургенч"
   },
   "2da6c32ef0c4": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 374,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 380,
+   "channel_msg_id": 104,
    "cover": [
     "OLTIN SOTISH: 1% SOLIQ",
     "ЗОЛОТО: НАЛОГ 1%"
    ],
    "created": 1797842117.0138612,
    "id": "2da6c32ef0c4",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1797851764,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "Close-up of a hand holding an old gold necklace and a few gold rings over a small jeweler's scale, with a soft blurred Tashkent jewelry shop interior in the background. Warm golden indoor lighting, shallow depth of field. The main objects sit in the upper two thirds of the frame, with empty space at the bottom. No text, no letters, no logos, no recognizable people.",
    "link": "https://nuz.uz/2026/12/21/teper-pri-prodazhe-staryh-zolotyh-ukrashenij-uzbekistanczy-budut-platit-nalog-v-razmere-1/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAXZrKOTFXIEyhrmXz0H0NkTSwci9OwACNSdrG5yrSEkOhZYWMwJxIAEAAwIAA3kAAz0E",
    "publish_at": 1797851384.448898,
+   "published": 1797851764.0883,
    "ru_text": "С дохода от продажи старых украшений и лома оператору рынка или аффинажным предприятиям возьмут 1%. На аффинажных заводах паспорт не нужен — личность проверят по Face ID.",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>💍 Eski oltin sotsangiz, 1% soliq to'laysiz</b>\nEski taqinchoqlar va qimmatbaho metall parchalarini bozor operatori yoki affinaj korxonalariga sotganda daromaddan 1% soliq olinadi. Affinaj zavodlarida pasport shart emas, Face ID yetadi.\n\n🇷🇺 <b>💍 Продаёте старое золото? Налог — 1%</b>\nС дохода от продажи старых украшений и лома оператору рынка или аффинажным предприятиям возьмут 1%. На аффинажных заводах паспорт не нужен — личность проверят по Face ID.\n\n🔗 <a href=\"https://nuz.uz/2026/12/21/teper-pri-prodazhe-staryh-zolotyh-ukrashenij-uzbekistanczy-budut-platit-nalog-v-razmere-1/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "💍 Продаёте старое золото? Налог — 1%",
    "topic": "money"
@@ -1455,12 +1462,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3973,
+     "ig_reels_avg_watch_time": 3640,
      "likes": 0,
-     "reach": 25,
+     "reach": 29,
      "saved": 0,
      "shares": 0,
-     "views": 33
+     "views": 35
     },
     "ts": 1797840235.8483536,
     "video_url": "https://uyzo.github.io/agent-factory/img/580cf730b8a83fd4.mp4"
@@ -2280,9 +2287,9 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 9258,
+     "ig_reels_avg_watch_time": 9190,
      "likes": 1,
-     "reach": 119,
+     "reach": 120,
      "saved": 0,
      "shares": 0,
      "views": 166
@@ -2333,7 +2340,7 @@
      "reach": 105,
      "saved": 0,
      "shares": 0,
-     "views": 120
+     "views": 121
     },
     "ts": 1797842081.743194,
     "video_url": "https://uyzo.github.io/agent-factory/img/486b5f6771aa2b88.mp4"
@@ -3281,16 +3288,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➖ отписка",
-   "ts": 1797536020
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка",
-   "ts": 1797557616
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 27",
@@ -4780,6 +4777,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 💸 За опасные товары оштрафуют до 264 млн сумов",
    "ts": 1797849981
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 💍 Продаёте старое золото? Налог — 1%",
+   "ts": 1797851764
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 💍 Продаёте старое золото? Налог — 1%",
+   "ts": 1797851764
   }
  ],
  "goals": {
@@ -4994,7 +5001,7 @@
   "nudge_day": "2026-12-21"
  },
  "ig": {
-  "checked": 1797848145.0243447,
+  "checked": 1797851750.3056204,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -6203,6 +6210,15 @@
    "title": "🌍 Bloomberg: Узбекистан в списке лучших мест 2027",
    "topic": "travel",
    "ts": 1797848684.448898
+  },
+  {
+   "id": "2da6c32ef0c4",
+   "msg_id": 104,
+   "rubric": null,
+   "score": 8,
+   "title": "💍 Продаёте старое золото? Налог — 1%",
+   "topic": "money",
+   "ts": 1797851764.0883026
   }
  ],
  "posts_stats": {
