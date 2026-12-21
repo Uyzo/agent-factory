@@ -405,10 +405,10 @@
    "community_tips": 2,
    "drafts": 3,
    "expired": 3,
-   "ig_posts": 1,
+   "ig_posts": 2,
    "left": 2,
    "members": 80,
-   "published": 2,
+   "published": 3,
    "src_left": {
     "неизвестно (пришли до учёта)": 2
    },
@@ -733,22 +733,42 @@
    "title": "🌨 Сегодня в Ташкенте возможен снег, в горах лавиноопасно"
   },
   "220768863498": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 351,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 359,
+   "channel_msg_id": 97,
    "cover": [
     "13 TA QO'SHIMCHA REYS",
     "+13 АВИАРЕЙСОВ"
    ],
    "created": 1797818487.2787888,
    "id": "220768863498",
+   "ig": {
+    "id": "17878624128639791",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhMoz5Fh6uN/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "На каникулы добавили тринадцать авиарейсов. С восемнадцати по двадцать седьмое декабря три авиакомпании выделят тысяча четыреста тридцать дополнительных мест для студентов. Билеты на сайтах флйхива точка уз , флёне точка еу и силк-авиа точка ком",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 16 с"
+    },
+    "ts": 1797827929.8021176,
+    "video_url": "https://uyzo.github.io/agent-factory/img/c8e3d9d3257b2232.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1797827770,
+    "why": "транспорт по Ташкенту или стране"
+   },
    "image_prompt": "A cheerful young student with a backpack and suitcase standing close-up in a bright Tashkent airport terminal, holding a boarding pass, with a passenger plane visible through the large window behind. Winter morning daylight, warm and welcoming mood, main subject in the upper two thirds of the frame, leaving empty space at the bottom. No text, no letters, no logos.",
    "link": "https://nuz.uz/2026/12/18/kak-studentam-dobratsya-domoj-na-zimnie-kanikuly-raspisanie-dopolnitelnyh-avtobusov-i-aviarejsov/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAV9rKIh4hRWFi4QBV_vNWontx7W5BgACjCprG5yrQEnAgu68ZlxnCQEAAwIAA3kAAz0E",
    "publish_at": 1797827560.1192932,
+   "published": 1797827769.9514053,
    "ru_text": "С 18 по 27 декабря три авиакомпании выделят 1430 дополнительных мест для студентов. Билеты на сайтах flykhiva.uz, flyone.eu и silk-avia.com.",
    "rubric": "Авиация",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>✈️ Qishki ta'tilga 13 ta qo'shimcha reys</b>\n18–27 dekabr kunlari uchta aviakompaniya talabalar uchun 1430 ta qo'shimcha o'rin ajratadi. Chiptalar flykhiva.uz, flyone.eu va silk-avia.com saytlarida.\n\n🇷🇺 <b>✈️ На каникулы добавили 13 авиарейсов</b>\nС 18 по 27 декабря три авиакомпании выделят 1430 дополнительных мест для студентов. Билеты на сайтах flykhiva.uz, flyone.eu и silk-avia.com.\n\n🔗 <a href=\"https://nuz.uz/2026/12/18/kak-studentam-dobratsya-domoj-na-zimnie-kanikuly-raspisanie-dopolnitelnyh-avtobusov-i-aviarejsov/\">Nuz.uz</a>\n✈️ Больше об авиации — @Tashkent_SkyNews\n📲 @uz_life_today",
    "title": "✈️ На каникулы добавили 13 авиарейсов",
    "topic": null
@@ -2279,6 +2299,14 @@
      "shots": "ИИ-кадры",
      "voice": "Edge, 16 с"
     },
+    "stats": {
+     "ig_reels_avg_watch_time": 2699,
+     "likes": 0,
+     "reach": 1,
+     "saved": 0,
+     "shares": 0,
+     "views": 71
+    },
     "ts": 1797825837.2748766,
     "video_url": "https://uyzo.github.io/agent-factory/img/7d6fc501bd3aa0fb.mp4"
    },
@@ -2966,16 +2994,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🚦 В Ташкенте запустили светофор с ИИ: пробки стали меньше?",
-   "ts": 1797517414
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🚌 С 18 декабря автобусы для студентов",
-   "ts": 1797517416
-  },
   {
    "agent": "analyst",
    "text": "➖ отписка",
@@ -4465,6 +4483,16 @@
    "agent": "publisher",
    "text": "поставил в очередь на 10:17: 📺 60 лет в эфире: история Галины Мельниковой",
    "ts": 1797825938
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ✈️ На каникулы добавили 13 авиарейсов",
+   "ts": 1797827770
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): ✈️ На каникулы добавили 13 авиарейсов",
+   "ts": 1797827930
   }
  ],
  "goals": {
@@ -4679,7 +4707,7 @@
   "nudge_day": "2026-12-20"
  },
  "ig": {
-  "checked": 1797822943.0094352,
+  "checked": 1797827750.0403423,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -4690,8 +4718,8 @@
    "2026-12-20": 83,
    "2026-12-21": 83
   },
-  "media": 20,
-  "posts": 20,
+  "media": 21,
+  "posts": 21,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -5801,6 +5829,15 @@
    "title": "🚋 Самаркандские трамваи: платить будут за километры",
    "topic": null,
    "ts": 1797825642.9565234
+  },
+  {
+   "id": "220768863498",
+   "msg_id": 97,
+   "rubric": "Авиация",
+   "score": 8,
+   "title": "✈️ На каникулы добавили 13 авиарейсов",
+   "topic": null,
+   "ts": 1797827769.9514074
   }
  ],
  "posts_stats": {
