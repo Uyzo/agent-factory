@@ -324,7 +324,7 @@
    "curious": 2,
    "money": 2,
    "people": 2,
-   "sport": 1,
+   "sport": 2,
    "travel": 1
   }
  },
@@ -414,7 +414,7 @@
    "ig_posts": 6,
    "left": 5,
    "members": 77,
-   "published": 11,
+   "published": 12,
    "rejected": 2,
    "src_left": {
     "неизвестно (пришли до учёта)": 5
@@ -566,21 +566,28 @@
    "title": "🎄 Зимние каникулы вузов: с 21 декабря по 17 января"
   },
   "0df7d151ab66": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 376,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 382,
+   "channel_msg_id": 106,
    "cover": [
     "JALOLOV YOKANI CHAQIRDI",
     "ЖАЛОЛОВ ВЫЗВАЛ ЙОКУ"
    ],
    "created": 1797846378.9983842,
    "id": "0df7d151ab66",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1797857144,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "Close-up of two boxing gloves, one in the colors of Uzbekistan's blue, white and green and one in French blue, white and red, raised face to face in a dramatic standoff inside a boxing ring. Bright spotlights from above, blurred cheering crowd in the background, dynamic and intense mood. Main subject placed in the upper two thirds of the frame, no text, no logos, no recognizable people.",
    "link": "https://daryo.uz/ru/2026/12/21/baxodir-jalolov-vizval-na-boy-frantsuzskogo-olimpiyskogo-chempiona/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAXhrKPVrZT9evHZt_FnEg38Kv1ATNQACuSdrG5yrSEmtc6FTOgUlLwEAAwIAA3kAAz0E",
    "publish_at": 1797856784.448898,
+   "published": 1797857144.093205,
    "ru_text": "Двукратный олимпийский чемпион Баходир Жалолов вызвал на ринг Тони Йоку, победителя Рио-2016. Вчера Йока проиграл Миллеру нокаутом в 4-м раунде. Быть бою?",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🥊 Jalolov Fransiyaning olimpiya chempionini jangga chorladi</b>\nIkki karra olimpiya chempioni Bahodir Jalolov Rio-2016 g'olibi Toni Yokani ringga chaqirdi. Yoka esa kecha Millerga 4-raundda nokautga uchragan edi. Jang bo'ladimi?\n\n🇷🇺 <b>🥊 Жалолов вызвал на бой олимпийского чемпиона из Франции</b>\nДвукратный олимпийский чемпион Баходир Жалолов вызвал на ринг Тони Йоку, победителя Рио-2016. Вчера Йока проиграл Миллеру нокаутом в 4-м раунде. Быть бою?\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/21/baxodir-jalolov-vizval-na-boy-frantsuzskogo-olimpiyskogo-chempiona/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🥊 Жалолов вызвал на бой олимпийского чемпиона из Франции",
    "topic": "sport"
@@ -3298,16 +3305,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "прислал на одобрение: 📋 Штрафы за стандарты отменят, проверок станет меньше",
-   "ts": 1797559300
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🎓 Студентам скидка до 50% на внутренние авиарейсы",
-   "ts": 1797559301
-  },
-  {
-   "agent": "publisher",
    "text": "прислал на одобрение: ☀️ Доброе утро, Узбекистан!",
    "ts": 1797559301
   },
@@ -4795,6 +4792,16 @@
    "agent": "publisher",
    "text": "поставил в очередь на 18:24: 💸 За опасные товары оштрафуют до 264 млн сумов",
    "ts": 1797854941
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🥊 Жалолов вызвал на бой олимпийского чемпиона из Франции",
+   "ts": 1797857144
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🥊 Жалолов вызвал на бой олимпийского чемпиона из Франции",
+   "ts": 1797857144
   }
  ],
  "goals": {
@@ -6240,6 +6247,15 @@
    "title": "🎄 Ташкентские автобусы нарядились к Новому году",
    "topic": "people",
    "ts": 1797854453.096742
+  },
+  {
+   "id": "0df7d151ab66",
+   "msg_id": 106,
+   "rubric": null,
+   "score": 6,
+   "title": "🥊 Жалолов вызвал на бой олимпийского чемпиона из Франции",
+   "topic": "sport",
+   "ts": 1797857144.0932078
   }
  ],
  "posts_stats": {
