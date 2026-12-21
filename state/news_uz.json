@@ -2186,9 +2186,10 @@
    "image_prompt": "A close-up of an inspector's gloved hand placing a suspicious electronic gadget and a damaged product box into a sealed evidence bag on a store shelf counter in a bright Tashkent supermarket. Shelves of goods blurred in the background, a shopper watching in the distance. Clean daylight lighting, main subject in the upper two thirds of the frame, no text, no logos, no recognizable people.",
    "link": "https://podrobno.uz/cat/obchestvo/za-prodazhu-opasnykh-tovarov-v-uzbekistane-budut-shtrafovat-do-264-millionov-sumov/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAXtrKQN8qMbG25aZ2ePtxi_VvZlrZQACKihrG5yrSEmaypBIAAFJ2GYBAAMCAAN5AAM9BA",
+   "publish_at": 1797859484.448898,
    "ru_text": "Опасные и поддельные непродовольственные товары будут изымать из продажи, а компании грозит штраф до 264 млн сумов. Закон заработает 20 декабря 2027 года.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>💸 Xavfli tovar uchun 264 mln so'mgacha jarima</b>\nDo'konlar va onlayn platformalarda xavfli yoki qalbaki noziravoziq tovarlar olib qo'yiladi. Kompaniyalar 264 mln so'mgacha jarima to'laydi. Qonun 2027-yil 20-dekabrdan kuchga kiradi.\n\n🇷🇺 <b>💸 За опасные товары оштрафуют до 264 млн сумов</b>\nОпасные и поддельные непродовольственные товары будут изымать из продажи, а компании грозит штраф до 264 млн сумов. Закон заработает 20 декабря 2027 года.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/za-prodazhu-opasnykh-tovarov-v-uzbekistane-budut-shtrafovat-do-264-millionov-sumov/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "💸 За опасные товары оштрафуют до 264 млн сумов",
    "topic": "law"
@@ -3295,11 +3296,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "рубрика «Утро» готова",
-   "ts": 1797559299
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 📋 Штрафы за стандарты отменят, проверок станет меньше",
@@ -4794,6 +4790,11 @@
    "agent": "scorer",
    "text": "оценил 20, отобрал с учётом микса тем: 0",
    "ts": 1797854478
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 18:24: 💸 За опасные товары оштрафуют до 264 млн сумов",
+   "ts": 1797854941
   }
  ],
  "goals": {
