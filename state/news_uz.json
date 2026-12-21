@@ -412,7 +412,7 @@
    "src_left": {
     "неизвестно (пришли до учёта)": 2
    },
-   "views": 10
+   "views": 23
   }
  },
  "drafts": {
@@ -5316,10 +5316,14 @@
   [
    1797824759,
    80
+  ],
+  [
+   1797829245,
+   80
   ]
  ],
  "metrics": {
-  "last": 1797824758.7268033
+  "last": 1797829244.2942524
  },
  "posts": [
   {
@@ -6262,42 +6266,52 @@
   "88": {
    "date": "2026-12-20T08:13:52",
    "text": "🇺🇿 🏫 Maktablarda qishki ta'til 4 haftaga cho'zildi Qishki ta'til 21-dekabrdan boshlanib, 2",
-   "views": 16
+   "views": 17
   },
   "89": {
    "date": "2026-12-20T08:16:35",
    "text": "🇺🇿 🧊 Yo'llarda muzlik, ertalab tuman bo'ladi Toshkentda yog'insiz, +5 gacha, ertalab tuman",
-   "views": 13
+   "views": 15
   },
   "90": {
    "date": "2026-12-20T08:22:41",
    "text": "🇺🇿 🔌 Elektromobillar arzonlashishi mumkin Energetika vazirligi elektromobillar uchun utili",
-   "views": 20
+   "views": 21
   },
   "91": {
    "date": "2026-12-20T11:32:41",
    "text": "🇺🇿 🏠 Moskvada 150 nafar özbekistonlik hostelga joylashtirildi Moskvadagi Ant Yapı obyektid",
-   "views": 15
+   "views": 16
   },
   "92": {
    "date": "2026-12-20T11:32:43",
    "text": "🇺🇿 🚌 Avtobus marshrutlari endi Google Maps'da ko'rinadi O'zbekiston bo'ylab jamoat transpo",
-   "views": 15
+   "views": 16
   },
   "93": {
    "date": "2026-12-20T12:48:57",
    "text": "🇺🇿 💸 Qashqadaryoda 2,5 ming kishilik to'y uchun 4,4 mln so'm jarima Kasan tumanida bir fuq",
-   "views": 14
+   "views": 16
   },
   "94": {
    "date": "2026-12-20T15:17:48",
    "text": "🇺🇿 🌙 Kun yangiliklari 🔌 Elektromobillar arzonlashishi mumkin: imtiyozlar tayyorlanmoqda 🏫 ",
-   "views": 16
+   "views": 18
   },
   "95": {
    "date": "2026-12-21T03:02:39",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌨 Toshkentda ob-havo: hozir -0,2°, kunduzi +3,6°, kechasi ",
+   "views": 9
+  },
+  "96": {
+   "date": "2026-12-21T04:00:42",
+   "text": "🇺🇿 🚋 Samarqand tramvaylari: haq kilometrga qarab to'lanadi 2027-yil 1-yanvardan Samarqandd",
    "views": 6
+  },
+  "97": {
+   "date": "2026-12-21T04:36:09",
+   "text": "🇺🇿 ✈️ Qishki ta'tilga 13 ta qo'shimcha reys 18–27 dekabr kunlari uchta aviakompaniya talab",
+   "views": 3
   }
  },
  "recent_stories": [
@@ -9418,6 +9432,10 @@
   [
    1797824760,
    1351
+  ],
+  [
+   1797829246,
+   1373
   ]
  ],
  "views_last": {
@@ -9491,13 +9509,15 @@
   "85": 15,
   "86": 20,
   "87": 17,
-  "88": 16,
-  "89": 13,
-  "90": 20,
-  "91": 15,
-  "92": 15,
-  "93": 14,
-  "94": 16,
-  "95": 6
+  "88": 17,
+  "89": 15,
+  "90": 21,
+  "91": 16,
+  "92": 16,
+  "93": 16,
+  "94": 18,
+  "95": 9,
+  "96": 6,
+  "97": 3
  }
 }
