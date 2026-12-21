@@ -415,7 +415,7 @@
    "src_left": {
     "неизвестно (пришли до учёта)": 2
    },
-   "views": 23
+   "views": 35
   }
  },
  "drafts": {
@@ -3205,11 +3205,6 @@
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
-   "ts": 1797521855
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
    "ts": 1797522032
   },
   {
@@ -4571,6 +4566,11 @@
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v3): 📺 60 лет в эфире: история Галины Мельниковой",
    "ts": 1797830807
+  },
+  {
+   "agent": "growth",
+   "text": "напомнил о задачах: не отправлено 5, молчат 4",
+   "ts": 1797832849
   }
  ],
  "goals": {
@@ -4782,7 +4782,7 @@
    "45": "Tashkent_SkyNews",
    "47": "Tashkent_SkyNews"
   },
-  "nudge_day": "2026-12-20"
+  "nudge_day": "2026-12-21"
  },
  "ig": {
   "checked": 1797831950.7572882,
@@ -5398,10 +5398,14 @@
   [
    1797829245,
    80
+  ],
+  [
+   1797832848,
+   80
   ]
  ],
  "metrics": {
-  "last": 1797829244.2942524
+  "last": 1797832847.1353185
  },
  "posts": [
   {
@@ -6388,17 +6392,22 @@
   "95": {
    "date": "2026-12-21T03:02:39",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌨 Toshkentda ob-havo: hozir -0,2°, kunduzi +3,6°, kechasi ",
-   "views": 9
+   "views": 12
   },
   "96": {
    "date": "2026-12-21T04:00:42",
    "text": "🇺🇿 🚋 Samarqand tramvaylari: haq kilometrga qarab to'lanadi 2027-yil 1-yanvardan Samarqandd",
-   "views": 6
+   "views": 10
   },
   "97": {
    "date": "2026-12-21T04:36:09",
    "text": "🇺🇿 ✈️ Qishki ta'tilga 13 ta qo'shimcha reys 18–27 dekabr kunlari uchta aviakompaniya talab",
-   "views": 3
+   "views": 8
+  },
+  "98": {
+   "date": "2026-12-21T05:23:42",
+   "text": "🇺🇿 📺 60 yil efirda: Galina Melnikova hikoyasi Galina Melnikova o'zbek televideniesida ropp",
+   "views": 7
   }
  },
  "recent_stories": [
@@ -9565,6 +9574,10 @@
   [
    1797829246,
    1373
+  ],
+  [
+   1797832849,
+   1392
   ]
  ],
  "views_last": {
@@ -9645,8 +9658,9 @@
   "92": 16,
   "93": 16,
   "94": 18,
-  "95": 9,
-  "96": 6,
-  "97": 3
+  "95": 12,
+  "96": 10,
+  "97": 8,
+  "98": 7
  }
 }
