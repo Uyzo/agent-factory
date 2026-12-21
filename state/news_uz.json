@@ -2241,9 +2241,10 @@
    "image_prompt": "A huge dark flat-topped iron meteorite block lying half-buried in pale limestone in a flat dry African savanna, shown close up in the upper two thirds of the frame, with a small person standing next to it for scale. Wide open plain with sparse bushes and no crater around it, warm golden late afternoon light, clear sky. No text, no letters, no logos.",
    "link": "https://kun.uz/news/2026/12/21/erga-qulagan-60-tonnali-meteoritning-siri-bir-asrdan-beri-ochilmayapti-65767",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAXJrKNXi3te3fwgQWujRqgL5QuQ0SwAC1CZrG5yrSElgNxqXUtbTagEAAwIAA3kAAz0E",
+   "publish_at": 1797841842.825678,
    "ru_text": "Гоба в Намибии — самый большой метеорит на Земле, около 60 тонн. Он упал менее 80 тысяч лет назад, но кратера рядом нет. Учёные до сих пор чешут затылок.",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🪨 60 tonnali meteorit tushdi, krater esa yo'q</b>\nNamibiyadagi Goba — dunyodagi eng yirik meteorit, og'irligi qariyb 60 tonna. U 80 ming yildan kam avval tushgan, lekin atrofda krater yo'q. Olimlar hamon bosh qotirmoqda.\n\n🇷🇺 <b>🪨 Метеорит в 60 тонн упал, а кратера нет</b>\nГоба в Намибии — самый большой метеорит на Земле, около 60 тонн. Он упал менее 80 тысяч лет назад, но кратера рядом нет. Учёные до сих пор чешут затылок.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/21/erga-qulagan-60-tonnali-meteoritning-siri-bir-asrdan-beri-ochilmayapti-65767\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🪨 Метеорит в 60 тонн упал, а кратера нет",
    "topic": "curious"
@@ -3154,11 +3155,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797521855
-  },
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
@@ -4653,6 +4649,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🪨 Метеорит в 60 тонн упал, а кратера нет",
    "ts": 1797838307
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 13:30: 🪨 Метеорит в 60 тонн упал, а кратера нет",
+   "ts": 1797838723
   }
  ],
  "goals": {
