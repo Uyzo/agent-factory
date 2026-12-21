@@ -42,7 +42,8 @@ def _call(method, path, **params):
     data = r.json()
     if "error" in data:
         e = data["error"]
-        raise RuntimeError(f"Instagram: {e.get('message', '')} (код {e.get('code')})")
+        extra = "".join(f", {k} {e[k]}" for k in ("error_subcode", "error_user_title", "error_user_msg") if e.get(k))
+        raise RuntimeError(f"Instagram: {e.get('message', '')} (код {e.get('code')}{extra})")
     return data
 
 
@@ -194,7 +195,9 @@ def build_reel(cfg, s, draft, photo, variant=None):
 
 
 def _container(acc, url, text, cover_ms, trial=None):
-    params = dict(media_type="REELS", video_url=url, caption=text, share_to_feed="true")
+    params = dict(media_type="REELS", video_url=url, caption=text)
+    if not trial:  # пробный Reels без share_to_feed: документация Meta их вместе не описывает
+        params["share_to_feed"] = "true"
     if cover_ms:  # обложка в ленте — кадр с полным заголовком, а не первый кадр со вспышкой
         params["thumb_offset"] = str(cover_ms)
     if trial:  # пробный Reels: видят только неподписанные; MANUAL — подписчикам сам не уйдёт
@@ -288,7 +291,7 @@ def take_as_test(cfg, s, draft, topic_ok):
 def _trial_error(cfg, s, e):
     msg = str(e)[:300]
     ts = s.setdefault("ig", {}).setdefault("trial_status", {})
-    if "(код 10)" in msg or "permission" in msg.lower():  # нет права у приложения — ждём сутки
+    if "(код 10" in msg or "permission" in msg.lower():  # нет права у приложения — ждём сутки
         ts.update(ok=False, error=msg, checked=time.time(), retry_at=time.time() + 86400)
         s["ig"]["trial_queue"] = []
     st.event(s, "publisher", f"пробный Reels не принят: {msg[:160]}")
@@ -368,7 +371,8 @@ def track(cfg, s):
             ts.update(ok=True, checked=time.time(), error="", probe=box)
             st.event(s, "publisher", "проверка: пробные Reels через API разрешены")
         except Exception as e:
-            ts.update(ok=False, checked=time.time(), error=str(e)[:300], retry_at=time.time() + 86400)
+            ts.update(ok=False, checked=time.time(), error=str(e)[:300], retry_at=time.time() + 86400,
+                      followers=ig.get("followers"))  # по справке Instagram пробные Reels — от 200 подписчиков
             st.event(s, "publisher", f"проверка пробных Reels: {str(e)[:160]}")
 
     # просмотры и охват роликов за последние 7 дней — чтобы сравнивать форматы цифрами
