@@ -322,6 +322,7 @@
   "perf": {},
   "week": {
    "curious": 1,
+   "money": 1,
    "people": 1,
    "sport": 1
   }
@@ -409,10 +410,10 @@
    "community_tips": 2,
    "drafts": 9,
    "expired": 3,
-   "ig_posts": 4,
+   "ig_posts": 5,
    "left": 3,
    "members": 79,
-   "published": 6,
+   "published": 7,
    "rejected": 1,
    "src_left": {
     "неизвестно (пришли до учёта)": 3
@@ -766,12 +767,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4140,
+     "ig_reels_avg_watch_time": 4217,
      "likes": 1,
-     "reach": 99,
+     "reach": 103,
      "saved": 0,
      "shares": 0,
-     "views": 121
+     "views": 123
     },
     "ts": 1797827929.8021176,
     "video_url": "https://uyzo.github.io/agent-factory/img/c8e3d9d3257b2232.mp4"
@@ -1309,12 +1310,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 310,
+     "ig_reels_avg_watch_time": 4662,
      "likes": 0,
-     "reach": 1,
+     "reach": 102,
      "saved": 0,
      "shares": 0,
-     "views": 90
+     "views": 123
     },
     "ts": 1797833896.683481,
     "video_url": "https://uyzo.github.io/agent-factory/img/b8c2b4c448d1bfc6.mp4"
@@ -1419,21 +1420,41 @@
    "title": "⛽️ АИ-92 пропал: на 5 заправках Ташкента закончился бензин"
   },
   "73279d5ef0f0": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 366,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 371,
+   "channel_msg_id": 101,
    "cover": [
     "O'ZINGIZ TUZING TARIFNI",
     "СОБЕРИ ТАРИФ САМ"
    ],
    "created": 1797833937.0683243,
    "id": "73279d5ef0f0",
+   "ig": {
+    "id": "18049068584834218",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhNASdtvdMN/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "Тариф «собери сам»: операторов могут обязать его ввести. Комитет по конкуренции предлагает, чтобы у каждого оператора был тариф, где минуты, интернет и SMS выбираешь с нуля. Остатки хотят переносить на следующий месяц",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 16 с"
+    },
+    "ts": 1797840235.8483536,
+    "video_url": "https://uyzo.github.io/agent-factory/img/580cf730b8a83fd4.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1797840067,
+    "why": "тема money"
+   },
    "image_prompt": "A close-up of a smartphone held in a hand, its screen showing abstract colorful sliders and toggles like a custom plan builder, with no text or letters. Cozy Tashkent apartment or street background softly blurred, warm daylight. The phone and hand are placed in the upper two thirds of the frame, leaving the bottom area clear.",
    "link": "https://nuz.uz/2026/12/21/bolshe-ne-nuzhno-platit-za-lishnie-minuty-i-sms-komitet-po-konkurenczii-gotovit-novye-pravila-dlya-mobilnyh/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAW5rKMTRGjk9z-lY7BHgznDnLx697QACbyZrG5yrSEnTvjWYaHRHogEAAwIAA3kAAz0E",
    "publish_at": 1797839142.825678,
+   "published": 1797840066.5144587,
    "ru_text": "Комитет по конкуренции предлагает, чтобы у каждого оператора был тариф, где минуты, интернет и SMS выбираешь с нуля. Остатки хотят переносить на следующий месяц.",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>📱 Operatorlar \"o'zingiz tuzing\" tarifini joriy qilishi mumkin</b>\nRaqobat qo'mitasi har bir operator kamida bitta tarif joriy qilishini taklif qilmoqda: daqiqa, internet va SMS'ni noldan o'zingiz tanlaysiz. Qoldiqlar keyingi oyga o'tishi ham mumkin.\n\n🇷🇺 <b>📱 Тариф «собери сам»: операторов могут обязать его ввести</b>\nКомитет по конкуренции предлагает, чтобы у каждого оператора был тариф, где минуты, интернет и SMS выбираешь с нуля. Остатки хотят переносить на следующий месяц.\n\n🔗 <a href=\"https://nuz.uz/2026/12/21/bolshe-ne-nuzhno-platit-za-lishnie-minuty-i-sms-komitet-po-konkurenczii-gotovit-novye-pravila-dlya-mobilnyh/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "📱 Тариф «собери сам»: операторов могут обязать его ввести",
    "topic": "money"
@@ -2202,12 +2223,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 8882,
+     "ig_reels_avg_watch_time": 9384,
      "likes": 1,
-     "reach": 62,
+     "reach": 115,
      "saved": 0,
      "shares": 0,
-     "views": 128
+     "views": 161
     },
     "ts": 1797830806.5252602,
     "video_url": "https://uyzo.github.io/agent-factory/img/64e889747529d183.mp4"
@@ -2434,12 +2455,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5019,
+     "ig_reels_avg_watch_time": 5339,
      "likes": 0,
-     "reach": 107,
+     "reach": 110,
      "saved": 0,
      "shares": 1,
-     "views": 134
+     "views": 138
     },
     "ts": 1797825837.2748766,
     "video_url": "https://uyzo.github.io/agent-factory/img/7d6fc501bd3aa0fb.mp4"
@@ -3155,16 +3176,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797521855
-  },
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797521855
-  },
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
@@ -4654,6 +4665,16 @@
    "agent": "publisher",
    "text": "поставил в очередь на 13:30: 🪨 Метеорит в 60 тонн упал, а кратера нет",
    "ts": 1797838723
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 📱 Тариф «собери сам»: операторов могут обязать его ввести",
+   "ts": 1797840067
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 📱 Тариф «собери сам»: операторов могут обязать его ввести",
+   "ts": 1797840236
   }
  ],
  "goals": {
@@ -4868,7 +4889,7 @@
   "nudge_day": "2026-12-21"
  },
  "ig": {
-  "checked": 1797836443.84453,
+  "checked": 1797840046.7407181,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -4880,7 +4901,7 @@
    "2026-12-21": 83
   },
   "media": 24,
-  "posts": 23,
+  "posts": 24,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -6038,6 +6059,15 @@
    "title": "🥇 Турабоев снова выиграл «Мастерс»",
    "topic": "sport",
    "ts": 1797836455.7971053
+  },
+  {
+   "id": "73279d5ef0f0",
+   "msg_id": 101,
+   "rubric": null,
+   "score": 8,
+   "title": "📱 Тариф «собери сам»: операторов могут обязать его ввести",
+   "topic": "money",
+   "ts": 1797840066.5144618
   }
  ],
  "posts_stats": {
