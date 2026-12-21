@@ -402,10 +402,12 @@
    "views": 129
   },
   "2026-12-21": {
+   "community_tips": 1,
    "drafts": 2,
    "expired": 3,
    "left": 1,
    "members": 81,
+   "published": 1,
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
@@ -741,10 +743,11 @@
    "image_prompt": "A cheerful young student with a backpack and suitcase standing close-up in a bright Tashkent airport terminal, holding a boarding pass, with a passenger plane visible through the large window behind. Winter morning daylight, warm and welcoming mood, main subject in the upper two thirds of the frame, leaving empty space at the bottom. No text, no letters, no logos.",
    "link": "https://nuz.uz/2026/12/18/kak-studentam-dobratsya-domoj-na-zimnie-kanikuly-raspisanie-dopolnitelnyh-avtobusov-i-aviarejsov/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAV9rKIh4hRWFi4QBV_vNWontx7W5BgACjCprG5yrQEnAgu68ZlxnCQEAAwIAA3kAAz0E",
+   "publish_at": 1797827560.1192932,
    "ru_text": "С 18 по 27 декабря три авиакомпании выделят 1430 дополнительных мест для студентов. Билеты на сайтах flykhiva.uz, flyone.eu и silk-avia.com.",
    "rubric": "Авиация",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>✈️ Qishki ta'tilga 13 ta qo'shimcha reys</b>\n18–27 dekabr kunlari uchta aviakompaniya talabalar uchun 1430 ta qo'shimcha o'rin ajratadi. Chiptalar flykhiva.uz, flyone.eu va silk-avia.com saytlarida.\n\n🇷🇺 <b>✈️ На каникулы добавили 13 авиарейсов</b>\nС 18 по 27 декабря три авиакомпании выделят 1430 дополнительных мест для студентов. Билеты на сайтах flykhiva.uz, flyone.eu и silk-avia.com.\n\n🔗 <a href=\"https://nuz.uz/2026/12/18/kak-studentam-dobratsya-domoj-na-zimnie-kanikuly-raspisanie-dopolnitelnyh-avtobusov-i-aviarejsov/\">Nuz.uz</a>\n✈️ Больше об авиации — @Tashkent_SkyNews\n📲 @uz_life_today",
    "title": "✈️ На каникулы добавили 13 авиарейсов",
    "topic": null
@@ -2269,10 +2272,11 @@
    "image_prompt": "A modern tram gliding along a tree-lined street in Samarkand with the blue-tiled domes of the Registan softly visible in the background. A passenger in the foreground tapping a bank card on a contactless validator inside the tram, close-up. Warm golden afternoon light, clean realistic illustration, main subject in the upper two thirds of the frame, no text or logos.",
    "link": "https://daryo.uz/ru/2026/12/20/perevozchikam-v-samarkandskix-tramvayax-budut-platit-za-kilometri-a-ne-za-passajirov/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAWFrKJaQcjAIZqwm6uZY7mz4HGiHHwACoSprG5yrQEk6Y0np1YgXKgEAAwIAA3kAAz0E",
+   "publish_at": 1797824860.1192932,
    "ru_text": "С 1 января 2027 года перевозчикам в Самарканде будут платить за выполненные рейсы, а не за число пассажиров. Также появится выгодный тариф «трамвай — автобус».",
    "rubric": "Регионы",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🚋 Samarqand tramvaylari: haq kilometrga qarab to'lanadi</b>\n2027-yil 1-yanvardan Samarqandda tramvay tashuvchilariga yo'lovchi soniga emas, bajarilgan reyslarga haq to'lanadi. Tramvay-avtobus uchun qulay tarif ham chiqadi.\n\n🇷🇺 <b>🚋 Самаркандские трамваи: платить будут за километры</b>\nС 1 января 2027 года перевозчикам в Самарканде будут платить за выполненные рейсы, а не за число пассажиров. Также появится выгодный тариф «трамвай — автобус».\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/20/perevozchikam-v-samarkandskix-tramvayax-budut-platit-za-kilometri-a-ne-za-passajirov/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🚋 Самаркандские трамваи: платить будут за километры",
    "topic": null
@@ -2906,19 +2910,26 @@
    "title": "☀️ Доброе утро, Узбекистан!"
   },
   "Утро-2026-12-21": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 352,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 355,
+   "channel_msg_id": 95,
    "cover": [
     "Доброе утро, Узбекистан!"
    ],
    "created": 1797818488.2097042,
    "id": "Утро-2026-12-21",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1797822160,
+    "why": "рубрика «Утро»"
+   },
    "image_prompt": "Cozy snowy winter morning in Tashkent, Uzbekistan: soft sunrise light over snow-covered streets, trees and low buildings, light snowflakes falling, a few people in warm coats and hats walking, warm glowing windows, gentle blue and golden tones, welcoming and calm atmosphere, illustration style, no text, no letters, no numbers",
    "link": "#",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAWBrKIh4sHykzW2IYHy48Zj8zyrP9wACjSprG5yrQElaI4z0wIeeYAEAAwIAA3kAAz0E",
+   "published": 1797822160.1192906,
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n\n🌨 <b>Toshkentda ob-havo:</b> hozir -0,2°, kunduzi +3,6°, kechasi -1,7°. Kun bo'yi qor yog'adi (ehtimoli 100%). Iliqroq kiyining, shapka va suv o'tkazmaydigan poyabzal kiying.\n💱 <b>MB kursi:</b> 💵 12 118,67 ▼49,67 | 💶 12 982,73 ▼39,83 | 🇷🇺 145,74 ▼0,19\n\n❄️ Qor ko'p, kayfiyat esa a'lo bo'lsin. Kuningiz xayrli o'tsin!\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n\n🌨 <b>Погода в Ташкенте:</b> сейчас -0,2°, днём до +3,6°, ночью -1,7°. Весь день будет идти снег (вероятность 100%). Одевайтесь теплее, берите шапку и непромокаемую обувь.\n💱 <b>Курс ЦБ:</b> 💵 12 118,67 ▼49,67 | 💶 12 982,73 ▼39,83 | 🇷🇺 145,74 ▼0,19\n\n❄️ Пусть за окном снег, а на душе будет тепло. Хорошего дня!\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -2936,31 +2947,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "написал постов: 3, пропустил пустых: 0",
-   "ts": 1797506486
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🏭 Ташкентская ТЭС перешла на мазут",
-   "ts": 1797506487
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🚄 Зимние каникулы: поезда из Ташкента добавят",
-   "ts": 1797506487
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ❄️ 18 декабря в некоторых регионах возможен снег",
-   "ts": 1797506489
-  },
-  {
-   "agent": "growth",
-   "text": "@my_tash: 🙅 Отказ / молчат",
-   "ts": 1797506555
-  },
   {
    "agent": "publisher",
    "text": "опубликовал: ⚡️ Электричество можно оплачивать даже с долгом за мусор",
@@ -4435,6 +4421,31 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚋 Самаркандские трамваи: платить будут за километры",
    "ts": 1797822096
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1797822160
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1797822160
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: рубрика «Утро» — ☀️ Доброе утро, Узбекистан!",
+   "ts": 1797822160
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 08:47: 🚋 Самаркандские трамваи: платить будут за километры",
+   "ts": 1797822163
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 09:32: ✈️ На каникулы добавили 13 авиарейсов",
+   "ts": 1797822163
   }
  ],
  "goals": {
@@ -5749,6 +5760,15 @@
    "title": "🌙 Главное за день",
    "topic": null,
    "ts": 1797779868.587546
+  },
+  {
+   "id": "Утро-2026-12-21",
+   "msg_id": 95,
+   "rubric": "Утро",
+   "score": 9,
+   "title": "☀️ Доброе утро, Узбекистан!",
+   "topic": null,
+   "ts": 1797822160.1192932
   }
  ],
  "posts_stats": {
