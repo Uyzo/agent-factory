@@ -324,7 +324,8 @@
    "curious": 2,
    "money": 1,
    "people": 1,
-   "sport": 1
+   "sport": 1,
+   "travel": 1
   }
  },
  "costs": {
@@ -413,8 +414,8 @@
    "ig_posts": 6,
    "left": 4,
    "members": 78,
-   "published": 8,
-   "rejected": 1,
+   "published": 9,
+   "rejected": 2,
    "src_left": {
     "неизвестно (пришли до учёта)": 4
    },
@@ -576,9 +577,10 @@
    "image_prompt": "Close-up of two boxing gloves, one in the colors of Uzbekistan's blue, white and green and one in French blue, white and red, raised face to face in a dramatic standoff inside a boxing ring. Bright spotlights from above, blurred cheering crowd in the background, dynamic and intense mood. Main subject placed in the upper two thirds of the frame, no text, no logos, no recognizable people.",
    "link": "https://daryo.uz/ru/2026/12/21/baxodir-jalolov-vizval-na-boy-frantsuzskogo-olimpiyskogo-chempiona/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAXhrKPVrZT9evHZt_FnEg38Kv1ATNQACuSdrG5yrSEmtc6FTOgUlLwEAAwIAA3kAAz0E",
+   "publish_at": 1797856784.448898,
    "ru_text": "Двукратный олимпийский чемпион Баходир Жалолов вызвал на ринг Тони Йоку, победителя Рио-2016. Вчера Йока проиграл Миллеру нокаутом в 4-м раунде. Быть бою?",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🥊 Jalolov Fransiyaning olimpiya chempionini jangga chorladi</b>\nIkki karra olimpiya chempioni Bahodir Jalolov Rio-2016 g'olibi Toni Yokani ringga chaqirdi. Yoka esa kecha Millerga 4-raundda nokautga uchragan edi. Jang bo'ladimi?\n\n🇷🇺 <b>🥊 Жалолов вызвал на бой олимпийского чемпиона из Франции</b>\nДвукратный олимпийский чемпион Баходир Жалолов вызвал на ринг Тони Йоку, победителя Рио-2016. Вчера Йока проиграл Миллеру нокаутом в 4-м раунде. Быть бою?\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/21/baxodir-jalolov-vizval-na-boy-frantsuzskogo-olimpiyskogo-chempiona/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🥊 Жалолов вызвал на бой олимпийского чемпиона из Франции",
    "topic": "sport"
@@ -910,9 +912,10 @@
    "image_prompt": "Close-up of a hand holding an old gold necklace and a few gold rings over a small jeweler's scale, with a soft blurred Tashkent jewelry shop interior in the background. Warm golden indoor lighting, shallow depth of field. The main objects sit in the upper two thirds of the frame, with empty space at the bottom. No text, no letters, no logos, no recognizable people.",
    "link": "https://nuz.uz/2026/12/21/teper-pri-prodazhe-staryh-zolotyh-ukrashenij-uzbekistanczy-budut-platit-nalog-v-razmere-1/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAXZrKOTFXIEyhrmXz0H0NkTSwci9OwACNSdrG5yrSEkOhZYWMwJxIAEAAwIAA3kAAz0E",
+   "publish_at": 1797851384.448898,
    "ru_text": "С дохода от продажи старых украшений и лома оператору рынка или аффинажным предприятиям возьмут 1%. На аффинажных заводах паспорт не нужен — личность проверят по Face ID.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>💍 Eski oltin sotsangiz, 1% soliq to'laysiz</b>\nEski taqinchoqlar va qimmatbaho metall parchalarini bozor operatori yoki affinaj korxonalariga sotganda daromaddan 1% soliq olinadi. Affinaj zavodlarida pasport shart emas, Face ID yetadi.\n\n🇷🇺 <b>💍 Продаёте старое золото? Налог — 1%</b>\nС дохода от продажи старых украшений и лома оператору рынка или аффинажным предприятиям возьмут 1%. На аффинажных заводах паспорт не нужен — личность проверят по Face ID.\n\n🔗 <a href=\"https://nuz.uz/2026/12/21/teper-pri-prodazhe-staryh-zolotyh-ukrashenij-uzbekistanczy-budut-platit-nalog-v-razmere-1/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "💍 Продаёте старое золото? Налог — 1%",
    "topic": "money"
@@ -968,8 +971,8 @@
    "title": "⚡️ Газа стало на 12% меньше: в регионах ввели лимиты"
   },
   "3619f715e1a6": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 369,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 378,
    "cover": [
     "SIBIRDA NAVOIY QO‘LYOZMASI",
     "РУКОПИСЬ НАВОИ В СИБИРИ"
@@ -981,7 +984,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAXFrKNXhVE_Ism9YR6Y0qt4n6pdoOAAC0yZrG5yrSEkVtJ2gaYsTpgEAAwIAA3kAAz0E",
    "ru_text": "В Новосибирской научной библиотеке хранится рукопись со стихами Навои 1826–1827 годов. Вот это Сибирь: даже там читают Навои. А вы знали?",
    "score": 6,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>📜 Sibirda Navoiyning 200 yillik qo‘lyozmasi topildi</b>\nNovosibirsk kutubxonasida Navoiy she’rlari to‘plami saqlanayotgani ma’lum bo‘ldi. Qo‘lyozma 1826–1827-yillarga oid. Sibirda ham Navoiy bor ekan-ku, a?\n\n🇷🇺 <b>📜 В Сибири нашли 200-летний сборник Навои</b>\nВ Новосибирской научной библиотеке хранится рукопись со стихами Навои 1826–1827 годов. Вот это Сибирь: даже там читают Навои. А вы знали?\n\n🔗 <a href=\"https://kun.uz/news/2026/12/21/sibirda-alisher-navoiyning-200-yillik-sherlar-toplami-aniqlandi-65755\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "📜 В Сибири нашли 200-летний сборник Навои",
    "topic": "culture"
@@ -1734,20 +1737,27 @@
    "title": "🌨 Во второй половине недели в Узбекистане ожидаются осадки"
   },
   "997d975bda9f": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 373,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 377,
+   "channel_msg_id": 103,
    "cover": [
     "BLOOMBERG TANLOVI: OʻZBEKISTON",
     "УЗБЕКИСТАН В ТОП-27 BLOOMBERG"
    ],
    "created": 1797842116.1332533,
    "id": "997d975bda9f",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1797848684,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "A close-up of a traveler's open suitcase with a passport and a small map, placed in front of the turquoise-tiled Registan square in Samarkand. Warm golden light of an early autumn afternoon, clear blue sky. The suitcase is the main subject in the upper two thirds of the frame, no text, no letters, no logos, no recognizable people.",
    "link": "https://daryo.uz/ru/2026/12/21/bloomberg-vklyuchil-uzbekistan-v-chislo-luchshix-napravleniy-dlya-puteshestviy-v-2027-godu/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAXVrKOTEBkohcszShOChEWo9kXgSywACNCdrG5yrSEnDVCMAAbLhIS4BAAMCAAN5AAM9BA",
+   "published": 1797848684.4488952,
    "ru_text": "Bloomberg включил Узбекистан в топ-27 направлений для поездок в 2027 году. С января по август страну посетили 9,1 млн туристов, на 21,1% больше. Чемодан уже собран?",
    "score": 7,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🌍 Bloomberg: Oʻzbekiston 2027 yilning eng yaxshi yoʻnalishlari qatorida</b>\nBloomberg Oʻzbekistonni 2027 yilda sayohat uchun tanlangan 27 ta yoʻnalish roʻyxatiga kiritdi. Yanvar–avgustda 9,1 mln turist keldi, bu 21,1% koʻp. Chamadon tayyormi?\n\n🇷🇺 <b>🌍 Bloomberg: Узбекистан в списке лучших мест 2027</b>\nBloomberg включил Узбекистан в топ-27 направлений для поездок в 2027 году. С января по август страну посетили 9,1 млн туристов, на 21,1% больше. Чемодан уже собран?\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/21/bloomberg-vklyuchil-uzbekistan-v-chislo-luchshix-napravleniy-dlya-puteshestviy-v-2027-godu/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🌍 Bloomberg: Узбекистан в списке лучших мест 2027",
    "topic": "travel"
@@ -2793,9 +2803,10 @@
    "image_prompt": "Close-up of a cozy bus interior in Tashkent decorated for New Year, with glowing star-shaped garlands, tinsel on the handrails and colorful balloons, a small Santa figurine on the driver's dashboard. Foggy winter morning visible through the windows, warm festive light inside, projector sparkles on the seats. Main subject in the upper two thirds of the frame, no text, no logos, no recognizable people.",
    "link": "https://www.gazeta.uz/ru/2026/12/21/festive-buses/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAXdrKPVqYgEzhmm5ejhXjwFuZva2EAACuCdrG5yrSElk5hTBFtT3dQEAAwIAA3kAAz0E",
+   "publish_at": 1797854084.448898,
    "ru_text": "Водители сами украсили автобусы гирляндами, шарами и проекторами. На маршруте №126 салон весь в блёстках, а на №62 горит 250 метров гирлянд. Доедем с улыбкой?",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🎄 Toshkent avtobuslari bayramona libosda</b>\nHaydovchilar avtobuslarni o'z hisobidan gulchambar, chiroq va proyektorlar bilan bezadi. 126-marshrutda salon to'liq yangi yil kayfiyatida. Chiptadan ham qimmatroq tabassum.\n\n🇷🇺 <b>🎄 Ташкентские автобусы нарядились к Новому году</b>\nВодители сами украсили автобусы гирляндами, шарами и проекторами. На маршруте №126 салон весь в блёстках, а на №62 горит 250 метров гирлянд. Доедем с улыбкой?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/21/festive-buses/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🎄 Ташкентские автобусы нарядились к Новому году",
    "topic": "people"
@@ -3251,36 +3262,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➖ отписка",
-   "ts": 1797525572
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка",
-   "ts": 1797526964
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 52",
-   "ts": 1797528649
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 52, важных (≥7): 3",
-   "ts": 1797528666
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 3, пропустил пустых: 0",
-   "ts": 1797528732
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 3",
-   "ts": 1797528732
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: ⚡️ Опасные товары будут изыматься за 15 рабочих дней",
@@ -4750,6 +4731,36 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🥊 Жалолов вызвал на бой олимпийского чемпиона из Франции",
    "ts": 1797846380
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🌍 Bloomberg: Узбекистан в списке лучших мест 2027",
+   "ts": 1797848684
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🌍 Bloomberg: Узбекистан в списке лучших мест 2027",
+   "ts": 1797848684
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 📜 В Сибири нашли 200-летний сборник Навои",
+   "ts": 1797848685
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 16:09: 💍 Продаёте старое золото? Налог — 1%",
+   "ts": 1797848686
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 16:54: 🎄 Ташкентские автобусы нарядились к Новому году",
+   "ts": 1797848687
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 17:39: 🥊 Жалолов вызвал на бой олимпийского чемпиона из Франции",
+   "ts": 1797848688
   }
  ],
  "goals": {
@@ -6160,6 +6171,15 @@
    "title": "🪨 Метеорит в 60 тонн упал, а кратера нет",
    "topic": "curious",
    "ts": 1797841852.3268602
+  },
+  {
+   "id": "997d975bda9f",
+   "msg_id": 103,
+   "rubric": null,
+   "score": 7,
+   "title": "🌍 Bloomberg: Узбекистан в списке лучших мест 2027",
+   "topic": "travel",
+   "ts": 1797848684.448898
   }
  ],
  "posts_stats": {
