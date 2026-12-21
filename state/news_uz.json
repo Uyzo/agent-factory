@@ -450,6 +450,7 @@
    "views": 113
   },
   "2026-12-22": {
+   "expired": 1,
    "members": 74,
    "views": 3
   }
@@ -1672,7 +1673,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAYJrKTgu5Wm8XzJg5VTfLkM2J_nzrAACjilrG5yrSEm4pj3584jznAEAAwIAA3kAAz0E",
    "ru_text": "По данным АБИИ, из кредита в 385 млн долларов освоено лишь 18%. Срок проекта продлили до 2028 года. Вода к жителям пока идёт медленнее, чем хотелось бы.",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚰 Buxoro suv loyihasi 452,5 mln dollarga tushdi, lekin ortda qolmoqda</b>\nAIIB hisobotiga ko'ra, 385 mln dollarlik kreditning atigi 18 foizi o'zlashtirilgan. Loyiha muddati 2028-yilgacha uzaytirildi. Quvurlar tezroq yurarmikan?\n\n🇷🇺 <b>🚰 Водопровод в Бухаре за $452,5 млн сильно отстаёт</b>\nПо данным АБИИ, из кредита в 385 млн долларов освоено лишь 18%. Срок проекта продлили до 2028 года. Вода к жителям пока идёт медленнее, чем хотелось бы.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/21/aiib/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🚰 Водопровод в Бухаре за $452,5 млн сильно отстаёт",
    "topic": "places"
@@ -3294,11 +3295,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "прислал на одобрение: ⚡️ 19–20 декабря в горах возможны лавины",
-   "ts": 1797580910
-  },
-  {
-   "agent": "publisher",
    "text": "отклонено: 🎄 Зимние каникулы вузов: с 21 декабря по 17 января",
    "ts": 1797580952
   },
@@ -4791,6 +4787,11 @@
    "agent": "scorer",
    "text": "оценил 8, отобрал с учётом микса тем: 0",
    "ts": 1797874263
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1797885943
   }
  ],
  "goals": {
