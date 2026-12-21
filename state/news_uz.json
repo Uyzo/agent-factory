@@ -326,7 +326,7 @@
    "money": 2,
    "people": 2,
    "sport": 2,
-   "travel": 1
+   "travel": 2
   }
  },
  "costs": {
@@ -415,7 +415,7 @@
    "ig_posts": 6,
    "left": 7,
    "members": 76,
-   "published": 13,
+   "published": 14,
    "rejected": 2,
    "src_left": {
     "неизвестно (пришли до учёта)": 7
@@ -2693,21 +2693,28 @@
    "title": "🏭 BYD в Узбекистане: производство выросло в 2,1 раза"
   },
   "ecce9e94b2d1": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 383,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 385,
+   "channel_msg_id": 108,
    "cover": [
     "TOSHKENT — MAVRIKIY",
     "ТАШКЕНТ — МАВРИКИЙ"
    ],
    "created": 1797858975.456161,
    "id": "ecce9e94b2d1",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1797862542,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "A close-up of a passenger airplane wing and fuselage in flight at golden sunrise, with a tropical island beach with turquoise water and palm trees visible below through the clouds. A small vintage suitcase with a straw hat rests in the foreground. Warm, bright, cheerful lighting, winter holiday mood; main subject in the upper two thirds of the frame, empty space at the bottom. No text, no letters, no logos, no recognizable people.",
    "link": "https://uza.uz/ru/posts/iz-tashkenta-na-mavrikiy-vpervye-zapuskayutsya-pryamye-aviareysy_962250",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAX9rKSagKeapETTyPEeZuewyYLoO_AACCylrG5yrSEnqf-YV-r6wkwEAAwIAA3kAAz0E",
    "publish_at": 1797862184.448898,
+   "published": 1797862542.2259398,
    "ru_text": "Впервые из Ташкента полетят на Маврикий напрямую: 4 рейса в декабре (с 26-го) и январе. С июня 2027 года — раз в неделю. Чемодан с плавками уже собран?",
    "score": 7,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>✈️ Toshkentdan Mavrikiyga to'g'ridan-to'g'ri reys!</b>\nBirinchi marta Toshkent–Mavrikiy reyslari ochiladi: dekabrda (26-sanadan) va yanvarda jami 4 ta parvoz. 2027-yil iyunidan haftada bir marta uchadi. Plyaj kutyaptimi?\n\n🇷🇺 <b>✈️ Из Ташкента на Маврикий — прямым рейсом!</b>\nВпервые из Ташкента полетят на Маврикий напрямую: 4 рейса в декабре (с 26-го) и январе. С июня 2027 года — раз в неделю. Чемодан с плавками уже собран?\n\n🔗 <a href=\"https://uza.uz/ru/posts/iz-tashkenta-na-mavrikiy-vpervye-zapuskayutsya-pryamye-aviareysy_962250\">UzA</a>\n📲 @uz_life_today",
    "title": "✈️ Из Ташкента на Маврикий — прямым рейсом!",
    "topic": "travel"
@@ -3295,16 +3302,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➖ отписка",
-   "ts": 1797566801
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 30",
-   "ts": 1797570037
-  },
   {
    "agent": "scorer",
    "text": "оценил 30, важных (≥7): 8",
@@ -4794,6 +4791,16 @@
    "agent": "analyst",
    "text": "➖ отписка · неизвестно (пришли до учёта)",
    "ts": 1797861943
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ✈️ Из Ташкента на Маврикий — прямым рейсом!",
+   "ts": 1797862542
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — ✈️ Из Ташкента на Маврикий — прямым рейсом!",
+   "ts": 1797862542
   }
  ],
  "goals": {
@@ -6261,6 +6268,15 @@
    "title": "💸 За опасные товары оштрафуют до 264 млн сумов",
    "topic": "law",
    "ts": 1797859683.9224508
+  },
+  {
+   "id": "ecce9e94b2d1",
+   "msg_id": 108,
+   "rubric": null,
+   "score": 7,
+   "title": "✈️ Из Ташкента на Маврикий — прямым рейсом!",
+   "topic": "travel",
+   "ts": 1797862542.2259429
   }
  ],
  "posts_stats": {
