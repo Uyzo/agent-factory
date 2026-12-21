@@ -3294,11 +3294,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "отклонено: 🚦 ИИ управляет светофорами в Ташкенте: +10,5% машин",
-   "ts": 1797580954
-  },
-  {
-   "agent": "publisher",
    "text": "опубликовал: ⛽️ Газ зимой — людям, а не в Китай",
    "ts": 1797580956
   },
@@ -4791,6 +4786,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1797886870
+  },
+  {
+   "agent": "publisher",
+   "text": "проверка пробных Reels: Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Ree",
+   "ts": 1797889545
   }
  ],
  "goals": {
@@ -5005,7 +5005,7 @@
   "nudge_day": "2026-12-21"
  },
  "ig": {
-  "checked": 1797885050.1705058,
+  "checked": 1797889544.1325018,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -5025,10 +5025,11 @@
    "manual": "Instagram: Application does not have permission for this action (код 10)"
   },
   "trial_status": {
-   "checked": 1797803138.7694888,
-   "error": "Instagram: Application does not have permission for this action (код 10)",
+   "checked": 1797889545.0429225,
+   "error": "Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Reels, error_user_msg Аккаунт Instagram не соответствует требованию к числу подписчиков для создания пробных видео Reels.)",
+   "followers": 83,
    "ok": false,
-   "retry_at": 1797889538.769491
+   "retry_at": 1797975945.0429235
   },
   "username": "uz_life_today"
  },
