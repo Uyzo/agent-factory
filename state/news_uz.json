@@ -2087,9 +2087,10 @@
    "image_prompt": "A warm vintage-style illustration of a smiling elderly woman TV announcer sitting in front of an old retro television set and studio microphone, in a 1950s Soviet-era Tashkent television studio. Main subject large in the upper two thirds of the frame, soft golden studio lighting, nostalgic atmosphere. No text, no letters, no logos.",
    "link": "https://podrobno.uz/cat/calche/ya-vsegda-sluzhu-svoey-strane-galina-melnikova-o-televidenii-vstrechakh-s-izvestnymi-lyudmi-i-lyubvi/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAWZrKKVIqjE6kZogLrC8ptJHJCdoSQACtiprG5yrQEkIHCTkLXEylAEAAwIAA3kAAz0E",
+   "publish_at": 1797830260.1192932,
    "ru_text": "Галина Мельникова проработала на узбекском ТВ ровно 60 лет. Мечтала стать врачом, но встреча в парке всё изменила. От Москвы отказалась и осталась в Узбекистане.",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>📺 60 yil efirda: Galina Melnikova hikoyasi</b>\nGalina Melnikova o'zbek televideniesida roppa-rosa 60 yil ishladi. Shifokor bo'lmoqchi edi, bog'dagi tasodifiy uchrashuv hayotini o'zgartirdi. Moskvaga bormadi, O'zbekistonda qoldi.\n\n🇷🇺 <b>📺 60 лет в эфире: история Галины Мельниковой</b>\nГалина Мельникова проработала на узбекском ТВ ровно 60 лет. Мечтала стать врачом, но встреча в парке всё изменила. От Москвы отказалась и осталась в Узбекистане.\n\n🔗 <a href=\"https://podrobno.uz/cat/calche/ya-vsegda-sluzhu-svoey-strane-galina-melnikova-o-televidenii-vstrechakh-s-izvestnymi-lyudmi-i-lyubvi/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "📺 60 лет в эфире: история Галины Мельниковой",
    "topic": "people"
@@ -2965,11 +2966,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🚌 С 18 декабря автобусы для студентов",
-   "ts": 1797517355
-  },
   {
    "agent": "publisher",
    "text": "опубликовал: 🚦 В Ташкенте запустили светофор с ИИ: пробки стали меньше?",
@@ -4464,6 +4460,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 📺 60 лет в эфире: история Галины Мельниковой",
    "ts": 1797825865
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 10:17: 📺 60 лет в эфире: история Галины Мельниковой",
+   "ts": 1797825938
   }
  ],
  "goals": {
