@@ -32,6 +32,8 @@ DEFAULT = {
                           "каракалпак", "термез", "сурхандар", "хорезм", "ургенч", "навои", "джизак", "сырдар",
                           "чирчик", "ангрен", "алмалык", "коканд", "маргилан"],
     "regional_ok_topics": ["money", "people", "places", "curious", "culture", "travel"],
+    "countrywide_keywords": ["ташкент", "узбекистан", "по стране", "по всей стране", "регионах", "регионами",
+                             "областях", "по республике", "направлени", "toshkent", "o'zbekiston", "viloyatlar"],
     "fill_min_score": 8,
     "fill_reserve": 2,
     "min_score": 6,
@@ -62,11 +64,13 @@ def classify(cfg, draft):
     hit = next((k for k in c["block_keywords"] if k in text), None)
     if hit and not (rubric in c["priority_rubrics"]):
         return "block", f"слово «{hit}» (погода, отключения, происшествия)"
-    regional = rubric == "Регионы" or (any(k in text for k in c["regional_keywords"])
-                                        and not any(k in text for k in ("ташкент", "узбекистан", "по стране",
-                                                                         "регионах", "областях"))
-                                        and not any(k in text for k in c["transport_city_keywords"]))
-    if regional and topic not in c["regional_ok_topics"] and not any(k in text for k in c["priority_keywords"]):
+    # Узкая региональная: про один регион (рубрика «Регионы» или одно название области/города), без Ташкента
+    # и без признаков «по всей стране». Транспорт одного региона (трамваи Самарканда) — тоже сюда; поезда
+    # Ташкент — Ургенч или на Бухару, Андижан и Ургенч — уже не региональные.
+    hits = {k for k in c["regional_keywords"] if k in text}
+    countrywide = any(k in text for k in c["countrywide_keywords"]) or len(hits) >= 2
+    regional = (rubric == "Регионы" or hits) and not countrywide
+    if regional and topic not in c["regional_ok_topics"]:
         return "block", "узкая региональная новость"
     if rubric in c["priority_rubrics"]:
         return "priority", f"рубрика «{rubric}»"
@@ -76,7 +80,7 @@ def classify(cfg, draft):
         if any(k in text for k in c["transport_point_keywords"]):
             return "fill", "точечное транспортное (перекрытие улиц)"
         if any(k in text for k in c["transport_city_keywords"]):
-            return "priority", "транспорт по городу"
+            return "priority", "транспорт по Ташкенту или стране"
     kw = next((k for k in c["priority_keywords"] if k in text), None)
     if kw:
         return "priority", f"слово «{kw}»"
