@@ -2718,9 +2718,10 @@
    "image_prompt": "A powerful judoka in a white judogi standing proudly on the top step of a podium, holding a shining gold medal close to the camera, arms raised in celebration. Modern indoor judo arena with a blurred cheering crowd and a tatami mat in the background, warm bright spotlight lighting. Main subject in the upper two thirds of the frame, no text, no letters, no logos, no recognizable real people.",
    "link": "https://nuz.uz/2026/12/21/muzaffarbek-turaboev-vo-vtoroj-raz-stal-chempionom-turnira-masters/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAW9rKMTSt3mqAfp2GdnufdxxRV4LmgACcCZrG5yrSElTa44g6l2FFQEAAwIAA3kAAz0E",
+   "publish_at": 1797836442.825678,
    "ru_text": "Музаффарбек Турабоев победил в финале серебряного призёра Олимпиады из Кореи и взял золото в Душанбе. В рейтинг упало 1800 очков. Лос-Анджелес всё ближе!",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🥇 Turaboyev «Masters»da yana oltin oldi</b>\nMuzaffarbek Turaboyev Dushanbedagi «Masters»da +100 kg da Koreyalik olimpiada kumush sovrindorini yengdi. Reytingga 1800 ball qo'shildi. Los-Anjeles yo'llanmasi uzoqmi?\n\n🇷🇺 <b>🥇 Турабоев снова выиграл «Мастерс»</b>\nМузаффарбек Турабоев победил в финале серебряного призёра Олимпиады из Кореи и взял золото в Душанбе. В рейтинг упало 1800 очков. Лос-Анджелес всё ближе!\n\n🔗 <a href=\"https://nuz.uz/2026/12/21/muzaffarbek-turaboev-vo-vtoroj-raz-stal-chempionom-turnira-masters/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🥇 Турабоев снова выиграл «Мастерс»",
    "topic": "sport"
@@ -3131,11 +3132,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797521855
-  },
   {
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
@@ -4630,6 +4626,11 @@
    "agent": "analyst",
    "text": "➖ отписка · неизвестно (пришли до учёта)",
    "ts": 1797833984
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 12:00: 🥇 Турабоев снова выиграл «Мастерс»",
+   "ts": 1797834044
   }
  ],
  "goals": {
