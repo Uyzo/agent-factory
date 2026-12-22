@@ -1579,12 +1579,12 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6196,
+     "ig_reels_avg_watch_time": 5415,
      "likes": 1,
-     "reach": 10,
+     "reach": 18,
      "saved": 0,
      "shares": 0,
-     "views": 19
+     "views": 29
     },
     "ts": 1797932109.114472,
     "video_url": "https://uyzo.github.io/agent-factory/img/ac7dbd4c4ccb4cdf.mp4"
@@ -2175,6 +2175,14 @@
      "shots": "ИИ-кадры",
      "voice": "Edge, 16 с"
     },
+    "stats": {
+     "ig_reels_avg_watch_time": 6688,
+     "likes": 1,
+     "reach": 40,
+     "saved": 0,
+     "shares": 0,
+     "views": 77
+    },
     "ts": 1797938336.6113243,
     "video_url": "https://uyzo.github.io/agent-factory/img/2a3f9ee92967e205.mp4"
    },
@@ -2334,12 +2342,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6754,
-     "likes": 0,
-     "reach": 0,
+     "ig_reels_avg_watch_time": 2450,
+     "likes": 1,
+     "reach": 75,
      "saved": 0,
      "shares": 0,
-     "views": 25
+     "views": 84
     },
     "ts": 1797935595.7986877,
     "video_url": "https://uyzo.github.io/agent-factory/img/47024f93d774fad3.mp4"
@@ -5112,7 +5120,7 @@
   "nudge_day": "2026-12-22"
  },
  "ig": {
-  "checked": 1797937249.102373,
+  "checked": 1797941745.8131735,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -5124,7 +5132,7 @@
    "2026-12-21": 83,
    "2026-12-22": 83
   },
-  "media": 28,
+  "media": 29,
   "posts": 28,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
