@@ -503,7 +503,8 @@
   },
   "2026-12-23": {
    "expired": 3,
-   "members": 95
+   "members": 95,
+   "views": 6
   }
  },
  "drafts": {
@@ -6019,10 +6020,14 @@
   [
    1797972370,
    95
+  ],
+  [
+   1797976844,
+   95
   ]
  ],
  "metrics": {
-  "last": 1797972369.4005802
+  "last": 1797976844.139716
  },
  "posts": [
   {
@@ -6774,32 +6779,32 @@
   "110": {
    "date": "2026-12-22T10:30:43",
    "text": "🇺🇿 🏺 Misrda Ramzes II ning o'g'li maqbarasi topildi Qohira yaqinidagi Sakkarada firavn Ram",
-   "views": 17
+   "views": 18
   },
   "111": {
    "date": "2026-12-22T11:15:48",
    "text": "🇺🇿 🚧 Toshkentda Rohat ko'chasi 5 yanvargacha yopiq Bektemir tumanidagi \"Yangi O'zbekiston\"",
-   "views": 19
+   "views": 20
   },
   "112": {
    "date": "2026-12-22T11:56:16",
    "text": "🇺🇿 🛰 Xitoy kosmosda lazer bilan kesib ko'rdi Xitoy orbitada lazer bilan materiallarni mikr",
-   "views": 20
+   "views": 21
   },
   "113": {
    "date": "2026-12-22T12:42:41",
    "text": "🇺🇿 💰 Hamshira va shifokorlarga oylik ustama: 4 baravargacha 2027-yil 1-yanvardan magistr y",
-   "views": 22
+   "views": 23
   },
   "114": {
    "date": "2026-12-22T13:30:48",
    "text": "🇺🇿 🏷 Ko‘mir olgan oilalarga kompensatsiya beriladi Ijtimoiy himoyaga muhtoj oilalar ko‘mir",
-   "views": 19
+   "views": 20
   },
   "115": {
    "date": "2026-12-22T14:06:58",
    "text": "🇺🇿 💧 Toshkent suvi 2045-yilgacha rejalashtirildi Fransiyaning SUEZ kompaniyasi Toshkent su",
-   "views": 16
+   "views": 17
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -11060,6 +11065,10 @@
   [
    1797972371,
    1695
+  ],
+  [
+   1797976845,
+   1701
   ]
  ],
  "views_last": {
@@ -11074,12 +11083,12 @@
   "107": 16,
   "108": 16,
   "109": 12,
-  "110": 17,
-  "111": 19,
-  "112": 20,
-  "113": 22,
-  "114": 19,
-  "115": 16,
+  "110": 18,
+  "111": 20,
+  "112": 21,
+  "113": 23,
+  "114": 20,
+  "115": 17,
   "13": 18,
   "14": 22,
   "16": 21,
