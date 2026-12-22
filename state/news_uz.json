@@ -451,7 +451,7 @@
   },
   "2026-12-22": {
    "drafts": 8,
-   "expired": 2,
+   "expired": 4,
    "members": 74,
    "views": 22
   }
@@ -1422,7 +1422,7 @@
    "ru_text": "Комитет по конкуренции предложит, чтобы у каждого оператора был тариф-конструктор: минуты, интернет и SMS выбираете сами, начиная с нуля. Пока это только предложение.",
    "rubric": "Что изменится",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>📱 Operatorlarda tarif-konstruktor paydo bo'lishi mumkin</b>\nRaqobat qo'mitasi har bir operatorda kamida bitta tarif-konstruktor joriy etishni taklif qiladi: daqiqa, internet va SMS'ni noldan o'zingiz tanlaysiz. Hozircha bu taklif.\n\n🇷🇺 <b>📱 У мобильных операторов может появиться тариф-конструктор</b>\nКомитет по конкуренции предложит, чтобы у каждого оператора был тариф-конструктор: минуты, интернет и SMS выбираете сами, начиная с нуля. Пока это только предложение.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/21/mobile-tariffs/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "📱 У мобильных операторов может появиться тариф-конструктор",
    "topic": null
@@ -3309,7 +3309,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAYdrKdn3xjo1eZyReeR0GLoluvFWHwACpiBrG5uDUEmU_3vErIkxcwEAAwIAA3kAAz0E",
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n\n🌨 Toshkentda hozir -3,2°, kunduzi -1,5°, kechasi -7,3°. Qor yog'adi (ehtimol 100%). Iliqroq kiyining: issiq kurtka, qalpoq, qo'lqop va namdan saqlaydigan poyabzal.\n💵 MB kursi: USD 12 071,14 ▼47,53 · EUR 12 923,36 ▼59,37 · RUB 145,39 ▼0,35\n\nKuningiz qor kabi toza va iliq o'tsin! ☕\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n\n🌨 В Ташкенте сейчас -3,2°, днём -1,5°, ночью -7,3°. Будет снег (вероятность 100%). Одевайтесь теплее: пуховик, шапка, перчатки и непромокаемая обувь.\n💵 Курс ЦБ: USD 12 071,14 ▼47,53 · EUR 12 923,36 ▼59,37 · RUB 145,39 ▼0,35\n\nПусть день будет тёплым, как чашка горячего чая! ☕\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -3327,11 +3327,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 3",
-   "ts": 1797614214
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: ⚡️ Узбекистан остановит экспорт газа на ноябрь–декабрь",
@@ -4826,6 +4821,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏷 За уголь семьям вернут деньги",
    "ts": 1797925593
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1797927341
   }
  ],
  "goals": {
