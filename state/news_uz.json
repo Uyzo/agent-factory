@@ -487,7 +487,7 @@
    "added": 29,
    "community_tips": 1,
    "drafts": 16,
-   "expired": 7,
+   "expired": 8,
    "ig_posts": 6,
    "joined": 29,
    "left": 8,
@@ -1454,7 +1454,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAZZrKlzBW4xqrX2IucfzAj8iWCjJMAACISRrG5uDUEkZazPHRPmApwEAAwIAA3kAAz0E",
    "ru_text": "Сенат одобрил закон о кибербезопасности. Если деньги со счёта списали без вашего ведома из-за нарушений банка, ущерб компенсируют. За передачу SIM и счетов будет ответственность.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🛡 Hakerlar pulni o'g'irlasa, bank qoplab beradi</b>\nSenat kiberxavfsizlik qonunini ma'qulladi. Bank xavfsizlik talablarini buzgani sabab hisobdan pul ruxsatsiz yechilsa, zarar qoplanadi. SIM va hisob berish uchun javobgarlik ham bo'ladi.\n\n🇷🇺 <b>🛡 Хакеры украли деньги — банк возместит ущерб</b>\nСенат одобрил закон о кибербезопасности. Если деньги со счёта списали без вашего ведома из-за нарушений банка, ущерб компенсируют. За передачу SIM и счетов будет ответственность.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/22/cyber-security-senate/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "🛡 Хакеры украли деньги — банк возместит ущерб",
    "topic": "law"
@@ -3532,11 +3532,6 @@
  ],
  "events": [
   {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 37",
-   "ts": 1797770806
-  },
-  {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 3",
    "ts": 1797770815
@@ -5030,6 +5025,11 @@
    "agent": "scorer",
    "text": "оценил 19, отобрал с учётом микса тем: 0",
    "ts": 1797958006
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1797960647
   }
  ],
  "goals": {
