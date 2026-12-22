@@ -502,7 +502,7 @@
    "views": 129
   },
   "2026-12-23": {
-   "expired": 2,
+   "expired": 3,
    "members": 95
   }
  },
@@ -1159,12 +1159,12 @@
      "voice": "Google, 20 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3213,
+     "ig_reels_avg_watch_time": 3164,
      "likes": 0,
-     "reach": 24,
+     "reach": 25,
      "saved": 0,
      "shares": 0,
-     "views": 36
+     "views": 38
     },
     "ts": 1797948660.6998823,
     "video_url": "https://uyzo.github.io/agent-factory/img/356a4f245109e715.mp4"
@@ -2804,12 +2804,12 @@
      "voice": "Google, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3767,
+     "ig_reels_avg_watch_time": 3758,
      "likes": 2,
      "reach": 69,
      "saved": 0,
      "shares": 0,
-     "views": 76
+     "views": 78
     },
     "ts": 1797948335.681626,
     "video_url": "https://uyzo.github.io/agent-factory/img/24d34c21a605908f.mp4"
@@ -3258,7 +3258,6 @@
   "Вечер-2026-12-22": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 417,
-   "admin_photo_msg": 416,
    "cover": [
     "Главное за день"
    ],
@@ -3269,7 +3268,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAaBrKpC1EGUmhssSPkgZt8KBaXbTYAACcSVrG5uDUEmIoA4EmhzxAQEAAwIAA3kAAz0E",
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/113\">💰 Tibbiyot xodimlari va pedagoglarga 4 tagacha minimal ish haqi qo‘shiladi</a>\n<a href=\"https://t.me/uz_life_today/111\">🚧 Toshkentda Rohat ko‘chasi 5-yanvar kunigacha yopib qo‘yildi</a>\n<a href=\"https://t.me/uz_life_today/110\">🏺 Misrda Ramses II o‘g‘lining qabri topildi</a>\n<a href=\"https://t.me/uz_life_today/112\">🛰 Xitoy kosmosda lazerli kesgichni sinovdan o‘tkazdi</a>\n<a href=\"https://t.me/uz_life_today/114\">🏷 Oilalarga ko‘mir uchun to‘langan pul qaytariladi</a>\n\n<i>Sizni nima ko‘proq hayratga soldi — Ramses II o‘g‘lining qabrimi yoki kosmosdagi lazerli kesgich?</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/113\">💰 Медикам и педагогам добавят до 4 минимальных зарплат</a>\n<a href=\"https://t.me/uz_life_today/111\">🚧 В Ташкенте закрыли улицу Рохат до 5 января</a>\n<a href=\"https://t.me/uz_life_today/110\">🏺 В Египте нашли гробницу сына Рамсеса II</a>\n<a href=\"https://t.me/uz_life_today/112\">🛰 Китай испытал в космосе лазерный резак</a>\n<a href=\"https://t.me/uz_life_today/114\">🏷 Семьям вернут деньги, заплаченные за уголь</a>\n\n<i>Что удивило больше — гробница сына Рамсеса II или лазерный резак в космосе?</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
@@ -3471,11 +3470,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "scorer",
-   "text": "оценил 8, отобрал с учётом микса тем: 1",
-   "ts": 1797775261
-  },
   {
    "agent": "writer",
    "text": "написал постов: 1, пропустил пустых: 0",
@@ -4970,6 +4964,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1797968748
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1797974159
   }
  ],
  "goals": {
@@ -5244,7 +5243,7 @@
   "nudge_day": "2026-12-22"
  },
  "ig": {
-  "checked": 1797970544.165242,
+  "checked": 1797974145.8389056,
   "followers": 84,
   "history": {
    "2026-12-15": 81,
