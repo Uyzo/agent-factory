@@ -464,7 +464,7 @@
    "ig_posts": 6,
    "joined": 29,
    "left": 8,
-   "members": 98,
+   "members": 95,
    "published": 7,
    "src": {
     "добавлены админом": 29
@@ -472,7 +472,7 @@
    "src_left": {
     "добавлены админом": 8
    },
-   "views": 68
+   "views": 74
   }
  },
  "drafts": {
@@ -5049,9 +5049,9 @@
   "need_per_day": 9.2,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 98,
+  "subscribers_now": 95,
   "subscribers_target": 1000,
-  "views_per_post": 34
+  "views_per_post": 33
  },
  "growth": {
   "contacts": {
@@ -5985,10 +5985,14 @@
   [
    1797948054,
    98
+  ],
+  [
+   1797951779,
+   95
   ]
  ],
  "metrics": {
-  "last": 1797948053.654134
+  "last": 1797951778.5024934
  },
  "posts": [
   {
@@ -6729,6 +6733,7 @@
   "108": {
    "date": "2026-12-21T14:15:42",
    "text": "🇺🇿 ✈️ Toshkentdan Mavrikiyga to'g'ridan-to'g'ri reys! Birinchi marta Toshkent–Mavrikiy rey",
+   "v24": 15,
    "views": 15
   },
   "109": {
@@ -6744,22 +6749,27 @@
   "111": {
    "date": "2026-12-22T11:15:48",
    "text": "🇺🇿 🚧 Toshkentda Rohat ko'chasi 5 yanvargacha yopiq Bektemir tumanidagi \"Yangi O'zbekiston\"",
-   "views": 14
+   "views": 15
   },
   "112": {
    "date": "2026-12-22T11:56:16",
    "text": "🇺🇿 🛰 Xitoy kosmosda lazer bilan kesib ko'rdi Xitoy orbitada lazer bilan materiallarni mikr",
-   "views": 13
+   "views": 14
   },
   "113": {
    "date": "2026-12-22T12:42:41",
    "text": "🇺🇿 💰 Hamshira va shifokorlarga oylik ustama: 4 baravargacha 2027-yil 1-yanvardan magistr y",
-   "views": 15
+   "views": 16
   },
   "114": {
    "date": "2026-12-22T13:30:48",
    "text": "🇺🇿 🏷 Ko‘mir olgan oilalarga kompensatsiya beriladi Ijtimoiy himoyaga muhtoj oilalar ko‘mir",
-   "views": 8
+   "views": 11
+  },
+  "115": {
+   "date": "2026-12-22T14:06:58",
+   "text": "🇺🇿 💧 Toshkent suvi 2045-yilgacha rejalashtirildi Fransiyaning SUEZ kompaniyasi Toshkent su",
+   "views": 7
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -10982,6 +10992,10 @@
   [
    1797948057,
    1627
+  ],
+  [
+   1797951781,
+   1640
   ]
  ],
  "views_last": {
@@ -10997,10 +11011,11 @@
   "108": 15,
   "109": 9,
   "110": 13,
-  "111": 14,
-  "112": 13,
-  "113": 15,
-  "114": 8,
+  "111": 15,
+  "112": 14,
+  "113": 16,
+  "114": 11,
+  "115": 7,
   "13": 18,
   "14": 22,
   "16": 21,
