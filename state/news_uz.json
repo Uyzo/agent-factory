@@ -352,7 +352,7 @@
   "week": {
    "curious": 3,
    "law": 1,
-   "money": 2,
+   "money": 3,
    "people": 2,
    "places": 1,
    "sport": 2,
@@ -456,14 +456,19 @@
   },
   "2026-12-22": {
    "added": 29,
+   "community_tips": 1,
    "drafts": 14,
-   "expired": 4,
-   "ig_posts": 3,
+   "expired": 5,
+   "ig_posts": 4,
    "joined": 29,
+   "left": 1,
    "members": 74,
-   "published": 4,
+   "published": 5,
    "src": {
     "добавлены админом": 29
+   },
+   "src_left": {
+    "добавлены админом": 1
    },
    "views": 26
   }
@@ -638,7 +643,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAY1rKhlTIK9xVDuKw8BMuFBt74RDVAACVSJrG5uDUEmd3RU2WnNMpAEAAwIAA3kAAz0E",
    "ru_text": "В США сделали прозрачную древесину: она пропускает 91% света и держит тепло лучше стекла. Осталось проверить, не помутнеет ли она со временем. Окна из дерева?",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🪵 Deraza oynasi o'rniga shaffof yog'och bo'lishi mumkin</b>\nOlimlar yog'ochni shaffof qilishni o'rganishdi: AQSh namunasi yorug'likning 91 foizini o'tkazgan va issiqni shishadan yaxshiroq ushlagan. Hali muddati sinaladi.\n\n🇷🇺 <b>🪵 Окна из прозрачного дерева: учёные уже сделали</b>\nВ США сделали прозрачную древесину: она пропускает 91% света и держит тепло лучше стекла. Осталось проверить, не помутнеет ли она со временем. Окна из дерева?\n\n🔗 <a href=\"https://kun.uz/news/2026/12/22/shaffof-yogochdan-elektr-toplaydigan-betongacha-hayotimizni-ozgartirishi-mumkin-bolgan-8-ta-material-65907\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🪵 Окна из прозрачного дерева: учёные уже сделали",
    "topic": "curious"
@@ -1777,21 +1782,41 @@
    "title": "🚆 На зимние каникулы — больше поездов и вагонов"
   },
   "95ef4b122c51": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 398,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 411,
+   "channel_msg_id": 113,
    "cover": [
     "USTAMA 4 BARAVARGACHA",
     "ДОПЛАТА ДО 4 МРОТ"
    ],
    "created": 1797925591.6417387,
    "id": "95ef4b122c51",
+   "ig": {
+    "id": "18486048811188024",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhQFYd-wruI/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "Медикам и педагогам добавят до четырёх минимальных зарплат. С первого января две тысячи двадцать седьмого года медсёстры, семейные врачи и педагоги с нужным образованием будут получать ежемесячную доплату от одного до четырёх минимальных зарплат. Это не разовая выплата",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 17 с"
+    },
+    "ts": 1797943568.65368,
+    "video_url": "https://uyzo.github.io/agent-factory/img/579af64ea3d365ab.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1797943362,
+    "why": "тема money"
+   },
    "image_prompt": "A friendly nurse in a light uniform smiling in a bright clinic in Tashkent, holding a clipboard, with a stack of gold coins growing next to her on a desk. Close-up composition with the nurse and coins in the upper two thirds of the frame, warm daylight from a window, winter morning feel. No text, no letters, no logos.",
    "link": "https://kun.uz/news/2026/12/22/yanvardan-ayrim-tibbiyot-va-pedagog-xodimlariga-har-oylik-ustama-tolanadi-65925",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAY5rKirYnlVt5VWNd3SNjaD2NPQAAXkAAqAiaxubg1BJKx1R9ANST7QBAAMCAAN5AAM9BA",
    "publish_at": 1797942758.2621589,
+   "published": 1797943362.0477748,
    "ru_text": "С 1 января 2027 года медсёстры, семейные врачи и педагоги с нужным образованием будут получать ежемесячную доплату от 1 до 4 минимальных зарплат. Это не разовая выплата.",
    "score": 9,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>💰 Hamshira va shifokorlarga oylik ustama: 4 baravargacha</b>\n2027-yil 1-yanvardan magistr yoki bakalavr hamshiralar, oilaviy shifokorlar va pedagoglarga har oy ustama beriladi. U eng kam ish haqining 1 dan 4 baravarigacha bo‘ladi.\n\n🇷🇺 <b>💰 Медикам и педагогам добавят до 4 минимальных зарплат</b>\nС 1 января 2027 года медсёстры, семейные врачи и педагоги с нужным образованием будут получать ежемесячную доплату от 1 до 4 минимальных зарплат. Это не разовая выплата.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/22/yanvardan-ayrim-tibbiyot-va-pedagog-xodimlariga-har-oylik-ustama-tolanadi-65925\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "💰 Медикам и педагогам добавят до 4 минимальных зарплат",
    "topic": "money"
@@ -3452,31 +3477,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "прислал на одобрение: ☀️ Доброе утро, Узбекистан!",
-   "ts": 1797732094
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 6",
-   "ts": 1797743750
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 6, важных (≥7): 3",
-   "ts": 1797743754
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 1",
-   "ts": 1797743781
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1797743781
-  },
-  {
-   "agent": "publisher",
    "text": "прислал на одобрение: 🏫 Зимние каникулы в школах продлили до 4 недель",
    "ts": 1797743782
   },
@@ -4949,6 +4949,31 @@
    "agent": "analyst",
    "text": "➕ подписчик добавлен админом",
    "ts": 1797942343
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка · добавлены админом",
+   "ts": 1797943361
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1797943362
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 💰 Медикам и педагогам добавят до 4 минимальных зарплат",
+   "ts": 1797943362
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: 💰 Медикам и педагогам добавят до 4 минимальных зарплат",
+   "ts": 1797943362
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 💰 Медикам и педагогам добавят до 4 минимальных зарплат",
+   "ts": 1797943569
   }
  ],
  "goals": {
@@ -5176,7 +5201,7 @@
    "2026-12-22": 83
   },
   "media": 29,
-  "posts": 28,
+  "posts": 29,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -6543,6 +6568,15 @@
    "title": "🛰 Китай в космосе испытал лазерный резак",
    "topic": "tech",
    "ts": 1797940576.3183787
+  },
+  {
+   "id": "95ef4b122c51",
+   "msg_id": 113,
+   "rubric": null,
+   "score": 9,
+   "title": "💰 Медикам и педагогам добавят до 4 минимальных зарплат",
+   "topic": "money",
+   "ts": 1797943362.0477777
   }
  ],
  "posts_stats": {
@@ -10036,7 +10070,8 @@
  "sources": {
   "добавлены админом": {
    "joined": 29,
-   "left": 0
+   "left": 1,
+   "left_7d": 1
   },
   "неизвестно (пришли до учёта)": {
    "joined": 0,
@@ -10136,10 +10171,6 @@
   "b013e594e3a4": [
    "добавлены админом",
    1797942343
-  ],
-  "b991cff86d9c": [
-   "добавлены админом",
-   1797942221
   ],
   "b9d5e1de9825": [
    "добавлены админом",
