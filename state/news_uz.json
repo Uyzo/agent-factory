@@ -348,7 +348,7 @@
  "content_mix": {
   "perf": {},
   "week": {
-   "curious": 2,
+   "curious": 3,
    "law": 1,
    "money": 2,
    "people": 2,
@@ -453,9 +453,9 @@
   "2026-12-22": {
    "drafts": 11,
    "expired": 4,
-   "ig_posts": 1,
+   "ig_posts": 2,
    "members": 74,
-   "published": 1,
+   "published": 2,
    "views": 22
   }
  },
@@ -2290,21 +2290,41 @@
    "title": "🛒 Маркетплейс остановят, а что с оплаченным?"
   },
   "d188fa678467": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 392,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 404,
+   "channel_msg_id": 110,
    "cover": [
     "RAMZES II O'G'LI MAQBARASI",
     "ГРОБНИЦА СЫНА РАМСЕСА II"
    ],
    "created": 1797913024.4753284,
    "id": "d188fa678467",
+   "ig": {
+    "id": "18605787835068804",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhP2LsfAXcU/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "В Египте нашли гробницу сына Рамсеса II. В Саккаре под Каиром нашли саркофаги четвёртого сына Рамсеса II, принца Хаэмуасета, и его матери. Находку целых два месяца держали в секрете",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 14 с"
+    },
+    "ts": 1797935595.7986877,
+    "video_url": "https://uyzo.github.io/agent-factory/img/47024f93d774fad3.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1797935444,
+    "why": "тема curious"
+   },
    "image_prompt": "Close-up of an ancient pink granite sarcophagus with carved patterned reliefs, standing in a dim stone tomb chamber in Egypt. An archaeologist's brush and a lantern rest beside it, warm golden torchlight on sandstone walls, dust particles in the air. The sarcophagus is in the upper two thirds of the frame, with empty dark floor at the bottom. No text, no logos, no recognizable people.",
    "link": "https://kun.uz/news/2026/12/22/misrda-firavn-ramzes-ii-ning-ogliga-tegishli-maqbara-topildi-65877",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAYhrKfnB9SAXco-WSP2nOwFH90mjgwACuiFrG5uDUElBA73u62KTGAEAAwIAA3kAAz0E",
    "publish_at": 1797934658.2621589,
+   "published": 1797935443.5669234,
    "ru_text": "В Саккаре под Каиром нашли саркофаги четвёртого сына Рамсеса II, принца Хаэмуасета, и его матери. Находку целых два месяца держали в секрете.",
    "score": 7,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🏺 Misrda Ramzes II ning o'g'li maqbarasi topildi</b>\nQohira yaqinidagi Sakkarada firavn Ramzes II ning to'rtinchi o'g'li shahzoda Xaemuaset va uning onasining sarkofaglari topildi. Maqbara ikki oydan beri sir saqlanibdi.\n\n🇷🇺 <b>🏺 В Египте нашли гробницу сына Рамсеса II</b>\nВ Саккаре под Каиром нашли саркофаги четвёртого сына Рамсеса II, принца Хаэмуасета, и его матери. Находку целых два месяца держали в секрете.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/22/misrda-firavn-ramzes-ii-ning-ogliga-tegishli-maqbara-topildi-65877\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🏺 В Египте нашли гробницу сына Рамсеса II",
    "topic": "curious"
@@ -3359,16 +3379,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🌍 Узбекистан подписал соглашения о труде с 4 странами",
-   "ts": 1797657427
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: ☀️ Доброе утро, Узбекистан!",
-   "ts": 1797659019
-  },
   {
    "agent": "growth",
    "text": "предложил переслать в чаты: ☀️ Доброе утро, Узбекистан!",
@@ -4858,6 +4868,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚛 Границу с Казахстаном хотят открыть спустя 20 лет",
    "ts": 1797933706
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏺 В Египте нашли гробницу сына Рамсеса II",
+   "ts": 1797935444
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🏺 В Египте нашли гробницу сына Рамсеса II",
+   "ts": 1797935596
   }
  ],
  "goals": {
@@ -5085,7 +5105,7 @@
    "2026-12-22": 83
   },
   "media": 27,
-  "posts": 26,
+  "posts": 27,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -6417,6 +6437,15 @@
    "title": "🌿 Заповедники Узбекистана покажут в VR",
    "topic": "places",
    "ts": 1797931958.2621589
+  },
+  {
+   "id": "d188fa678467",
+   "msg_id": 110,
+   "rubric": null,
+   "score": 7,
+   "title": "🏺 В Египте нашли гробницу сына Рамсеса II",
+   "topic": "curious",
+   "ts": 1797935443.5669255
   }
  ],
  "posts_stats": {
