@@ -356,6 +356,7 @@
    "people": 2,
    "places": 1,
    "sport": 2,
+   "tech": 1,
    "transport": 1,
    "travel": 2
   }
@@ -458,7 +459,7 @@
    "expired": 4,
    "ig_posts": 3,
    "members": 74,
-   "published": 3,
+   "published": 4,
    "views": 26
   }
  },
@@ -1790,21 +1791,28 @@
    "title": "⚡️ Опасные товары будут изыматься за 15 рабочих дней"
   },
   "97d3d50e1084": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 395,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 407,
+   "channel_msg_id": 112,
    "cover": [
     "KOSMOSDA LAZER SINOVI",
     "ЛАЗЕР РЕЖЕТ В КОСМОСЕ"
    ],
    "created": 1797917492.8627849,
    "id": "97d3d50e1084",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1797940576,
+    "why": "обычная новость: оценка 6 < 8, возьму при доборе, если не хватит"
+   },
    "image_prompt": "A compact robotic arm with a glowing laser cutting a small metal plate in open space, close-up, with a space station module and the blue curve of Earth softly visible behind it. Bright sparks and a thin red laser beam, dramatic sunlight from the left, dark starry background. Main subject in the upper two thirds of the frame, empty dark space at the bottom, no text or logos.",
    "link": "https://kun.uz/news/2026/12/22/xitoy-kosmosda-masofadan-kesuvchi-dunyodagi-ilk-lazer-tizimini-sinadi-65892",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAYtrKgs1H5fpMZp7L9QMiM1RKFJFowACGyJrG5uDUEmnGdOlkYP9KQEAAwIAA3kAAz0E",
    "publish_at": 1797940058.2621589,
+   "published": 1797940576.3183763,
    "ru_text": "Китай впервые в мире резал материалы лазером на орбите с точностью до микрометра. Это поможет чинить станции прямо в космосе. Вот и мастер на час нужен!",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🛰 Xitoy kosmosda lazer bilan kesib ko'rdi</b>\nXitoy orbitada lazer bilan materiallarni mikrometr aniqligida kesishni sinadi. Bu dunyoda birinchi marta. Endi kosmik stansiyani ta'mirlash osonlashadi. Kosmosda ham ustaxona kerak ekan-da!\n\n🇷🇺 <b>🛰 Китай в космосе испытал лазерный резак</b>\nКитай впервые в мире резал материалы лазером на орбите с точностью до микрометра. Это поможет чинить станции прямо в космосе. Вот и мастер на час нужен!\n\n🔗 <a href=\"https://kun.uz/news/2026/12/22/xitoy-kosmosda-masofadan-kesuvchi-dunyodagi-ilk-lazer-tizimini-sinadi-65892\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🛰 Китай в космосе испытал лазерный резак",
    "topic": "tech"
@@ -3392,16 +3400,6 @@
  ],
  "events": [
   {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 47",
-   "ts": 1797669056
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 47, важных (≥7): 5",
-   "ts": 1797669068
-  },
-  {
    "agent": "writer",
    "text": "написал постов: 3, пропустил пустых: 0",
    "ts": 1797669099
@@ -4890,6 +4888,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🛡 Хакеры украли деньги — банк возместит ущерб",
    "ts": 1797938370
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🛰 Китай в космосе испытал лазерный резак",
+   "ts": 1797940576
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: обычная новость: оценка 6 < 8, возьму при доборе, если не хватит — 🛰 Китай в космосе испытал лазерный резак",
+   "ts": 1797940576
   }
  ],
  "goals": {
@@ -6475,6 +6483,15 @@
    "title": "🚧 В Ташкенте закрыли улицу Рохат до 5 января",
    "topic": "transport",
    "ts": 1797938148.385854
+  },
+  {
+   "id": "97d3d50e1084",
+   "msg_id": 112,
+   "rubric": null,
+   "score": 6,
+   "title": "🛰 Китай в космосе испытал лазерный резак",
+   "topic": "tech",
+   "ts": 1797940576.3183787
   }
  ],
  "posts_stats": {
