@@ -365,8 +365,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 297,
-   "usd": 1.098187
+   "calls": 298,
+   "usd": 1.123031
   }
  },
  "daily": {
@@ -463,14 +463,14 @@
    "expired": 5,
    "ig_posts": 6,
    "joined": 29,
-   "left": 7,
+   "left": 8,
    "members": 98,
    "published": 7,
    "src": {
     "добавлены админом": 29
    },
    "src_left": {
-    "добавлены админом": 7
+    "добавлены админом": 8
    },
    "views": 68
   }
@@ -3211,23 +3211,6 @@
    "text": "🇺🇿 <b>👋 UZ Life Today'ga xush kelibsiz!</b>\nO'zbekistondagi eng muhim yangiliklar — qisqa va tushunarli:\n⚡ Mamlakatning asosiy yangiliklari: Toshkent va viloyatlar\n💸 Narxlar, tariflar va valyuta kursi\n🚇 Transport, yo'llar va aviareyslar\n⚖️ Har kimga tegishli qonunlar va jarimalar\n🌤 Ob-havo va o'chirishlar\n🎉 Qayerga borish va chegirmalar\n💬 Izohlarda muhokama qilamiz. Bildirishnomalarni yoqing 🔔\n\n🇷🇺 <b>👋 Добро пожаловать в UZ Life Today!</b>\nВсё важное в Узбекистане — коротко и понятно:\n⚡ Главные новости страны: Ташкент и регионы\n💸 Цены, тарифы и курс валют\n🚇 Транспорт, дороги и авиарейсы\n⚖️ Законы и штрафы, которые касаются каждого\n🌤 Погода и отключения\n🎉 Куда сходить и где скидки\n💬 Обсуждаем в комментариях. Включите уведомления 🔔\n\n📲 @uz_life_today",
    "title": "📌 Приветственный пост"
   },
-  "Вечер-2026-12-15": {
-   "admin_msg_id": 82,
-   "channel_msg_id": 46,
-   "cover": [
-    "Главное за день"
-   ],
-   "created": 1797346855.3067665,
-   "id": "Вечер-2026-12-15",
-   "link": "#",
-   "photo": "AgACAgIAAxkDAANRayFWKPGTrXtmYL3qTMi7x2bWbL4AAt8naxsGXQlJZiswS0SN_vUBAAMCAAN5AAM9BA",
-   "published": 1797348277.7683225,
-   "rubric": "Вечер",
-   "score": 9,
-   "status": "published",
-   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n🚧 <a href=\"https://t.me/tashkent_life_today/36\">Markazda uchta ko'chada deyarli oy davomida harakat cheklanadi</a>\n🏷 <a href=\"https://t.me/tashkent_life_today/37\">Toshkentda 24 ta AZS narxlari tekshirildi sun'iy oshirish uchun</a>\n💸 <a href=\"https://t.me/tashkent_life_today/38\">Ba'zi tadbirkorlar uchun soliq stavkasi 1% gacha tushadi</a>\n🚦 <a href=\"https://t.me/tashkent_life_today/39\">Markazda uchta ko'chada 12-yanvargacha avto harakati cheklanadi</a>\n⛽ <a href=\"https://t.me/tashkent_life_today/40\">Hukumat viloyatlar bo'yicha gaz iste'moli chegaralarini joriy etdi</a>\n\n<i>Qaysi yangilik sizni eng ko'p qiziqtirdi? 👇</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n🚧 <a href=\"https://t.me/tashkent_life_today/36\">В центре на три улицы почти на месяц ограничат движение</a>\n🏷 <a href=\"https://t.me/tashkent_life_today/37\">В Ташкенте проверили 24 АЗС на завышение цен</a>\n💸 <a href=\"https://t.me/tashkent_life_today/38\">Для части предпринимателей ставка налога снизится до 1%</a>\n🚦 <a href=\"https://t.me/tashkent_life_today/39\">На трёх улицах центра до 12 января ограничат движение</a>\n⛽ <a href=\"https://t.me/tashkent_life_today/40\">Власти ввели лимиты на потребление газа по регионам</a>\n\n<i>Какая новость дня зацепила вас больше всего? 👇</i>\n\n📲 @tashkent_life_today",
-   "title": "🌙 Главное за день"
-  },
   "Вечер-2026-12-16": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 183,
@@ -3340,6 +3323,24 @@
    "score": 9,
    "status": "expired",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/97\">✈️ Bayramlarga 13 ta qo'shimcha aviareys qo'shildi</a>\n<a href=\"https://t.me/uz_life_today/102\">🪨 60 tonnalik meteorit tushdi, lekin krater yo'q</a>\n<a href=\"https://t.me/uz_life_today/96\">🚋 Samarqand tramvaylariga kilometr uchun to'lanadi</a>\n<a href=\"https://t.me/uz_life_today/98\">📺 Galina Melnikova efirda 60 yil: uning hikoyasi</a>\n<a href=\"https://t.me/uz_life_today/101\">📱 «O'zing tuz» tarifi: operatorlar majbur bo'lishi mumkin</a>\n\n<i>Nima ko'proq hayratga soldi — kratersiz meteoritmi yoki «o'zing tuz» tarifmi? 😄</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/97\">✈️ На каникулы добавили 13 авиарейсов</a>\n<a href=\"https://t.me/uz_life_today/102\">🪨 Метеорит в 60 тонн упал, а кратера нет</a>\n<a href=\"https://t.me/uz_life_today/96\">🚋 Самаркандские трамваи: платить будут за километры</a>\n<a href=\"https://t.me/uz_life_today/98\">📺 60 лет в эфире: история Галины Мельниковой</a>\n<a href=\"https://t.me/uz_life_today/101\">📱 Тариф «собери сам»: операторов могут обязать его ввести</a>\n\n<i>Что удивило больше — метеорит без кратера или тариф «собери сам»? 😄</i>\n\n📲 @uz_life_today",
+   "title": "🌙 Главное за день"
+  },
+  "Вечер-2026-12-22": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 417,
+   "admin_photo_msg": 416,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1797951669.0866883,
+   "id": "Вечер-2026-12-22",
+   "image_prompt": "Cozy evening panorama of Tashkent at dusk: warm glowing streetlights, softly lit modern buildings and a classic dome silhouette, blue-purple twilight sky with the first stars and a thin crescent moon, calm city atmosphere with a few people strolling along a tree-lined avenue, gentle illustrated style, warm and welcoming mood, no text, no letters, no logos",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAaBrKpC1EGUmhssSPkgZt8KBaXbTYAACcSVrG5uDUEmIoA4EmhzxAQEAAwIAA3kAAz0E",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/113\">💰 Tibbiyot xodimlari va pedagoglarga 4 tagacha minimal ish haqi qo‘shiladi</a>\n<a href=\"https://t.me/uz_life_today/111\">🚧 Toshkentda Rohat ko‘chasi 5-yanvar kunigacha yopib qo‘yildi</a>\n<a href=\"https://t.me/uz_life_today/110\">🏺 Misrda Ramses II o‘g‘lining qabri topildi</a>\n<a href=\"https://t.me/uz_life_today/112\">🛰 Xitoy kosmosda lazerli kesgichni sinovdan o‘tkazdi</a>\n<a href=\"https://t.me/uz_life_today/114\">🏷 Oilalarga ko‘mir uchun to‘langan pul qaytariladi</a>\n\n<i>Sizni nima ko‘proq hayratga soldi — Ramses II o‘g‘lining qabrimi yoki kosmosdagi lazerli kesgich?</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/113\">💰 Медикам и педагогам добавят до 4 минимальных зарплат</a>\n<a href=\"https://t.me/uz_life_today/111\">🚧 В Ташкенте закрыли улицу Рохат до 5 января</a>\n<a href=\"https://t.me/uz_life_today/110\">🏺 В Египте нашли гробницу сына Рамсеса II</a>\n<a href=\"https://t.me/uz_life_today/112\">🛰 Китай испытал в космосе лазерный резак</a>\n<a href=\"https://t.me/uz_life_today/114\">🏷 Семьям вернут деньги, заплаченные за уголь</a>\n\n<i>Что удивило больше — гробница сына Рамсеса II или лазерный резак в космосе?</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
   "Выходные-2026-12-17": {
@@ -3540,21 +3541,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "scorer",
-   "text": "оценил 17, важных (≥7): 3",
-   "ts": 1797766269
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 1",
-   "ts": 1797766289
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1797766289
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🚌 Автобусы по всей стране появятся в Google Maps",
@@ -5039,6 +5025,21 @@
    "agent": "scorer",
    "text": "оценил 13, отобрал с учётом микса тем: 0",
    "ts": 1797949884
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка · добавлены админом",
+   "ts": 1797951646
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1797951669
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1797951670
   }
  ],
  "goals": {
@@ -10202,8 +10203,8 @@
  "sources": {
   "добавлены админом": {
    "joined": 29,
-   "left": 7,
-   "left_7d": 7
+   "left": 8,
+   "left_7d": 8
   },
   "неизвестно (пришли до учёта)": {
    "joined": 0,
@@ -10211,7 +10212,7 @@
   }
  },
  "specials": {
-  "evening": "2026-12-21",
+  "evening": "2026-12-22",
   "morning": "2026-12-22",
   "weekend": "2026-12-17"
  },
@@ -10227,10 +10228,6 @@
   "21062e2ee3c9": [
    "добавлены админом",
    1797942283
-  ],
-  "3217a0cb564b": [
-   "добавлены админом",
-   1797942221
   ],
   "3259fde25b1f": [
    "добавлены админом",
