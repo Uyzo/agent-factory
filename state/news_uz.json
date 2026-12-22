@@ -347,7 +347,8 @@
  "channel_id": "-1002557441427",
  "content_mix": {
   "perf": {
-   "curious": 12
+   "curious": 14,
+   "money": 14
   },
   "week": {
    "curious": 3,
@@ -461,16 +462,16 @@
    "expired": 5,
    "ig_posts": 4,
    "joined": 29,
-   "left": 1,
-   "members": 74,
+   "left": 2,
+   "members": 101,
    "published": 5,
    "src": {
     "добавлены админом": 29
    },
    "src_left": {
-    "добавлены админом": 1
+    "добавлены админом": 2
    },
-   "views": 26
+   "views": 41
   }
  },
  "drafts": {
@@ -3477,11 +3478,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "прислал на одобрение: 🏫 Зимние каникулы в школах продлили до 4 недель",
-   "ts": 1797743782
-  },
-  {
-   "agent": "publisher",
    "text": "прислал на одобрение: 🧊 Гололедица на дорогах, утром туман в Ташкенте",
    "ts": 1797743783
   },
@@ -4974,18 +4970,23 @@
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v3): 💰 Медикам и педагогам добавят до 4 минимальных зарплат",
    "ts": 1797943569
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка · добавлены админом",
+   "ts": 1797943670
   }
  ],
  "goals": {
   "days_left": 98,
-  "err_now": 20,
+  "err_now": 15,
   "err_pct": 35,
-  "need_per_day": 9.4,
+  "need_per_day": 9.1,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 74,
+  "subscribers_now": 101,
   "subscribers_target": 1000,
-  "views_per_post": 26
+  "views_per_post": 35
  },
  "growth": {
   "contacts": {
@@ -5911,10 +5912,14 @@
   [
    1797939945,
    74
+  ],
+  [
+   1797943671,
+   101
   ]
  ],
  "metrics": {
-  "last": 1797939944.641533
+  "last": 1797943670.2968953
  },
  "posts": [
   {
@@ -6619,37 +6624,49 @@
   "105": {
    "date": "2026-12-21T12:00:52",
    "text": "🇺🇿 🎄 Toshkent avtobuslari bayramona libosda Haydovchilar avtobuslarni o'z hisobidan gulcha",
+   "v24": 15,
    "views": 15
   },
   "106": {
    "date": "2026-12-21T12:45:43",
    "text": "🇺🇿 🥊 Jalolov Fransiyaning olimpiya chempionini jangga chorladi Ikki karra olimpiya chempio",
+   "v24": 14,
    "views": 14
   },
   "107": {
    "date": "2026-12-21T13:28:03",
    "text": "🇺🇿 💸 Xavfli tovar uchun 264 mln so'mgacha jarima Do'konlar va onlayn platformalarda xavfli",
-   "views": 13
+   "views": 14
   },
   "108": {
    "date": "2026-12-21T14:15:42",
    "text": "🇺🇿 ✈️ Toshkentdan Mavrikiyga to'g'ridan-to'g'ri reys! Birinchi marta Toshkent–Mavrikiy rey",
-   "views": 13
+   "views": 14
   },
   "109": {
    "date": "2026-12-22T09:32:38",
    "text": "🇺🇿 🌿 Qo'riqxonalar VR formatida: divandan sayohat Qo'riqxonalar, milliy bog'lar, Nefrit ko",
-   "views": 7
+   "views": 8
   },
   "110": {
    "date": "2026-12-22T10:30:43",
    "text": "🇺🇿 🏺 Misrda Ramzes II ning o'g'li maqbarasi topildi Qohira yaqinidagi Sakkarada firavn Ram",
-   "views": 6
+   "views": 10
   },
   "111": {
    "date": "2026-12-22T11:15:48",
    "text": "🇺🇿 🚧 Toshkentda Rohat ko'chasi 5 yanvargacha yopiq Bektemir tumanidagi \"Yangi O'zbekiston\"",
-   "views": 4
+   "views": 11
+  },
+  "112": {
+   "date": "2026-12-22T11:56:16",
+   "text": "🇺🇿 🛰 Xitoy kosmosda lazer bilan kesib ko'rdi Xitoy orbitada lazer bilan materiallarni mikr",
+   "views": 9
+  },
+  "113": {
+   "date": "2026-12-22T12:42:41",
+   "text": "🇺🇿 💰 Hamshira va shifokorlarga oylik ustama: 4 baravargacha 2027-yil 1-yanvardan magistr y",
+   "views": 5
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -7109,7 +7126,7 @@
    "date": "2026-12-21T03:02:39",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌨 Toshkentda ob-havo: hozir -0,2°, kunduzi +3,6°, kechasi ",
    "v24": 14,
-   "views": 14
+   "views": 15
   },
   "96": {
    "date": "2026-12-21T04:00:42",
@@ -10070,8 +10087,8 @@
  "sources": {
   "добавлены админом": {
    "joined": 29,
-   "left": 1,
-   "left_7d": 1
+   "left": 2,
+   "left_7d": 2
   },
   "неизвестно (пришли до учёта)": {
    "joined": 0,
@@ -10129,10 +10146,6 @@
    1797942101
   ],
   "51c0bf7900e2": [
-   "добавлены админом",
-   1797942101
-  ],
-  "51d7d37a5f10": [
    "добавлены админом",
    1797942101
   ],
@@ -10869,6 +10882,10 @@
   [
    1797939946,
    1563
+  ],
+  [
+   1797943673,
+   1592
   ]
  ],
  "views_last": {
@@ -10880,11 +10897,13 @@
   "104": 13,
   "105": 15,
   "106": 14,
-  "107": 13,
-  "108": 13,
-  "109": 7,
-  "110": 6,
-  "111": 4,
+  "107": 14,
+  "108": 14,
+  "109": 8,
+  "110": 10,
+  "111": 11,
+  "112": 9,
+  "113": 5,
   "13": 18,
   "14": 22,
   "16": 21,
@@ -10961,7 +10980,7 @@
   "92": 17,
   "93": 19,
   "94": 20,
-  "95": 14,
+  "95": 15,
   "96": 13,
   "97": 14,
   "98": 14,
