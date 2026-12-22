@@ -1644,12 +1644,12 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4408,
+     "ig_reels_avg_watch_time": 4778,
      "likes": 1,
-     "reach": 29,
+     "reach": 30,
      "saved": 0,
      "shares": 0,
-     "views": 44
+     "views": 48
     },
     "ts": 1797932109.114472,
     "video_url": "https://uyzo.github.io/agent-factory/img/ac7dbd4c4ccb4cdf.mp4"
@@ -2409,12 +2409,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2640,
+     "ig_reels_avg_watch_time": 2664,
      "likes": 1,
-     "reach": 83,
+     "reach": 84,
      "saved": 0,
      "shares": 0,
-     "views": 91
+     "views": 96
     },
     "ts": 1797935595.7986877,
     "video_url": "https://uyzo.github.io/agent-factory/img/47024f93d774fad3.mp4"
@@ -2523,12 +2523,12 @@
      "voice": "Google, 20 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3725,
+     "ig_reels_avg_watch_time": 3732,
      "likes": 0,
-     "reach": 108,
+     "reach": 109,
      "saved": 0,
      "shares": 0,
-     "views": 123
+     "views": 125
     },
     "ts": 1797842081.743194,
     "video_url": "https://uyzo.github.io/agent-factory/img/486b5f6771aa2b88.mp4"
@@ -2805,12 +2805,12 @@
      "voice": "Google, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3758,
+     "ig_reels_avg_watch_time": 3666,
      "likes": 2,
-     "reach": 69,
+     "reach": 72,
      "saved": 0,
      "shares": 0,
-     "views": 78
+     "views": 81
     },
     "ts": 1797948335.681626,
     "video_url": "https://uyzo.github.io/agent-factory/img/24d34c21a605908f.mp4"
@@ -3471,11 +3471,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "написал постов: 1, пропустил пустых: 0",
-   "ts": 1797775268
-  },
   {
    "agent": "artist",
    "text": "нарисовал иллюстраций: 1",
@@ -4970,6 +4965,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1797974159
+  },
+  {
+   "agent": "publisher",
+   "text": "проверка пробных Reels: Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Ree",
+   "ts": 1797978658
   }
  ],
  "goals": {
@@ -5244,7 +5244,7 @@
   "nudge_day": "2026-12-22"
  },
  "ig": {
-  "checked": 1797974145.8389056,
+  "checked": 1797978657.0540895,
   "followers": 84,
   "history": {
    "2026-12-15": 81,
@@ -5265,11 +5265,11 @@
    "manual": "Instagram: Application does not have permission for this action (код 10)"
   },
   "trial_status": {
-   "checked": 1797889545.0429225,
+   "checked": 1797978657.713219,
    "error": "Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Reels, error_user_msg Аккаунт Instagram не соответствует требованию к числу подписчиков для создания пробных видео Reels.)",
-   "followers": 83,
+   "followers": 84,
    "ok": false,
-   "retry_at": 1797975945.0429235
+   "retry_at": 1798065057.7132287
   },
   "username": "uz_life_today"
  },
