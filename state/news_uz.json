@@ -453,7 +453,7 @@
    "drafts": 5,
    "expired": 2,
    "members": 74,
-   "views": 12
+   "views": 19
   }
  },
  "drafts": {
@@ -3272,11 +3272,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "отклонено: ❄️ На неделе ударят морозы: ночью до −13 градусов",
-   "ts": 1797605684
-  },
-  {
-   "agent": "publisher",
    "text": "отклонено: 🚄 Студентам скидка 50% на билеты на скоростные поезда",
    "ts": 1797605685
   },
@@ -4769,11 +4764,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🛰 Китай в космосе испытал лазерный резак",
    "ts": 1797917494
+  },
+  {
+   "agent": "growth",
+   "text": "напомнил о задачах: не отправлено 5, молчат 4",
+   "ts": 1797919264
   }
  ],
  "goals": {
   "days_left": 98,
-  "err_now": 23,
+  "err_now": 22,
   "err_pct": 35,
   "need_per_day": 9.4,
   "new_per_day": 10,
@@ -4980,7 +4980,7 @@
    "45": "Tashkent_SkyNews",
    "47": "Tashkent_SkyNews"
   },
-  "nudge_day": "2026-12-21"
+  "nudge_day": "2026-12-22"
  },
  "ig": {
   "checked": 1797917445.360887,
@@ -5682,10 +5682,14 @@
   [
    1797915645,
    74
+  ],
+  [
+   1797919263,
+   74
   ]
  ],
  "metrics": {
-  "last": 1797915644.1188824
+  "last": 1797919261.9836967
  },
  "posts": [
   {
@@ -6330,32 +6334,32 @@
   "103": {
    "date": "2026-12-21T10:24:44",
    "text": "🇺🇿 🌍 Bloomberg: Oʻzbekiston 2027 yilning eng yaxshi yoʻnalishlari qatorida Bloomberg Oʻzbe",
-   "views": 13
+   "views": 14
   },
   "104": {
    "date": "2026-12-21T11:16:03",
    "text": "🇺🇿 💍 Eski oltin sotsangiz, 1% soliq to'laysiz Eski taqinchoqlar va qimmatbaho metall parch",
-   "views": 12
+   "views": 13
   },
   "105": {
    "date": "2026-12-21T12:00:52",
    "text": "🇺🇿 🎄 Toshkent avtobuslari bayramona libosda Haydovchilar avtobuslarni o'z hisobidan gulcha",
-   "views": 14
+   "views": 15
   },
   "106": {
    "date": "2026-12-21T12:45:43",
    "text": "🇺🇿 🥊 Jalolov Fransiyaning olimpiya chempionini jangga chorladi Ikki karra olimpiya chempio",
-   "views": 12
+   "views": 13
   },
   "107": {
    "date": "2026-12-21T13:28:03",
    "text": "🇺🇿 💸 Xavfli tovar uchun 264 mln so'mgacha jarima Do'konlar va onlayn platformalarda xavfli",
-   "views": 11
+   "views": 12
   },
   "108": {
    "date": "2026-12-21T14:15:42",
    "text": "🇺🇿 ✈️ Toshkentdan Mavrikiyga to'g'ridan-to'g'ri reys! Birinchi marta Toshkent–Mavrikiy rey",
-   "views": 11
+   "views": 12
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -6832,7 +6836,8 @@
   "98": {
    "date": "2026-12-21T05:23:42",
    "text": "🇺🇿 📺 60 yil efirda: Galina Melnikova hikoyasi Galina Melnikova o'zbek televideniesida ropp",
-   "views": 13
+   "v24": 14,
+   "views": 14
   },
   "99": {
    "date": "2026-12-21T06:15:42",
@@ -10296,6 +10301,10 @@
   [
    1797915646,
    1536
+  ],
+  [
+   1797919263,
+   1543
   ]
  ],
  "views_last": {
@@ -10303,12 +10312,12 @@
   "100": 7,
   "101": 11,
   "102": 14,
-  "103": 13,
-  "104": 12,
-  "105": 14,
-  "106": 12,
-  "107": 11,
-  "108": 11,
+  "103": 14,
+  "104": 13,
+  "105": 15,
+  "106": 13,
+  "107": 12,
+  "108": 12,
   "13": 18,
   "14": 22,
   "16": 21,
@@ -10388,7 +10397,7 @@
   "95": 14,
   "96": 13,
   "97": 14,
-  "98": 13,
+  "98": 14,
   "99": 10
  }
 }
