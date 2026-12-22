@@ -363,8 +363,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 290,
-   "usd": 1.056956
+   "calls": 293,
+   "usd": 1.077604
   }
  },
  "daily": {
@@ -455,11 +455,16 @@
    "views": 113
   },
   "2026-12-22": {
-   "drafts": 12,
+   "added": 18,
+   "drafts": 14,
    "expired": 4,
    "ig_posts": 3,
+   "joined": 18,
    "members": 74,
    "published": 4,
+   "src": {
+    "добавлены админом": 18
+   },
    "views": 26
   }
  },
@@ -1347,6 +1352,25 @@
    "status": "expired",
    "text": "🇺🇿 <b>🚌 Talabalar uchun Toshkentdan viloyatlarga maxsus avtobuslar</b>\nQishki ta'til deyarli bir oy davom etadi, shu sababli Toshkent oliy o'quv yurtlari talabalari uchun viloyatlarga maxsus avtobus reyslari ishga tushiriladi. Chiptalarni jo'nash punktlaridagi kassalardan olish mumkin, 18-dekabrdan boshlab Bunyodkor stadioni va Talabalar shaharchasidan ham yuradi. Narxi 65 ming dan 340 ming so'mgacha. Ro'yxatdan o'tish uchun @talaba_toshkent_bot ga yozing.\n\n🇷🇺 <b>🚌 Для студентов запустят автобусы из Ташкента в регионы</b>\nЗимние каникулы почти месяц, поэтому для студентов вузов Ташкента запустят дополнительные автобусы в регионы. Билеты от 65 до 340 тысяч сумов, отправление с 18 декабря с 14:00 от стадиона «Бунёдкор» и Студенческого городка. Зарегистрироваться можно в боте @talaba_toshkent_bot.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/17/buses/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🚌 Для студентов запустят автобусы из Ташкента в регионы"
+  },
+  "62ac67179edb": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 408,
+   "cover": [
+    "OTALARGA 5 KUN TA'TIL",
+    "ОТЦАМ 5 ДНЕЙ ОТПУСКА"
+   ],
+   "created": 1797942136.9269514,
+   "id": "62ac67179edb",
+   "image_prompt": "A happy young Uzbek father holding a newborn baby close-up in a bright modern Tashkent apartment, smiling softly, with a calendar on the wall behind him showing five days highlighted. Warm natural daylight from a window, cozy atmosphere, main subject in the upper two thirds of the frame, empty space at the bottom. No text, no letters, no logos, no recognizable real people.",
+   "link": "https://www.spot.uz/ru/2026/12/22/workplace-amendments/",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAZhrKmt5vzo7gSuO_uOKe6PZcLEMuQACkSRrG5uDUEkv9QwehPMjxAEAAwIAA3kAAz0E",
+   "ru_text": "Сенат одобрил закон. Работодателей начнут штрафовать за найм без трудового договора, а пострадавшим от притеснений на работе дадут 10 оплачиваемых дней отпуска.",
+   "score": 8,
+   "status": "pending",
+   "text": "🇺🇿 <b>👶 Otalarga farzand tug'ilganda 5 kunlik ta'til beriladi</b>\nSenat qonun loyihasini ma'qulladi. Mehnat shartnomasisiz ishchi olgan ish beruvchilar jarimaga tortiladi, bosim ko'rgan xodimga esa 10 kunlik haq to'lanadigan ta'til beriladi.\n\n🇷🇺 <b>👶 Отцам дадут 5 дней отпуска при рождении ребёнка</b>\nСенат одобрил закон. Работодателей начнут штрафовать за найм без трудового договора, а пострадавшим от притеснений на работе дадут 10 оплачиваемых дней отпуска.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/22/workplace-amendments/\">Spot.uz</a>\n📲 @uz_life_today",
+   "title": "👶 Отцам дадут 5 дней отпуска при рождении ребёнка",
+   "topic": "law"
   },
   "64126dbcb805": {
    "admin_chat": "-1005642528094:104",
@@ -2949,6 +2973,25 @@
    "text": "🇺🇿 <b>🎓 Talabalarga ichki reyslarga 50% gacha chegirma</b>\nUzbekistan Airways talabalar va o'quvchilarga barcha ichki reyslarga economy chiptalarida 50% gacha chegirma beradi. Chegirma uchun davlat ta'lim muassasasida o'qishni tasdiqlovchi hujjat kerak bo'ladi. Qishki ta'til chiptalarini sana 10-yanvargacha olish mumkin.\n\n🇷🇺 <b>🎓 Студентам скидка до 50% на внутренние авиарейсы</b>\nUzbekistan Airways даст студентам и учащимся скидку до 50% на эконом-класс по всем внутренним рейсам. Нужна справка об обучении в государственном вузе или колледже. Летать со скидкой можно с 26 декабря по 10 января.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/16/na-zimnix-kanikulax-studentam-predostavyat-skidku-do-50-na-vnutrennie-aviareysi/\">Daryo</a>\n✈️ Больше об авиации — @Tashkent_SkyNews\n📲 @uz_life_today",
    "title": "🎓 Студентам скидка до 50% на внутренние авиарейсы"
   },
+  "f67da55ccb23": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 409,
+   "cover": [
+    "METRODA BEPUL ISSIQ OVQAT",
+    "В МЕТРО КОРМЯТ БЕСПЛАТНО"
+   ],
+   "created": 1797942137.693885,
+   "id": "f67da55ccb23",
+   "image_prompt": "Close-up of a steaming bowl of hot soup and a plate of food on a tray, held by a worker in a metro uniform and orange safety vest, in a bright Tashkent metro depot canteen. A subway train is softly visible in the background. Warm golden lighting, cozy winter evening feel, main subject in the upper two thirds of the frame, no text or logos.",
+   "link": "https://uza.uz/ru/posts/zabota-o-tex-kto-kazhdyy-den-zabotitsya-o-gorode_962699",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAZlrKmt6f63dMrVb_Y1vb3yAODawiQACkiRrG5uDUEkWwevENisa5QEAAwIAA3kAAz0E",
+   "ru_text": "С 21 декабря в Ташкентском метро сотрудникам каждый вечер дают бесплатный горячий ужин. Он положен примерно 1500 рабочим и 600 охранникам. Поезда едут на сытый желудок!",
+   "score": 6,
+   "status": "pending",
+   "text": "🇺🇿 <b>🚇 Metro xodimlariga bepul issiq kechki ovqat</b>\n21-dekabrdan Toshkent metrosida kechki payt xodimlarga har kuni bepul issiq ovqat beriladi. Qamrovda 1500 ga yaqin ishchi va 600 ga yaqin xavfsizlik xodimi bor.\n\n🇷🇺 <b>🚇 Работников метро кормят бесплатным ужином</b>\nС 21 декабря в Ташкентском метро сотрудникам каждый вечер дают бесплатный горячий ужин. Он положен примерно 1500 рабочим и 600 охранникам. Поезда едут на сытый желудок!\n\n🔗 <a href=\"https://uza.uz/ru/posts/zabota-o-tex-kto-kazhdyy-den-zabotitsya-o-gorode_962699\">UzA</a>\n📲 @uz_life_today",
+   "title": "🚇 Работников метро кормят бесплатным ужином",
+   "topic": "people"
+  },
   "f883722c212c": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 381,
@@ -3407,126 +3450,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "написал постов: 3, пропустил пустых: 0",
-   "ts": 1797669099
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 3",
-   "ts": 1797669099
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 💸 Пособия получат 504 тысячи семей вместо 912",
-   "ts": 1797669100
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🚗 Таксистам и курьерам дадут кредитные каникулы",
-   "ts": 1797669101
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🌨 На дорогах Навои может появиться гололедёд",
-   "ts": 1797669102
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка",
-   "ts": 1797670901
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🚗 Таксистам и курьерам дадут кредитные каникулы",
-   "ts": 1797677801
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): 🚗 Таксистам и курьерам дадут кредитные каникулы",
-   "ts": 1797677968
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 24",
-   "ts": 1797679869
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 24, важных (≥7): 8",
-   "ts": 1797679875
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 3, пропустил пустых: 0",
-   "ts": 1797679905
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 3",
-   "ts": 1797679905
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🚌 В Самарканде и Ургенче меняют тарифы на транспорт",
-   "ts": 1797679906
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🚌 Доп. автобусы для студентов: больше всего едут в Кашкадарью",
-   "ts": 1797679906
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ⛽ Заправки 22 декабря с 10 до 16 — Минэнерго опроверг",
-   "ts": 1797679907
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: ⛽ Заправки 22 декабря с 10 до 16 — Минэнерго опроверг",
-   "ts": 1797682721
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 28",
-   "ts": 1797691555
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 28, важных (≥7): 6",
-   "ts": 1797691561
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 3, пропустил пустых: 0",
-   "ts": 1797691594
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 3",
-   "ts": 1797691594
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ⚡️ Газа стало на 12% меньше: лимиты по регионам",
-   "ts": 1797691595
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 💸 Продашь без сертификата — заплатишь 50% стоимости",
-   "ts": 1797691596
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🚨 В Ташкенте подростки избили несовершеннолетнего",
-   "ts": 1797691598
-  },
-  {
-   "agent": "writer",
-   "text": "рубрика «Вечер» готова",
-   "ts": 1797692450
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🌙 Главное за день",
@@ -4906,6 +4829,126 @@
    "agent": "publisher",
    "text": "в Instagram не беру: обычная новость: оценка 6 < 8, возьму при доборе, если не хватит — 🛰 Китай в космосе испытал лазерный резак",
    "ts": 1797940576
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "analyst",
+   "text": "➕ подписчик добавлен админом",
+   "ts": 1797942101
+  },
+  {
+   "agent": "collector",
+   "text": "прочитал источники: новых материалов 22",
+   "ts": 1797942111
+  },
+  {
+   "agent": "scorer",
+   "text": "оценил 22, отобрал с учётом микса тем: 2",
+   "ts": 1797942121
+  },
+  {
+   "agent": "writer",
+   "text": "написал постов: 2, пропустил пустых: 0",
+   "ts": 1797942137
+  },
+  {
+   "agent": "artist",
+   "text": "нарисовал иллюстраций: 2",
+   "ts": 1797942137
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 👶 Отцам дадут 5 дней отпуска при рождении ребёнка",
+   "ts": 1797942138
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🚇 Работников метро кормят бесплатным ужином",
+   "ts": 1797942138
   }
  ],
  "goals": {
@@ -5154,7 +5197,7 @@
    "url": "https://t.me/+-zMxTlKdrnkwNDYy"
   }
  },
- "last_collect": 1797938341.164674,
+ "last_collect": 1797942101.2737246,
  "members": [
   [
    1797185305.388206,
@@ -7060,206 +7103,206 @@
   }
  },
  "recent_stories": [
-  "babur-street-house",
-  "tashkent_bus_fines",
-  "doctors-mortgage-compensation",
-  "garbage-debt-power",
-  "tashkent-street-closure",
-  "tashkent-air-pollution",
-  "unified_exams",
-  "marketplace-price-discrimination",
-  "urgench-extra-train-students",
-  "navoi-checkpoint",
-  "cb-floating-rate",
-  "samarkand-bypass",
-  "aristotle_mosaic",
-  "gas-shortage-limits",
-  "newyear-scams",
-  "fake-call-center-seized",
-  "university-rating",
-  "product-recall-law",
-  "student-tickets",
-  "tax_cut_entrepreneurs",
-  "uz-nature-vr",
-  "green-card-dv2027",
-  "matiz-son",
-  "bukhara-water-project",
-  "fuel_prices_check",
-  "notary-utility-debts",
-  "weather_dec14_17",
-  "voronezh_compensation",
-  "ny_buses_tashkent",
-  "sms-ads-optout",
-  "newyear_flights",
-  "supermoon",
-  "tashkent-air-quality",
-  "pension_app",
-  "bus-routes-tashkent",
-  "university-winter-break",
-  "oman-visa-free",
-  "gas-shortage-week-digest",
-  "samarkand-tram-tariffs",
-  "gas_decline",
-  "fergana_fog_flights",
-  "charity-fraud-550",
-  "currency-rates-dec15",
-  "energy-tariffs",
-  "bank-hack-compensation",
-  "personal-data-law",
-  "samarkand_bypass_road",
-  "fuel-cash-sales",
-  "speed_chess_sindorov",
-  "fergana_industrial_zone",
-  "gas_export_halt",
-  "zangiota-warehouse-fire",
-  "standards_fines_cancel",
-  "andijan-fog-crash",
-  "china_space_laser",
-  "bus_no_ticket_fines",
-  "school_categories",
-  "meteorite_goba",
-  "red_canyon_surkhandarya",
-  "navoi_manuscript",
-  "gas-meter-telegram",
-  "winter_holiday_transport",
-  "currency_rates_dec15",
-  "gas-shortage-jan",
-  "rail_tickets",
-  "budget_2027",
-  "fuel-export-ban",
-  "pension_online",
-  "tashkent-ai-traffic-lights",
-  "tashkent-street-closures",
-  "fake_methane_schedule",
-  "pension_recalc_online",
-  "teacher_pay",
-  "ev-import-tax-benefits",
-  "ev-incentives",
-  "baymak-border",
-  "teacher_holiday_salary",
-  "petrol_payments",
-  "ai_schools",
-  "galina-melnikova-interview",
-  "nurafshan-lights",
-  "jalolov_challenge",
-  "inflation-cb",
-  "fuel-compensation",
-  "bloomberg-travel-2027",
-  "mental-health-reform",
-  "business-inspections-kpi",
-  "future_materials",
-  "school_unified_exam",
-  "operator_ads_consent",
-  "weekly_digest",
-  "moscow-migrants-hostel",
-  "ramses-ii-tomb",
-  "product_safety_law",
-  "gas-saving-households",
-  "google-maps-transit-uz",
-  "kz-checkpoint-reopen",
-  "taxes-2027",
-  "kashkadarya-wedding-fine",
-  "tashkent_tpp_mazut",
-  "fuel-shortage",
-  "tashkent_newyear",
-  "name-change-fees",
-  "medics-teachers-monthly-bonus",
-  "usd_rate_rise",
-  "lufthansa",
-  "uz-weather-warming",
-  "weather_today",
-  "ai92-fuel-shortage",
-  "hemp-plantation-tashkent",
-  "business_power_disconnect",
-  "rebar-marking",
-  "gasoline-supply-problems",
-  "garbage-tariff",
-  "chirchik-towers",
-  "baymak-checkpoint",
-  "winter_extra_trains",
-  "tashkent-mauritius-flights",
-  "newbuild_families",
-  "winter_tourism",
-  "utility_debts_notaries",
-  "navoi-school-coal",
-  "gasoline-online-tracking",
-  "navoi_black_ice",
-  "sergeli-gas-outage",
-  "student_flight_discount",
-  "tashkent-teen-beating",
-  "winter-holiday-students-travel",
-  "fx_rate_dec18",
-  "weather-tashkent",
-  "weather-forecast-today",
-  "labor-migration-agreements-2026",
-  "turaboev-masters-judo",
-  "gas-meter-battery-debt",
-  "extra-intercity-buses",
-  "personalized_prices",
-  "taxi_credit_holidays",
-  "drug-dealers-tashkent",
-  "product_safety_laws",
-  "south-weather-warm",
-  "chirchik_high_rise",
-  "new_year_holidays",
-  "trafficking_turkey",
-  "methane-stations-schedule",
-  "first-cold-weather",
-  "tashkent_garbage_tariff",
-  "kindergarten-winter",
-  "recycling-fee-cancel",
-  "weather-cold-week",
-  "bus_tracking",
-  "tashkent_air_quality",
-  "gas-shortage",
-  "student_buses_dec18",
-  "social_benefits_cut",
-  "ai-traffic-lights",
-  "tashkent-water-plan",
-  "kelez-substation",
-  "cold-snap",
-  "winter_credit_holidays",
   "mobile-tariff-constructor",
-  "tashkent-waste-tariff",
-  "utility-debt-notary",
-  "bus_143_route",
-  "tax_cuts_districts",
-  "new_alphabet_law",
-  "tashkent-newyear-events",
-  "weather-uz-today",
-  "tech-regulation-law",
-  "fuel-shortage-weekly-digest",
-  "bloggers-registration",
-  "gasoline-subsidy-veterans",
-  "tashkent-tes-mazut",
-  "gold-jewelry-tax-1pct",
-  "student_train_discount",
+  "turaboev-masters-judo",
+  "meteorite_goba",
+  "cold-snap",
+  "newyear-scams",
+  "gas-shortage-week-digest",
+  "nurafshan-lights",
+  "urgench-extra-train-students",
+  "ramses-ii-tomb",
+  "utility_debts_notaries",
+  "kindergarten-winter",
+  "first-cold-weather",
+  "fx_rate_dec18",
+  "school_unified_exam",
+  "gas_decline",
+  "personalized_prices",
   "winter-holidays",
-  "education_salary_advance",
+  "aristotle_mosaic",
+  "bukhara-water-project",
+  "ai92-fuel-shortage",
+  "galina-melnikova-interview",
+  "name-change-fees",
+  "sergeli-gas-outage",
+  "winter_credit_holidays",
+  "navoi-checkpoint",
+  "tashkent-air-pollution",
+  "product_safety_law",
   "auto_loan_holiday",
-  "cold-snap-snow-weather",
-  "bekabad_methane_queues",
-  "dangerous_goods_fine",
-  "student_buses",
-  "tajik-doctor-success",
-  "tashkent_bus_extra",
-  "energy-outages",
-  "tashkent-drug-gang-arrest",
-  "power-outage-schedules",
-  "scam-officials-messages",
-  "gas_station_raids",
   "ai_traffic_lights",
+  "teacher_pay",
+  "gasoline-supply-problems",
+  "tashkent_air_quality",
+  "teacher_holiday_salary",
+  "tax_cuts_districts",
+  "tashkent-water-plan",
+  "baymak-border",
+  "business-inspections-kpi",
+  "samarkand_bypass_road",
+  "fuel-shortage-weekly-digest",
+  "red_canyon_surkhandarya",
+  "ai_schools",
+  "doctors-mortgage-compensation",
+  "ev-import-tax-benefits",
+  "energy-outages",
+  "garbage-debt-power",
+  "bank-hack-compensation",
+  "dangerous_goods_fine",
+  "gasoline-subsidy-veterans",
+  "drug-dealers-tashkent",
+  "operator_ads_consent",
+  "gas-shortage-limits",
+  "student-tickets",
+  "trafficking_turkey",
+  "taxes-2027",
+  "google-maps-transit-uz",
+  "new_year_holidays",
+  "student_train_discount",
+  "personal-data-law",
+  "standards_fines_cancel",
+  "tashkent-air-quality",
+  "tashkent-street-closures",
+  "moscow-migrants-hostel",
+  "university-rating",
+  "fuel-cash-sales",
+  "uz-nature-vr",
   "weather_frost_dec",
+  "pension_app",
+  "chirchik_high_rise",
+  "power-outage-schedules",
+  "voronezh_compensation",
+  "samarkand-tram-tariffs",
+  "marketplace-price-discrimination",
+  "weather-uz-today",
+  "medics-teachers-monthly-bonus",
+  "chirchik-towers",
+  "tashkent-mauritius-flights",
+  "methane-stations-schedule",
+  "bloggers-registration",
+  "uz-weather-warming",
+  "central_bank_rate",
+  "fuel-export-ban",
+  "rail_tickets",
+  "newbuild_families",
+  "kashkadarya-wedding-fine",
+  "scam-officials-messages",
+  "samarkand-bypass",
+  "ai-traffic-lights",
+  "gas-meter-telegram",
+  "fireworks-eye-safety",
+  "winter_tourism",
+  "winter-holiday-students-travel",
+  "hemp-plantation-tashkent",
+  "tashkent-street-closure",
+  "business_power_disconnect",
+  "zangiota-warehouse-fire",
+  "product_safety_laws",
+  "navoi-school-coal",
+  "fake-call-center-seized",
+  "tashkent_tpp_mazut",
+  "inflation-cb",
+  "gas-meter-battery-debt",
+  "education_salary_advance",
+  "gta6-ban-iraq",
+  "jalolov_challenge",
+  "bank_weekend_hours",
+  "gold-jewelry-tax-1pct",
+  "budget_2027",
+  "green-card-dv2027",
+  "product-recall-law",
+  "petrol_payments",
+  "tashkent_garbage_tariff",
+  "tashkent-drug-gang-arrest",
+  "student_buses",
+  "winter_extra_trains",
+  "tajik-doctor-success",
+  "self-employed",
+  "tashkent_bus_fines",
+  "gasoline-online-tracking",
+  "pension_online",
+  "currency_rates_dec15",
+  "charity-fraud-550",
+  "tashkent-tes-mazut",
+  "weather-tashkent",
+  "usd_rate_rise",
+  "migrant_pension",
+  "tashkent_newyear",
+  "notary-utility-debts",
+  "bus_tracking",
+  "navoi_border_reopening",
+  "mental-health-reform",
+  "china_space_laser",
+  "speed_chess_sindorov",
+  "navoi_black_ice",
+  "utility-debt-notary",
+  "labor-contract-liability",
+  "matiz-son",
+  "labor-migration-agreements-2026",
+  "metro-staff",
+  "kz-checkpoint-reopen",
+  "weather_today",
+  "fuel-compensation",
+  "baymak-checkpoint",
+  "new_alphabet_law",
+  "fuel-shortage",
+  "bekabad_methane_queues",
+  "gas-shortage",
+  "bus_143_route",
+  "gas_station_raids",
   "coal-compensation",
   "heat-walking-speed",
-  "central_bank_rate",
-  "gta6-ban-iraq",
-  "navoi_border_reopening",
-  "migrant_pension",
-  "fireworks-eye-safety",
-  "bank_weekend_hours",
-  "oncology_queues",
-  "self-employed"
+  "extra-intercity-buses",
+  "newyear_flights",
+  "ev-incentives",
+  "fergana_industrial_zone",
+  "currency-rates-dec15",
+  "bloomberg-travel-2027",
+  "sms-ads-optout",
+  "future_materials",
+  "oman-visa-free",
+  "lufthansa",
+  "student_flight_discount",
+  "student_buses_dec18",
+  "weather-cold-week",
+  "weather_dec14_17",
+  "supermoon",
+  "fake_methane_schedule",
+  "school_categories",
+  "weather-forecast-today",
+  "taxi_credit_holidays",
+  "kelez-substation",
+  "tashkent-waste-tariff",
+  "garbage-tariff",
+  "tashkent-ai-traffic-lights",
+  "south-weather-warm",
+  "recycling-fee-cancel",
+  "tashkent-teen-beating",
+  "ny_buses_tashkent",
+  "fergana_fog_flights",
+  "rebar-marking",
+  "gas-shortage-jan",
+  "university-winter-break",
+  "babur-street-house",
+  "energy-tariffs",
+  "tech-regulation-law",
+  "fuel_prices_check",
+  "pension_recalc_online",
+  "weekly_digest",
+  "cold-snap-snow-weather",
+  "bus-routes-tashkent",
+  "winter_holiday_transport",
+  "tax_cut_entrepreneurs",
+  "gas-saving-households",
+  "social_benefits_cut",
+  "gas_export_halt",
+  "bus_no_ticket_fines",
+  "tashkent-newyear-events",
+  "andijan-fog-crash",
+  "unified_exams",
+  "tashkent_bus_extra",
+  "cb-floating-rate"
  ],
  "reel_preview": 8,
  "reminders_sent": [
@@ -7458,15 +7501,6 @@
    }
   ],
   "Регионы": [
-   {
-    "id": "d72026210e61",
-    "link": "https://uza.uz/ru/posts/cheshskie-turisticheskie-samolety-budut-letat-nad-ferganoy_962327",
-    "score": 4,
-    "source": "UzA",
-    "summary": "В рамках рабочей поездки делегации во главе с заместителем хокима Ферганской области Хуршиджоном Ахмедовым в Чешскую Республику и Словацкую Республику был проведен ряд встреч.",
-    "title": "Чешские туристические самолеты будут летать над Ферганой",
-    "ts": 1797863460.9506068
-   },
    {
     "id": "930b5982e1ef",
     "link": "https://www.gazeta.uz/ru/2026/12/21/aiib/",
@@ -7727,6 +7761,15 @@
     "summary": "После продажи жилья двум жителям Ферганской области необоснованно начислили подоходный налог и пеню. Причиной стало некорректное определение срока владения недвижимостью. Добиться отмены задолженности гражданам удалось при содействии Омбудсмена. С жалобами обратились жители Язъяванского и Узбекистанского районов. Оба на протяжении многих лет владели жилыми домами, однако кадастровые документы оформили значительно позже. Вскоре после оформления кадастра граждане […] Сообщение Двум жителям Ферганс",
     "title": "Двум жителям Ферганской области отменили незаконно начисленные налоги почти на 95 млн сумов",
     "ts": 1797938360.8201919
+   },
+   {
+    "id": "b68736ac33df",
+    "link": "https://kun.uz/news/2026/12/22/byd-ozbekistonda-yuan-up-modelini-ckd-usulida-ishlab-chiqarishni-boshladi-65963",
+    "score": 5,
+    "source": "Kun.uz (uz)",
+    "summary": "Özbekistonda eng köp sotiladigan BYD modeli endi Jizzaxda CKD usulida işlab çiqarilmoqda. Kompaniya 2027-yilda mamlakatda FLASH Charging öta tez quvvatlaş texnologiyasini joriy etişni rejalaştirgan.",
+    "title": "BYD Özbekistonda YUAN UP modelini CKD usulida işlab çiqarişni boşladi",
+    "ts": 1797942120.8229427
    }
   ],
   "Что изменится": [
@@ -8429,6 +8472,14 @@
    "skipped": 0,
    "ts": 1797938369.3188584,
    "written": 1
+  },
+  {
+   "candidates": 2,
+   "fetched": 22,
+   "images": 2,
+   "skipped": 0,
+   "ts": 1797942136.9245553,
+   "written": 2
   }
  ],
  "seen": {
@@ -8567,6 +8618,7 @@
   "164b265358ff": 1797913006.91921,
   "164fcbc5de15": 1797602466.5342045,
   "16881beee58a": 1797669068.4469938,
+  "168f7d28245b": 1797942120.8227985,
   "16d3f7c879df": 1797355855.6055582,
   "16e8a0915bf9": 1797833918.7927642,
   "16f0708380c7": 1797702626.3430827,
@@ -8575,6 +8627,7 @@
   "173cba853f8c": 1797929180.338722,
   "17d169a1f91b": 1797846362.3408296,
   "17f9bbec26d4": 1797355855.6055582,
+  "1824350f0192": 1797942120.8227985,
   "1857b1e9e2de": 1797614175.0742195,
   "185c9f361b3f": 1797929180.338722,
   "18679cd83e1d": 1797495371.518317,
@@ -8869,6 +8922,7 @@
   "4990334b67a1": 1797344161.5677948,
   "49936c036bbb": 1797495371.518317,
   "499659fe3d89": 1797495371.518317,
+  "49a68f06ab5c": 1797942120.8227985,
   "49b548d97d27": 1797528665.7108533,
   "49c7a0d06eda": 1797602466.5342045,
   "49ddcdde6117": 1797833918.7927642,
@@ -8902,6 +8956,7 @@
   "4de94071bf87": 1797559244.6394837,
   "4df33b975057": 1797570047.2745514,
   "4e0a6ebe45fb": 1797602466.5342045,
+  "4e894859cf09": 1797942120.8227985,
   "4e9db2f80d83": 1797495371.518317,
   "4ea65d52ce30": 1797849970.4606564,
   "4ec11c3c494a": 1797679874.8383622,
@@ -8974,6 +9029,7 @@
   "59fc0e6bac44": 1797657383.6081522,
   "5a2b228add4a": 1797420662.7331917,
   "5a515cee6433": 1797495371.518317,
+  "5a567c2b1ce7": 1797942120.8227985,
   "5a56ad45f8f4": 1797732068.0413651,
   "5a6a7ee8c05d": 1797870664.7185473,
   "5a76f648f80f": 1797657383.6081522,
@@ -9023,6 +9079,7 @@
   "620abc435337": 1797838289.6003582,
   "626486ae13e5": 1797434161.4282923,
   "62816969f5a4": 1797398156.592111,
+  "62ac67179edb": 1797942120.8227985,
   "62de9508b490": 1797679874.8383622,
   "62eb3af03982": 1797434161.4282923,
   "634509ec57ed": 1797386451.4128087,
@@ -9060,6 +9117,7 @@
   "67d6ad3f7316": 1797344161.5677948,
   "67dae8221628": 1797495371.518317,
   "6816525ff0c5": 1797849970.4606564,
+  "68299dfbd90f": 1797942120.8227985,
   "68500ad08f29": 1797913006.91921,
   "685a0e582862": 1797344161.5677948,
   "686f56890497": 1797591670.8165863,
@@ -9145,6 +9203,7 @@
   "73fa6217dc7c": 1797938360.8200164,
   "73fc9a320798": 1797408970.9109495,
   "744dfa579561": 1797691560.5939178,
+  "7468868da795": 1797942120.8227985,
   "746c3424744f": 1797938360.8200164,
   "74766f647580": 1797355855.6055582,
   "74a79122108c": 1797833918.7927642,
@@ -9259,6 +9318,7 @@
   "8672eb54d633": 1797408970.9109495,
   "86ba3a40d4d7": 1797420662.7331917,
   "86e698b2242a": 1797517330.5849297,
+  "86fa1e8175e9": 1797942120.8227985,
   "8709b992b9ef": 1797472848.5779824,
   "8714c05f8633": 1797842100.2456424,
   "8715e43c685c": 1797645669.357599,
@@ -9386,6 +9446,7 @@
   "9a78b71890b8": 1797517330.5849297,
   "9af005efe035": 1797483655.688389,
   "9af1e860195a": 1797833918.7927642,
+  "9b1ac8908787": 1797942120.8227985,
   "9b3c835a423a": 1797657383.6081522,
   "9bf5ca1c0bc8": 1797842100.2456424,
   "9c41efca36d4": 1797580872.5272415,
@@ -9402,6 +9463,7 @@
   "9e04491e3378": 1797472848.5779824,
   "9e6b5629fa4e": 1797408970.9109495,
   "9ea25a4b9192": 1797657383.6081522,
+  "9ed3ff60b1aa": 1797942120.8227985,
   "9eff602cdb93": 1797344161.5677948,
   "9f0cf1869d6e": 1797929180.338722,
   "9f45200e54ea": 1797854477.6581342,
@@ -9481,6 +9543,7 @@
   "aab78ac2817c": 1797863460.950482,
   "aac9c827aa92": 1797506462.2404811,
   "aaf6ec53323d": 1797849970.4606564,
+  "ab3b5bad7600": 1797942120.8227985,
   "ab705a7e3d29": 1797506462.2404811,
   "ac05c2cc0ae3": 1797570047.2745514,
   "ac341b691787": 1797344161.5677948,
@@ -9504,6 +9567,7 @@
   "ad991bf129b7": 1797398156.592111,
   "ada2aca8144d": 1797506462.2404811,
   "ae4495d751dd": 1797838289.6003582,
+  "ae4a80594c19": 1797942120.8227985,
   "aec4dd6a8c65": 1797408970.9109495,
   "aee93861e5fc": 1797472848.5779824,
   "af26303a38d8": 1797921091.817677,
@@ -9513,6 +9577,7 @@
   "afb36e76d59f": 1797938360.8200164,
   "afda00bce614": 1797398156.592111,
   "b019bc1be7ac": 1797833918.7927642,
+  "b05a72ea7305": 1797942120.8227985,
   "b08aced51962": 1797420662.7331917,
   "b09c846e3f32": 1797669068.4469938,
   "b0a737d78fe7": 1797602466.5342045,
@@ -9557,6 +9622,7 @@
   "b62a928d3870": 1797434161.4282923,
   "b63f2307b7ea": 1797559244.6394837,
   "b665104265f1": 1797517330.5849297,
+  "b68736ac33df": 1797942120.8227985,
   "b692b06e53b4": 1797602466.5342045,
   "b6eb2de79f7a": 1797825855.6665483,
   "b7837fff498e": 1797506462.2404811,
@@ -9665,6 +9731,7 @@
   "c9e210030f9a": 1797408970.9109495,
   "ca22171b3b2d": 1797830161.8407536,
   "ca508df553dd": 1797355855.6055582,
+  "ca6ded8e9421": 1797942120.8227985,
   "caa4a2ca6ca3": 1797921091.817677,
   "cad7f79a3371": 1797913006.91921,
   "cb060b86159b": 1797495371.518317,
@@ -9672,6 +9739,7 @@
   "cb207edd872a": 1797506462.2404811,
   "cb4fdad64e02": 1797528665.7108533,
   "cb690af1fd57": 1797938360.8200164,
+  "cb6fa70dcd8d": 1797942120.8227985,
   "cb86c72d9680": 1797702626.3430827,
   "cb97a1e3c181": 1797602466.5342045,
   "cbbd2266aaff": 1797344161.5677948,
@@ -9714,6 +9782,7 @@
   "d20d99e7fcc6": 1797702626.3430827,
   "d22cfd3dccc3": 1797732068.0413651,
   "d23686cfefb2": 1797559244.6394837,
+  "d29ea144adb0": 1797942120.8227985,
   "d2e75ee40fd5": 1797528665.7108533,
   "d31588c345cf": 1797913006.91921,
   "d38f181fc9a9": 1797874262.9881606,
@@ -9754,12 +9823,14 @@
   "d950123e4e96": 1797420662.7331917,
   "d95aadec1813": 1797917477.6595461,
   "d963442501b9": 1797344161.5677948,
+  "d97bf40badcf": 1797942120.8227985,
   "d980e91323f9": 1797355855.6055582,
   "d98f842d2d53": 1797691560.5939178,
   "d998117d57e9": 1797434161.4282923,
   "d9dec66ea6aa": 1797929180.338722,
   "da3c1d862286": 1797614175.0742195,
   "da4b5c5601f8": 1797691560.5939178,
+  "da53a1680b24": 1797942120.8227985,
   "da73cc108df3": 1797517330.5849297,
   "da84174adac0": 1797580872.5272415,
   "da85bd03ed7d": 1797570047.2745514,
@@ -9812,6 +9883,7 @@
   "e2d3d73e2786": 1797788771.9536223,
   "e2dfb28e4d90": 1797434161.4282923,
   "e2f96e5fd9f8": 1797925576.7127478,
+  "e31cc147a90b": 1797942120.8227985,
   "e35058975aa9": 1797495371.518317,
   "e35dfda5aad9": 1797344161.5677948,
   "e373e694338c": 1797766269.2344103,
@@ -9914,6 +9986,7 @@
   "f65a5efc7fd4": 1797420662.7331917,
   "f667bb023b2f": 1797863460.950482,
   "f674b219b4c8": 1797386451.4128087,
+  "f67da55ccb23": 1797942120.8227985,
   "f6dcd22ddfce": 1797580872.5272415,
   "f6fbb6808b90": 1797874262.9881606,
   "f7bf7a8a7064": 1797580872.5272415,
@@ -9961,6 +10034,10 @@
   "ffc8fcc0d11a": 1797528665.7108533
  },
  "sources": {
+  "добавлены админом": {
+   "joined": 18,
+   "left": 0
+  },
   "неизвестно (пришли до учёта)": {
    "joined": 0,
    "left": 9
@@ -9970,6 +10047,80 @@
   "evening": "2026-12-21",
   "morning": "2026-12-22",
   "weekend": "2026-12-17"
+ },
+ "subs_src": {
+  "09be20244b9b": [
+   "добавлены админом",
+   1797942101
+  ],
+  "0e70693ce83a": [
+   "добавлены админом",
+   1797942101
+  ],
+  "3259fde25b1f": [
+   "добавлены админом",
+   1797942101
+  ],
+  "45e343d1c689": [
+   "добавлены админом",
+   1797942101
+  ],
+  "4dcc105fa2fb": [
+   "добавлены админом",
+   1797942101
+  ],
+  "51c0bf7900e2": [
+   "добавлены админом",
+   1797942101
+  ],
+  "51d7d37a5f10": [
+   "добавлены админом",
+   1797942101
+  ],
+  "5cc2d9022783": [
+   "добавлены админом",
+   1797942101
+  ],
+  "6ed908b9b8f6": [
+   "добавлены админом",
+   1797942101
+  ],
+  "7482bd41b5c7": [
+   "добавлены админом",
+   1797942101
+  ],
+  "7bfea5e80f20": [
+   "добавлены админом",
+   1797942101
+  ],
+  "afc9d774fbd2": [
+   "добавлены админом",
+   1797942101
+  ],
+  "b9d5e1de9825": [
+   "добавлены админом",
+   1797942101
+  ],
+  "bf31a53f0e18": [
+   "добавлены админом",
+   1797942101
+  ],
+  "c229508822b3": [
+   "добавлены админом",
+   1797942101
+  ],
+  "e8db585933b4": [
+   "добавлены админом",
+   1797942101
+  ],
+  "f56ba21bf642": [
+   "добавлены админом",
+   1797942101
+  ],
+  "fc775d13c0c5": [
+   "добавлены админом",
+   1797942101
+  ]
  },
  "views_hist": [
   [
