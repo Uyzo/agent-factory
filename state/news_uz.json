@@ -502,6 +502,7 @@
    "views": 129
   },
   "2026-12-23": {
+   "expired": 2,
    "members": 95
   }
  },
@@ -556,7 +557,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAZ5rKnu1bQsKDkb0zvLbW58Tfd51kQAC4SRrG5uDUEm3GdJCvCwkFQEAAwIAA3kAAz0E",
    "ru_text": "World Boxing обновила рейтинг по итогам декабря: узбекистанцы заняли первые места в пяти весовых категориях. Закиров, Эркинбоев и Хамидова тоже в верхах. Вот это удар!",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🥊 5 o'zbek bokschisi jahon reytingida birinchi o'rinda</b>\nWorld Boxing dekabr reytingini yangiladi: o'zbekistonlik bokschilar beshta vazn toifasida peshqadam bo'ldi. Zakirov, Erkinboyev va Hamidova ham oldingi o'rinlarda.\n\n🇷🇺 <b>🥊 5 боксёров Узбекистана возглавили мировой рейтинг</b>\nWorld Boxing обновила рейтинг по итогам декабря: узбекистанцы заняли первые места в пяти весовых категориях. Закиров, Эркинбоев и Хамидова тоже в верхах. Вот это удар!\n\n🔗 <a href=\"https://nuz.uz/2026/12/22/pyat-boksyorov-iz-uzbekistana-vozglavili-mirovoj-rejting-world-boxing/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🥊 5 боксёров Узбекистана возглавили мировой рейтинг",
    "topic": "sport"
@@ -2777,7 +2778,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAZ1rKnu0ZYNvOSQt4wEKC-QD6E_boQAC4CRrG5uDUEmUiUYGlaDAQwEAAwIAA3kAAz0E",
    "ru_text": "Около десятка японских изданий написали о гончарах из Риштана в Ферганской области. Их посуда на EXPO-2025 в Осаке сильно заинтересовала иностранных гостей.",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏺 Rishton kulollari Yaponiya gazetalarida</b>\nYaponiyaning o'nga yaqin gazetasi Farg'ona viloyatidagi Rishton kulolchiligi haqida yozdi. Osakadagi EXPO-2025'da ko'rgazmaga qo'yilgan sopollar chet ellik mehmonlarga juda yoqqan.\n\n🇷🇺 <b>🏺 Риштанские гончары попали в японские газеты</b>\nОколо десятка японских изданий написали о гончарах из Риштана в Ферганской области. Их посуда на EXPO-2025 в Осаке сильно заинтересовала иностранных гостей.\n\n🔗 <a href=\"https://uza.uz/ru/posts/rishtanskaya-shkola-goncharnogo-iskusstva-privlekaet-vnimanie-yaponskix-smi_962771\">UzA</a>\n📲 @uz_life_today",
    "title": "🏺 Риштанские гончары попали в японские газеты",
    "topic": "culture"
@@ -3470,11 +3471,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 8",
-   "ts": 1797775258
-  },
   {
    "agent": "scorer",
    "text": "оценил 8, отобрал с учётом микса тем: 1",
@@ -4969,6 +4965,11 @@
    "agent": "growth",
    "text": "нашёл каналов для взаимопиара: 5",
    "ts": 1797966135
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1797968748
   }
  ],
  "goals": {
