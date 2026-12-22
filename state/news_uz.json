@@ -1558,12 +1558,12 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6358,
+     "ig_reels_avg_watch_time": 6196,
      "likes": 1,
-     "reach": 2,
+     "reach": 10,
      "saved": 0,
      "shares": 0,
-     "views": 7
+     "views": 19
     },
     "ts": 1797932109.114472,
     "video_url": "https://uyzo.github.io/agent-factory/img/ac7dbd4c4ccb4cdf.mp4"
@@ -2310,6 +2310,14 @@
      "said": "В Египте нашли гробницу сына Рамсеса II. В Саккаре под Каиром нашли саркофаги четвёртого сына Рамсеса II, принца Хаэмуасета, и его матери. Находку целых два месяца держали в секрете",
      "shots": "ИИ-кадры",
      "voice": "Edge, 14 с"
+    },
+    "stats": {
+     "ig_reels_avg_watch_time": 6754,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 25
     },
     "ts": 1797935595.7986877,
     "video_url": "https://uyzo.github.io/agent-factory/img/47024f93d774fad3.mp4"
@@ -5094,7 +5102,7 @@
   "nudge_day": "2026-12-22"
  },
  "ig": {
-  "checked": 1797933647.6277359,
+  "checked": 1797937249.102373,
   "followers": 83,
   "history": {
    "2026-12-15": 81,
@@ -5106,7 +5114,7 @@
    "2026-12-21": 83,
    "2026-12-22": 83
   },
-  "media": 27,
+  "media": 28,
   "posts": 27,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
