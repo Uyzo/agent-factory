@@ -453,7 +453,7 @@
    "drafts": 6,
    "expired": 2,
    "members": 74,
-   "views": 19
+   "views": 22
   }
  },
  "drafts": {
@@ -4792,7 +4792,7 @@
  ],
  "goals": {
   "days_left": 98,
-  "err_now": 22,
+  "err_now": 21,
   "err_pct": 35,
   "need_per_day": 9.4,
   "new_per_day": 10,
@@ -5705,10 +5705,14 @@
   [
    1797919263,
    74
+  ],
+  [
+   1797923758,
+   74
   ]
  ],
  "metrics": {
-  "last": 1797919261.9836967
+  "last": 1797923757.230994
  },
  "posts": [
   {
@@ -6338,6 +6342,7 @@
   "100": {
    "date": "2026-12-21T07:00:55",
    "text": "🇺🇿 🥇 Turaboyev «Masters»da yana oltin oldi Muzaffarbek Turaboyev Dushanbedagi «Masters»da ",
+   "v24": 7,
    "views": 7
   },
   "101": {
@@ -6368,17 +6373,17 @@
   "106": {
    "date": "2026-12-21T12:45:43",
    "text": "🇺🇿 🥊 Jalolov Fransiyaning olimpiya chempionini jangga chorladi Ikki karra olimpiya chempio",
-   "views": 13
+   "views": 14
   },
   "107": {
    "date": "2026-12-21T13:28:03",
    "text": "🇺🇿 💸 Xavfli tovar uchun 264 mln so'mgacha jarima Do'konlar va onlayn platformalarda xavfli",
-   "views": 12
+   "views": 13
   },
   "108": {
    "date": "2026-12-21T14:15:42",
    "text": "🇺🇿 ✈️ Toshkentdan Mavrikiyga to'g'ridan-to'g'ri reys! Birinchi marta Toshkent–Mavrikiy rey",
-   "views": 12
+   "views": 13
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -6861,6 +6866,7 @@
   "99": {
    "date": "2026-12-21T06:15:42",
    "text": "🇺🇿 🦖 Dinozavrdan ham ajoyib 7 ta qadimgi jonzot Olimlar qazilmalar orasidan besh ko'zli, j",
+   "v24": 10,
    "views": 10
   }
  },
@@ -10372,6 +10378,10 @@
   [
    1797919263,
    1543
+  ],
+  [
+   1797923759,
+   1546
   ]
  ],
  "views_last": {
@@ -10382,9 +10392,9 @@
   "103": 14,
   "104": 13,
   "105": 15,
-  "106": 13,
-  "107": 12,
-  "108": 12,
+  "106": 14,
+  "107": 13,
+  "108": 13,
   "13": 18,
   "14": 22,
   "16": 21,
