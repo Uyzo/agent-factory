@@ -392,8 +392,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 301,
-   "usd": 1.126588
+   "calls": 303,
+   "usd": 1.180285
   }
  },
  "daily": {
@@ -1114,12 +1114,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4887,
+     "ig_reels_avg_watch_time": 4880,
      "likes": 1,
      "reach": 101,
      "saved": 0,
      "shares": 0,
-     "views": 129
+     "views": 131
     },
     "ts": 1797755117.8985422,
     "video_url": "https://uyzo.github.io/agent-factory/img/353c85cfe41af9b7.mp4"
@@ -1155,12 +1155,12 @@
      "voice": "Google, 20 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3281,
+     "ig_reels_avg_watch_time": 3213,
      "likes": 0,
-     "reach": 23,
+     "reach": 24,
      "saved": 0,
      "shares": 0,
-     "views": 34
+     "views": 36
     },
     "ts": 1797948660.6998823,
     "video_url": "https://uyzo.github.io/agent-factory/img/356a4f245109e715.mp4"
@@ -1591,9 +1591,9 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3559,
+     "ig_reels_avg_watch_time": 3777,
      "likes": 0,
-     "reach": 47,
+     "reach": 48,
      "saved": 0,
      "shares": 0,
      "views": 56
@@ -2800,12 +2800,12 @@
      "voice": "Google, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3909,
+     "ig_reels_avg_watch_time": 3824,
      "likes": 2,
-     "reach": 64,
+     "reach": 67,
      "saved": 0,
      "shares": 0,
-     "views": 71
+     "views": 75
     },
     "ts": 1797948335.681626,
     "video_url": "https://uyzo.github.io/agent-factory/img/24d34c21a605908f.mp4"
@@ -3007,7 +3007,7 @@
     "stats": {
      "ig_reels_avg_watch_time": 4322,
      "likes": 1,
-     "reach": 105,
+     "reach": 106,
      "saved": 0,
      "shares": 0,
      "views": 121
@@ -3467,36 +3467,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "scorer",
-   "text": "оценил 3, отобрал с учётом микса тем: 0",
-   "ts": 1797770818
-  },
-  {
-   "agent": "writer",
-   "text": "рубрика «Регионы»: 💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн",
-   "ts": 1797770834
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 1, пропустил пустых: 0",
-   "ts": 1797770834
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 1",
-   "ts": 1797770834
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн",
-   "ts": 1797770834
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн",
-   "ts": 1797770938
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 8",
@@ -4966,6 +4936,36 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1797964247
+  },
+  {
+   "agent": "growth",
+   "text": "создал пригласительную ссылку «PR Fargonaliklar_fargona_bozor»",
+   "ts": 1797966128
+  },
+  {
+   "agent": "growth",
+   "text": "создал пригласительную ссылку «PR Fargona_trk»",
+   "ts": 1797966129
+  },
+  {
+   "agent": "growth",
+   "text": "создал пригласительную ссылку «PR ZnakoUz»",
+   "ts": 1797966130
+  },
+  {
+   "agent": "growth",
+   "text": "создал пригласительную ссылку «PR Samarqand_Uylari_SamarkandUyj»",
+   "ts": 1797966131
+  },
+  {
+   "agent": "growth",
+   "text": "создал пригласительную ссылку «PR samcity_uz_official»",
+   "ts": 1797966132
+  },
+  {
+   "agent": "growth",
+   "text": "нашёл каналов для взаимопиара: 5",
+   "ts": 1797966135
   }
  ],
  "goals": {
@@ -4981,6 +4981,39 @@
  },
  "growth": {
   "contacts": {
+   "Fargona_trk": {
+    "created": 1797966129.2676954,
+    "dialog": [],
+    "invite": "https://t.me/+UhSStVqK6XtkZWQ6",
+    "members": 3569,
+    "msg_id": 421,
+    "pitch": "Здравствуйте! Мы канал @uz_life_today, он молодой и только набирает аудиторию. Ваши новости Ферганы близки нашей теме. Предлагаем взаимное упоминание или репост, готовы сделать первыми. Спасибо!",
+    "status": "new",
+    "title": "Farg‘ona TRK | Rasmiy kanal",
+    "why": "Новости Ферганского региона на узбекском языке, аудитория совпадает по городу и языку."
+   },
+   "Fargonaliklar_fargona_bozor": {
+    "created": 1797966128.35386,
+    "dialog": [],
+    "invite": "https://t.me/+ryAoC0Nyb-g2ZDJi",
+    "members": 1093,
+    "msg_id": 420,
+    "pitch": "Здравствуйте! Наш канал @uz_life_today молодой, мы только начинаем. Ваш канал про Фергану близок по аудитории. Предлагаем взаимное упоминание или репост, готовы сделать первыми. Спасибо!",
+    "status": "new",
+    "title": "Fargona Bozor",
+    "why": "Городская барахолка и объявления Ферганы, аудитория того же региона и возраста, что и у нас."
+   },
+   "Samarqand_Uylari_SamarkandUyjoy": {
+    "created": 1797966131.1449354,
+    "dialog": [],
+    "invite": "https://t.me/+riAXBcRb1GpkZTIy",
+    "members": 2098,
+    "msg_id": 423,
+    "pitch": "Здравствуйте! Наш канал @uz_life_today молодой, мы только начинаем. Ваш канал о жилье в Самарканде интересен нашей аудитории. Предлагаем взаимное упоминание или репост, готовы сделать первыми. Спасибо!",
+    "status": "new",
+    "title": "SAMARQAND UYLARI",
+    "why": "Недвижимость Самарканда, городская аудитория молодёжи пересекается с нашей; размер не проверен."
+   },
    "Tashkent_Land": {
     "created": 1797706961.9213812,
     "deadline": 1797775200.3961904,
@@ -5021,6 +5054,17 @@
     "status": "sent",
     "title": "Новости Ташкентского Неба🛩",
     "updated": 1797262538.416543
+   },
+   "ZnakoUz": {
+    "created": 1797966130.1846743,
+    "dialog": [],
+    "invite": "https://t.me/+8shAxCSeajo4YzIy",
+    "members": 1241,
+    "msg_id": 422,
+    "pitch": "Здравствуйте! Наш канал @uz_life_today молодой, мы только начинаем. Ваша аудитория Ташкента близка нашей. Предлагаем взаимное упоминание или репост, готовы сделать первыми. Спасибо!",
+    "status": "new",
+    "title": "Знакомства в Ташкенте",
+    "why": "Молодая аудитория Ташкента, тематика отличается, но возраст и город совпадают."
    },
    "ferganauzbekistan": {
     "created": 1797706962.389114,
@@ -5087,6 +5131,17 @@
     "status": "new",
     "title": "Samarqand yangiliklari | Zarnews.uz",
     "why": "Местные новости Самарканда на узбекском интересуют тех же читателей, что и наш городской контент."
+   },
+   "samcity_uz_official": {
+    "created": 1797966135.204133,
+    "dialog": [],
+    "invite": "https://t.me/+vlc2ZiWhVc5kNWJi",
+    "members": 3301,
+    "msg_id": 424,
+    "pitch": "Здравствуйте! Наш канал @uz_life_today молодой, мы только начинаем. Ваш городской канал о Самарканде близок нашей аудитории. Предлагаем взаимное упоминание или репост, готовы сделать первыми. Спасибо!",
+    "status": "new",
+    "title": "samcity.uz",
+    "why": "Городской канал samcity.uz о Самарканде, аудитория пересекается с нашей; размер не проверен."
    },
    "snostashkent": {
     "created": 1797706961.5063334,
@@ -5159,7 +5214,7 @@
     "why": "Тематика города и повседневной жизни Ташкента почти полностью совпадает с нашей."
    }
   },
-  "last_run": 1797706849.1917276,
+  "last_run": 1797966067.523766,
   "msg_map": {
    "188": "tashkentvokrug",
    "189": "my_tash",
@@ -5174,13 +5229,18 @@
    "315": "ferganauzbekistan",
    "316": "relocationuzbekistan",
    "317": "samarqandyangiliklari",
+   "420": "Fargonaliklar_fargona_bozor",
+   "421": "Fargona_trk",
+   "422": "ZnakoUz",
+   "423": "Samarqand_Uylari_SamarkandUyjoy",
+   "424": "samcity_uz_official",
    "45": "Tashkent_SkyNews",
    "47": "Tashkent_SkyNews"
   },
   "nudge_day": "2026-12-22"
  },
  "ig": {
-  "checked": 1797962447.9693155,
+  "checked": 1797966053.2308452,
   "followers": 84,
   "history": {
    "2026-12-15": 81,
@@ -5190,7 +5250,8 @@
    "2026-12-19": 83,
    "2026-12-20": 83,
    "2026-12-21": 83,
-   "2026-12-22": 84
+   "2026-12-22": 84,
+   "2026-12-23": 84
   },
   "media": 32,
   "posts": 31,
@@ -5209,6 +5270,26 @@
   "username": "uz_life_today"
  },
  "invites": {
+  "PR Fargona_trk": {
+   "created": 1797966129,
+   "url": "https://t.me/+UhSStVqK6XtkZWQ6"
+  },
+  "PR Fargonaliklar_fargona_bozor": {
+   "created": 1797966128,
+   "url": "https://t.me/+ryAoC0Nyb-g2ZDJi"
+  },
+  "PR Samarqand_Uylari_SamarkandUyj": {
+   "created": 1797966131,
+   "url": "https://t.me/+riAXBcRb1GpkZTIy"
+  },
+  "PR ZnakoUz": {
+   "created": 1797966130,
+   "url": "https://t.me/+8shAxCSeajo4YzIy"
+  },
+  "PR samcity_uz_official": {
+   "created": 1797966132,
+   "url": "https://t.me/+vlc2ZiWhVc5kNWJi"
+  },
   "instagram": {
    "created": 1797793185,
    "url": "https://t.me/+-zMxTlKdrnkwNDYy"
