@@ -499,7 +499,7 @@
    "src_left": {
     "добавлены админом": 8
    },
-   "views": 107
+   "views": 112
   }
  },
  "drafts": {
@@ -5983,10 +5983,14 @@
   [
    1797956148,
    95
+  ],
+  [
+   1797959751,
+   95
   ]
  ],
  "metrics": {
-  "last": 1797956148.0573342
+  "last": 1797959749.9714713
  },
  "posts": [
   {
@@ -6748,7 +6752,7 @@
   "112": {
    "date": "2026-12-22T11:56:16",
    "text": "🇺🇿 🛰 Xitoy kosmosda lazer bilan kesib ko'rdi Xitoy orbitada lazer bilan materiallarni mikr",
-   "views": 17
+   "views": 18
   },
   "113": {
    "date": "2026-12-22T12:42:41",
@@ -6758,12 +6762,12 @@
   "114": {
    "date": "2026-12-22T13:30:48",
    "text": "🇺🇿 🏷 Ko‘mir olgan oilalarga kompensatsiya beriladi Ijtimoiy himoyaga muhtoj oilalar ko‘mir",
-   "views": 15
+   "views": 17
   },
   "115": {
    "date": "2026-12-22T14:06:58",
    "text": "🇺🇿 💧 Toshkent suvi 2045-yilgacha rejalashtirildi Fransiyaning SUEZ kompaniyasi Toshkent su",
-   "views": 11
+   "views": 13
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -11062,6 +11066,10 @@
   [
    1797956150,
    1673
+  ],
+  [
+   1797959752,
+   1678
   ]
  ],
  "views_last": {
@@ -11078,10 +11086,10 @@
   "109": 10,
   "110": 15,
   "111": 17,
-  "112": 17,
+  "112": 18,
   "113": 20,
-  "114": 15,
-  "115": 11,
+  "114": 17,
+  "115": 13,
   "13": 18,
   "14": 22,
   "16": 21,
