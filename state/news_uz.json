@@ -459,7 +459,7 @@
    "ig_posts": 3,
    "members": 74,
    "published": 3,
-   "views": 22
+   "views": 26
   }
  },
  "drafts": {
@@ -5823,10 +5823,14 @@
   [
    1797936340,
    74
+  ],
+  [
+   1797939945,
+   74
   ]
  ],
  "metrics": {
-  "last": 1797936339.726946
+  "last": 1797939944.641533
  },
  "posts": [
   {
@@ -6507,6 +6511,7 @@
   "104": {
    "date": "2026-12-21T11:16:03",
    "text": "🇺🇿 💍 Eski oltin sotsangiz, 1% soliq to'laysiz Eski taqinchoqlar va qimmatbaho metall parch",
+   "v24": 13,
    "views": 13
   },
   "105": {
@@ -6537,7 +6542,12 @@
   "110": {
    "date": "2026-12-22T10:30:43",
    "text": "🇺🇿 🏺 Misrda Ramzes II ning o'g'li maqbarasi topildi Qohira yaqinidagi Sakkarada firavn Ram",
-   "views": 2
+   "views": 6
+  },
+  "111": {
+   "date": "2026-12-22T11:15:48",
+   "text": "🇺🇿 🚧 Toshkentda Rohat ko'chasi 5 yanvargacha yopiq Bektemir tumanidagi \"Yangi O'zbekiston\"",
+   "views": 4
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -10604,6 +10614,10 @@
   [
    1797936341,
    1555
+  ],
+  [
+   1797939946,
+   1563
   ]
  ],
  "views_last": {
@@ -10618,7 +10632,8 @@
   "107": 13,
   "108": 13,
   "109": 7,
-  "110": 2,
+  "110": 6,
+  "111": 4,
   "13": 18,
   "14": 22,
   "16": 21,
