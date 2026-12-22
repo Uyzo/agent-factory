@@ -356,7 +356,7 @@
    "law": 1,
    "money": 3,
    "people": 2,
-   "places": 1,
+   "places": 2,
    "sport": 2,
    "tech": 1,
    "transport": 1,
@@ -461,16 +461,16 @@
    "community_tips": 1,
    "drafts": 16,
    "expired": 5,
-   "ig_posts": 5,
+   "ig_posts": 6,
    "joined": 29,
-   "left": 5,
+   "left": 6,
    "members": 98,
-   "published": 6,
+   "published": 7,
    "src": {
     "добавлены админом": 29
    },
    "src_left": {
-    "добавлены админом": 5
+    "добавлены админом": 6
    },
    "views": 68
   }
@@ -1140,21 +1140,41 @@
    "title": "🔌 Электромобили могут подешеветь: готовят льготы"
   },
   "402998bf99ee": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 400,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 415,
+   "channel_msg_id": 115,
    "cover": [
     "TOSHKENT SUVI: REJA 2045",
     "ВОДА ТАШКЕНТА ДО 2045 ГОДА"
    ],
    "created": 1797929191.1247118,
    "id": "402998bf99ee",
+   "ig": {
+    "id": "17973408003198297",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhQPFzcAjxV/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "Водоснабжение Ташке́нта расписали до две тысячи сорок пятого года. Французская SUEZ представила мастер-план водоснабжения столицы до две тысячи сорок пятого года: к тому времени в городе может жить шесть миллионов шестьсот тысяч человек",
+     "shots": "ИИ-кадры",
+     "voice": "Google, 20 с"
+    },
+    "ts": 1797948660.6998823,
+    "video_url": "https://uyzo.github.io/agent-factory/img/356a4f245109e715.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1797948419,
+    "why": "тема places"
+   },
    "image_prompt": "A close-up of a water tap in a modern Tashkent apartment kitchen with a clear stream of water flowing into a glass, with a softly lit city skyline of Tashkent with new high-rise buildings visible through the window behind it. Bright morning light, fresh and optimistic mood, main subject in the upper two thirds of the frame, empty space at the bottom. No text, no letters, no logos.",
    "link": "https://nuz.uz/2026/12/22/tashkentu-gotovyat-vodnuyu-revolyucziyu-franczuzy-razrabotali-plan-do-2045-goda/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAZBrKjjnySN-lK8hrLtDRGBx93z4egAC5yJrG5uDUEnnjhiIXw7fGAEAAwIAA3kAAz0E",
    "publish_at": 1797948158.2621589,
+   "published": 1797948418.5845983,
    "ru_text": "Французская SUEZ представила мастер-план водоснабжения столицы до 2045 года: к тому времени в городе может жить 6,6 млн человек. Кран к этому готов?",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>💧 Toshkent suvi 2045-yilgacha rejalashtirildi</b>\nFransiyaning SUEZ kompaniyasi Toshkent suv ta'minoti uchun 2045-yilgacha master-reja taqdim etdi. O'sha paytda shaharda 6,6 mln kishi yashashi mumkin. Kran tayyormi?\n\n🇷🇺 <b>💧 Водоснабжение Ташкента расписали до 2045 года</b>\nФранцузская SUEZ представила мастер-план водоснабжения столицы до 2045 года: к тому времени в городе может жить 6,6 млн человек. Кран к этому готов?\n\n🔗 <a href=\"https://nuz.uz/2026/12/22/tashkentu-gotovyat-vodnuyu-revolyucziyu-franczuzy-razrabotali-plan-do-2045-goda/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "💧 Водоснабжение Ташкента расписали до 2045 года",
    "topic": "places"
@@ -3545,21 +3565,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "прислал на одобрение: 🔌 Электромобили могут подешеветь: готовят льготы",
-   "ts": 1797754880
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка",
-   "ts": 1797754959
-  },
-  {
-   "agent": "publisher",
-   "text": "отклонено: ⛽ Бензин запретили вывозить до 1 апреля 2027",
-   "ts": 1797754959
-  },
-  {
-   "agent": "publisher",
    "text": "опубликовал: 🔌 Электромобили могут подешеветь: готовят льготы",
    "ts": 1797754961
   },
@@ -5042,6 +5047,21 @@
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v3): 🏷 За уголь семьям вернут деньги",
    "ts": 1797948336
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка · добавлены админом",
+   "ts": 1797948410
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 💧 Водоснабжение Ташкента расписали до 2045 года",
+   "ts": 1797948419
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 💧 Водоснабжение Ташкента расписали до 2045 года",
+   "ts": 1797948661
   }
  ],
  "goals": {
@@ -5269,7 +5289,7 @@
    "2026-12-22": 83
   },
   "media": 30,
-  "posts": 30,
+  "posts": 31,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -6662,6 +6682,15 @@
    "title": "🏷 За уголь семьям вернут деньги",
    "topic": "energy",
    "ts": 1797946248.777502
+  },
+  {
+   "id": "402998bf99ee",
+   "msg_id": 115,
+   "rubric": null,
+   "score": 6,
+   "title": "💧 Водоснабжение Ташкента расписали до 2045 года",
+   "topic": "places",
+   "ts": 1797948418.5846016
   }
  ],
  "posts_stats": {
@@ -10235,8 +10264,8 @@
  "sources": {
   "добавлены админом": {
    "joined": 29,
-   "left": 5,
-   "left_7d": 5
+   "left": 6,
+   "left_7d": 6
   },
   "неизвестно (пришли до учёта)": {
    "joined": 0,
@@ -10300,10 +10329,6 @@
   "6be71d3c52ce": [
    "добавлены админом",
    1797942283
-  ],
-  "7bfea5e80f20": [
-   "добавлены админом",
-   1797942101
   ],
   "811bff6b9274": [
    "добавлены админом",
