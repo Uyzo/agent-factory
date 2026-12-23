@@ -383,7 +383,7 @@
    "energy": 1,
    "law": 2,
    "money": 4,
-   "people": 2,
+   "people": 3,
    "places": 2,
    "sport": 2,
    "tech": 2,
@@ -509,7 +509,7 @@
    "ig_posts": 6,
    "left": 5,
    "members": 90,
-   "published": 9,
+   "published": 10,
    "src_left": {
     "добавлены админом": 5
    },
@@ -3294,21 +3294,28 @@
    "topic": "travel"
   },
   "f77969769ab5": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 452,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 455,
+   "channel_msg_id": 125,
    "cover": [
     "200 KG YORDAM ROMITANGA",
     "200 КГ МЕДПОМОЩИ ИЗ ГЕРМАНИИ"
    ],
    "created": 1798027313.2601738,
    "id": "f77969769ab5",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798030850,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "A large open cardboard box close-up filled with medical supplies: bandages, orthopedic braces, sterile suture packs and folded soft blankets, placed next to an airplane suitcase cart at a bright airport. In the background a small silhouette of an airplane wing through a window, with warm soft daylight. Main subject in the upper two thirds of the frame, clean uncluttered composition, no text, no letters, no logos, no recognizable people.",
    "link": "https://podrobno.uz/cat/obchestvo/uzbekskiy-vrach-iz-germanii-otpravil-v-bukharskuyu-oblast-meditsinskuyu-pomoshch-na-7-tysyach-evro/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAcRrK7gyHa84ZtC7-xwRNTEZk3lP6wAChChrG5uDYEltaIXfJMfu9AEAAwIAA3kAAz0E",
    "publish_at": 1798030493.0238767,
+   "published": 1798030850.1183162,
    "ru_text": "Узбекский врач Ойбек Хокимов из Германии отправил в Ромитанский район медтехнику и расходники на 7 тысяч евро. Груз получат больницы и детский интернат. Вот это посылочка!",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🏥 Germaniyadan Romitanga 200 kg tibbiy yordam</b>\nGermaniyada ishlovchi o'zbek shifokori Oybek Hokimov Romitan tumaniga 7 ming yevrolik tibbiy uskuna va materiallar yubordi. Yuk shifoxonalar va bolalar internatiga boradi. Yurakdan yurakka, Frankfurtdan Romitanga!\n\n🇷🇺 <b>🏥 Из Германии в Ромитан: 200 кг помощи для врачей</b>\nУзбекский врач Ойбек Хокимов из Германии отправил в Ромитанский район медтехнику и расходники на 7 тысяч евро. Груз получат больницы и детский интернат. Вот это посылочка!\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/uzbekskiy-vrach-iz-germanii-otpravil-v-bukharskuyu-oblast-meditsinskuyu-pomoshch-na-7-tysyach-evro/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🏥 Из Германии в Ромитан: 200 кг помощи для врачей",
    "topic": "people"
@@ -3731,16 +3738,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🌍 Bloomberg: Узбекистан в списке лучших мест 2027",
-   "ts": 1797842117
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 💍 Продаёте старое золото? Налог — 1%",
-   "ts": 1797842118
-  },
   {
    "agent": "analyst",
    "text": "➖ отписка · неизвестно (пришли до учёта)",
@@ -5230,6 +5227,16 @@
    "agent": "publisher",
    "text": "поставил в очередь на 19:24: ☀️ Тариф 1000 сумов за солнечный свет могут изменить",
    "ts": 1798027795
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏥 Из Германии в Ромитан: 200 кг помощи для врачей",
+   "ts": 1798030850
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🏥 Из Германии в Ромитан: 200 кг помощи для врачей",
+   "ts": 1798030850
   }
  ],
  "goals": {
@@ -7106,6 +7113,15 @@
    "title": "🛂 В Ташкенте откроют новый визовый центр VFS",
    "topic": "travel",
    "ts": 1798027793.0238767
+  },
+  {
+   "id": "f77969769ab5",
+   "msg_id": 125,
+   "rubric": null,
+   "score": 6,
+   "title": "🏥 Из Германии в Ромитан: 200 кг помощи для врачей",
+   "topic": "people",
+   "ts": 1798030850.1183195
   }
  ],
  "posts_stats": {
