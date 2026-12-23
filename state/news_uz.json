@@ -395,8 +395,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 335,
-   "usd": 1.400846
+   "calls": 336,
+   "usd": 1.420656
   }
  },
  "daily": {
@@ -3597,6 +3597,24 @@
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/113\">💰 Tibbiyot xodimlari va pedagoglarga 4 tagacha minimal ish haqi qo‘shiladi</a>\n<a href=\"https://t.me/uz_life_today/111\">🚧 Toshkentda Rohat ko‘chasi 5-yanvar kunigacha yopib qo‘yildi</a>\n<a href=\"https://t.me/uz_life_today/110\">🏺 Misrda Ramses II o‘g‘lining qabri topildi</a>\n<a href=\"https://t.me/uz_life_today/112\">🛰 Xitoy kosmosda lazerli kesgichni sinovdan o‘tkazdi</a>\n<a href=\"https://t.me/uz_life_today/114\">🏷 Oilalarga ko‘mir uchun to‘langan pul qaytariladi</a>\n\n<i>Sizni nima ko‘proq hayratga soldi — Ramses II o‘g‘lining qabrimi yoki kosmosdagi lazerli kesgich?</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/113\">💰 Медикам и педагогам добавят до 4 минимальных зарплат</a>\n<a href=\"https://t.me/uz_life_today/111\">🚧 В Ташкенте закрыли улицу Рохат до 5 января</a>\n<a href=\"https://t.me/uz_life_today/110\">🏺 В Египте нашли гробницу сына Рамсеса II</a>\n<a href=\"https://t.me/uz_life_today/112\">🛰 Китай испытал в космосе лазерный резак</a>\n<a href=\"https://t.me/uz_life_today/114\">🏷 Семьям вернут деньги, заплаченные за уголь</a>\n\n<i>Что удивило больше — гробница сына Рамсеса II или лазерный резак в космосе?</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
+  "Вечер-2026-12-23": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 461,
+   "admin_photo_msg": 460,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1798038068.2693539,
+   "id": "Вечер-2026-12-23",
+   "image_prompt": "Cozy evening in Tashkent: warm golden-hour dusk over the city, softly glowing street lights, tree-lined avenue with light traffic, modern buildings and a hint of traditional Uzbek architecture with blue-tiled domes, a calm purple and orange sky with the first stars, welcoming and peaceful mood, flat modern illustration style, no text, no letters, no logos",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAcxrK-I1jzCJ7Bpkle0-eEWDqg1XXgACqiRrG8KvYEn-XS-DdN3ZqAEAAwIAA3kAAz0E",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/117\">🚧 Chinoz tumanida M-39 trassasidagi ko‘prik ta’mirlanmoqda</a>\n<a href=\"https://t.me/uz_life_today/121\">🚧 «O‘zbekiston ovozi» 17 kunga mashinalar uchun yopiladi</a>\n<a href=\"https://t.me/uz_life_today/119\">👶 Otalarga farzand tug‘ilganda 5 kunlik ta’til beriladi</a>\n<a href=\"https://t.me/uz_life_today/120\">⛽️ Taksichi va kuryerlarga benzin uchun 12% qaytariladi</a>\n<a href=\"https://t.me/uz_life_today/118\">🚀 Starship birinchi marta butunlay Yerga qaytdi</a>\n\n<i>Qaysi biri ko‘proq hayratlantirdi — Starship Yerga qaytgani yoki otalarga 5 kunlik ta’til?</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/117\">🚧 В Чиназском районе ремонтируют мост на трассе М-39</a>\n<a href=\"https://t.me/uz_life_today/121\">🚧 «Узбекистан овози» закроют для машин на 17 дней</a>\n<a href=\"https://t.me/uz_life_today/119\">👶 Отцам дадут 5 дней отпуска при рождении ребёнка</a>\n<a href=\"https://t.me/uz_life_today/120\">⛽️ Таксистам и курьерам вернут 12% за бензин</a>\n<a href=\"https://t.me/uz_life_today/118\">🚀 Starship впервые вернулся на Землю целиком</a>\n\n<i>Что удивило больше — Starship, вернувшийся на Землю, или 5 дней отпуска для пап?</i>\n\n📲 @uz_life_today",
+   "title": "🌙 Главное за день"
+  },
   "Выходные-2026-12-17": {
    "admin_chat": "-1005642528094:108",
    "admin_msg_id": 222,
@@ -3792,16 +3810,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 17",
-   "ts": 1797849962
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 17, отобрал с учётом микса тем: 1",
-   "ts": 1797849970
-  },
   {
    "agent": "writer",
    "text": "написал постов: 1, пропустил пустых: 0",
@@ -5291,6 +5299,16 @@
    "agent": "publisher",
    "text": "в Instagram не беру: лимит 6 роликов на сегодня — ☀️ Тариф 1000 сумов за солнечный свет могут изменить",
    "ts": 1798036248
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1798038068
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1798038070
   }
  ],
  "goals": {
@@ -11008,7 +11026,7 @@
   }
  },
  "specials": {
-  "evening": "2026-12-22",
+  "evening": "2026-12-23",
   "morning": "2026-12-23",
   "weekend": "2026-12-17"
  },
