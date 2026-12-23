@@ -3472,11 +3472,6 @@
  "events": [
   {
    "agent": "writer",
-   "text": "рубрика «Регионы»: 🚋 Самаркандские трамваи: платить будут за километры",
-   "ts": 1797822095
-  },
-  {
-   "agent": "writer",
    "text": "написал постов: 1, пропустил пустых: 0",
    "ts": 1797822095
   },
@@ -4969,6 +4964,11 @@
    "agent": "analyst",
    "text": "➖ отписка · добавлены админом",
    "ts": 1798004382
+  },
+  {
+   "agent": "growth",
+   "text": "напомнил о задачах: не отправлено 10, молчат 4",
+   "ts": 1798005647
   }
  ],
  "goals": {
@@ -4986,6 +4986,7 @@
   "contacts": {
    "Fargona_trk": {
     "created": 1797966129.2676954,
+    "deadline": 1798034400.1770058,
     "dialog": [],
     "invite": "https://t.me/+UhSStVqK6XtkZWQ6",
     "members": 3569,
@@ -4997,6 +4998,7 @@
    },
    "Fargonaliklar_fargona_bozor": {
     "created": 1797966128.35386,
+    "deadline": 1798034400.1770058,
     "dialog": [],
     "invite": "https://t.me/+ryAoC0Nyb-g2ZDJi",
     "members": 1093,
@@ -5008,6 +5010,7 @@
    },
    "Samarqand_Uylari_SamarkandUyjoy": {
     "created": 1797966131.1449354,
+    "deadline": 1798034400.1770058,
     "dialog": [],
     "invite": "https://t.me/+riAXBcRb1GpkZTIy",
     "members": 2098,
@@ -5060,6 +5063,7 @@
    },
    "ZnakoUz": {
     "created": 1797966130.1846743,
+    "deadline": 1798034400.1770058,
     "dialog": [],
     "invite": "https://t.me/+8shAxCSeajo4YzIy",
     "members": 1241,
@@ -5137,6 +5141,7 @@
    },
    "samcity_uz_official": {
     "created": 1797966135.204133,
+    "deadline": 1798034400.1770058,
     "dialog": [],
     "invite": "https://t.me/+vlc2ZiWhVc5kNWJi",
     "members": 3301,
@@ -5240,7 +5245,7 @@
    "45": "Tashkent_SkyNews",
    "47": "Tashkent_SkyNews"
   },
-  "nudge_day": "2026-12-22"
+  "nudge_day": "2026-12-23"
  },
  "ig": {
   "checked": 1798003845.9680486,
