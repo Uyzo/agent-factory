@@ -378,7 +378,7 @@
    "money": 17
   },
   "week": {
-   "curious": 3,
+   "curious": 4,
    "energy": 1,
    "law": 2,
    "money": 4,
@@ -505,10 +505,10 @@
    "community_tips": 2,
    "drafts": 11,
    "expired": 4,
-   "ig_posts": 4,
+   "ig_posts": 5,
    "left": 5,
    "members": 90,
-   "published": 6,
+   "published": 7,
    "src_left": {
     "добавлены админом": 5
    },
@@ -517,21 +517,41 @@
  },
  "drafts": {
   "02415e50b057": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 439,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 448,
+   "channel_msg_id": 122,
    "cover": [
     "ROBOT QO‘LI: 846 TA YUK",
     "РОБОТ: 846 ПОСЫЛОК ЗА ЧАС"
    ],
    "created": 1798007706.0521235,
    "id": "02415e50b057",
+   "ig": {
+    "id": "17980924662178686",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhSZYbGBPOY/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "Рука-робот за час переложила восемьсот сорок шесть посылок - рекорд. Китайская роботизированная рука за час подняла и поставила на место восемьсот сорок шесть посылок с точностью девяносто семь целых тридцать пять сотых процента. Рекорд признали в Гиннесс. Ни перекуров, ни обеда",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 19 с"
+    },
+    "ts": 1798021166.3059797,
+    "video_url": "https://uyzo.github.io/agent-factory/img/b61b9667028c2181.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798020963,
+    "why": "тема curious"
+   },
    "image_prompt": "A close-up of a sleek multi-fingered robotic hand gently gripping a cardboard parcel above a conveyor belt filled with differently shaped packages, in a bright modern warehouse. Main object in the upper two thirds of the frame, soft cool studio lighting with subtle blue highlights. No text, no letters, no logos, no people.",
    "link": "https://kun.uz/news/2026/12/23/xitoyda-yaratilgan-robot-qoli-ginness-rekordlar-kitobiga-kirdi-66079",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAbdrK2uatdKXSAmrQXFTtTEGIzmjWgAC7CtrG5uDWEmCjHN8p0-DdwEAAwIAA3kAAz0E",
    "publish_at": 1798020410.0488935,
+   "published": 1798020963.1839807,
    "ru_text": "Китайская роботизированная рука за час подняла и поставила на место 846 посылок с точностью 97,35%. Рекорд признали в Гиннесс. Ни перекуров, ни обеда.",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🤖 Robot qo‘li bir soatda 846 ta yukni joylab, rekord qo‘ydi</b>\nXitoylik robot qo‘li bir soat ichida 846 ta jo‘natmani ko‘tarib, kerakli joyga qo‘ydi. Aniqlik 97,35 foiz, Ginnes kitobi rekordni tan oldi. Charchamaydi, tushlik ham so‘ramaydi.\n\n🇷🇺 <b>🤖 Рука-робот за час переложила 846 посылок — рекорд</b>\nКитайская роботизированная рука за час подняла и поставила на место 846 посылок с точностью 97,35%. Рекорд признали в Гиннесс. Ни перекуров, ни обеда.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/23/xitoyda-yaratilgan-robot-qoli-ginness-rekordlar-kitobiga-kirdi-66079\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🤖 Рука-робот за час переложила 846 посылок — рекорд",
    "topic": "curious"
@@ -3642,16 +3662,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "прислал на одобрение: 🥇 Турабоев снова выиграл «Мастерс»",
-   "ts": 1797833938
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка · неизвестно (пришли до учёта)",
-   "ts": 1797833984
-  },
-  {
-   "agent": "publisher",
    "text": "поставил в очередь на 12:00: 🥇 Турабоев снова выиграл «Мастерс»",
    "ts": 1797834044
   },
@@ -5139,6 +5149,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 💸 За ноябрь мошенники украли с карт 33 млрд сумов",
    "ts": 1798020073
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🤖 Рука-робот за час переложила 846 посылок — рекорд",
+   "ts": 1798020963
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🤖 Рука-робот за час переложила 846 посылок — рекорд",
+   "ts": 1798021166
   }
  ],
  "goals": {
@@ -5432,7 +5452,7 @@
    "2026-12-23": 84
   },
   "media": 36,
-  "posts": 35,
+  "posts": 36,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -6980,6 +7000,15 @@
    "title": "🚧 «Узбекистан овози» закроют для машин на 17 дней",
    "topic": "transport",
    "ts": 1798018249.6558218
+  },
+  {
+   "id": "02415e50b057",
+   "msg_id": 122,
+   "rubric": null,
+   "score": 6,
+   "title": "🤖 Рука-робот за час переложила 846 посылок — рекорд",
+   "topic": "curious",
+   "ts": 1798020963.1839843
   }
  ],
  "posts_stats": {
