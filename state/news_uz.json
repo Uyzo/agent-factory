@@ -542,6 +542,10 @@
     "добавлены админом": 6
    },
    "views": 127
+  },
+  "2026-12-24": {
+   "members": 89,
+   "views": 24
   }
  },
  "drafts": {
@@ -566,9 +570,9 @@
      "voice": "Edge, 19 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2989,
+     "ig_reels_avg_watch_time": 2948,
      "likes": 1,
-     "reach": 26,
+     "reach": 27,
      "saved": 0,
      "shares": 0,
      "views": 32
@@ -5591,7 +5595,7 @@
   "nudge_day": "2026-12-23"
  },
  "ig": {
-  "checked": 1798051551.691059,
+  "checked": 1798055160.702007,
   "followers": 85,
   "history": {
    "2026-12-15": 81,
@@ -5602,7 +5606,8 @@
    "2026-12-20": 83,
    "2026-12-21": 83,
    "2026-12-22": 84,
-   "2026-12-23": 85
+   "2026-12-23": 85,
+   "2026-12-24": 85
   },
   "media": 38,
   "posts": 37,
@@ -6447,10 +6452,14 @@
   [
    1798051549,
    89
+  ],
+  [
+   1798055158,
+   89
   ]
  ],
  "metrics": {
-  "last": 1798051548.2712834
+  "last": 1798055157.2200189
  },
  "posts": [
   {
@@ -7365,72 +7374,72 @@
   "116": {
    "date": "2026-12-23T05:36:49",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -9,9°, kunduzi -0,3° gacha, kechasi -10",
-   "views": 18
+   "views": 19
   },
   "117": {
    "date": "2026-12-23T06:31:16",
    "text": "🇺🇿 🚧 Chinoz tumanida M-39 yo'lida ko'prik ta'mirlanmoqda Sirdaryodan Toshkentga ketayotgan",
-   "views": 13
+   "views": 15
   },
   "118": {
    "date": "2026-12-23T07:30:40",
    "text": "🇺🇿 🚀 Starship ikkala qismi ilk bor butun qaytdi SpaceX Starship raketasining ham kemasini,",
-   "views": 12
+   "views": 13
   },
   "119": {
    "date": "2026-12-23T08:00:47",
    "text": "🇺🇿 👶 Otalarga farzand tug'ilganda 5 kun ta'til beriladi Senat mehnat huquqlarini mustahkam",
-   "views": 11
+   "views": 12
   },
   "120": {
    "date": "2026-12-23T08:46:16",
    "text": "🇺🇿 ⛽️ Taksi va kuryerlarga benzin QQSi qaytariladi Rasmiy ishlayotgan taksichi va kuryerla",
-   "views": 9
+   "views": 10
   },
   "121": {
    "date": "2026-12-23T09:30:49",
    "text": "🇺🇿 🚧 «O‘zbekiston ovozi» ko‘chasi 17 kunga yopiladi 25-dekabrdan 10-yanvargacha Shastri ko",
-   "views": 11
+   "views": 12
   },
   "122": {
    "date": "2026-12-23T10:16:03",
    "text": "🇺🇿 🤖 Robot qo‘li bir soatda 846 ta yukni joylab, rekord qo‘ydi Xitoylik robot qo‘li bir so",
-   "views": 10
+   "views": 11
   },
   "123": {
    "date": "2026-12-23T10:56:03",
    "text": "🇺🇿 ✈️ Namangandan Saudiya Arabistoniga lowkost reys bo'ladi Air Arabia Dammam 22-dekabrda ",
-   "views": 11
+   "views": 12
   },
   "124": {
    "date": "2026-12-23T12:09:52",
    "text": "🇺🇿 🛂 Toshkentda yangi VFS Global filiali ochiladi 2027-yil yanvarda Uchtepa tumanidagi Int",
-   "views": 10
+   "views": 11
   },
   "125": {
    "date": "2026-12-23T13:00:49",
    "text": "🇺🇿 🏥 Germaniyadan Romitanga 200 kg tibbiy yordam Germaniyada ishlovchi o'zbek shifokori Oy",
-   "views": 9
+   "views": 11
   },
   "126": {
    "date": "2026-12-23T13:45:52",
    "text": "🇺🇿 💡 Ko'cha chiroqlari 36 mln kVt·soat tejaydi 2026 yilda mamlakatda 97 mingdan ortiq chir",
-   "views": 9
+   "views": 11
   },
   "127": {
    "date": "2026-12-23T14:30:48",
    "text": "🇺🇿 ☀️ Quyosh panellari uchun 1000 so'mlik tarif o'zgarishi mumkin Davlat aholidan ortiqcha",
-   "views": 7
+   "views": 10
   },
   "128": {
    "date": "2026-12-23T15:33:48",
    "text": "🇺🇿 🚨 Umra ziyoratchisi libosida 111 mln so'mlik nikotin olib o'tmoqchi bo'ldi Toshkent aer",
-   "views": 7
+   "views": 10
   },
   "129": {
    "date": "2026-12-23T16:31:21",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚧 Chinoz tumanida M-39 trassasidagi ko‘prik ta’mirlanmoqda 🚧 «O‘zbek",
-   "views": 6
+   "views": 10
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -11918,6 +11927,10 @@
   [
    1798051551,
    1880
+  ],
+  [
+   1798055159,
+   1904
   ]
  ],
  "views_last": {
@@ -11938,20 +11951,20 @@
   "113": 29,
   "114": 25,
   "115": 22,
-  "116": 18,
-  "117": 13,
-  "118": 12,
-  "119": 11,
-  "120": 9,
-  "121": 11,
-  "122": 10,
-  "123": 11,
-  "124": 10,
-  "125": 9,
-  "126": 9,
-  "127": 7,
-  "128": 7,
-  "129": 6,
+  "116": 19,
+  "117": 15,
+  "118": 13,
+  "119": 12,
+  "120": 10,
+  "121": 12,
+  "122": 11,
+  "123": 12,
+  "124": 11,
+  "125": 11,
+  "126": 11,
+  "127": 10,
+  "128": 10,
+  "129": 10,
   "13": 18,
   "14": 22,
   "16": 21,
