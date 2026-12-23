@@ -380,7 +380,7 @@
   "week": {
    "curious": 3,
    "energy": 1,
-   "law": 1,
+   "law": 2,
    "money": 3,
    "people": 2,
    "places": 2,
@@ -505,10 +505,10 @@
    "community_tips": 2,
    "drafts": 10,
    "expired": 3,
-   "ig_posts": 1,
+   "ig_posts": 2,
    "left": 4,
    "members": 91,
-   "published": 3,
+   "published": 4,
    "src_left": {
     "добавлены админом": 4
    },
@@ -2082,21 +2082,41 @@
    "title": "🚄 Зимние каникулы: поезда из Ташкента добавят"
   },
   "a3aa5626fca2": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 430,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 444,
+   "channel_msg_id": 119,
    "cover": [
     "OTALARGA 5 KUN TA'TIL",
     "ОТЦАМ 5 ДНЕЙ ОТПУСКА"
    ],
    "created": 1797999415.993779,
    "id": "a3aa5626fca2",
+   "ig": {
+    "id": "18098416322700193",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhSJ3eePppv/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "Отцам дадут пять дней отпуска при рождении ребёнка. Сенат одобрил закон о трудовых правах. Если в семье родился малыш, папа сможет взять пять дней отпуска, а средняя зарплата за это время сохранится",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 14 с"
+    },
+    "ts": 1798013027.1072903,
+    "video_url": "https://uyzo.github.io/agent-factory/img/496deeb38275a966.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798012848,
+    "why": "слово «зарплат»"
+   },
    "image_prompt": "A happy young father in a cozy Tashkent apartment gently holding a sleeping newborn baby close-up, with a smiling mother resting softly in the background. Warm morning sunlight comes through the window, a small crib and baby blankets nearby. The main subject sits in the upper two thirds of the frame, with empty calm space at the bottom. No text, no letters, no logos.",
    "link": "https://daryo.uz/ru/2026/12/23/v-uzbekistane-ottsam-pri-rojdenii-rebyonka-predostavyat-pyat-dney-otpuska/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAa5rK0s4gK_yi9yqgnWhWeBH60YPbQAC4ShrG5uDWEnj5Chl9h90IwEAAwIAA3kAAz0E",
    "publish_at": 1798012310.0488935,
+   "published": 1798012847.9196365,
    "ru_text": "Сенат одобрил закон о трудовых правах. Если в семье родился малыш, папа сможет взять 5 дней отпуска, а средняя зарплата за это время сохранится.",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>👶 Otalarga farzand tug'ilganda 5 kun ta'til beriladi</b>\nSenat mehnat huquqlarini mustahkamlovchi qonunni ma'qulladi. Unga ko'ra, farzandli bo'lgan otalar o'rtacha oylik saqlanib, 5 kunlik ta'tilga chiqadi.\n\n🇷🇺 <b>👶 Отцам дадут 5 дней отпуска при рождении ребёнка</b>\nСенат одобрил закон о трудовых правах. Если в семье родился малыш, папа сможет взять 5 дней отпуска, а средняя зарплата за это время сохранится.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/23/v-uzbekistane-ottsam-pri-rojdenii-rebyonka-predostavyat-pyat-dney-otpuska/\">Daryo</a>\n📲 @uz_life_today",
    "title": "👶 Отцам дадут 5 дней отпуска при рождении ребёнка",
    "topic": "law"
@@ -3590,16 +3610,6 @@
  ],
  "events": [
   {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 0",
-   "ts": 1797830180
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1797830180
-  },
-  {
    "agent": "publisher",
    "text": "прислал на одобрение: 🦖 7 древних существ диковиннее динозавров",
    "ts": 1797830181
@@ -5088,6 +5098,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ⛽️ Таксистам и курьерам вернут НДС с бензина",
    "ts": 1798012007
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 👶 Отцам дадут 5 дней отпуска при рождении ребёнка",
+   "ts": 1798012848
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 👶 Отцам дадут 5 дней отпуска при рождении ребёнка",
+   "ts": 1798013027
   }
  ],
  "goals": {
@@ -5381,7 +5401,7 @@
    "2026-12-23": 84
   },
   "media": 33,
-  "posts": 32,
+  "posts": 33,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -6894,6 +6914,15 @@
    "title": "🚀 Starship впервые вернулся на Землю целиком",
    "topic": "tech",
    "ts": 1798011040.9020946
+  },
+  {
+   "id": "a3aa5626fca2",
+   "msg_id": 119,
+   "rubric": null,
+   "score": 8,
+   "title": "👶 Отцам дадут 5 дней отпуска при рождении ребёнка",
+   "topic": "law",
+   "ts": 1798012847.9196396
   }
  ],
  "posts_stats": {
