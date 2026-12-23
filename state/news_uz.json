@@ -544,6 +544,7 @@
    "views": 127
   },
   "2026-12-24": {
+   "expired": 2,
    "members": 89,
    "views": 24
   }
@@ -1271,7 +1272,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAcprK9fXnGWStxVqLhmH2hiYAAH7XkUAAogkaxvCr2BJT7ksxQqm3bMBAAMCAAN5AAM9BA",
    "ru_text": "26-летнего водителя Yandex в Андижане ударил ножом подросток-пассажир и угнал машину. Врачи спасли таксиста, а суд дал нападавшему 10 лет.",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚕 Yetti pichoq jarohatidan so‘ng tirik qoldi</b>\nAndijonlik 26 yoshli Yandex taksi haydovchisiga yo‘lovchi bo‘lib o‘tirgan o‘smir pichoq urib, mashinasini olib qochgan. Sud hujumchiga 10 yil qamoq berdi.\n\n🇷🇺 <b>🚕 Таксист из Андижана выжил после 7 ударов ножом</b>\n26-летнего водителя Yandex в Андижане ударил ножом подросток-пассажир и угнал машину. Врачи спасли таксиста, а суд дал нападавшему 10 лет.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/23/vyzhil-posle-semi-nozhevykh-raneniy-istoriya-voditelya-yandex-taksi-iz-andizhana-66136\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "🚕 Таксист из Андижана выжил после 7 ударов ножом",
    "topic": "people"
@@ -1864,7 +1865,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAclrK9fWDFmi0af-_-5e2CXfhtJCsQAChyRrG8KvYEkJ0MgO4BAziAEAAwIAA3kAAz0E",
    "ru_text": "В Гиждуванском районе Бухарской области погибли 4 члена одной семьи, а в Кармане в Навои — мать и две дочери. В Гиждуване в доме нашли самодельную систему отопления.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⚡️ Is gazidan 7 kishi vafot etdi</b>\nBuxoroning Gʻijduvon tumanida bir oilaning 4 nafar aʼzosi, Navoiyning Karmana tumanida esa ona va ikki qizi is gazidan zaharlanib vafot etdi. Gʻijduvonda uyda qoʻlbola isitish tizimi topilgan.\n\n🇷🇺 <b>⚡️ 7 человек погибли от угарного газа</b>\nВ Гиждуванском районе Бухарской области погибли 4 члена одной семьи, а в Кармане в Навои — мать и две дочери. В Гиждуване в доме нашли самодельную систему отопления.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/23/buxoroda-bir-oilaning-4-azosi-navoiyda-esa-bir-oilaning-3-azosi-is-gazidan-vafot-etdi-66159\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "⚡️ 7 человек погибли от угарного газа",
    "topic": "incidents"
@@ -3819,11 +3820,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "опубликовал: 💸 За опасные товары оштрафуют до 264 млн сумов",
-   "ts": 1797859684
-  },
-  {
-   "agent": "publisher",
    "text": "в Instagram не беру: лимит 6 роликов на сегодня — 💸 За опасные товары оштрафуют до 264 млн сумов",
    "ts": 1797859684
   },
@@ -5316,6 +5312,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ⚡️ В Бухарской области угарный газ убил 4 человек из одной семьи",
    "ts": 1798047836
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798057850
   }
  ],
  "goals": {
