@@ -528,9 +528,10 @@
    "image_prompt": "A close-up of a sleek multi-fingered robotic hand gently gripping a cardboard parcel above a conveyor belt filled with differently shaped packages, in a bright modern warehouse. Main object in the upper two thirds of the frame, soft cool studio lighting with subtle blue highlights. No text, no letters, no logos, no people.",
    "link": "https://kun.uz/news/2026/12/23/xitoyda-yaratilgan-robot-qoli-ginness-rekordlar-kitobiga-kirdi-66079",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAbdrK2uatdKXSAmrQXFTtTEGIzmjWgAC7CtrG5uDWEmCjHN8p0-DdwEAAwIAA3kAAz0E",
+   "publish_at": 1798020410.0488935,
    "ru_text": "Китайская роботизированная рука за час подняла и поставила на место 846 посылок с точностью 97,35%. Рекорд признали в Гиннесс. Ни перекуров, ни обеда.",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🤖 Robot qo‘li bir soatda 846 ta yukni joylab, rekord qo‘ydi</b>\nXitoylik robot qo‘li bir soat ichida 846 ta jo‘natmani ko‘tarib, kerakli joyga qo‘ydi. Aniqlik 97,35 foiz, Ginnes kitobi rekordni tan oldi. Charchamaydi, tushlik ham so‘ramaydi.\n\n🇷🇺 <b>🤖 Рука-робот за час переложила 846 посылок — рекорд</b>\nКитайская роботизированная рука за час подняла и поставила на место 846 посылок с точностью 97,35%. Рекорд признали в Гиннесс. Ни перекуров, ни обеда.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/23/xitoyda-yaratilgan-robot-qoli-ginness-rekordlar-kitobiga-kirdi-66079\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🤖 Рука-робот за час переложила 846 посылок — рекорд",
    "topic": "curious"
@@ -3109,9 +3110,10 @@
    "image_prompt": "A close-up of a white low-cost passenger airplane with a red accent taking off over the Fergana Valley near Namangan, Uzbekistan, with snowy mountains in the distance. Main subject in the upper two thirds of the frame, soft golden winter morning light, dynamic upward angle. No text, no letters, no logos.",
    "link": "https://www.spot.uz/ru/2026/12/23/air-arabia-dammam/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAbZrK2uZHivule3kWbK4VfCx_fje-wAC6ytrG5uDWEk7YjzSa54mrgEAAwIAA3kAAz0E",
+   "publish_at": 1798023110.0488935,
    "ru_text": "Air Arabia Dammam получила от Узбекистана разрешение на полеты 22 декабря. Рейсы пойдут по маршруту Даммам — Наманган — Даммам. Чемодан пора собирать?",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>✈️ Namangandan Saudiya Arabistoniga lowkost reys bo'ladi</b>\nAir Arabia Dammam 22-dekabrda O'zbekistonga uchish ruxsatini oldi. Reys Dammam — Namangan — Dammam yo'nalishida qatnaydi. Chamadonni yig'a boshlasak bo'ladimi?\n\n🇷🇺 <b>✈️ Из Намангана полетят в Саудовскую Аравию лоукостом</b>\nAir Arabia Dammam получила от Узбекистана разрешение на полеты 22 декабря. Рейсы пойдут по маршруту Даммам — Наманган — Даммам. Чемодан пора собирать?\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/23/air-arabia-dammam/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
    "topic": "travel"
@@ -3529,16 +3531,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 11",
-   "ts": 1797825848
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 11, отобрал с учётом микса тем: 1",
-   "ts": 1797825856
-  },
   {
    "agent": "writer",
    "text": "написал постов: 1, пропустил пустых: 0",
@@ -5028,6 +5020,16 @@
    "agent": "analyst",
    "text": "➖ отписка · добавлены админом",
    "ts": 1798008644
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 15:06: 🤖 Рука-робот за час переложила 846 посылок — рекорд",
+   "ts": 1798009126
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 15:51: ✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
+   "ts": 1798009127
   }
  ],
  "goals": {
