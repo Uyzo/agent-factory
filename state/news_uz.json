@@ -3528,6 +3528,11 @@
    "text": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
    "ts": 1797645739.1571472,
    "where": "adapters.py:711"
+  },
+  {
+   "text": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "ts": 1798010143.7170596,
+   "where": "adapters.py:711"
   }
  ],
  "events": [
