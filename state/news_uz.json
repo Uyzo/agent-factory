@@ -533,7 +533,7 @@
   "2026-12-23": {
    "community_tips": 2,
    "drafts": 18,
-   "expired": 6,
+   "expired": 7,
    "ig_posts": 6,
    "left": 5,
    "members": 90,
@@ -2248,7 +2248,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAb9rK5vozs6AfiTNi8NUvg-A53rHVAAC3C1rG5uDWEkUMyVwN_w8AgEAAwIAA3kAAz0E",
    "ru_text": "По данным Центробанка, в ноябре ущерб от карточных мошенников превысил 33,1 млрд сумов. Заблокировали 23,5 млрд, но это ещё не значит, что деньги вернули людям.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>💸 Noyabrda firibgarlar kartalardan 33 mlrd so'm o'g'irladi</b>\nMarkaziy bank ma'lumotiga ko'ra, noyabrda karta firibgarligidan zarar 33,1 mlrd so'mdan oshdi. 23,5 mlrd so'm bloklandi, lekin bu pul hali qaytarilgan degani emas.\n\n🇷🇺 <b>💸 За ноябрь мошенники украли с карт 33 млрд сумов</b>\nПо данным Центробанка, в ноябре ущерб от карточных мошенников превысил 33,1 млрд сумов. Заблокировали 23,5 млрд, но это ещё не значит, что деньги вернули людям.\n\n🔗 <a href=\"https://podrobno.uz/cat/proisshestviya/v-noyabre-moshenniki-pokhitili-s-bankovskikh-kart-uzbekistantsev-bolee-33-milliardov-sumov/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "💸 За ноябрь мошенники украли с карт 33 млрд сумов",
    "topic": "incidents"
@@ -3788,11 +3788,6 @@
  ],
  "events": [
   {
-   "agent": "scorer",
-   "text": "оценил 20, отобрал с учётом микса тем: 0",
-   "ts": 1797854478
-  },
-  {
    "agent": "publisher",
    "text": "поставил в очередь на 18:24: 💸 За опасные товары оштрафуют до 264 млн сумов",
    "ts": 1797854941
@@ -5286,13 +5281,18 @@
    "agent": "analyst",
    "text": "прислал итог дня",
    "ts": 1798041659
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798042550
   }
  ],
  "goals": {
   "days_left": 97,
   "err_now": 20,
   "err_pct": 35,
-  "need_per_day": 9.3,
+  "need_per_day": 9.4,
   "new_per_day": 10,
   "posts_per_day": 3,
   "subscribers_now": 90,
