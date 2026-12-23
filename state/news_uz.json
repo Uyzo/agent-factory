@@ -381,7 +381,7 @@
    "travel": 18
   },
   "week": {
-   "curious": 4,
+   "curious": 5,
    "energy": 2,
    "law": 2,
    "money": 4,
@@ -511,7 +511,7 @@
    "ig_posts": 6,
    "left": 5,
    "members": 90,
-   "published": 12,
+   "published": 13,
    "src_left": {
     "добавлены админом": 5
    },
@@ -2784,20 +2784,27 @@
    "topic": "curious"
   },
   "d4b9c46ecb46": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 462,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 463,
+   "channel_msg_id": 128,
    "cover": [
     "ZIYORATCHI LIBOSIDA KONTRABANDA",
     "ПЕРЕОДЕЛАСЬ В ПАЛОМНИЦУ"
    ],
    "created": 1798039010.86584,
    "id": "d4b9c46ecb46",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798040029,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "Close-up of a customs officer's hands opening a suitcase full of colorful nicotine pouch tins and vape devices on an inspection table, with a woman in a modest white pilgrim-style headscarf standing blurred behind it looking nervous. Setting is a bright modern Tashkent airport customs hall with a green corridor sign area implied by green lighting, no text or logos. Main subject in the upper two thirds of the frame, cool daylight, neutral composition leaving empty space at the bottom.",
    "link": "https://podrobno.uz/cat/proisshestviya/v-aeroportu-tashkenta-zhenshchina-pereodelas-v-palomnitsu-chtoby-provezti-nikotinovuyu-produktsiyu-n/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAc5rK-XjcoL6IfOzIVjkQQABYm2UqY4AAvYkaxvCr2BJX_6d8ZIeZIUBAAMCAAN5AAM9BA",
+   "published": 1798040028.9614737,
    "ru_text": "В аэропорту Ташкента женщина прилетела из ОАЭ, переоделась в паломницу и пошла по «зелёному» коридору. В багаже нашли 500 пачек паучей и 90 электронных сигарет.",
    "score": 6,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🚨 Umra ziyoratchisi libosida 111 mln so'mlik nikotin olib o'tmoqchi bo'ldi</b>\nToshkent aeroportida ayol BAAdan kelib, ziyoratchi kiyimini kiydi va yashil yo'lakdan o'tmoqchi bo'ldi. Bagajdan 500 paket nikotin pauchi va 90 elektron sigaret chiqdi.\n\n🇷🇺 <b>🚨 Под видом паломницы везла табак на 111 млн сумов</b>\nВ аэропорту Ташкента женщина прилетела из ОАЭ, переоделась в паломницу и пошла по «зелёному» коридору. В багаже нашли 500 пачек паучей и 90 электронных сигарет.\n\n🔗 <a href=\"https://podrobno.uz/cat/proisshestviya/v-aeroportu-tashkenta-zhenshchina-pereodelas-v-palomnitsu-chtoby-provezti-nikotinovuyu-produktsiyu-n/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🚨 Под видом паломницы везла табак на 111 млн сумов",
    "topic": "curious"
@@ -3552,9 +3559,10 @@
    "image_prompt": "Cozy evening in Tashkent: warm golden-hour dusk over the city, softly glowing street lights, tree-lined avenue with light traffic, modern buildings and a hint of traditional Uzbek architecture with blue-tiled domes, a calm purple and orange sky with the first stars, welcoming and peaceful mood, flat modern illustration style, no text, no letters, no logos",
    "link": "#",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAcxrK-I1jzCJ7Bpkle0-eEWDqg1XXgACqiRrG8KvYEn-XS-DdN3ZqAEAAwIAA3kAAz0E",
+   "publish_at": 1798042728.9614766,
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/117\">🚧 Chinoz tumanida M-39 trassasidagi ko‘prik ta’mirlanmoqda</a>\n<a href=\"https://t.me/uz_life_today/121\">🚧 «O‘zbekiston ovozi» 17 kunga mashinalar uchun yopiladi</a>\n<a href=\"https://t.me/uz_life_today/119\">👶 Otalarga farzand tug‘ilganda 5 kunlik ta’til beriladi</a>\n<a href=\"https://t.me/uz_life_today/120\">⛽️ Taksichi va kuryerlarga benzin uchun 12% qaytariladi</a>\n<a href=\"https://t.me/uz_life_today/118\">🚀 Starship birinchi marta butunlay Yerga qaytdi</a>\n\n<i>Qaysi biri ko‘proq hayratlantirdi — Starship Yerga qaytgani yoki otalarga 5 kunlik ta’til?</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/117\">🚧 В Чиназском районе ремонтируют мост на трассе М-39</a>\n<a href=\"https://t.me/uz_life_today/121\">🚧 «Узбекистан овози» закроют для машин на 17 дней</a>\n<a href=\"https://t.me/uz_life_today/119\">👶 Отцам дадут 5 дней отпуска при рождении ребёнка</a>\n<a href=\"https://t.me/uz_life_today/120\">⛽️ Таксистам и курьерам вернут 12% за бензин</a>\n<a href=\"https://t.me/uz_life_today/118\">🚀 Starship впервые вернулся на Землю целиком</a>\n\n<i>Что удивило больше — Starship, вернувшийся на Землю, или 5 дней отпуска для пап?</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
@@ -3753,21 +3761,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➖ отписка · неизвестно (пришли до учёта)",
-   "ts": 1797852403
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🎄 Ташкентские автобусы нарядились к Новому году",
-   "ts": 1797854453
-  },
-  {
-   "agent": "publisher",
-   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🎄 Ташкентские автобусы нарядились к Новому году",
-   "ts": 1797854453
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 20",
@@ -5252,6 +5245,21 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚨 Под видом паломницы везла табак на 111 млн сумов",
    "ts": 1798039012
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚨 Под видом паломницы везла табак на 111 млн сумов",
+   "ts": 1798040029
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🚨 Под видом паломницы везла табак на 111 млн сумов",
+   "ts": 1798040029
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 21:18: 🌙 Главное за день",
+   "ts": 1798040030
   }
  ],
  "goals": {
@@ -7167,6 +7175,15 @@
    "title": "☀️ Тариф 1000 сумов за солнечный свет могут изменить",
    "topic": "energy",
    "ts": 1798036248.2785707
+  },
+  {
+   "id": "d4b9c46ecb46",
+   "msg_id": 128,
+   "rubric": null,
+   "score": 6,
+   "title": "🚨 Под видом паломницы везла табак на 111 млн сумов",
+   "topic": "curious",
+   "ts": 1798040028.9614766
   }
  ],
  "posts_stats": {
