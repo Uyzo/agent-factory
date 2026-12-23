@@ -386,7 +386,7 @@
    "places": 2,
    "sport": 2,
    "tech": 2,
-   "transport": 1,
+   "transport": 2,
    "travel": 2
   }
  },
@@ -505,10 +505,10 @@
    "community_tips": 2,
    "drafts": 10,
    "expired": 4,
-   "ig_posts": 3,
+   "ig_posts": 4,
    "left": 4,
    "members": 91,
-   "published": 5,
+   "published": 6,
    "src_left": {
     "добавлены админом": 4
    },
@@ -2208,21 +2208,41 @@
    "title": "⚡️ Узбекистан остановит экспорт газа на ноябрь–декабрь"
   },
   "b51c974dc7b3": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 432,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 446,
+   "channel_msg_id": 121,
    "cover": [
     "KO‘CHA YOPILADI 25-DEKABRDAN",
     "УЛИЦА ЗАКРЫТА С 25 ДЕКАБРЯ"
    ],
    "created": 1798003902.3569853,
    "id": "b51c974dc7b3",
+   "ig": {
+    "id": "18061357748811641",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhSURKmoDyH/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "Узбекистан овози» закроют для машин на семнадцать дней. С двадцать пятого декабря по десятое января авто не проедут от улицы Шастри до Шахриса́бз: там пройдут новогодние праздники. Маршрут лучше продумать заранее, объезд ждёт",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 16 с"
+    },
+    "ts": 1798018484.0555263,
+    "video_url": "https://uyzo.github.io/agent-factory/img/fd35b95a3cdbb1c6.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798018250,
+    "why": "точечное транспортное (перекрытие улиц)"
+   },
    "image_prompt": "A festive pedestrian street in Tashkent in winter, with a red and white road barrier in the foreground and glowing New Year garlands and a decorated fir tree behind it. Cozy evening scene with soft snow falling and warm lights from cafes. Main subject in the upper two thirds of the frame, no text, no letters, no logos, no recognizable people.",
    "link": "https://podrobno.uz/cat/obchestvo/v-tashkente-na-novogodnie-prazdniki-perekroyut-uchastok-ulitsy-uzbekistan-ovozi/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAbBrK1y_etLffnd5XiV-EMJbjVeSMgACOytrG5uDWEkqektjzASw8QEAAwIAA3kAAz0E",
    "publish_at": 1798017710.0488935,
+   "published": 1798018249.655819,
    "ru_text": "С 25 декабря по 10 января авто не проедут от улицы Шастри до Шахрисабз: там пройдут новогодние праздники. Маршрут лучше продумать заранее, объезд ждёт.",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🚧 «O‘zbekiston ovozi» ko‘chasi 17 kunga yopiladi</b>\n25-dekabrdan 10-yanvargacha Shastri ko‘chasi bilan Shahrisabz ko‘chasi orasida mashinalar o‘tmaydi. Bu yerda bayram tadbirlari bo‘ladi. Yo‘lni oldindan rejalang.\n\n🇷🇺 <b>🚧 «Узбекистан овози» закроют для машин на 17 дней</b>\nС 25 декабря по 10 января авто не проедут от улицы Шастри до Шахрисабз: там пройдут новогодние праздники. Маршрут лучше продумать заранее, объезд ждёт.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-tashkente-na-novogodnie-prazdniki-perekroyut-uchastok-ulitsy-uzbekistan-ovozi/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🚧 «Узбекистан овози» закроют для машин на 17 дней",
    "topic": "transport"
@@ -3585,16 +3605,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "growth",
-   "text": "напомнил о задачах: не отправлено 5, молчат 4",
-   "ts": 1797832849
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🦖 7 древних существ диковиннее динозавров",
-   "ts": 1797833743
-  },
   {
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v3): 🦖 7 древних существ диковиннее динозавров",
@@ -5084,6 +5094,16 @@
    "agent": "writer",
    "text": "написал постов: 0, пропустил пустых: 1",
    "ts": 1798015822
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚧 «Узбекистан овози» закроют для машин на 17 дней",
+   "ts": 1798018250
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🚧 «Узбекистан овози» закроют для машин на 17 дней",
+   "ts": 1798018484
   }
  ],
  "goals": {
@@ -5377,7 +5397,7 @@
    "2026-12-23": 84
   },
   "media": 34,
-  "posts": 34,
+  "posts": 35,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -6912,6 +6932,15 @@
    "title": "⛽️ Таксистам и курьерам вернут 12% за бензин",
    "topic": "money",
    "ts": 1798015576.2937067
+  },
+  {
+   "id": "b51c974dc7b3",
+   "msg_id": 121,
+   "rubric": null,
+   "score": 8,
+   "title": "🚧 «Узбекистан овози» закроют для машин на 17 дней",
+   "topic": "transport",
+   "ts": 1798018249.6558218
   }
  ],
  "posts_stats": {
