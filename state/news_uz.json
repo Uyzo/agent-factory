@@ -507,12 +507,12 @@
    "expired": 4,
    "ig_posts": 4,
    "left": 5,
-   "members": 91,
+   "members": 90,
    "published": 6,
    "src_left": {
     "добавлены админом": 5
    },
-   "views": 41
+   "views": 44
   }
  },
  "drafts": {
@@ -591,6 +591,14 @@
      "said": "Таксистам и курьерам вернут двенадцать процентов за бензин. Официальным таксистам и курьерам вернут двенадцать процентов НДС, уплаченный за бензин и пропан. Деньги придут на электронный кошелёк в приложении «Солиқ»",
      "shots": "ИИ-кадры",
      "voice": "Edge, 15 с"
+    },
+    "stats": {
+     "ig_reels_avg_watch_time": 3800,
+     "likes": 0,
+     "reach": 44,
+     "saved": 0,
+     "shares": 1,
+     "views": 82
     },
     "ts": 1798015804.2138834,
     "video_url": "https://uyzo.github.io/agent-factory/img/571513a5063f270a.mp4"
@@ -2104,12 +2112,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2268,
+     "ig_reels_avg_watch_time": 2476,
      "likes": 0,
-     "reach": 3,
+     "reach": 82,
      "saved": 0,
      "shares": 0,
-     "views": 76
+     "views": 92
     },
     "ts": 1798013027.1072903,
     "video_url": "https://uyzo.github.io/agent-factory/img/496deeb38275a966.mp4"
@@ -2226,6 +2234,14 @@
      "said": "Узбекистан овози» закроют для машин на семнадцать дней. С двадцать пятого декабря по десятое января авто не проедут от улицы Шастри до Шахриса́бз: там пройдут новогодние праздники. Маршрут лучше продумать заранее, объезд ждёт",
      "shots": "ИИ-кадры",
      "voice": "Edge, 16 с"
+    },
+    "stats": {
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 2
     },
     "ts": 1798018484.0555263,
     "video_url": "https://uyzo.github.io/agent-factory/img/fd35b95a3cdbb1c6.mp4"
@@ -2938,12 +2954,12 @@
      "voice": "Google, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3828,
+     "ig_reels_avg_watch_time": 3779,
      "likes": 2,
      "reach": 89,
      "saved": 0,
      "shares": 0,
-     "views": 101
+     "views": 103
     },
     "ts": 1797948335.681626,
     "video_url": "https://uyzo.github.io/agent-factory/img/24d34c21a605908f.mp4"
@@ -5113,7 +5129,7 @@
   "need_per_day": 9.3,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 91,
+  "subscribers_now": 90,
   "subscribers_target": 1000,
   "views_per_post": 32
  },
@@ -5383,7 +5399,7 @@
   "nudge_day": "2026-12-23"
  },
  "ig": {
-  "checked": 1798015560.6199598,
+  "checked": 1798019168.5149906,
   "followers": 84,
   "history": {
    "2026-12-15": 81,
@@ -5396,7 +5412,7 @@
    "2026-12-22": 84,
    "2026-12-23": 84
   },
-  "media": 34,
+  "media": 36,
   "posts": 35,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
@@ -6203,10 +6219,14 @@
   [
    1798015560,
    91
+  ],
+  [
+   1798019167,
+   90
   ]
  ],
  "metrics": {
-  "last": 1798015559.263882
+  "last": 1798019166.559863
  },
  "posts": [
   {
@@ -7007,7 +7027,8 @@
   "109": {
    "date": "2026-12-22T09:32:38",
    "text": "🇺🇿 🌿 Qo'riqxonalar VR formatida: divandan sayohat Qo'riqxonalar, milliy bog'lar, Nefrit ko",
-   "views": 13
+   "v24": 14,
+   "views": 14
   },
   "110": {
    "date": "2026-12-22T10:30:43",
@@ -7042,7 +7063,7 @@
   "116": {
    "date": "2026-12-23T05:36:49",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -9,9°, kunduzi -0,3° gacha, kechasi -10",
-   "views": 10
+   "views": 11
   },
   "117": {
    "date": "2026-12-23T06:31:16",
@@ -7057,7 +7078,17 @@
   "119": {
    "date": "2026-12-23T08:00:47",
    "text": "🇺🇿 👶 Otalarga farzand tug'ilganda 5 kun ta'til beriladi Senat mehnat huquqlarini mustahkam",
-   "views": 5
+   "views": 6
+  },
+  "120": {
+   "date": "2026-12-23T08:46:16",
+   "text": "🇺🇿 ⛽️ Taksi va kuryerlarga benzin QQSi qaytariladi Rasmiy ishlayotgan taksichi va kuryerla",
+   "views": 6
+  },
+  "121": {
+   "date": "2026-12-23T09:30:49",
+   "text": "🇺🇿 🚧 «O‘zbekiston ovozi» ko‘chasi 17 kunga yopiladi 25-dekabrdan 10-yanvargacha Shastri ko",
+   "views": 6
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -11411,6 +11442,10 @@
   [
    1798015560,
    1747
+  ],
+  [
+   1798019168,
+   1762
   ]
  ],
  "views_last": {
@@ -11424,17 +11459,19 @@
   "106": 17,
   "107": 16,
   "108": 16,
-  "109": 13,
+  "109": 14,
   "110": 19,
   "111": 21,
   "112": 24,
   "113": 26,
   "114": 23,
   "115": 20,
-  "116": 10,
+  "116": 11,
   "117": 9,
   "118": 7,
-  "119": 5,
+  "119": 6,
+  "120": 6,
+  "121": 6,
   "13": 18,
   "14": 22,
   "16": 21,
