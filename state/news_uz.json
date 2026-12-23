@@ -3819,11 +3819,6 @@
  ],
  "events": [
   {
-   "agent": "publisher",
-   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 💸 За опасные товары оштрафуют до 264 млн сумов",
-   "ts": 1797859684
-  },
-  {
    "agent": "analyst",
    "text": "➖ отписка · неизвестно (пришли до учёта)",
    "ts": 1797861943
@@ -5317,6 +5312,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798057850
+  },
+  {
+   "agent": "publisher",
+   "text": "проверка пробных Reels: Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Ree",
+   "ts": 1798067746
   }
  ],
  "goals": {
@@ -5596,7 +5596,7 @@
   "nudge_day": "2026-12-23"
  },
  "ig": {
-  "checked": 1798063253.3454778,
+  "checked": 1798067745.2191892,
   "followers": 85,
   "history": {
    "2026-12-15": 81,
@@ -5618,11 +5618,11 @@
    "manual": "Instagram: Application does not have permission for this action (код 10)"
   },
   "trial_status": {
-   "checked": 1797978657.713219,
+   "checked": 1798067746.1976254,
    "error": "Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Reels, error_user_msg Аккаунт Instagram не соответствует требованию к числу подписчиков для создания пробных видео Reels.)",
-   "followers": 84,
+   "followers": 85,
    "ok": false,
-   "retry_at": 1798065057.7132287
+   "retry_at": 1798154146.1976266
   },
   "username": "uz_life_today"
  },
@@ -6465,10 +6465,14 @@
   [
    1798063252,
    89
+  ],
+  [
+   1798067744,
+   89
   ]
  ],
  "metrics": {
-  "last": 1798063252.0307124
+  "last": 1798067743.4262407
  },
  "posts": [
   {
@@ -11947,6 +11951,10 @@
   ],
   [
    1798063253,
+   1904
+  ],
+  [
+   1798067745,
    1904
   ]
  ],
