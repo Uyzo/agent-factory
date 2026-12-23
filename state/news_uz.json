@@ -506,7 +506,7 @@
   "2026-12-23": {
    "community_tips": 2,
    "drafts": 15,
-   "expired": 4,
+   "expired": 6,
    "ig_posts": 6,
    "left": 5,
    "members": 90,
@@ -991,7 +991,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAbtrK3xnnNSX7a2oyol16f2KMrdJuAACOyxrG5uDWEkG78OWTqKqkwEAAwIAA3kAAz0E",
    "ru_text": "До 1 мая 2027 года официально работающие таксисты и курьеры получат назад НДС за бензин и пропан. Деньги придут на кошелёк в приложении Soliq после регистрации чека.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⛽️ Taksichi va kuryerlarga benzin uchun QQS qaytariladi</b>\n1 maygacha, 2027-yilgacha rasmiy ishlayotgan taksichi va kuryerlar benzin va propan uchun to'lagan QQSni qaytarib oladi. Pul Soliq ilovasida chek kiritilganda hamyonga tushadi.\n\n🇷🇺 <b>⛽️ Таксистам и курьерам вернут НДС с бензина</b>\nДо 1 мая 2027 года официально работающие таксисты и курьеры получат назад НДС за бензин и пропан. Деньги придут на кошелёк в приложении Soliq после регистрации чека.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/23/taksistam-i-kureram-vernut-nds-uplachennyy-pri-pokupke-benzina-i-propana-66084\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "⛽️ Таксистам и курьерам вернут НДС с бензина",
    "topic": "money"
@@ -1503,7 +1503,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAbprK3xmmBp2Ax5V-70U9siPnOzXZwACOixrG5uDWEmDf5fCIRBbFQEAAwIAA3kAAz0E",
    "ru_text": "Голливудская легенда Клинт Иствуд мирно ушёл из жизни на своём ранчо в Калифорнии, сообщает CNN. Около 70 лет он работал в кино и снял порядка 40 фильмов.",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🕊 Klint Istvud 96 yoshida vafot etdi</b>\nHollivud afsonasi Klint Istvud Kaliforniyadagi ranchosida tabiiy sabab bilan olamdan o'tdi, deb xabar berdi CNN. U 70 yilga yaqin kino olamida ishladi va 40 ga yaqin film suratga oldi.\n\n🇷🇺 <b>🕊 Умер Клинт Иствуд — ему было 96</b>\nГолливудская легенда Клинт Иствуд мирно ушёл из жизни на своём ранчо в Калифорнии, сообщает CNN. Около 70 лет он работал в кино и снял порядка 40 фильмов.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/23/clint-eastwood/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🕊 Умер Клинт Иствуд — ему было 96",
    "topic": "culture"
@@ -3747,11 +3747,6 @@
  ],
  "events": [
   {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1797846378
-  },
-  {
    "agent": "publisher",
    "text": "прислал на одобрение: 🎄 Ташкентские автобусы нарядились к Новому году",
    "ts": 1797846379
@@ -5245,6 +5240,11 @@
    "agent": "publisher",
    "text": "в Instagram не беру: лимит 6 роликов на сегодня — 💡 Фонари сэкономят 36 млн кВт·ч в год",
    "ts": 1798033552
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798034451
   }
  ],
  "goals": {
