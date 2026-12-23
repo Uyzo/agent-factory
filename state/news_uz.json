@@ -541,7 +541,7 @@
    "src_left": {
     "добавлены админом": 6
    },
-   "views": 117
+   "views": 127
   }
  },
  "drafts": {
@@ -566,12 +566,12 @@
      "voice": "Edge, 19 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3082,
+     "ig_reels_avg_watch_time": 2989,
      "likes": 1,
-     "reach": 24,
+     "reach": 26,
      "saved": 0,
      "shares": 0,
-     "views": 30
+     "views": 32
     },
     "ts": 1798021166.3059797,
     "video_url": "https://uyzo.github.io/agent-factory/img/b61b9667028c2181.mp4"
@@ -2207,11 +2207,11 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2815,
+     "ig_reels_avg_watch_time": 2806,
      "likes": 0,
-     "reach": 105,
+     "reach": 106,
      "saved": 0,
-     "shares": 1,
+     "shares": 2,
      "views": 122
     },
     "ts": 1798013027.1072903,
@@ -2369,9 +2369,9 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6166,
+     "ig_reels_avg_watch_time": 6122,
      "likes": 2,
-     "reach": 102,
+     "reach": 103,
      "saved": 0,
      "shares": 0,
      "views": 133
@@ -3335,12 +3335,12 @@
      "voice": "Edge, 13 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5923,
+     "ig_reels_avg_watch_time": 5914,
      "likes": 0,
-     "reach": 103,
+     "reach": 104,
      "saved": 0,
      "shares": 0,
-     "views": 128
+     "views": 129
     },
     "ts": 1798023574.5524998,
     "video_url": "https://uyzo.github.io/agent-factory/img/82e2fa65b13a277d.mp4"
@@ -5591,7 +5591,7 @@
   "nudge_day": "2026-12-23"
  },
  "ig": {
-  "checked": 1798047801.8136404,
+  "checked": 1798051551.691059,
   "followers": 85,
   "history": {
    "2026-12-15": 81,
@@ -6443,10 +6443,14 @@
   [
    1798047800,
    89
+  ],
+  [
+   1798051549,
+   89
   ]
  ],
  "metrics": {
-  "last": 1798047799.837746
+  "last": 1798051548.2712834
  },
  "posts": [
   {
@@ -7332,46 +7336,46 @@
    "date": "2026-12-22T11:15:48",
    "text": "🇺🇿 🚧 Toshkentda Rohat ko'chasi 5 yanvargacha yopiq Bektemir tumanidagi \"Yangi O'zbekiston\"",
    "v24": 21,
-   "views": 22
+   "views": 23
   },
   "112": {
    "date": "2026-12-22T11:56:16",
    "text": "🇺🇿 🛰 Xitoy kosmosda lazer bilan kesib ko'rdi Xitoy orbitada lazer bilan materiallarni mikr",
    "v24": 24,
-   "views": 27
+   "views": 28
   },
   "113": {
    "date": "2026-12-22T12:42:41",
    "text": "🇺🇿 💰 Hamshira va shifokorlarga oylik ustama: 4 baravargacha 2027-yil 1-yanvardan magistr y",
    "v24": 27,
-   "views": 28
+   "views": 29
   },
   "114": {
    "date": "2026-12-22T13:30:48",
    "text": "🇺🇿 🏷 Ko‘mir olgan oilalarga kompensatsiya beriladi Ijtimoiy himoyaga muhtoj oilalar ko‘mir",
    "v24": 24,
-   "views": 24
+   "views": 25
   },
   "115": {
    "date": "2026-12-22T14:06:58",
    "text": "🇺🇿 💧 Toshkent suvi 2045-yilgacha rejalashtirildi Fransiyaning SUEZ kompaniyasi Toshkent su",
    "v24": 21,
-   "views": 21
+   "views": 22
   },
   "116": {
    "date": "2026-12-23T05:36:49",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -9,9°, kunduzi -0,3° gacha, kechasi -10",
-   "views": 17
+   "views": 18
   },
   "117": {
    "date": "2026-12-23T06:31:16",
    "text": "🇺🇿 🚧 Chinoz tumanida M-39 yo'lida ko'prik ta'mirlanmoqda Sirdaryodan Toshkentga ketayotgan",
-   "views": 12
+   "views": 13
   },
   "118": {
    "date": "2026-12-23T07:30:40",
    "text": "🇺🇿 🚀 Starship ikkala qismi ilk bor butun qaytdi SpaceX Starship raketasining ham kemasini,",
-   "views": 11
+   "views": 12
   },
   "119": {
    "date": "2026-12-23T08:00:47",
@@ -7421,12 +7425,12 @@
   "128": {
    "date": "2026-12-23T15:33:48",
    "text": "🇺🇿 🚨 Umra ziyoratchisi libosida 111 mln so'mlik nikotin olib o'tmoqchi bo'ldi Toshkent aer",
-   "views": 6
+   "views": 7
   },
   "129": {
    "date": "2026-12-23T16:31:21",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚧 Chinoz tumanida M-39 trassasidagi ko‘prik ta’mirlanmoqda 🚧 «O‘zbek",
-   "views": 5
+   "views": 6
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -11910,6 +11914,10 @@
   [
    1798047802,
    1870
+  ],
+  [
+   1798051551,
+   1880
   ]
  ],
  "views_last": {
@@ -11925,14 +11933,14 @@
   "108": 18,
   "109": 15,
   "110": 21,
-  "111": 22,
-  "112": 27,
-  "113": 28,
-  "114": 24,
-  "115": 21,
-  "116": 17,
-  "117": 12,
-  "118": 11,
+  "111": 23,
+  "112": 28,
+  "113": 29,
+  "114": 25,
+  "115": 22,
+  "116": 18,
+  "117": 13,
+  "118": 12,
   "119": 11,
   "120": 9,
   "121": 11,
@@ -11942,8 +11950,8 @@
   "125": 9,
   "126": 9,
   "127": 7,
-  "128": 6,
-  "129": 5,
+  "128": 7,
+  "129": 6,
   "13": 18,
   "14": 22,
   "16": 21,
