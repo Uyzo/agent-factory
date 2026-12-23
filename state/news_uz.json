@@ -387,7 +387,7 @@
    "sport": 2,
    "tech": 2,
    "transport": 2,
-   "travel": 2
+   "travel": 3
   }
  },
  "costs": {
@@ -505,14 +505,14 @@
    "community_tips": 2,
    "drafts": 11,
    "expired": 4,
-   "ig_posts": 5,
+   "ig_posts": 6,
    "left": 5,
    "members": 90,
-   "published": 7,
+   "published": 8,
    "src_left": {
     "добавлены админом": 5
    },
-   "views": 44
+   "views": 56
   }
  },
  "drafts": {
@@ -535,6 +535,14 @@
      "said": "Рука-робот за час переложила восемьсот сорок шесть посылок - рекорд. Китайская роботизированная рука за час подняла и поставила на место восемьсот сорок шесть посылок с точностью девяносто семь целых тридцать пять сотых процента. Рекорд признали в Гиннесс. Ни перекуров, ни обеда",
      "shots": "ИИ-кадры",
      "voice": "Edge, 19 с"
+    },
+    "stats": {
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 11
     },
     "ts": 1798021166.3059797,
     "video_url": "https://uyzo.github.io/agent-factory/img/b61b9667028c2181.mp4"
@@ -613,12 +621,12 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3800,
+     "ig_reels_avg_watch_time": 4891,
      "likes": 0,
-     "reach": 44,
+     "reach": 77,
      "saved": 0,
      "shares": 1,
-     "views": 82
+     "views": 100
     },
     "ts": 1798015804.2138834,
     "video_url": "https://uyzo.github.io/agent-factory/img/571513a5063f270a.mp4"
@@ -2132,12 +2140,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2476,
+     "ig_reels_avg_watch_time": 2484,
      "likes": 0,
-     "reach": 82,
+     "reach": 83,
      "saved": 0,
      "shares": 0,
-     "views": 92
+     "views": 95
     },
     "ts": 1798013027.1072903,
     "video_url": "https://uyzo.github.io/agent-factory/img/496deeb38275a966.mp4"
@@ -2275,12 +2283,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 0,
-     "likes": 0,
-     "reach": 0,
+     "ig_reels_avg_watch_time": 6545,
+     "likes": 1,
+     "reach": 43,
      "saved": 0,
      "shares": 0,
-     "views": 2
+     "views": 58
     },
     "ts": 1798018484.0555263,
     "video_url": "https://uyzo.github.io/agent-factory/img/fd35b95a3cdbb1c6.mp4"
@@ -2629,12 +2637,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2650,
+     "ig_reels_avg_watch_time": 2632,
      "likes": 1,
-     "reach": 87,
+     "reach": 88,
      "saved": 0,
      "shares": 0,
-     "views": 100
+     "views": 102
     },
     "ts": 1797935595.7986877,
     "video_url": "https://uyzo.github.io/agent-factory/img/47024f93d774fad3.mp4"
@@ -2993,12 +3001,12 @@
      "voice": "Google, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3779,
+     "ig_reels_avg_watch_time": 3884,
      "likes": 2,
-     "reach": 89,
+     "reach": 90,
      "saved": 0,
      "shares": 0,
-     "views": 103
+     "views": 105
     },
     "ts": 1797948335.681626,
     "video_url": "https://uyzo.github.io/agent-factory/img/24d34c21a605908f.mp4"
@@ -3223,21 +3231,41 @@
    "topic": "people"
   },
   "f6dae49ba8e0": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 438,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 449,
+   "channel_msg_id": 123,
    "cover": [
     "NAMANGAN — DAMMAM REYSI",
     "НАМАНГАН — ДАММАМ"
    ],
    "created": 1798007704.9327488,
    "id": "f6dae49ba8e0",
+   "ig": {
+    "id": "18226566250352961",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhSd-qaO0yU/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "Из Наманга́на полетят в Саудовскую Аравию лоукостом. Air Arabia Dammam получила от Узбекистана разрешение на полеты двадцать второго декабря. Рейсы пойдут по маршруту Даммам - Наманга́н - Даммам",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 13 с"
+    },
+    "ts": 1798023574.5524998,
+    "video_url": "https://uyzo.github.io/agent-factory/img/82e2fa65b13a277d.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798023364,
+    "why": "тема travel"
+   },
    "image_prompt": "A close-up of a white low-cost passenger airplane with a red accent taking off over the Fergana Valley near Namangan, Uzbekistan, with snowy mountains in the distance. Main subject in the upper two thirds of the frame, soft golden winter morning light, dynamic upward angle. No text, no letters, no logos.",
    "link": "https://www.spot.uz/ru/2026/12/23/air-arabia-dammam/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAbZrK2uZHivule3kWbK4VfCx_fje-wAC6ytrG5uDWEk7YjzSa54mrgEAAwIAA3kAAz0E",
    "publish_at": 1798023110.0488935,
+   "published": 1798023363.8997695,
    "ru_text": "Air Arabia Dammam получила от Узбекистана разрешение на полеты 22 декабря. Рейсы пойдут по маршруту Даммам — Наманган — Даммам. Чемодан пора собирать?",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>✈️ Namangandan Saudiya Arabistoniga lowkost reys bo'ladi</b>\nAir Arabia Dammam 22-dekabrda O'zbekistonga uchish ruxsatini oldi. Reys Dammam — Namangan — Dammam yo'nalishida qatnaydi. Chamadonni yig'a boshlasak bo'ladimi?\n\n🇷🇺 <b>✈️ Из Намангана полетят в Саудовскую Аравию лоукостом</b>\nAir Arabia Dammam получила от Узбекистана разрешение на полеты 22 декабря. Рейсы пойдут по маршруту Даммам — Наманган — Даммам. Чемодан пора собирать?\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/23/air-arabia-dammam/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
    "topic": "travel"
@@ -3660,16 +3688,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 12:00: 🥇 Турабоев снова выиграл «Мастерс»",
-   "ts": 1797834044
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 12:45: 📱 Тариф «собери сам»: операторов могут обязать его ввести",
-   "ts": 1797834106
-  },
   {
    "agent": "publisher",
    "text": "опубликовал: 🥇 Турабоев снова выиграл «Мастерс»",
@@ -5159,11 +5177,21 @@
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v3): 🤖 Рука-робот за час переложила 846 посылок — рекорд",
    "ts": 1798021166
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
+   "ts": 1798023364
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): ✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
+   "ts": 1798023575
   }
  ],
  "goals": {
   "days_left": 97,
-  "err_now": 17,
+  "err_now": 18,
   "err_pct": 35,
   "need_per_day": 9.3,
   "new_per_day": 10,
@@ -5438,7 +5466,7 @@
   "nudge_day": "2026-12-23"
  },
  "ig": {
-  "checked": 1798019168.5149906,
+  "checked": 1798023346.271849,
   "followers": 84,
   "history": {
    "2026-12-15": 81,
@@ -5451,8 +5479,8 @@
    "2026-12-22": 84,
    "2026-12-23": 84
   },
-  "media": 36,
-  "posts": 36,
+  "media": 37,
+  "posts": 37,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -6262,10 +6290,14 @@
   [
    1798019167,
    90
+  ],
+  [
+   1798023344,
+   90
   ]
  ],
  "metrics": {
-  "last": 1798019166.559863
+  "last": 1798023343.5934258
  },
  "posts": [
   {
@@ -7009,6 +7041,15 @@
    "title": "🤖 Рука-робот за час переложила 846 посылок — рекорд",
    "topic": "curious",
    "ts": 1798020963.1839843
+  },
+  {
+   "id": "f6dae49ba8e0",
+   "msg_id": 123,
+   "rubric": null,
+   "score": 6,
+   "title": "✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
+   "topic": "travel",
+   "ts": 1798023363.899772
   }
  ],
  "posts_stats": {
@@ -7070,7 +7111,7 @@
    "date": "2026-12-21T14:15:42",
    "text": "🇺🇿 ✈️ Toshkentdan Mavrikiyga to'g'ridan-to'g'ri reys! Birinchi marta Toshkent–Mavrikiy rey",
    "v24": 15,
-   "views": 16
+   "views": 17
   },
   "109": {
    "date": "2026-12-22T09:32:38",
@@ -7081,7 +7122,8 @@
   "110": {
    "date": "2026-12-22T10:30:43",
    "text": "🇺🇿 🏺 Misrda Ramzes II ning o'g'li maqbarasi topildi Qohira yaqinidagi Sakkarada firavn Ram",
-   "views": 19
+   "v24": 20,
+   "views": 20
   },
   "111": {
    "date": "2026-12-22T11:15:48",
@@ -7111,32 +7153,37 @@
   "116": {
    "date": "2026-12-23T05:36:49",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -9,9°, kunduzi -0,3° gacha, kechasi -10",
-   "views": 11
+   "views": 13
   },
   "117": {
    "date": "2026-12-23T06:31:16",
    "text": "🇺🇿 🚧 Chinoz tumanida M-39 yo'lida ko'prik ta'mirlanmoqda Sirdaryodan Toshkentga ketayotgan",
-   "views": 9
+   "views": 11
   },
   "118": {
    "date": "2026-12-23T07:30:40",
    "text": "🇺🇿 🚀 Starship ikkala qismi ilk bor butun qaytdi SpaceX Starship raketasining ham kemasini,",
-   "views": 7
+   "views": 8
   },
   "119": {
    "date": "2026-12-23T08:00:47",
    "text": "🇺🇿 👶 Otalarga farzand tug'ilganda 5 kun ta'til beriladi Senat mehnat huquqlarini mustahkam",
-   "views": 6
+   "views": 8
   },
   "120": {
    "date": "2026-12-23T08:46:16",
    "text": "🇺🇿 ⛽️ Taksi va kuryerlarga benzin QQSi qaytariladi Rasmiy ishlayotgan taksichi va kuryerla",
-   "views": 6
+   "views": 7
   },
   "121": {
    "date": "2026-12-23T09:30:49",
    "text": "🇺🇿 🚧 «O‘zbekiston ovozi» ko‘chasi 17 kunga yopiladi 25-dekabrdan 10-yanvargacha Shastri ko",
-   "views": 6
+   "views": 8
+  },
+  "122": {
+   "date": "2026-12-23T10:16:03",
+   "text": "🇺🇿 🤖 Robot qo‘li bir soatda 846 ta yukni joylab, rekord qo‘ydi Xitoylik robot qo‘li bir so",
+   "views": 5
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -11535,6 +11582,10 @@
   [
    1798019168,
    1762
+  ],
+  [
+   1798023346,
+   1779
   ]
  ],
  "views_last": {
@@ -11547,20 +11598,21 @@
   "105": 17,
   "106": 17,
   "107": 16,
-  "108": 16,
+  "108": 17,
   "109": 14,
-  "110": 19,
+  "110": 20,
   "111": 21,
   "112": 24,
   "113": 26,
   "114": 23,
   "115": 20,
-  "116": 11,
-  "117": 9,
-  "118": 7,
-  "119": 6,
-  "120": 6,
-  "121": 6,
+  "116": 13,
+  "117": 11,
+  "118": 8,
+  "119": 8,
+  "120": 7,
+  "121": 8,
+  "122": 5,
   "13": 18,
   "14": 22,
   "16": 21,
