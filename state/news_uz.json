@@ -504,7 +504,7 @@
   "2026-12-23": {
    "community_tips": 2,
    "drafts": 10,
-   "expired": 3,
+   "expired": 4,
    "ig_posts": 2,
    "left": 4,
    "members": 91,
@@ -1318,7 +1318,7 @@
    "ru_text": "21 декабря с 07:35 аэропорт Намангана ограничил приём самолётов из-за густого тумана. Видимость всего 550 метров. Если летите, уточните свой рейс заранее.",
    "rubric": "Авиация",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌫 Namangan aeroportida tuman: reyslar cheklandi</b>\n21-dekabr kuni soat 07:35 dan Namangan aeroportida quyuq tuman sabab samolyotlarni qabul qilish cheklandi. Ko'rinish masofasi atigi 550 metr. Reysga chiqmoqchi bo'lsangiz, avval aeroport bilan bog'laning.\n\n🇷🇺 <b>🌫 Туман в Намангане: приём самолётов ограничен</b>\n21 декабря с 07:35 аэропорт Намангана ограничил приём самолётов из-за густого тумана. Видимость всего 550 метров. Если летите, уточните свой рейс заранее.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/21/tuman-sababli-namangan-aeroportida-samolyotlarni-qabul-qilish-cheklandi-65727\">Kun.uz (uz)</a>\n✈️ Больше об авиации — @Tashkent_SkyNews\n📲 @uz_life_today",
    "title": "🌫 Туман в Намангане: приём самолётов ограничен",
    "topic": null
@@ -3611,11 +3611,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "прислал на одобрение: 🦖 7 древних существ диковиннее динозавров",
-   "ts": 1797830181
-  },
-  {
-   "agent": "publisher",
    "text": "прислал на одобрение: 🌡 Жара «состарила» походку на год",
    "ts": 1797830182
   },
@@ -5108,6 +5103,11 @@
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v3): 👶 Отцам дадут 5 дней отпуска при рождении ребёнка",
    "ts": 1798013027
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798013751
   }
  ],
  "goals": {
