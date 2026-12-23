@@ -377,6 +377,7 @@
    "curious": 18,
    "money": 17,
    "people": 18,
+   "places": 19,
    "travel": 18
   },
   "week": {
@@ -394,8 +395,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 332,
-   "usd": 1.375431
+   "calls": 335,
+   "usd": 1.400846
   }
  },
  "daily": {
@@ -505,7 +506,7 @@
   },
   "2026-12-23": {
    "community_tips": 2,
-   "drafts": 15,
+   "drafts": 17,
    "expired": 6,
    "ig_posts": 6,
    "left": 5,
@@ -514,7 +515,7 @@
    "src_left": {
     "добавлены админом": 5
    },
-   "views": 88
+   "views": 94
   }
  },
  "drafts": {
@@ -539,12 +540,12 @@
      "voice": "Edge, 19 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3407,
+     "ig_reels_avg_watch_time": 3197,
      "likes": 0,
-     "reach": 14,
+     "reach": 16,
      "saved": 0,
      "shares": 0,
-     "views": 18
+     "views": 20
     },
     "ts": 1798021166.3059797,
     "video_url": "https://uyzo.github.io/agent-factory/img/b61b9667028c2181.mp4"
@@ -605,12 +606,12 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4795,
+     "ig_reels_avg_watch_time": 4794,
      "likes": 0,
-     "reach": 91,
+     "reach": 92,
      "saved": 0,
      "shares": 1,
-     "views": 112
+     "views": 113
     },
     "ts": 1798015804.2138834,
     "video_url": "https://uyzo.github.io/agent-factory/img/571513a5063f270a.mp4"
@@ -1246,6 +1247,25 @@
    "text": "🇺🇿 <b>💸 Nafaqa oladigan oilalar soni 45% ga kamayadi</b>\n2027 yil budjet loyihasida yordam oladigan oilalar 912 mingdan 504 mingga tushadi. Boshqaruv xarajatlari esa 21,5 trln so'mdan 32 trln so'mga oshadi.\n\n🇷🇺 <b>💸 Пособия получат 504 тысячи семей вместо 912</b>\nВ бюджете на 2027 год пособия получат 504 тысячи семей вместо 912 тысяч. Расходы на управление вырастут с 21,5 до 32 трлн сумов.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/19/bednym-pomenshe-chinovnikam-i-monopoliyam-pobolshe-obsuzhdenie-byudzheta-2027-goda-65592\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "💸 Пособия получат 504 тысячи семей вместо 912"
   },
+  "3cc12db4051e": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 458,
+   "cover": [
+    "YETTI PICHOQDAN OMON QOLDI",
+    "ВЫЖИЛ ПОСЛЕ 7 РАНЕНИЙ"
+   ],
+   "created": 1798035414.4915752,
+   "id": "3cc12db4051e",
+   "image_prompt": "Close-up of a yellow taxi parked on a dark Andijan street at night, with a lone driver's silhouette seen through the window and a glowing hospital sign in the distance. Moody, calm composition with the car in the upper two thirds of the frame, warm streetlight against cold blue shadows, late summer evening. No text, no logos, no recognizable people.",
+   "link": "https://kun.uz/ru/news/2026/12/23/vyzhil-posle-semi-nozhevykh-raneniy-istoriya-voditelya-yandex-taksi-iz-andizhana-66136",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAcprK9fXnGWStxVqLhmH2hiYAAH7XkUAAogkaxvCr2BJT7ksxQqm3bMBAAMCAAN5AAM9BA",
+   "ru_text": "26-летнего водителя Yandex в Андижане ударил ножом подросток-пассажир и угнал машину. Врачи спасли таксиста, а суд дал нападавшему 10 лет.",
+   "score": 7,
+   "status": "pending",
+   "text": "🇺🇿 <b>🚕 Yetti pichoq jarohatidan so‘ng tirik qoldi</b>\nAndijonlik 26 yoshli Yandex taksi haydovchisiga yo‘lovchi bo‘lib o‘tirgan o‘smir pichoq urib, mashinasini olib qochgan. Sud hujumchiga 10 yil qamoq berdi.\n\n🇷🇺 <b>🚕 Таксист из Андижана выжил после 7 ударов ножом</b>\n26-летнего водителя Yandex в Андижане ударил ножом подросток-пассажир и угнал машину. Врачи спасли таксиста, а суд дал нападавшему 10 лет.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/23/vyzhil-posle-semi-nozhevykh-raneniy-istoriya-voditelya-yandex-taksi-iz-andizhana-66136\">Kun.uz</a>\n📲 @uz_life_today",
+   "title": "🚕 Таксист из Андижана выжил после 7 ударов ножом",
+   "topic": "people"
+  },
   "3e83ed368d21": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 329,
@@ -1813,6 +1833,25 @@
    "title": "📱 Тариф «собери сам»: операторов могут обязать его ввести",
    "topic": "money"
   },
+  "753905674b33": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 457,
+   "cover": [
+    "IS GAZIDAN 7 KISHI VAFOT ETDI",
+    "7 ЧЕЛОВЕК ПОГИБЛИ ОТ УГАРНОГО ГАЗА"
+   ],
+   "created": 1798035413.3039749,
+   "id": "753905674b33",
+   "image_prompt": "A close-up of a cold, unlit small homemade metal heating stove standing in the corner of a modest Uzbek house room, with a faint pale haze near it and a single white candle beside it as a symbol of mourning. Quiet, somber mood, winter morning light coming through a frosted window, muted blue-gray tones. Main object in the upper two thirds of the frame, empty space at the bottom, no text, no letters, no logos, no people.",
+   "link": "https://kun.uz/news/2026/12/23/buxoroda-bir-oilaning-4-azosi-navoiyda-esa-bir-oilaning-3-azosi-is-gazidan-vafot-etdi-66159",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAclrK9fWDFmi0af-_-5e2CXfhtJCsQAChyRrG8KvYEkJ0MgO4BAziAEAAwIAA3kAAz0E",
+   "ru_text": "В Гиждуванском районе Бухарской области погибли 4 члена одной семьи, а в Кармане в Навои — мать и две дочери. В Гиждуване в доме нашли самодельную систему отопления.",
+   "score": 8,
+   "status": "pending",
+   "text": "🇺🇿 <b>⚡️ Is gazidan 7 kishi vafot etdi</b>\nBuxoroning Gʻijduvon tumanida bir oilaning 4 nafar aʼzosi, Navoiyning Karmana tumanida esa ona va ikki qizi is gazidan zaharlanib vafot etdi. Gʻijduvonda uyda qoʻlbola isitish tizimi topilgan.\n\n🇷🇺 <b>⚡️ 7 человек погибли от угарного газа</b>\nВ Гиждуванском районе Бухарской области погибли 4 члена одной семьи, а в Кармане в Навои — мать и две дочери. В Гиждуване в доме нашли самодельную систему отопления.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/23/buxoroda-bir-oilaning-4-azosi-navoiyda-esa-bir-oilaning-3-azosi-is-gazidan-vafot-etdi-66159\">Kun.uz (uz)</a>\n📲 @uz_life_today",
+   "title": "⚡️ 7 человек погибли от угарного газа",
+   "topic": "incidents"
+  },
   "7979bad3ded4": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 401,
@@ -1976,12 +2015,12 @@
      "voice": "Edge, 17 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3895,
+     "ig_reels_avg_watch_time": 3902,
      "likes": 0,
-     "reach": 106,
+     "reach": 107,
      "saved": 0,
      "shares": 1,
-     "views": 128
+     "views": 129
     },
     "ts": 1797943568.65368,
     "video_url": "https://uyzo.github.io/agent-factory/img/579af64ea3d365ab.mp4"
@@ -2155,12 +2194,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2477,
+     "ig_reels_avg_watch_time": 2500,
      "likes": 0,
-     "reach": 84,
+     "reach": 86,
      "saved": 0,
      "shares": 0,
-     "views": 95
+     "views": 99
     },
     "ts": 1798013027.1072903,
     "video_url": "https://uyzo.github.io/agent-factory/img/496deeb38275a966.mp4"
@@ -2298,12 +2337,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6388,
+     "ig_reels_avg_watch_time": 6207,
      "likes": 1,
-     "reach": 69,
+     "reach": 77,
      "saved": 0,
      "shares": 0,
-     "views": 89
+     "views": 101
     },
     "ts": 1798018484.0555263,
     "video_url": "https://uyzo.github.io/agent-factory/img/fd35b95a3cdbb1c6.mp4"
@@ -2998,12 +3037,12 @@
      "voice": "Google, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3825,
+     "ig_reels_avg_watch_time": 3808,
      "likes": 2,
-     "reach": 94,
+     "reach": 95,
      "saved": 0,
      "shares": 0,
-     "views": 110
+     "views": 111
     },
     "ts": 1797948335.681626,
     "video_url": "https://uyzo.github.io/agent-factory/img/24d34c21a605908f.mp4"
@@ -3279,7 +3318,7 @@
      "reach": 100,
      "saved": 0,
      "shares": 0,
-     "views": 126
+     "views": 128
     },
     "ts": 1798023574.5524998,
     "video_url": "https://uyzo.github.io/agent-factory/img/82e2fa65b13a277d.mp4"
@@ -3746,36 +3785,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🎄 Ташкентские автобусы нарядились к Новому году",
-   "ts": 1797846379
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🥊 Жалолов вызвал на бой олимпийского чемпиона из Франции",
-   "ts": 1797846380
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🌍 Bloomberg: Узбекистан в списке лучших мест 2027",
-   "ts": 1797848684
-  },
-  {
-   "agent": "publisher",
-   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🌍 Bloomberg: Узбекистан в списке лучших мест 2027",
-   "ts": 1797848684
-  },
-  {
-   "agent": "publisher",
-   "text": "отклонено: 📜 В Сибири нашли 200-летний сборник Навои",
-   "ts": 1797848685
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 16:09: 💍 Продаёте старое золото? Налог — 1%",
-   "ts": 1797848686
-  },
   {
    "agent": "publisher",
    "text": "поставил в очередь на 16:54: 🎄 Ташкентские автобусы нарядились к Новому году",
@@ -5245,11 +5254,41 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798034451
+  },
+  {
+   "agent": "collector",
+   "text": "прочитал источники: новых материалов 25",
+   "ts": 1798035385
+  },
+  {
+   "agent": "scorer",
+   "text": "оценил 25, отобрал с учётом микса тем: 3",
+   "ts": 1798035396
+  },
+  {
+   "agent": "writer",
+   "text": "написал постов: 2, пропустил пустых: 0",
+   "ts": 1798035413
+  },
+  {
+   "agent": "artist",
+   "text": "нарисовал иллюстраций: 2",
+   "ts": 1798035413
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: ⚡️ 7 человек погибли от угарного газа",
+   "ts": 1798035414
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🚕 Таксист из Андижана выжил после 7 ударов ножом",
+   "ts": 1798035416
   }
  ],
  "goals": {
   "days_left": 97,
-  "err_now": 19,
+  "err_now": 20,
   "err_pct": 35,
   "need_per_day": 9.3,
   "new_per_day": 10,
@@ -5524,7 +5563,7 @@
   "nudge_day": "2026-12-23"
  },
  "ig": {
-  "checked": 1798031745.6862936,
+  "checked": 1798035354.8777397,
   "followers": 84,
   "history": {
    "2026-12-15": 81,
@@ -5579,7 +5618,7 @@
    "url": "https://t.me/+-zMxTlKdrnkwNDYy"
   }
  },
- "last_collect": 1798031764.1225433,
+ "last_collect": 1798035373.56355,
  "members": [
   [
    1797185305.388206,
@@ -6360,10 +6399,14 @@
   [
    1798031744,
    90
+  ],
+  [
+   1798035350,
+   90
   ]
  ],
  "metrics": {
-  "last": 1798031743.9655313
+  "last": 1798035349.1855326
  },
  "posts": [
   {
@@ -7239,11 +7282,13 @@
   "114": {
    "date": "2026-12-22T13:30:48",
    "text": "🇺🇿 🏷 Ko‘mir olgan oilalarga kompensatsiya beriladi Ijtimoiy himoyaga muhtoj oilalar ko‘mir",
+   "v24": 24,
    "views": 24
   },
   "115": {
    "date": "2026-12-22T14:06:58",
    "text": "🇺🇿 💧 Toshkent suvi 2045-yilgacha rejalashtirildi Fransiyaning SUEZ kompaniyasi Toshkent su",
+   "v24": 21,
    "views": 21
   },
   "116": {
@@ -7274,7 +7319,7 @@
   "121": {
    "date": "2026-12-23T09:30:49",
    "text": "🇺🇿 🚧 «O‘zbekiston ovozi» ko‘chasi 17 kunga yopiladi 25-dekabrdan 10-yanvargacha Shastri ko",
-   "views": 10
+   "views": 11
   },
   "122": {
    "date": "2026-12-23T10:16:03",
@@ -7289,12 +7334,17 @@
   "124": {
    "date": "2026-12-23T12:09:52",
    "text": "🇺🇿 🛂 Toshkentda yangi VFS Global filiali ochiladi 2027-yil yanvarda Uchtepa tumanidagi Int",
-   "views": 8
+   "views": 9
   },
   "125": {
    "date": "2026-12-23T13:00:49",
    "text": "🇺🇿 🏥 Germaniyadan Romitanga 200 kg tibbiy yordam Germaniyada ishlovchi o'zbek shifokori Oy",
-   "views": 1
+   "views": 5
+  },
+  "126": {
+   "date": "2026-12-23T13:45:52",
+   "text": "🇺🇿 💡 Ko'cha chiroqlari 36 mln kVt·soat tejaydi 2026 yilda mamlakatda 97 mingdan ortiq chir",
+   "views": 4
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -7782,206 +7832,206 @@
   }
  },
  "recent_stories": [
-  "teacher_holiday_salary",
-  "currency_rates_dec15",
-  "currency-rates-dec15",
-  "medics-teachers-monthly-bonus",
-  "eastwood-death",
-  "ai92-fuel-shortage",
-  "weather-forecast-today",
-  "visa-center-tashkent",
-  "gas_station_raids",
-  "tashkent-tes-mazut",
-  "fuel-shortage",
-  "tashkent-drug-gang-arrest",
-  "paternity_leave_five_days",
-  "tashkent_air_quality",
-  "gta6-ban-iraq",
-  "ai-traffic-lights",
-  "coal-compensation",
-  "winter_tourism",
-  "gas_decline",
-  "navoi_black_ice",
-  "university-rating",
-  "gas-meter-battery-debt",
-  "winter_extra_trains",
-  "bank-hack-compensation",
-  "fergana_industrial_zone",
-  "taxi-courier-vat-refund",
-  "newyear_flights",
-  "student-tickets",
-  "tashkent_tpp_mazut",
-  "meteorite_goba",
-  "baymak-border",
-  "weather_today",
-  "labor-contract-liability",
-  "winter-holidays",
-  "card-fraud-november",
-  "kindergarten-winter",
-  "notary-utility-debts",
-  "vfs-global-tashkent",
-  "china_space_laser",
-  "student_buses_dec18",
-  "tashkent-waste-tariff",
-  "doctors-mortgage-compensation",
-  "gas_export_halt",
-  "tashkent-air-quality",
-  "voronezh_compensation",
-  "energy-outages",
-  "tashkent-air-pollution",
-  "turaboev-masters-judo",
-  "marketplace-price-discrimination",
-  "robot_pianist_italy",
-  "kashkadarya-wedding-fine",
-  "unified_exams",
-  "fuel-export-ban",
-  "central_bank_rate",
-  "moscow-migrants-hostel",
-  "ai_schools",
   "ny_buses_tashkent",
-  "tashkent-newyear-events",
-  "tashkent-street-closure",
-  "oman-visa-free",
-  "petrol_payments",
-  "starship_booster_intact_return",
-  "navoi-school-coal",
-  "standards_fines_cancel",
-  "smart-lighting-tashkent",
-  "andijan-fog-crash",
-  "utility-debt-notary",
-  "tax_cut_entrepreneurs",
-  "new_year_holidays",
-  "bank_weekend_hours",
-  "tashkent_bus_fines",
-  "fake-call-center-seized",
-  "dangerous_goods_fine",
-  "cold-snap",
-  "bus_143_route",
-  "business-inspections-kpi",
-  "winter_holiday_transport",
-  "social_benefits_cut",
-  "fireworks-eye-safety",
-  "recycling-fee-cancel",
-  "matiz-son",
-  "tashkent_garbage_tariff",
-  "fergana_fog_flights",
-  "ev-import-tax-benefits",
-  "hemp-plantation-tashkent",
-  "tashkent-teen-beating",
-  "extra-intercity-buses",
-  "jalolov_challenge",
-  "labor-migration-agreements-2026",
-  "heat-walking-speed",
-  "aristotle_mosaic",
-  "weekly_digest",
-  "weather-tashkent",
-  "budget_2027",
-  "newbuild_families",
-  "samarkand-tram-tariffs",
-  "tashkent-mauritius-flights",
-  "future_materials",
-  "fx_rate_dec18",
-  "methane-stations-schedule",
-  "tashkent_newyear",
-  "tax_cuts_districts",
-  "tashkent-street-closures",
-  "personal-data-law",
-  "air-arabia-namangan-dammam",
-  "tashkent_bus_extra",
-  "mental-health-reform",
-  "clint-eastwood-death",
-  "self-employed-social-tax",
-  "pension_recalc_online",
-  "galina-melnikova-interview",
-  "bus_no_ticket_fines",
-  "scam-officials-messages",
-  "fake_methane_schedule",
-  "university-winter-break",
-  "gasoline-subsidy-veterans",
-  "drug-dealers-tashkent",
-  "taxi-vat-fuel",
-  "self-employed",
-  "gas-meter-telegram",
-  "robot-hand-record",
-  "lufthansa",
-  "bloggers-registration",
-  "zangiota-warehouse-fire",
-  "education_salary_advance",
-  "bekabad_methane_queues",
-  "migrant_pension",
-  "mobile-tariff-constructor",
-  "gas-shortage",
-  "tashkent-water-plan",
-  "energy-tariffs",
   "rishtan_pottery_japan",
-  "school_categories",
-  "product_safety_law",
-  "operator_ads_consent",
-  "pension_app",
-  "winter-holiday-students-travel",
-  "student_buses",
-  "ancient-organisms-uk",
-  "tashkent-ai-traffic-lights",
-  "clint_eastwood_death",
-  "baymak-checkpoint",
+  "unified_exams",
+  "fergana_fog_flights",
   "khusanov_value",
-  "fuel-cash-sales",
-  "sindarov-carlsen-nakamura",
-  "bus_tracking",
-  "navoi_border_reopening",
-  "product-recall-law",
-  "babur-street-house",
-  "bloomberg-travel-2027",
-  "rail_tickets",
-  "gas-shortage-jan",
-  "inflation-cb",
-  "cb-floating-rate",
-  "charity-fraud-550",
   "navoi-checkpoint",
-  "samarkand_bypass_road",
-  "personalized_prices",
-  "supermoon",
-  "okapi-london",
-  "gold-jewelry-tax-1pct",
-  "weather-cold-week",
-  "tajik-doctor-success",
-  "fuel-shortage-weekly-digest",
-  "uz_boxers_world_rating",
-  "ev-incentives",
-  "gasoline-online-tracking",
-  "new_alphabet_law",
-  "product_safety_laws",
-  "rebar-marking",
-  "sergeli-gas-outage",
-  "student_train_discount",
-  "garbage-tariff",
-  "tech-regulation-law",
-  "kohitang_unesco_candidate",
-  "uz-nature-vr",
-  "south-weather-warm",
-  "solar-payment-subsidy",
-  "cold-snap-snow-weather",
-  "kz-checkpoint-reopen",
-  "uzbekistan-ovozi-closure",
-  "fuel-compensation",
-  "nurafshan-lights",
-  "google-maps-transit-uz",
-  "chirchik_high_rise",
-  "usd_rate_rise",
-  "school_unified_exam",
+  "drug-dealers-tashkent",
   "gasoline-supply-problems",
-  "natgeo-vegetarian-spider",
-  "red_canyon_surkhandarya",
-  "weather_frost_dec",
-  "doctor-germany-bukhara-aid",
-  "teacher_pay",
-  "chirchik-towers",
-  "speed_chess_sindorov",
-  "trafficking_turkey",
-  "winter_credit_holidays",
+  "student-tickets",
+  "voronezh_compensation",
   "weather-uz-today",
   "business_power_disconnect",
-  "utility_debts_notaries"
+  "tashkent-newyear-events",
+  "paternity_leave_five_days",
+  "energy-outages",
+  "navoi_border_reopening",
+  "bloggers-registration",
+  "weather_frost_dec",
+  "pension_app",
+  "ev-incentives",
+  "solar-payment-subsidy",
+  "bus_no_ticket_fines",
+  "energy-tariffs",
+  "garbage-tariff",
+  "eastwood-death",
+  "scam-officials-messages",
+  "andijan-taxi-driver",
+  "supermoon",
+  "marketplace-price-discrimination",
+  "chirchik-towers",
+  "kohitang_unesco_candidate",
+  "future_materials",
+  "tashkent_tpp_mazut",
+  "rebar-marking",
+  "tashkent-water-plan",
+  "navoi-school-coal",
+  "galina-melnikova-interview",
+  "education_salary_advance",
+  "tashkent-air-pollution",
+  "winter-holidays",
+  "petrol_payments",
+  "tax_cuts_districts",
+  "navoi_black_ice",
+  "school_categories",
+  "fuel-export-ban",
+  "cold-snap-snow-weather",
+  "winter_holiday_transport",
+  "speed_chess_sindorov",
+  "taxi-courier-vat-refund",
+  "matiz-son",
+  "gas-meter-battery-debt",
+  "mobile-tariff-constructor",
+  "medics-teachers-monthly-bonus",
+  "kz-checkpoint-reopen",
+  "cold-snap",
+  "product_safety_law",
+  "self-employed",
+  "fx_rate_dec18",
+  "tashkent_newyear",
+  "newbuild_families",
+  "new_year_holidays",
+  "uzbekistan-ovozi-closure",
+  "currency_rates_dec15",
+  "china_space_laser",
+  "fuel-shortage",
+  "student_buses_dec18",
+  "gas-meter-telegram",
+  "inflation-cb",
+  "kindergarten-winter",
+  "gas-poisoning-bukhara-navoi",
+  "product-recall-law",
+  "rail_tickets",
+  "ai_schools",
+  "gasoline-subsidy-veterans",
+  "labor-migration-agreements-2026",
+  "bekabad_methane_queues",
+  "mental-health-reform",
+  "south-weather-warm",
+  "baymak-checkpoint",
+  "tajik-doctor-success",
+  "jalolov_challenge",
+  "robot-hand-record",
+  "trafficking_turkey",
+  "utility-debt-notary",
+  "business-inspections-kpi",
+  "personalized_prices",
+  "school_unified_exam",
+  "samarkand_bypass_road",
+  "moscow-migrants-hostel",
+  "ai92-fuel-shortage",
+  "robot_pianist_italy",
+  "gold-jewelry-tax-1pct",
+  "tashkent-air-quality",
+  "fireworks-eye-safety",
+  "currency-rates-dec15",
+  "tashkent-tes-mazut",
+  "red_canyon_surkhandarya",
+  "doctor-germany-bukhara-aid",
+  "andijan-fog-crash",
+  "product_safety_laws",
+  "bus_tracking",
+  "recycling-fee-cancel",
+  "oman-visa-free",
+  "tashkent_bus_fines",
+  "okapi-london",
+  "newyear_flights",
+  "winter-holiday-students-travel",
+  "labor-contract-liability",
+  "aristotle_mosaic",
+  "tashkent-ai-traffic-lights",
+  "student_buses",
+  "bank-hack-compensation",
+  "babur-street-house",
+  "visa-center-tashkent",
+  "clint-eastwood-death",
+  "meteorite_goba",
+  "migrant_pension",
+  "clint_eastwood_death",
+  "tashkent-street-closures",
+  "fuel-cash-sales",
+  "nurafshan-lights",
+  "fake_methane_schedule",
+  "tech-regulation-law",
+  "weather_today",
+  "tax_cut_entrepreneurs",
+  "sergeli-gas-outage",
+  "google-maps-transit-uz",
+  "gasoline-online-tracking",
+  "card-fraud-november",
+  "tashkent_garbage_tariff",
+  "tashkent-street-closure",
+  "gta6-ban-iraq",
+  "samarkand-tram-tariffs",
+  "teacher_holiday_salary",
+  "university-rating",
+  "ancient-organisms-uk",
+  "charity-fraud-550",
+  "operator_ads_consent",
+  "hemp-plantation-tashkent",
+  "tashkent_bus_extra",
+  "tashkent-waste-tariff",
+  "standards_fines_cancel",
+  "turaboev-masters-judo",
+  "gas-shortage",
+  "extra-intercity-buses",
+  "baymak-border",
+  "fake-call-center-seized",
+  "central_bank_rate",
+  "utility_debts_notaries",
+  "gas_export_halt",
+  "self-employed-social-tax",
+  "winter_credit_holidays",
+  "fergana_industrial_zone",
+  "pension_recalc_online",
+  "gas_decline",
+  "tashkent-drug-gang-arrest",
+  "methane-stations-schedule",
+  "dangerous_goods_fine",
+  "smart-lighting-tashkent",
+  "uz-nature-vr",
+  "natgeo-vegetarian-spider",
+  "weekly_digest",
+  "coal-compensation",
+  "kashkadarya-wedding-fine",
+  "gas_station_raids",
+  "student_train_discount",
+  "uz_boxers_world_rating",
+  "social_benefits_cut",
+  "ai-traffic-lights",
+  "notary-utility-debts",
+  "taxi-vat-fuel",
+  "fuel-compensation",
+  "winter_tourism",
+  "starship_booster_intact_return",
+  "winter_extra_trains",
+  "fuel-shortage-weekly-digest",
+  "sindarov-carlsen-nakamura",
+  "airport-demolition",
+  "bloomberg-travel-2027",
+  "ev-import-tax-benefits",
+  "weather-tashkent",
+  "university-winter-break",
+  "personal-data-law",
+  "new_alphabet_law",
+  "bus_143_route",
+  "tashkent-teen-beating",
+  "air-arabia-namangan-dammam",
+  "chirchik_high_rise",
+  "tashkent-mauritius-flights",
+  "doctors-mortgage-compensation",
+  "cb-floating-rate",
+  "gas-shortage-jan",
+  "tashkent_air_quality",
+  "lufthansa",
+  "weather-cold-week",
+  "weather-forecast-today",
+  "teacher_pay",
+  "bank_weekend_hours",
+  "budget_2027",
+  "vfs-global-tashkent"
  ],
  "reel_preview": 8,
  "reminders_sent": [
@@ -7989,15 +8039,6 @@
  ],
  "rubric_pool": {
   "Авиация": [
-   {
-    "id": "e26f5896b816",
-    "link": "https://kun.uz/news/2026/12/20/amerikalik-haker-samolyot-ogirlab-rossiyaga-qochib-ketdi-65676",
-    "score": 5,
-    "source": "Kun.uz (uz)",
-    "summary": "Motorola sobiq xodimi, kompaniya tizimlarini buzib kirgani uçun sudlangan Endryu Man samolyot olib qoçib, Kanadaga uçgan, u yerdan esa Moskvaga yetib borgan. Rossiya propagandasi uni allaqaçon Vaşingtonning «eng muhim sirlari»ni öğirlagan «yangi Snouden» deb ataşga ulgurdi.",
-    "title": "Amerikalik haker samolyot öğirlab, Rossiyaga qoçib ketdi",
-    "ts": 1797775260.8674939
-   },
    {
     "id": "5f84926ec193",
     "link": "https://kun.uz/news/2026/12/20/putinda-trampga-kompromat-bor-hafta-dayjesti-65693",
@@ -8231,45 +8272,27 @@
     "summary": "",
     "title": "В аэропорту Ташкента обнаружили незадекларированные украшения и дорогие часы почти на 600 миллионов сумов",
     "ts": 1798027295.1950738
+   },
+   {
+    "id": "c3c7509210de",
+    "link": "https://www.spot.uz/ru/2026/12/23/airport-guide/",
+    "score": 6,
+    "source": "Spot.uz",
+    "summary": "Система помогает пассажирам найти выход на посадку и ориентироваться по терминалу.",
+    "title": "В аэропорту Ташкента заработал интерактивный путеводитель на 7 языках",
+    "ts": 1798035396.482408
+   },
+   {
+    "id": "0dd2af69533c",
+    "link": "https://podrobno.uz/cat/obchestvo/bolee-20-domov-planiruyut-snesti-v-tashkentskoy-oblasti-radi-novogo-aeroporta/",
+    "score": 7,
+    "source": "Podrobno.uz",
+    "summary": "",
+    "title": "Более 20 домов планируют снести в Ташкентской области ради нового аэропорта",
+    "ts": 1798035396.482408
    }
   ],
   "Регионы": [
-   {
-    "id": "5c332fd800f9",
-    "link": "https://uza.uz/ru/posts/navoiuran-vysoko-ocenilo-mezhdunarodnoe-agentstvo_962534",
-    "score": 3,
-    "source": "UzA",
-    "summary": "Деятельность государственного предприятия «Навоиуран» в области устойчивого развития, экологической ответственности и корпоративного управления получила международное признание.",
-    "title": "«Навоиуран» высоко оценило международное агентство",
-    "ts": 1797925576.7128918
-   },
-   {
-    "id": "2b5e279848a9",
-    "link": "https://upl.uz/incidents/69224-news.html",
-    "score": 4,
-    "source": "UPL",
-    "summary": "Гражданин Казахстана доставлен в Узбекистан - сообщает пресс-служба УВД Бухарской области. 21 апреля текущего года следственным отделом управления СГБ по Бухарской области гражданин Казахстана, 1990 года рождения, был объявлен в розыск. Мужчина скрылся от следствия после совершения преступления, предусмотренного частью 2 статьи \"Нарушение таможенного законодательства\" Уголовного Кодекса Республики Узбекистан. Отмечается, что мужчина проживает на территории массива \"Тассай\" города Шымкента. В ход",
-    "title": "Гражданина Казахстана экстрадировали из России в Узбекистан по запросу СГБ",
-    "ts": 1797925576.7128918
-   },
-   {
-    "id": "0d7d0219db6b",
-    "link": "https://kun.uz/news/2026/12/22/toyota-central-asia-ozbekistonda-toyota-kompaniyasining-rasmiy-dilerlik-hamkorlarini-ochiq-tanlov-asosida-saralashini-elon-qiladi-65920",
-    "score": 4,
-    "source": "Kun.uz (uz)",
-    "summary": "Toyota Central Asia Özbekistondagi rasmiy dilerlik tarmoğini quyidagi şaharlarda kengaytirmoqda: Andijon, Buxoro, Farğona, Jizzax, Qarşi, Qöqon, Navoiy, Nukus, Termiz va Urganç.",
-    "title": "Toyota Central Asia Özbekistonda Toyota kompaniyasining rasmiy dilerlik hamkorlarini oçiq tanlov asosida saralaşini eʼlon qiladi",
-    "ts": 1797925576.7128918
-   },
-   {
-    "id": "0d5c8e4b2a56",
-    "link": "https://nuz.uz/2026/12/22/solncze-vmesto-schetov-za-svet-v-uzbekistane-bolee-3-tysyach-semej-i-soczobektov-poluchat-solnechnye-paneli/",
-    "score": 7,
-    "source": "Nuz.uz",
-    "summary": "В Узбекистане завершается реализация социального проекта Yorqin xonadon («Светлый дом»), в рамках которого малообеспеченным семьям и социальным учреждениям бесплатно устанавливают солнечные панели. Проект реализуется Министерством энергетики совместно с саудовской компанией ACWA, сообщает информационная служба Минэнерго. На заключительном этапе солнечными панелями обеспечат ещё 1 197 малообеспеченных семей. Программа охватит Каракалпакстан, Самаркандскую и Бухарскую области. Списки получателей [",
-    "title": "Солнце вместо счетов за свет: в Узбекистане более 3 тысяч семей и соцобъектов получат солнечные панели",
-    "ts": 1797929180.33886
-   },
    {
     "id": "29cae8b1c4ee",
     "link": "https://kun.uz/ru/news/2026/12/22/v-namangane-v-polnoch-proizoshyol-pozhar-v-torgovom-komplekse-65922",
@@ -8503,6 +8526,42 @@
     "summary": "",
     "title": "Кувинский гранат из Ферганы получил государственную защиту как географическое указание",
     "ts": 1798031779.935627
+   },
+   {
+    "id": "753905674b33",
+    "link": "https://kun.uz/news/2026/12/23/buxoroda-bir-oilaning-4-azosi-navoiyda-esa-bir-oilaning-3-azosi-is-gazidan-vafot-etdi-66159",
+    "score": 8,
+    "source": "Kun.uz (uz)",
+    "summary": "Holatlar Ğijduvon va Karmana tumanlarida sodir bölgan. Ğijduvondagi holatda 64 yoşli ayol, uning öğli, kelini va nabirasi vafot etgan. Xonadonda qölbola usulda tayyorlangan isitiş tizimidan foydalanib kelingani aniqlangan.",
+    "title": "Buxoroda bir oilaning 4 aʼzosi, Navoiyda esa bir oilaning 3 aʼzosi is gazidan vafot etdi",
+    "ts": 1798035396.482408
+   },
+   {
+    "id": "852cb4d3cf96",
+    "link": "https://podrobno.uz/cat/obchestvo/v-kashkadare-iz-devushek-izgonyayut-dzhinnov-i-lechat-ot-zhelaniya-uchitsya-i-rabotat/",
+    "score": 7,
+    "source": "Podrobno.uz",
+    "summary": "",
+    "title": "В Кашкадарье из девушек \"изгоняют джиннов\" и \"лечат\" от желания учиться и работать",
+    "ts": 1798035396.482408
+   },
+   {
+    "id": "ce59dfa34f24",
+    "link": "https://uza.uz/ru/posts/prazdnichnyy-urgench_963364",
+    "score": 4,
+    "source": "UzA",
+    "summary": "В преддверии новогодних праздников город Ургенч приобрел особый облик. Центральные улицы, площади и проспекты празднично украшены: разноцветные огни, инсталляции и новогодние елки создают атмосферу торжества.",
+    "title": "Праздничный Ургенч",
+    "ts": 1798035396.482408
+   },
+   {
+    "id": "3cc12db4051e",
+    "link": "https://kun.uz/ru/news/2026/12/23/vyzhil-posle-semi-nozhevykh-raneniy-istoriya-voditelya-yandex-taksi-iz-andizhana-66136",
+    "score": 7,
+    "source": "Kun.uz",
+    "summary": "Азизбек Журабоев из Андижанского района несколько лет работал в Турции, а после возвращения в Узбекистан по совету друзей стал водителем Yandex-такси. Однажды подросток, севший на заднее сиденье под видом пассажира, напал на него с ножом, нанеся ранения в шею и область сердца, после чего угнал автомобиль.",
+    "title": "Выжил после семи ножевых ранений: история водителя Yandex-такси из Андижана",
+    "ts": 1798035396.482408
    }
   ],
   "Что изменится": [
@@ -9378,6 +9437,14 @@
    "skipped": 0,
    "ts": 1798031779.935954,
    "written": 0
+  },
+  {
+   "candidates": 3,
+   "fetched": 25,
+   "images": 2,
+   "skipped": 0,
+   "ts": 1798035413.3016942,
+   "written": 2
   }
  ],
  "seen": {
@@ -9421,11 +9488,14 @@
   "06533c00bc28": 1797591670.8165863,
   "066388b25824": 1797933684.3860748,
   "06a62f3d69e9": 1797854477.6581342,
+  "06ac0f412444": 1798035396.4822145,
   "06e622f67af3": 1797602466.5342045,
   "06f9bfb5274c": 1797517330.5849297,
   "070d153676f5": 1797669068.4469938,
+  "074282b94ac6": 1798035396.4822145,
   "0755eff1fe13": 1797528665.7108533,
   "07c8333ed722": 1797921091.817677,
+  "07cab2df2155": 1798035396.4822145,
   "07f132fd65d4": 1797591670.8165863,
   "07faee130b61": 1797818452.6311343,
   "080588ace8f7": 1797933684.3860748,
@@ -9460,6 +9530,7 @@
   "0db5de1891a4": 1798007688.4064531,
   "0dbcea3fe5f3": 1797591670.8165863,
   "0dd24e10cd30": 1797570047.2745514,
+  "0dd2af69533c": 1798035396.4822145,
   "0df7d151ab66": 1797846362.3408296,
   "0e15e821a215": 1797591670.8165863,
   "0e7454dda232": 1797921091.817677,
@@ -9516,6 +9587,7 @@
   "173cba853f8c": 1797929180.338722,
   "1743badfb760": 1798031779.9354417,
   "17d169a1f91b": 1797846362.3408296,
+  "17d4bce8b510": 1798035396.4822145,
   "1824350f0192": 1797942120.8227985,
   "1857b1e9e2de": 1797614175.0742195,
   "185c9f361b3f": 1797929180.338722,
@@ -9563,6 +9635,7 @@
   "203fc24ce62d": 1797917477.6595461,
   "20513e51f8a2": 1797495371.518317,
   "20644125d4d4": 1797858967.4230754,
+  "20983f9ddc40": 1798035396.4822145,
   "20a4f1e73b0a": 1797602466.5342045,
   "20afb451a288": 1797472848.5779824,
   "20b57265f10e": 1797917477.6595461,
@@ -9680,6 +9753,7 @@
   "35f05471a936": 1797925576.7127478,
   "3619f715e1a6": 1797838289.6003582,
   "3688c9d4628e": 1797870664.7185473,
+  "369200463527": 1798035396.4822145,
   "369b8051ba0c": 1797528665.7108533,
   "36c4adc8d0f2": 1797858967.4230754,
   "36e1f15d35db": 1797506462.2404811,
@@ -9693,6 +9767,7 @@
   "37ba495a446c": 1797528665.7108533,
   "37d032f10911": 1798020062.6720269,
   "37d2e6316b8b": 1797838289.6003582,
+  "37d6f2c24f31": 1798035396.4822145,
   "37d9b807c8ea": 1797495371.518317,
   "37eba44590b8": 1797933684.3860748,
   "383fc27bc76f": 1797874262.9881606,
@@ -9719,6 +9794,8 @@
   "3c1c08b77074": 1797854477.6581342,
   "3c5486a8f502": 1797754837.9913096,
   "3c75417f1317": 1797528665.7108533,
+  "3cc12db4051e": 1798035396.4822145,
+  "3cd3eda15a38": 1798035396.4822145,
   "3d4de0467fe8": 1797946272.1220775,
   "3d75ff874247": 1798003885.837356,
   "3dafa5fe1fe4": 1797434161.4282923,
@@ -9749,6 +9826,7 @@
   "42084f902d97": 1797669068.4469938,
   "4219f2bf7a91": 1797669068.4469938,
   "424a79b81b35": 1797679874.8383622,
+  "429759057c5f": 1798035396.4822145,
   "42a24396cbc6": 1797933684.3860748,
   "43030bcee4a5": 1798023681.144127,
   "430d0d1178a8": 1797570047.2745514,
@@ -9760,6 +9838,7 @@
   "446795a59928": 1797842100.2456424,
   "4487ae94c66a": 1797602466.5342045,
   "44bb20dabd3f": 1797938360.8200164,
+  "44dec3e9afb7": 1798035396.4822145,
   "44f7d2ba6b33": 1798011990.6034195,
   "4517a0ba1c0c": 1797825855.6665483,
   "4577204fca1d": 1797528665.7108533,
@@ -9860,6 +9939,7 @@
   "543a1e3c27f6": 1797580872.5272415,
   "54d251256a42": 1797679874.8383622,
   "54db862c9e6e": 1797483655.688389,
+  "54e19908178c": 1798035396.4822145,
   "5546deee889a": 1797506462.2404811,
   "554bd5e6aea2": 1797495371.518317,
   "555286de6cfb": 1797580872.5272415,
@@ -9977,6 +10057,7 @@
   "66249de74c22": 1797602466.5342045,
   "6671b547fd0e": 1797946272.1220775,
   "668e5f066ef6": 1797591670.8165863,
+  "66a99b3f1dd6": 1798035396.4822145,
   "66b829bb65a4": 1797602466.5342045,
   "66da62cc3662": 1798031779.9354417,
   "6705d289f36d": 1798027295.1949189,
@@ -10007,6 +10088,7 @@
   "6a3ab035e0e7": 1797434161.4282923,
   "6b67e96b2220": 1798023681.144127,
   "6b86644a5dc4": 1797933684.3860748,
+  "6c15c1256d33": 1798035396.4822145,
   "6c6385156522": 1797846362.3408296,
   "6c6fc68f715b": 1797506462.2404811,
   "6c8a646f30ce": 1797495371.518317,
@@ -10054,6 +10136,7 @@
   "723f12fb2f6e": 1797913006.91921,
   "72b828b64faf": 1798003885.837356,
   "72c07386e77b": 1797933684.3860748,
+  "7314523452d1": 1798035396.4822145,
   "73276280edc9": 1797925576.7127478,
   "73279d5ef0f0": 1797833918.7927642,
   "732d7431ed6c": 1797854477.6581342,
@@ -10075,6 +10158,7 @@
   "74f31186ecda": 1797528665.7108533,
   "750bfea193ba": 1797472848.5779824,
   "751e76db212c": 1797570047.2745514,
+  "753905674b33": 1798035396.4822145,
   "757052a059fb": 1797691560.5939178,
   "75ed33d5a65d": 1797559244.6394837,
   "75ed65c4b0c9": 1797838289.6003582,
@@ -10128,6 +10212,7 @@
   "7ebff53403e1": 1797517330.5849297,
   "7ec5b163823a": 1797434161.4282923,
   "7ecf5da78e59": 1798011990.6034195,
+  "7f025c2f75b3": 1798035396.4822145,
   "7f2fd8ffb32e": 1797434161.4282923,
   "7f387d6e9eda": 1797702626.3430827,
   "7f9f649979b0": 1797669068.4469938,
@@ -10158,6 +10243,7 @@
   "84c781c14a73": 1797766269.2344103,
   "84cf04f77508": 1797570047.2745514,
   "851532699446": 1797933684.3860748,
+  "852cb4d3cf96": 1798035396.4822145,
   "855063a6aa2e": 1797929180.338722,
   "8591a6ef4844": 1798031779.9354417,
   "859654caa6fd": 1797591670.8165863,
@@ -10404,6 +10490,7 @@
   "ad2a4ac77216": 1797849970.4606564,
   "ad390aec0c27": 1797842100.2456424,
   "ad3dcd284a17": 1797917477.6595461,
+  "ad687fa14ecc": 1798035396.4822145,
   "ad7456995b9d": 1797833918.7927642,
   "ad796e939f92": 1797784268.9841056,
   "ada2aca8144d": 1797506462.2404811,
@@ -10530,11 +10617,13 @@
   "c1f6f38365ad": 1797953490.5691142,
   "c227c4a17ea3": 1797854477.6581342,
   "c261d9a62f01": 1797506462.2404811,
+  "c28d08af9113": 1798035396.4822145,
   "c29b679e2e38": 1797702626.3430827,
   "c302f7c54e12": 1797933684.3860748,
   "c379672c8ceb": 1797938360.8200164,
   "c3a48f4130b6": 1797849970.4606564,
   "c3b60b14570d": 1798031779.9354417,
+  "c3c7509210de": 1798035396.4822145,
   "c3c854e04bd1": 1797858967.4230754,
   "c3d56b8f5437": 1797838289.6003582,
   "c3f63a7b33e7": 1798003885.837356,
@@ -10604,6 +10693,7 @@
   "cd547680dfdb": 1797580872.5272415,
   "cda6b94e28fe": 1797846362.3408296,
   "cdc02f8093a7": 1797591670.8165863,
+  "ce59dfa34f24": 1798035396.4822145,
   "ce6f13b4f379": 1797517330.5849297,
   "ce8cec8ce4a6": 1797657383.6081522,
   "cea5739c0256": 1798027295.1949189,
@@ -10615,6 +10705,7 @@
   "cfbcc8b6d71b": 1797858967.4230754,
   "d013e7a05fec": 1797591670.8165863,
   "d037a091d4a8": 1797472848.5779824,
+  "d03b9c51c476": 1798035396.4822145,
   "d07faca09ddc": 1797472848.5779824,
   "d0a0b6fe14b5": 1797528665.7108533,
   "d0ab159b2656": 1797867059.555206,
@@ -10827,6 +10918,7 @@
   "f572b2584a62": 1797946272.1220775,
   "f577d17a9e4c": 1797591670.8165863,
   "f599a3e245b7": 1797946272.1220775,
+  "f5f79565c16b": 1798035396.4822145,
   "f6370cdcf196": 1797925576.7127478,
   "f6370ea81458": 1797506462.2404811,
   "f667bb023b2f": 1797863460.950482,
@@ -11734,6 +11826,10 @@
   [
    1798031745,
    1824
+  ],
+  [
+   1798035353,
+   1834
   ]
  ],
  "views_last": {
@@ -11759,11 +11855,12 @@
   "118": 10,
   "119": 10,
   "120": 9,
-  "121": 10,
+  "121": 11,
   "122": 9,
   "123": 10,
-  "124": 8,
-  "125": 1,
+  "124": 9,
+  "125": 5,
+  "126": 4,
   "13": 18,
   "14": 22,
   "16": 21,
