@@ -382,7 +382,7 @@
   },
   "week": {
    "curious": 4,
-   "energy": 1,
+   "energy": 2,
    "law": 2,
    "money": 4,
    "people": 3,
@@ -511,7 +511,7 @@
    "ig_posts": 6,
    "left": 5,
    "members": 90,
-   "published": 11,
+   "published": 12,
    "src_left": {
     "добавлены админом": 5
    },
@@ -1490,21 +1490,28 @@
    "title": "🏫 Зимние каникулы в школах продлили до 4 недель"
   },
   "565a653ca11f": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 450,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 459,
+   "channel_msg_id": 127,
    "cover": [
     "QUYOSH TARIFI O'ZGARADI",
     "ТАРИФ НА СОЛНЦЕ МЕНЯЮТ"
    ],
    "created": 1798023697.9427028,
    "id": "565a653ca11f",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798036248,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "Close-up of a modern house rooftop in Tashkent covered with solar panels under bright sun, with a small electricity meter and a coin stack glowing next to it. Warm golden light, clear sky, autumn feel, main objects in the upper two thirds of the frame. No text, no letters, no logos, no real people.",
    "link": "https://www.spot.uz/ru/2026/12/23/solar-tariff/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAcJrK6oSSmODHdPwXkKvkEi3kfV6OQACGChrG5uDYEnelrQ6vK8AAbQBAAMCAAN5AAM9BA",
    "publish_at": 1798035893.0238767,
+   "published": 1798036248.2785695,
    "ru_text": "Государство покупает у людей излишки энергии с панелей по 1000 сумов за кВт·ч. Тариф будут менять постепенно, с учётом сезона и работы энергосистемы. Об отмене речи не было.",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>☀️ Quyosh panellari uchun 1000 so'mlik tarif o'zgarishi mumkin</b>\nDavlat aholidan ortiqcha elektrni kVt/soatiga 1000 so'mdan sotib oladi. Tarif bosqichma-bosqich, mavsum va tizim ishiga qarab o'zgarishi mumkin. Bekor qilish haqida gap bo'lmadi.\n\n🇷🇺 <b>☀️ Тариф 1000 сумов за солнечный свет могут изменить</b>\nГосударство покупает у людей излишки энергии с панелей по 1000 сумов за кВт·ч. Тариф будут менять постепенно, с учётом сезона и работы энергосистемы. Об отмене речи не было.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/23/solar-tariff/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "☀️ Тариф 1000 сумов за солнечный свет могут изменить",
    "topic": "energy"
@@ -3786,16 +3793,6 @@
  ],
  "events": [
   {
-   "agent": "publisher",
-   "text": "поставил в очередь на 16:54: 🎄 Ташкентские автобусы нарядились к Новому году",
-   "ts": 1797848687
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 17:39: 🥊 Жалолов вызвал на бой олимпийского чемпиона из Франции",
-   "ts": 1797848688
-  },
-  {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 17",
    "ts": 1797849962
@@ -5284,6 +5281,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚕 Таксист из Андижана выжил после 7 ударов ножом",
    "ts": 1798035416
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ☀️ Тариф 1000 сумов за солнечный свет могут изменить",
+   "ts": 1798036248
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — ☀️ Тариф 1000 сумов за солнечный свет могут изменить",
+   "ts": 1798036248
   }
  ],
  "goals": {
@@ -7186,6 +7193,15 @@
    "title": "💡 Фонари сэкономят 36 млн кВт·ч в год",
    "topic": "places",
    "ts": 1798033552.3976412
+  },
+  {
+   "id": "565a653ca11f",
+   "msg_id": 127,
+   "rubric": null,
+   "score": 8,
+   "title": "☀️ Тариф 1000 сумов за солнечный свет могут изменить",
+   "topic": "energy",
+   "ts": 1798036248.2785707
   }
  ],
  "posts_stats": {
