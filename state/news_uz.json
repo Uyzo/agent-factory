@@ -502,9 +502,11 @@
    "views": 129
   },
   "2026-12-23": {
+   "community_tips": 1,
    "drafts": 6,
    "expired": 3,
    "members": 95,
+   "published": 1,
    "views": 6
   }
  },
@@ -557,9 +559,10 @@
    "image_prompt": "A close-up of a taxi driver's hand holding a fuel nozzle refueling a yellow car at a gas station, with a smartphone on the dashboard showing a glowing green coin and checkmark icon without any text. Tashkent street with modern buildings in the background, bright daytime light, early winter. The main subject sits in the upper two thirds of the frame, leaving the bottom area calm for a caption.",
    "link": "https://kun.uz/news/2026/12/23/taksichilar-va-kurerlarga-benzin-va-propan-xarajatining-12-foizi-qaytarib-beriladi-66076",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAa9rK1y-lOtaSCMk_-7Inva8fpteBgACOCtrG5uDWElNJ8I9-ZJQ1QEAAwIAA3kAAz0E",
+   "publish_at": 1798015010.0488935,
    "ru_text": "Официальным таксистам и курьерам вернут 12% НДС, уплаченный за бензин и пропан. Деньги придут на электронный кошелёк в приложении «Солиқ».",
    "score": 9,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>⛽️ Taksi va kuryerlarga benzin QQSi qaytariladi</b>\nRasmiy ishlayotgan taksichi va kuryerlarga benzin va propan uchun to'langan 12 foizlik QQS qaytariladi. Pul Soliq ilovasidagi elektron hamyonga tushadi.\n\n🇷🇺 <b>⛽️ Таксистам и курьерам вернут 12% за бензин</b>\nОфициальным таксистам и курьерам вернут 12% НДС, уплаченный за бензин и пропан. Деньги придут на электронный кошелёк в приложении «Солиқ».\n\n🔗 <a href=\"https://kun.uz/news/2026/12/23/taksichilar-va-kurerlarga-benzin-va-propan-xarajatining-12-foizi-qaytarib-beriladi-66076\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "⛽️ Таксистам и курьерам вернут 12% за бензин",
    "topic": "money"
@@ -957,10 +960,11 @@
    "image_prompt": "A close-up of a road bridge under repair on a highway in Uzbekistan, with orange traffic cones, a barrier and a detour road running beside it, a few cars slowly driving along the bypass. Workers in reflective vests stand on the bridge in the upper two thirds of the frame. Cold overcast winter daylight, flat steppe landscape of Tashkent region in the background. No text, no letters, no logos.",
    "link": "https://nuz.uz/2026/12/22/na-trasse-iz-syrdari-v-tashkent-ogranichili-dvizhenie-iz-za-remonta-mosta/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAaxrKzmI8AoQJuzPN86SNurrQg98lAACBShrG5uDWEmdK3jLi-1slAEAAwIAA3kAAz0E",
+   "publish_at": 1798006910.0488935,
    "ru_text": "Машины из Сырдарьи в сторону Ташкента пускают в объезд рядом с мостом на 863-м км. Ремонт начался 22 декабря, на участке возможны пробки.",
    "rubric": "Регионы",
    "score": 9,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🚧 Chinoz tumanida M-39 yo'lida ko'prik ta'mirlanmoqda</b>\nSirdaryodan Toshkentga ketayotgan transport 863-kilometrdagi ko'prik yonidan aylanma yo'l orqali yuradi. 22-dekabrdan ta'mir boshlangan, tirbandlik bo'lishi mumkin.\n\n🇷🇺 <b>🚧 В Чиназском районе ремонтируют мост на трассе М-39</b>\nМашины из Сырдарьи в сторону Ташкента пускают в объезд рядом с мостом на 863-м км. Ремонт начался 22 декабря, на участке возможны пробки.\n\n🔗 <a href=\"https://nuz.uz/2026/12/22/na-trasse-iz-syrdari-v-tashkent-ogranichili-dvizhenie-iz-za-remonta-mosta/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🚧 В Чиназском районе ремонтируют мост на трассе М-39",
    "topic": null
@@ -1998,9 +2002,10 @@
    "image_prompt": "A happy young father in a cozy Tashkent apartment gently holding a sleeping newborn baby close-up, with a smiling mother resting softly in the background. Warm morning sunlight comes through the window, a small crib and baby blankets nearby. The main subject sits in the upper two thirds of the frame, with empty calm space at the bottom. No text, no letters, no logos.",
    "link": "https://daryo.uz/ru/2026/12/23/v-uzbekistane-ottsam-pri-rojdenii-rebyonka-predostavyat-pyat-dney-otpuska/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAa5rK0s4gK_yi9yqgnWhWeBH60YPbQAC4ShrG5uDWEnj5Chl9h90IwEAAwIAA3kAAz0E",
+   "publish_at": 1798012310.0488935,
    "ru_text": "Сенат одобрил закон о трудовых правах. Если в семье родился малыш, папа сможет взять 5 дней отпуска, а средняя зарплата за это время сохранится.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>👶 Otalarga farzand tug'ilganda 5 kun ta'til beriladi</b>\nSenat mehnat huquqlarini mustahkamlovchi qonunni ma'qulladi. Unga ko'ra, farzandli bo'lgan otalar o'rtacha oylik saqlanib, 5 kunlik ta'tilga chiqadi.\n\n🇷🇺 <b>👶 Отцам дадут 5 дней отпуска при рождении ребёнка</b>\nСенат одобрил закон о трудовых правах. Если в семье родился малыш, папа сможет взять 5 дней отпуска, а средняя зарплата за это время сохранится.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/23/v-uzbekistane-ottsam-pri-rojdenii-rebyonka-predostavyat-pyat-dney-otpuska/\">Daryo</a>\n📲 @uz_life_today",
    "title": "👶 Отцам дадут 5 дней отпуска при рождении ребёнка",
    "topic": "law"
@@ -2093,9 +2098,10 @@
    "image_prompt": "A festive pedestrian street in Tashkent in winter, with a red and white road barrier in the foreground and glowing New Year garlands and a decorated fir tree behind it. Cozy evening scene with soft snow falling and warm lights from cafes. Main subject in the upper two thirds of the frame, no text, no letters, no logos, no recognizable people.",
    "link": "https://podrobno.uz/cat/obchestvo/v-tashkente-na-novogodnie-prazdniki-perekroyut-uchastok-ulitsy-uzbekistan-ovozi/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAbBrK1y_etLffnd5XiV-EMJbjVeSMgACOytrG5uDWEkqektjzASw8QEAAwIAA3kAAz0E",
+   "publish_at": 1798017710.0488935,
    "ru_text": "С 25 декабря по 10 января авто не проедут от улицы Шастри до Шахрисабз: там пройдут новогодние праздники. Маршрут лучше продумать заранее, объезд ждёт.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🚧 «O‘zbekiston ovozi» ko‘chasi 17 kunga yopiladi</b>\n25-dekabrdan 10-yanvargacha Shastri ko‘chasi bilan Shahrisabz ko‘chasi orasida mashinalar o‘tmaydi. Bu yerda bayram tadbirlari bo‘ladi. Yo‘lni oldindan rejalang.\n\n🇷🇺 <b>🚧 «Узбекистан овози» закроют для машин на 17 дней</b>\nС 25 декабря по 10 января авто не проедут от улицы Шастри до Шахрисабз: там пройдут новогодние праздники. Маршрут лучше продумать заранее, объезд ждёт.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-tashkente-na-novogodnie-prazdniki-perekroyut-uchastok-ulitsy-uzbekistan-ovozi/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🚧 «Узбекистан овози» закроют для машин на 17 дней",
    "topic": "transport"
@@ -2391,9 +2397,10 @@
    "image_prompt": "A giant stainless-steel rocket booster being caught upright by two huge mechanical arms of a tall launch tower, close-up in the upper two thirds of the frame. Dusky sky with warm orange sunset glow, a little smoke at the base, dramatic cinematic lighting. No text, no letters, no logos, no people.",
    "link": "https://kun.uz/news/2026/12/23/ilon-maskning-ulkan-raketasi-tarixda-ilk-bor-erga-butun-holda-qaytdi-66037",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAa1rK0s3JBJC-3CjhcOehtZPkFGKsQAC4ChrG5uDWEnNCDEPiLpqZgEAAwIAA3kAAz0E",
+   "publish_at": 1798009610.0488935,
    "ru_text": "SpaceX впервые вернула обе части ракеты Starship целыми. Корабль и ускоритель поймали гигантские механические «руки» башни. Вот это ловкость рук!",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🚀 Starship ikkala qismi ilk bor butun qaytdi</b>\nSpaceX Starship raketasining ham kemasini, ham tezlatkichini Yerga butun holda qaytardi. Ikkalasini ham minoraning mexanik «qo'llari» ushlab oldi. Raketa ham «hap» deb tutilar ekan-ku!\n\n🇷🇺 <b>🚀 Starship впервые вернулся на Землю целиком</b>\nSpaceX впервые вернула обе части ракеты Starship целыми. Корабль и ускоритель поймали гигантские механические «руки» башни. Вот это ловкость рук!\n\n🔗 <a href=\"https://kun.uz/news/2026/12/23/ilon-maskning-ulkan-raketasi-tarixda-ilk-bor-erga-butun-holda-qaytdi-66037\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚀 Starship впервые вернулся на Землю целиком",
    "topic": "tech"
@@ -3422,20 +3429,26 @@
    "title": "☀️ Доброе утро, Узбекистан!"
   },
   "Утро-2026-12-23": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 427,
-   "admin_photo_msg": 426,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 434,
+   "channel_msg_id": 116,
    "cover": [
     "Доброе утро, Узбекистан!"
    ],
    "created": 1797991309.5488353,
    "id": "Утро-2026-12-23",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798004211,
+    "why": "рубрика «Утро»"
+   },
    "image_prompt": "Cozy illustration of a frosty, clear winter morning in Tashkent: bright low sun rising over the city skyline with a blue-tiled dome and minarets, frost-covered bare trees, people in warm coats, hats and scarves walking along a quiet street, steam rising from a cup of hot tea in the foreground, crisp blue sky, soft golden light, warm and friendly mood, no text, no letters, no numbers",
    "link": "#",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAaprKyuORBIm_4_ON7gUkIXxAyWxQgACrydrG5uDWEmG7RonjBxQVAEAAwIAA3kAAz0E",
+   "published": 1798004210.04889,
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n\n🌡 Toshkentda hozir -9,9°, kunduzi -0,3° gacha, kechasi -10,2° gacha. Havo ochiq, yog'ingarchilik kutilmaydi. Issiq kiyining: kurtka, shapka va sharf kerak!\n💵 MB kursi: USD 12 058,04 (▼13,1), EUR 12 900,90 (▼22,46), RUB 146,08 (▲0,69).\n⚡️ Sovuq kunlarda elektr ta'minoti uzilmasligi uchun butun respublika bo'ylab 1 200 ta avariya brigadasi navbatda — <a href=\"https://upl.uz/obshestvo/69234-news.html\">batafsil</a>.\n\nQor-sovuqda ham kayfiyatingiz iliq bo'lsin! 🧣\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n\n🌡 В Ташкенте сейчас -9,9°, днём до -0,3°, ночью до -10,2°. Ясно, осадков не ждём. Одевайтесь потеплее: куртка, шапка и шарф обязательны!\n💵 Курс ЦБ: USD 12 058,04 (▼13,1), EUR 12 900,90 (▼22,46), RUB 146,08 (▲0,69).\n⚡️ Чтобы электроснабжение работало без сбоев в холода, по всей стране на дежурство вышли 1 200 аварийных бригад — <a href=\"https://upl.uz/obshestvo/69234-news.html\">подробнее</a>.\n\nПусть день будет тёплым, даже когда на улице мороз! 🧣\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -3453,46 +3466,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "scorer",
-   "text": "оценил 2, отобрал с учётом микса тем: 0",
-   "ts": 1797818453
-  },
-  {
-   "agent": "writer",
-   "text": "рубрика «Авиация»: ✈️ На каникулы добавили 13 авиарейсов",
-   "ts": 1797818463
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 1, пропустил пустых: 0",
-   "ts": 1797818463
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 1",
-   "ts": 1797818463
-  },
-  {
-   "agent": "writer",
-   "text": "рубрика «Утро» готова",
-   "ts": 1797818487
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ✈️ На каникулы добавили 13 авиарейсов",
-   "ts": 1797818488
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ☀️ Доброе утро, Узбекистан!",
-   "ts": 1797818489
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 1",
-   "ts": 1797822084
-  },
   {
    "agent": "scorer",
    "text": "оценил 1, отобрал с учётом микса тем: 0",
@@ -4952,6 +4925,46 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚧 «Узбекистан овози» закроют для машин на 17 дней",
    "ts": 1798003904
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1798004210
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1798004211
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: рубрика «Утро» — ☀️ Доброе утро, Узбекистан!",
+   "ts": 1798004211
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 11:21: 🚧 В Чиназском районе ремонтируют мост на трассе М-39",
+   "ts": 1798004212
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 12:06: 🚀 Starship впервые вернулся на Землю целиком",
+   "ts": 1798004213
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 12:51: 👶 Отцам дадут 5 дней отпуска при рождении ребёнка",
+   "ts": 1798004214
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 13:36: ⛽️ Таксистам и курьерам вернут 12% за бензин",
+   "ts": 1798004215
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 14:21: 🚧 «Узбекистан овози» закроют для машин на 17 дней",
+   "ts": 1798004216
   }
  ],
  "goals": {
@@ -6030,10 +6043,14 @@
   [
    1798000264,
    95
+  ],
+  [
+   1798004218,
+   95
   ]
  ],
  "metrics": {
-  "last": 1798000263.8096488
+  "last": 1798004217.0637057
  },
  "posts": [
   {
@@ -6714,6 +6731,15 @@
    "title": "💧 Водоснабжение Ташкента расписали до 2045 года",
    "topic": "places",
    "ts": 1797948418.5846016
+  },
+  {
+   "id": "Утро-2026-12-23",
+   "msg_id": 116,
+   "rubric": "Утро",
+   "score": 9,
+   "title": "☀️ Доброе утро, Узбекистан!",
+   "topic": null,
+   "ts": 1798004210.0488935
   }
  ],
  "posts_stats": {
@@ -6811,6 +6837,11 @@
    "date": "2026-12-22T14:06:58",
    "text": "🇺🇿 💧 Toshkent suvi 2045-yilgacha rejalashtirildi Fransiyaning SUEZ kompaniyasi Toshkent su",
    "views": 17
+  },
+  "116": {
+   "date": "2026-12-23T05:36:49",
+   "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -9,9°, kunduzi -0,3° gacha, kechasi -10",
+   "views": 2
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -11105,6 +11136,10 @@
   [
    1798000265,
    1701
+  ],
+  [
+   1798004219,
+   1703
   ]
  ],
  "views_last": {
@@ -11125,6 +11160,7 @@
   "113": 23,
   "114": 20,
   "115": 17,
+  "116": 2,
   "13": 18,
   "14": 22,
   "16": 21,
