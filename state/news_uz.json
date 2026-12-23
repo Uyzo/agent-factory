@@ -385,7 +385,7 @@
    "people": 2,
    "places": 2,
    "sport": 2,
-   "tech": 1,
+   "tech": 2,
    "transport": 1,
    "travel": 2
   }
@@ -508,7 +508,7 @@
    "ig_posts": 1,
    "left": 4,
    "members": 93,
-   "published": 2,
+   "published": 3,
    "src_left": {
     "добавлены админом": 4
    },
@@ -2431,21 +2431,28 @@
    "title": "🚌 Больше 177 тысяч оштрафовали за безбилет в Ташкенте"
   },
   "cd45b76b80b7": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 429,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 441,
+   "channel_msg_id": 118,
    "cover": [
     "STARSHIP BUTUN QAYTDI",
     "STARSHIP ВЕРНУЛСЯ ЦЕЛЫМ"
    ],
    "created": 1797999414.9816427,
    "id": "cd45b76b80b7",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798011041,
+    "why": "обычная новость: оценка 7 < 8, возьму при доборе, если не хватит"
+   },
    "image_prompt": "A giant stainless-steel rocket booster being caught upright by two huge mechanical arms of a tall launch tower, close-up in the upper two thirds of the frame. Dusky sky with warm orange sunset glow, a little smoke at the base, dramatic cinematic lighting. No text, no letters, no logos, no people.",
    "link": "https://kun.uz/news/2026/12/23/ilon-maskning-ulkan-raketasi-tarixda-ilk-bor-erga-butun-holda-qaytdi-66037",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAa1rK0s3JBJC-3CjhcOehtZPkFGKsQAC4ChrG5uDWEnNCDEPiLpqZgEAAwIAA3kAAz0E",
    "publish_at": 1798009610.0488935,
+   "published": 1798011040.9020934,
    "ru_text": "SpaceX впервые вернула обе части ракеты Starship целыми. Корабль и ускоритель поймали гигантские механические «руки» башни. Вот это ловкость рук!",
    "score": 7,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🚀 Starship ikkala qismi ilk bor butun qaytdi</b>\nSpaceX Starship raketasining ham kemasini, ham tezlatkichini Yerga butun holda qaytardi. Ikkalasini ham minoraning mexanik «qo'llari» ushlab oldi. Raketa ham «hap» deb tutilar ekan-ku!\n\n🇷🇺 <b>🚀 Starship впервые вернулся на Землю целиком</b>\nSpaceX впервые вернула обе части ракеты Starship целыми. Корабль и ускоритель поймали гигантские механические «руки» башни. Вот это ловкость рук!\n\n🔗 <a href=\"https://kun.uz/news/2026/12/23/ilon-maskning-ulkan-raketasi-tarixda-ilk-bor-erga-butun-holda-qaytdi-66037\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚀 Starship впервые вернулся на Землю целиком",
    "topic": "tech"
@@ -3536,16 +3543,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "написал постов: 1, пропустил пустых: 0",
-   "ts": 1797825864
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 1",
-   "ts": 1797825864
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 📺 60 лет в эфире: история Галины Мельниковой",
@@ -5035,6 +5032,16 @@
    "agent": "publisher",
    "text": "поставил в очередь на 15:51: ✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
    "ts": 1798009127
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚀 Starship впервые вернулся на Землю целиком",
+   "ts": 1798011041
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: обычная новость: оценка 7 < 8, возьму при доборе, если не хватит — 🚀 Starship впервые вернулся на Землю целиком",
+   "ts": 1798011041
   }
  ],
  "goals": {
@@ -6828,6 +6835,15 @@
    "title": "🚧 В Чиназском районе ремонтируют мост на трассе М-39",
    "topic": null,
    "ts": 1798007476.9153209
+  },
+  {
+   "id": "cd45b76b80b7",
+   "msg_id": 118,
+   "rubric": null,
+   "score": 7,
+   "title": "🚀 Starship впервые вернулся на Землю целиком",
+   "topic": "tech",
+   "ts": 1798011040.9020946
   }
  ],
  "posts_stats": {
