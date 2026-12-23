@@ -544,7 +544,7 @@
    "views": 127
   },
   "2026-12-24": {
-   "expired": 2,
+   "expired": 3,
    "members": 89,
    "views": 24
   }
@@ -2348,7 +2348,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAdNrLAhcqZOf1MpeeLIFX4vNuLFioAACyiVrG8KvYEmeLWc1KBLL0QEAAwIAA3kAAz0E",
    "ru_text": "В Гиждуванском районе в частном доме отравились угарным газом и погибли муж, жена, его мать и 10-летний сын. Дом грели самодельным котлом, идёт расследование.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⚡️ Buxoroda bir oila 4 nafar a'zosi tutun gazidan halok bo'ldi</b>\nBuxoro viloyati Gijduvon tumanida xususiy uyda bir oilaning to'rt a'zosi is gazidan zaharlanib vafot etdi. Uy o'zi yasalgan qozon bilan isitilgan, tergov ketmoqda.\n\n🇷🇺 <b>⚡️ В Бухарской области угарный газ убил 4 человек из одной семьи</b>\nВ Гиждуванском районе в частном доме отравились угарным газом и погибли муж, жена, его мать и 10-летний сын. Дом грели самодельным котлом, идёт расследование.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/23/gas/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "⚡️ В Бухарской области угарный газ убил 4 человек из одной семьи",
    "topic": "incidents"
@@ -3818,11 +3818,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➖ отписка · неизвестно (пришли до учёта)",
-   "ts": 1797861943
-  },
   {
    "agent": "publisher",
    "text": "опубликовал: ✈️ Из Ташкента на Маврикий — прямым рейсом!",
@@ -5317,6 +5312,11 @@
    "agent": "publisher",
    "text": "проверка пробных Reels: Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Ree",
    "ts": 1798067746
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798069547
   }
  ],
  "goals": {
