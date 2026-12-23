@@ -385,7 +385,7 @@
    "law": 2,
    "money": 4,
    "people": 3,
-   "places": 2,
+   "places": 3,
    "sport": 2,
    "tech": 2,
    "transport": 2,
@@ -510,7 +510,7 @@
    "ig_posts": 6,
    "left": 5,
    "members": 90,
-   "published": 10,
+   "published": 11,
    "src_left": {
     "добавлены админом": 5
    },
@@ -1100,21 +1100,28 @@
    "title": "🚌 В Самарканде и Ургенче меняют тарифы на транспорт"
   },
   "2a4e1df9ee36": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 451,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 456,
+   "channel_msg_id": 126,
    "cover": [
     "43 MING CHIROQ ALMASHDI",
     "ЗАМЕНИЛИ 43 ТЫСЯЧИ ФОНАРЕЙ"
    ],
    "created": 1798023699.2078786,
    "id": "2a4e1df9ee36",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798033552,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "A close-up of a modern LED street lamp with a small solar panel on top, glowing softly over an empty evening Tashkent sidewalk while a lone pedestrian approaches and the light brightens. Main object in the upper two thirds of the frame, tree-lined street and city buildings in the soft blurred background. Warm blue-hour twilight in early summer, no text, no letters, no logos.",
    "link": "https://uza.uz/ru/posts/svet-kotoryy-zhdet-proxozhego_963191",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAcNrK6oUyC2QmogUsBRFfVp-ROcnxwACGShrG5uDYEnWW1zIcBNjtAEAAwIAA3kAAz0E",
    "publish_at": 1798033193.0238767,
+   "published": 1798033552.397638,
    "ru_text": "В 2026 году в стране заменят более 97 тысяч фонарей, к июню уже сменили 43 тысячи. Умный свет экономит ток: не горит зря, пока на улице пусто.",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>💡 Ko'cha chiroqlari 36 mln kVt·soat tejaydi</b>\n2026 yilda mamlakatda 97 mingdan ortiq chiroqni almashtirish rejalashtirilgan, iyunga qadar 43 mingtasi almashtirildi. Chiroq endi odam kelganda ham yonadi.\n\n🇷🇺 <b>💡 Фонари сэкономят 36 млн кВт·ч в год</b>\nВ 2026 году в стране заменят более 97 тысяч фонарей, к июню уже сменили 43 тысячи. Умный свет экономит ток: не горит зря, пока на улице пусто.\n\n🔗 <a href=\"https://uza.uz/ru/posts/svet-kotoryy-zhdet-proxozhego_963191\">UzA</a>\n📲 @uz_life_today",
    "title": "💡 Фонари сэкономят 36 млн кВт·ч в год",
    "topic": "places"
@@ -3740,16 +3747,6 @@
  ],
  "events": [
   {
-   "agent": "scorer",
-   "text": "оценил 16, отобрал с учётом микса тем: 2",
-   "ts": 1797846362
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 0",
-   "ts": 1797846378
-  },
-  {
    "agent": "artist",
    "text": "нарисовал иллюстраций: 2",
    "ts": 1797846378
@@ -5238,6 +5235,16 @@
    "agent": "scorer",
    "text": "оценил 17, отобрал с учётом микса тем: 0",
    "ts": 1798031780
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 💡 Фонари сэкономят 36 млн кВт·ч в год",
+   "ts": 1798033552
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 💡 Фонари сэкономят 36 млн кВт·ч в год",
+   "ts": 1798033552
   }
  ],
  "goals": {
@@ -7127,6 +7134,15 @@
    "title": "🏥 Из Германии в Ромитан: 200 кг помощи для врачей",
    "topic": "people",
    "ts": 1798030850.1183195
+  },
+  {
+   "id": "2a4e1df9ee36",
+   "msg_id": 126,
+   "rubric": null,
+   "score": 6,
+   "title": "💡 Фонари сэкономят 36 млн кВт·ч в год",
+   "topic": "places",
+   "ts": 1798033552.3976412
   }
  ],
  "posts_stats": {
