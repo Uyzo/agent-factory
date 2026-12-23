@@ -388,7 +388,7 @@
    "sport": 2,
    "tech": 2,
    "transport": 2,
-   "travel": 3
+   "travel": 4
   }
  },
  "costs": {
@@ -509,7 +509,7 @@
    "ig_posts": 6,
    "left": 5,
    "members": 90,
-   "published": 8,
+   "published": 9,
    "src_left": {
     "добавлены админом": 5
    },
@@ -1110,9 +1110,10 @@
    "image_prompt": "A close-up of a modern LED street lamp with a small solar panel on top, glowing softly over an empty evening Tashkent sidewalk while a lone pedestrian approaches and the light brightens. Main object in the upper two thirds of the frame, tree-lined street and city buildings in the soft blurred background. Warm blue-hour twilight in early summer, no text, no letters, no logos.",
    "link": "https://uza.uz/ru/posts/svet-kotoryy-zhdet-proxozhego_963191",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAcNrK6oUyC2QmogUsBRFfVp-ROcnxwACGShrG5uDYEnWW1zIcBNjtAEAAwIAA3kAAz0E",
+   "publish_at": 1798033193.0238767,
    "ru_text": "В 2026 году в стране заменят более 97 тысяч фонарей, к июню уже сменили 43 тысячи. Умный свет экономит ток: не горит зря, пока на улице пусто.",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>💡 Ko'cha chiroqlari 36 mln kVt·soat tejaydi</b>\n2026 yilda mamlakatda 97 mingdan ortiq chiroqni almashtirish rejalashtirilgan, iyunga qadar 43 mingtasi almashtirildi. Chiroq endi odam kelganda ham yonadi.\n\n🇷🇺 <b>💡 Фонари сэкономят 36 млн кВт·ч в год</b>\nВ 2026 году в стране заменят более 97 тысяч фонарей, к июню уже сменили 43 тысячи. Умный свет экономит ток: не горит зря, пока на улице пусто.\n\n🔗 <a href=\"https://uza.uz/ru/posts/svet-kotoryy-zhdet-proxozhego_963191\">UzA</a>\n📲 @uz_life_today",
    "title": "💡 Фонари сэкономят 36 млн кВт·ч в год",
    "topic": "places"
@@ -1472,9 +1473,10 @@
    "image_prompt": "Close-up of a modern house rooftop in Tashkent covered with solar panels under bright sun, with a small electricity meter and a coin stack glowing next to it. Warm golden light, clear sky, autumn feel, main objects in the upper two thirds of the frame. No text, no letters, no logos, no real people.",
    "link": "https://www.spot.uz/ru/2026/12/23/solar-tariff/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAcJrK6oSSmODHdPwXkKvkEi3kfV6OQACGChrG5uDYEnelrQ6vK8AAbQBAAMCAAN5AAM9BA",
+   "publish_at": 1798035893.0238767,
    "ru_text": "Государство покупает у людей излишки энергии с панелей по 1000 сумов за кВт·ч. Тариф будут менять постепенно, с учётом сезона и работы энергосистемы. Об отмене речи не было.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>☀️ Quyosh panellari uchun 1000 so'mlik tarif o'zgarishi mumkin</b>\nDavlat aholidan ortiqcha elektrni kVt/soatiga 1000 so'mdan sotib oladi. Tarif bosqichma-bosqich, mavsum va tizim ishiga qarab o'zgarishi mumkin. Bekor qilish haqida gap bo'lmadi.\n\n🇷🇺 <b>☀️ Тариф 1000 сумов за солнечный свет могут изменить</b>\nГосударство покупает у людей излишки энергии с панелей по 1000 сумов за кВт·ч. Тариф будут менять постепенно, с учётом сезона и работы энергосистемы. Об отмене речи не было.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/23/solar-tariff/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "☀️ Тариф 1000 сумов за солнечный свет могут изменить",
    "topic": "energy"
@@ -3122,20 +3124,27 @@
    "topic": "travel"
   },
   "efd2ed0a21ff": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 453,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 454,
+   "channel_msg_id": 124,
    "cover": [
     "YANGI VIZA MARKAZI",
     "НОВЫЙ ВИЗОВЫЙ ЦЕНТР"
    ],
    "created": 1798027314.9843142,
    "id": "efd2ed0a21ff",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798027793,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "A close-up of a traveler's hands holding a passport with a visa application folder, in front of a bright modern visa service office counter in Tashkent. A world map and a small airplane model sit on the counter, with a friendly clerk blurred in the background. Soft daylight, winter mood, main objects in the upper two thirds of the frame, no text, no letters, no logos.",
    "link": "https://www.gazeta.uz/ru/2026/12/23/vfs-global/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAcVrK7gzAAElnT2qOpPCA7AT-qjHBZcAAoUoaxubg2BJIylR4gPKr7EBAAMCAAN5AAM9BA",
+   "published": 1798027793.0238738,
    "ru_text": "В январе 2027 года в центре Intil в Учтепинском районе начнёт работу филиал VFS Global. Там будут принимать документы на рабочие визы. Очередей станет меньше?",
    "score": 6,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🛂 Toshkentda yangi VFS Global filiali ochiladi</b>\n2027-yil yanvarda Uchtepa tumanidagi Intil markazida VFS Global filiali ishga tushadi. Ish vizasiga hujjat topshirish uchun endi navbat bir oz yengillashadimi?\n\n🇷🇺 <b>🛂 В Ташкенте откроют новый визовый центр VFS</b>\nВ январе 2027 года в центре Intil в Учтепинском районе начнёт работу филиал VFS Global. Там будут принимать документы на рабочие визы. Очередей станет меньше?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/23/vfs-global/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🛂 В Ташкенте откроют новый визовый центр VFS",
    "topic": "travel"
@@ -3296,9 +3305,10 @@
    "image_prompt": "A large open cardboard box close-up filled with medical supplies: bandages, orthopedic braces, sterile suture packs and folded soft blankets, placed next to an airplane suitcase cart at a bright airport. In the background a small silhouette of an airplane wing through a window, with warm soft daylight. Main subject in the upper two thirds of the frame, clean uncluttered composition, no text, no letters, no logos, no recognizable people.",
    "link": "https://podrobno.uz/cat/obchestvo/uzbekskiy-vrach-iz-germanii-otpravil-v-bukharskuyu-oblast-meditsinskuyu-pomoshch-na-7-tysyach-evro/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAcRrK7gyHa84ZtC7-xwRNTEZk3lP6wAChChrG5uDYEltaIXfJMfu9AEAAwIAA3kAAz0E",
+   "publish_at": 1798030493.0238767,
    "ru_text": "Узбекский врач Ойбек Хокимов из Германии отправил в Ромитанский район медтехнику и расходники на 7 тысяч евро. Груз получат больницы и детский интернат. Вот это посылочка!",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🏥 Germaniyadan Romitanga 200 kg tibbiy yordam</b>\nGermaniyada ishlovchi o'zbek shifokori Oybek Hokimov Romitan tumaniga 7 ming yevrolik tibbiy uskuna va materiallar yubordi. Yuk shifoxonalar va bolalar internatiga boradi. Yurakdan yurakka, Frankfurtdan Romitanga!\n\n🇷🇺 <b>🏥 Из Германии в Ромитан: 200 кг помощи для врачей</b>\nУзбекский врач Ойбек Хокимов из Германии отправил в Ромитанский район медтехнику и расходники на 7 тысяч евро. Груз получат больницы и детский интернат. Вот это посылочка!\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/uzbekskiy-vrach-iz-germanii-otpravil-v-bukharskuyu-oblast-meditsinskuyu-pomoshch-na-7-tysyach-evro/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🏥 Из Германии в Ромитан: 200 кг помощи для врачей",
    "topic": "people"
@@ -3721,31 +3731,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): 🪨 Метеорит в 60 тонн упал, а кратера нет",
-   "ts": 1797842082
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 21",
-   "ts": 1797842091
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 21, отобрал с учётом микса тем: 2",
-   "ts": 1797842100
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 0",
-   "ts": 1797842116
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1797842116
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🌍 Bloomberg: Узбекистан в списке лучших мест 2027",
@@ -5220,6 +5205,31 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🛂 В Ташкенте откроют новый визовый центр VFS",
    "ts": 1798027316
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🛂 В Ташкенте откроют новый визовый центр VFS",
+   "ts": 1798027793
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🛂 В Ташкенте откроют новый визовый центр VFS",
+   "ts": 1798027793
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 17:54: 🏥 Из Германии в Ромитан: 200 кг помощи для врачей",
+   "ts": 1798027794
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 18:39: 💡 Фонари сэкономят 36 млн кВт·ч в год",
+   "ts": 1798027794
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 19:24: ☀️ Тариф 1000 сумов за солнечный свет могут изменить",
+   "ts": 1798027795
   }
  ],
  "goals": {
@@ -7087,6 +7097,15 @@
    "title": "✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
    "topic": "travel",
    "ts": 1798023363.899772
+  },
+  {
+   "id": "efd2ed0a21ff",
+   "msg_id": 124,
+   "rubric": null,
+   "score": 6,
+   "title": "🛂 В Ташкенте откроют новый визовый центр VFS",
+   "topic": "travel",
+   "ts": 1798027793.0238767
   }
  ],
  "posts_stats": {
