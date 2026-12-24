@@ -547,9 +547,10 @@
    "community_tips": 1,
    "drafts": 3,
    "expired": 3,
+   "ig_posts": 1,
    "members": 89,
-   "published": 1,
-   "views": 24
+   "published": 2,
+   "views": 29
   }
  },
  "drafts": {
@@ -574,12 +575,12 @@
      "voice": "Edge, 19 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3051,
+     "ig_reels_avg_watch_time": 3099,
      "likes": 1,
-     "reach": 31,
+     "reach": 32,
      "saved": 0,
      "shares": 0,
-     "views": 36
+     "views": 38
     },
     "ts": 1798021166.3059797,
     "video_url": "https://uyzo.github.io/agent-factory/img/b61b9667028c2181.mp4"
@@ -2044,22 +2045,42 @@
    "title": "⚡️ Опасные товары будут изыматься за 15 рабочих дней"
   },
   "9624fa11df50": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 468,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 474,
+   "channel_msg_id": 131,
    "cover": [
     "IPOTEKA BADALI 25% QOPLANADI",
     "МЕДИКАМ ВЕРНУТ 25% ВЗНОСА"
    ],
    "created": 1798077690.8436985,
    "id": "9624fa11df50",
+   "ig": {
+    "id": "18123323678094200",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhUYkbfPYA3/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "С первого января медикам вернут двадцать пять процентов первоначального взноса. С первого января две тысячи двадцать седьмого года ежегодно тысяча пятьсот медиков и фармацевтов смогут вернуть двадцать пять процентов первоначального взноса по ипотеке, но не больше двадцати двух миллионов сумов. Врачам, переехавшим в глубинку, дадут по пятьдесят миллионов",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 21 с"
+    },
+    "ts": 1798087845.7051034,
+    "video_url": "https://uyzo.github.io/agent-factory/img/94468bb1d1b177f1.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798087582,
+    "why": "рубрика «Что изменится»"
+   },
    "image_prompt": "A smiling doctor in a white coat holding a small model house and a set of keys in the foreground, in the upper two thirds of the frame. Behind them is a modern Tashkent residential neighborhood with new apartment buildings under bright, warm morning light. Clean, friendly flat illustration style, no text, no letters, no logos, no recognizable real people.",
    "link": "https://nuz.uz/2026/12/22/medrabotnikam-kompensiruyut-25-pervonachalnogo-vznosa-po-ipoteke/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAdRrLHz75uSLJeWpW65xi8u0PIWY0gACdSJrG8KvaElGwbevH32blQEAAwIAA3kAAz0E",
    "publish_at": 1798087563.6224105,
+   "published": 1798087582.204615,
    "ru_text": "С 1 января 2027 года ежегодно 1 500 медиков и фармацевтов смогут вернуть 25% первоначального взноса по ипотеке, но не больше 22 млн сумов. Врачам, переехавшим в глубинку, дадут по 50 млн.",
    "rubric": "Что изменится",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🏥 1 yanvardan shifokorlarga ipoteka boshlang'ich badalining 25% qoplanadi</b>\n2027-yil 1-yanvardan har yili 1 500 tibbiyot va farmatsevtika xodimi ipoteka boshlang'ich badalining 25 foizini, lekin 22 mln so'mgacha qaytarib oladi. Chekka tumanga ko'chgan shifokorga 50 mln so'm beriladi.\n\n🇷🇺 <b>🏥 С 1 января медикам вернут 25% первоначального взноса</b>\nС 1 января 2027 года ежегодно 1 500 медиков и фармацевтов смогут вернуть 25% первоначального взноса по ипотеке, но не больше 22 млн сумов. Врачам, переехавшим в глубинку, дадут по 50 млн.\n\n🔗 <a href=\"https://nuz.uz/2026/12/22/medrabotnikam-kompensiruyut-25-pervonachalnogo-vznosa-po-ipoteke/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🏥 С 1 января медикам вернут 25% первоначального взноса",
    "topic": null
@@ -3830,16 +3851,6 @@
  ],
  "events": [
   {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 2",
-   "ts": 1797904852
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 2, отобрал с учётом микса тем: 1",
-   "ts": 1797904854
-  },
-  {
    "agent": "writer",
    "text": "рубрика «Что изменится»: 📱 У мобильных операторов может появиться тариф-конструктор",
    "ts": 1797904864
@@ -5328,6 +5339,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏆 Хусанов: «Мечта — выиграть все трофеи»",
    "ts": 1798086682
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏥 С 1 января медикам вернут 25% первоначального взноса",
+   "ts": 1798087582
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🏥 С 1 января медикам вернут 25% первоначального взноса",
+   "ts": 1798087846
   }
  ],
  "goals": {
@@ -5607,7 +5628,7 @@
   "nudge_day": "2026-12-23"
  },
  "ig": {
-  "checked": 1798083944.6240811,
+  "checked": 1798087559.8526208,
   "followers": 85,
   "history": {
    "2026-12-15": 81,
@@ -5622,7 +5643,7 @@
    "2026-12-24": 85
   },
   "media": 38,
-  "posts": 37,
+  "posts": 38,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -6496,10 +6517,14 @@
   [
    1798083944,
    89
+  ],
+  [
+   1798087558,
+   89
   ]
  ],
  "metrics": {
-  "last": 1798083943.2028286
+  "last": 1798087557.900096
  },
  "posts": [
   {
@@ -7315,6 +7340,15 @@
    "title": "☀️ Доброе утро, Узбекистан!",
    "topic": null,
    "ts": 1798084863.6224105
+  },
+  {
+   "id": "9624fa11df50",
+   "msg_id": 131,
+   "rubric": "Что изменится",
+   "score": 8,
+   "title": "🏥 С 1 января медикам вернут 25% первоначального взноса",
+   "topic": null,
+   "ts": 1798087582.204618
   }
  ],
  "posts_stats": {
@@ -7406,7 +7440,7 @@
    "date": "2026-12-22T12:42:41",
    "text": "🇺🇿 💰 Hamshira va shifokorlarga oylik ustama: 4 baravargacha 2027-yil 1-yanvardan magistr y",
    "v24": 27,
-   "views": 29
+   "views": 30
   },
   "114": {
    "date": "2026-12-22T13:30:48",
@@ -7438,12 +7472,12 @@
   "119": {
    "date": "2026-12-23T08:00:47",
    "text": "🇺🇿 👶 Otalarga farzand tug'ilganda 5 kun ta'til beriladi Senat mehnat huquqlarini mustahkam",
-   "views": 12
+   "views": 13
   },
   "120": {
    "date": "2026-12-23T08:46:16",
    "text": "🇺🇿 ⛽️ Taksi va kuryerlarga benzin QQSi qaytariladi Rasmiy ishlayotgan taksichi va kuryerla",
-   "views": 10
+   "views": 11
   },
   "121": {
    "date": "2026-12-23T09:30:49",
@@ -7483,18 +7517,23 @@
   "128": {
    "date": "2026-12-23T15:33:48",
    "text": "🇺🇿 🚨 Umra ziyoratchisi libosida 111 mln so'mlik nikotin olib o'tmoqchi bo'ldi Toshkent aer",
-   "views": 10
+   "views": 11
   },
   "129": {
    "date": "2026-12-23T16:31:21",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚧 Chinoz tumanida M-39 trassasidagi ko‘prik ta’mirlanmoqda 🚧 «O‘zbek",
-   "views": 10
+   "views": 11
   },
   "13": {
    "date": "2026-02-25T17:01:46",
    "text": "Привет! Здесь — всё лучшее о Ташкенте 🔥 : ✅ где поесть ✅ куда сходить ✅ скидки ✅ вакансии ",
    "v24": null,
    "views": 18
+  },
+  "130": {
+   "date": "2026-12-24T04:01:03",
+   "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -11°, kunduzi -0,4° gacha, kechasi -11°",
+   "views": 5
   },
   "14": {
    "date": "2026-02-25T18:17:45",
@@ -12030,6 +12069,10 @@
   [
    1798083944,
    1904
+  ],
+  [
+   1798087559,
+   1914
   ]
  ],
  "views_last": {
@@ -12047,14 +12090,14 @@
   "110": 21,
   "111": 23,
   "112": 28,
-  "113": 29,
+  "113": 30,
   "114": 25,
   "115": 22,
   "116": 19,
   "117": 15,
   "118": 13,
-  "119": 12,
-  "120": 10,
+  "119": 13,
+  "120": 11,
   "121": 12,
   "122": 11,
   "123": 12,
@@ -12062,9 +12105,10 @@
   "125": 11,
   "126": 11,
   "127": 10,
-  "128": 10,
-  "129": 10,
+  "128": 11,
+  "129": 11,
   "13": 18,
+  "130": 5,
   "14": 22,
   "16": 21,
   "17": 51,
