@@ -559,7 +559,7 @@
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
-   "views": 94
+   "views": 103
   }
  },
  "drafts": {
@@ -1217,12 +1217,12 @@
      "voice": "Google, 17 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4875,
+     "ig_reels_avg_watch_time": 5007,
      "likes": 3,
-     "reach": 99,
+     "reach": 101,
      "saved": 0,
      "shares": 0,
-     "views": 130
+     "views": 134
     },
     "ts": 1798103986.6268556,
     "video_url": "https://uyzo.github.io/agent-factory/img/b4a60780f652e7c9.mp4"
@@ -1532,12 +1532,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2473,
+     "ig_reels_avg_watch_time": 2594,
      "likes": 0,
      "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 7
+     "views": 9
     },
     "ts": 1798106656.8634906,
     "video_url": "https://uyzo.github.io/agent-factory/img/91196eee2be6f0e4.mp4"
@@ -2429,12 +2429,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5123,
-     "likes": 0,
-     "reach": 30,
+     "ig_reels_avg_watch_time": 5458,
+     "likes": 1,
+     "reach": 35,
      "saved": 0,
      "shares": 0,
-     "views": 34
+     "views": 40
     },
     "ts": 1798098532.898557,
     "video_url": "https://uyzo.github.io/agent-factory/img/89871ac70106d72d.mp4"
@@ -2677,12 +2677,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6352,
+     "ig_reels_avg_watch_time": 6317,
      "likes": 3,
      "reach": 114,
      "saved": 0,
      "shares": 0,
-     "views": 159
+     "views": 160
     },
     "ts": 1797938336.6113243,
     "video_url": "https://uyzo.github.io/agent-factory/img/2a3f9ee92967e205.mp4"
@@ -3292,12 +3292,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3167,
+     "ig_reels_avg_watch_time": 3345,
      "likes": 2,
-     "reach": 36,
+     "reach": 40,
      "saved": 0,
      "shares": 0,
-     "views": 47
+     "views": 54
     },
     "ts": 1798101273.1062415,
     "video_url": "https://uyzo.github.io/agent-factory/img/1b93e15b57535d0a.mp4"
@@ -5799,7 +5799,7 @@
   "nudge_day": "2026-12-24"
  },
  "ig": {
-  "checked": 1798112043.8044715,
+  "checked": 1798116353.6029088,
   "followers": 88,
   "history": {
    "2026-12-15": 81,
@@ -6716,10 +6716,14 @@
   [
    1798112043,
    88
+  ],
+  [
+   1798116352,
+   88
   ]
  ],
  "metrics": {
-  "last": 1798112042.5488727
+  "last": 1798116351.747719
  },
  "posts": [
   {
@@ -7781,6 +7785,7 @@
   "124": {
    "date": "2026-12-23T12:09:52",
    "text": "🇺🇿 🛂 Toshkentda yangi VFS Global filiali ochiladi 2027-yil yanvarda Uchtepa tumanidagi Int",
+   "v24": 13,
    "views": 13
   },
   "125": {
@@ -7847,28 +7852,33 @@
   "136": {
    "date": "2026-12-24T09:15:52",
    "text": "🇺🇿 🚌 Toshkent ko'chalariga 500 ta elektrobus chiqishi mumkin Shahar hokimligi Xitoyning BY",
-   "views": 11
+   "views": 12
   },
   "137": {
    "date": "2026-12-24T10:00:51",
    "text": "🇺🇿 🏙 Dubayda 1000 metrlik «uch oyoqli» osmono'par taklif qilindi Rossiyalik arxitektorlar ",
-   "views": 9
+   "views": 10
   },
   "138": {
    "date": "2026-12-24T10:45:56",
    "text": "🇺🇿 🎻 Klassik musiqa uyquni yaxshilashi aniqlandi Xitoy va Niderlandiya olimlari klassik mu",
-   "views": 5
+   "views": 7
   },
   "139": {
    "date": "2026-12-24T11:34:01",
    "text": "🇺🇿 ⛽️ Qozog'iston benzin eksportini ikki barobar kamaytirdi Yanvar-oktyabrda Qozog'istonda",
-   "views": 1
+   "views": 6
   },
   "14": {
    "date": "2026-02-25T18:17:45",
    "text": "✨ “Хочешь начинать день красиво и вкусно? Тогда Socials Minor — то, что нужно! 🥑 ☕ Большой",
    "v24": null,
    "views": 22
+  },
+  "140": {
+   "date": "2026-12-24T12:30:54",
+   "text": "🇺🇿 📅 2027 yilda 9 ta dam olish kuni bor 2027 yilda O'zbekistonda to'qqizta bayram dam olis",
+   "views": 4
   },
   "16": {
    "date": "2026-03-02T18:05:26",
@@ -12494,6 +12504,10 @@
   [
    1798112044,
    2026
+  ],
+  [
+   1798116353,
+   2039
   ]
  ],
  "views_last": {
@@ -12535,11 +12549,12 @@
   "133": 11,
   "134": 10,
   "135": 10,
-  "136": 11,
-  "137": 9,
-  "138": 5,
-  "139": 1,
+  "136": 12,
+  "137": 10,
+  "138": 7,
+  "139": 6,
   "14": 22,
+  "140": 4,
   "16": 21,
   "17": 51,
   "20": 8,
