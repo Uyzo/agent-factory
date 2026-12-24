@@ -3230,12 +3230,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3255,
+     "ig_reels_avg_watch_time": 3231,
      "likes": 2,
-     "reach": 53,
+     "reach": 54,
      "saved": 0,
      "shares": 0,
-     "views": 66
+     "views": 67
     },
     "ts": 1798101273.1062415,
     "video_url": "https://uyzo.github.io/agent-factory/img/1b93e15b57535d0a.mp4"
@@ -3974,11 +3974,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1797942137
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 👶 Отцам дадут 5 дней отпуска при рождении ребёнка",
@@ -5473,6 +5468,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798150557
+  },
+  {
+   "agent": "publisher",
+   "text": "проверка пробных Reels: Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Ree",
+   "ts": 1798154154
   }
  ],
  "goals": {
@@ -5752,7 +5752,7 @@
   "nudge_day": "2026-12-24"
  },
  "ig": {
-  "checked": 1798149656.90667,
+  "checked": 1798154153.2418554,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -5775,11 +5775,11 @@
    "manual": "Instagram: Application does not have permission for this action (код 10)"
   },
   "trial_status": {
-   "checked": 1798067746.1976254,
+   "checked": 1798154154.2308416,
    "error": "Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Reels, error_user_msg Аккаунт Instagram не соответствует требованию к числу подписчиков для создания пробных видео Reels.)",
-   "followers": 85,
+   "followers": 89,
    "ok": false,
-   "retry_at": 1798154146.1976266
+   "retry_at": 1798240554.2308433
   },
   "username": "uz_life_today"
  },
