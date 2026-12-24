@@ -404,7 +404,8 @@
    "money": 17,
    "people": 18,
    "places": 19,
-   "travel": 18
+   "sport": 9,
+   "travel": 13
   },
   "week": {
    "curious": 5,
@@ -550,7 +551,7 @@
    "ig_posts": 2,
    "members": 89,
    "published": 4,
-   "views": 36
+   "views": 42
   }
  },
  "drafts": {
@@ -575,12 +576,12 @@
      "voice": "Edge, 19 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3045,
+     "ig_reels_avg_watch_time": 2952,
      "likes": 1,
-     "reach": 33,
+     "reach": 35,
      "saved": 0,
      "shares": 0,
-     "views": 41
+     "views": 42
     },
     "ts": 1798021166.3059797,
     "video_url": "https://uyzo.github.io/agent-factory/img/b61b9667028c2181.mp4"
@@ -2047,12 +2048,12 @@
      "voice": "Edge, 21 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5983,
+     "ig_reels_avg_watch_time": 4510,
      "likes": 1,
-     "reach": 42,
+     "reach": 98,
      "saved": 0,
      "shares": 2,
-     "views": 89
+     "views": 126
     },
     "ts": 1798087845.7051034,
     "video_url": "https://uyzo.github.io/agent-factory/img/94468bb1d1b177f1.mp4"
@@ -2121,6 +2122,14 @@
      "said": "Из Стамбула вернут домой четыре узбекистанцев. Генконсульство: двадцать четвёртого декабря обратно отправят четыре граждан, причины выясняют",
      "shots": "ИИ-кадры",
      "voice": "Edge, 10 с"
+    },
+    "stats": {
+     "ig_reels_avg_watch_time": 2941,
+     "likes": 1,
+     "reach": 41,
+     "saved": 0,
+     "shares": 0,
+     "views": 86
     },
     "ts": 1798093018.7933855,
     "video_url": "https://uyzo.github.io/agent-factory/img/086e7832e8eebad3.mp4"
@@ -3425,12 +3434,12 @@
      "voice": "Edge, 13 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5914,
+     "ig_reels_avg_watch_time": 5870,
      "likes": 0,
-     "reach": 104,
+     "reach": 105,
      "saved": 0,
      "shares": 0,
-     "views": 130
+     "views": 132
     },
     "ts": 1798023574.5524998,
     "video_url": "https://uyzo.github.io/agent-factory/img/82e2fa65b13a277d.mp4"
@@ -5666,8 +5675,8 @@
   "nudge_day": "2026-12-24"
  },
  "ig": {
-  "checked": 1798092050.4089098,
-  "followers": 85,
+  "checked": 1798095715.1225255,
+  "followers": 86,
   "history": {
    "2026-12-15": 81,
    "2026-12-16": 81,
@@ -5678,9 +5687,9 @@
    "2026-12-21": 83,
    "2026-12-22": 84,
    "2026-12-23": 85,
-   "2026-12-24": 85
+   "2026-12-24": 86
   },
-  "media": 39,
+  "media": 40,
   "posts": 39,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
@@ -6563,10 +6572,14 @@
   [
    1798092049,
    89
+  ],
+  [
+   1798095714,
+   89
   ]
  ],
  "metrics": {
-  "last": 1798092048.8444366
+  "last": 1798095713.2251701
  },
  "posts": [
   {
@@ -7506,7 +7519,7 @@
    "date": "2026-12-22T13:30:48",
    "text": "🇺🇿 🏷 Ko‘mir olgan oilalarga kompensatsiya beriladi Ijtimoiy himoyaga muhtoj oilalar ko‘mir",
    "v24": 24,
-   "views": 25
+   "views": 26
   },
   "115": {
    "date": "2026-12-22T14:06:58",
@@ -7523,6 +7536,7 @@
   "117": {
    "date": "2026-12-23T06:31:16",
    "text": "🇺🇿 🚧 Chinoz tumanida M-39 yo'lida ko'prik ta'mirlanmoqda Sirdaryodan Toshkentga ketayotgan",
+   "v24": 15,
    "views": 15
   },
   "118": {
@@ -7538,12 +7552,12 @@
   "120": {
    "date": "2026-12-23T08:46:16",
    "text": "🇺🇿 ⛽️ Taksi va kuryerlarga benzin QQSi qaytariladi Rasmiy ishlayotgan taksichi va kuryerla",
-   "views": 11
+   "views": 12
   },
   "121": {
    "date": "2026-12-23T09:30:49",
    "text": "🇺🇿 🚧 «O‘zbekiston ovozi» ko‘chasi 17 kunga yopiladi 25-dekabrdan 10-yanvargacha Shastri ko",
-   "views": 12
+   "views": 13
   },
   "122": {
    "date": "2026-12-23T10:16:03",
@@ -7599,7 +7613,17 @@
   "131": {
    "date": "2026-12-24T04:46:22",
    "text": "🇺🇿 🏥 1 yanvardan shifokorlarga ipoteka boshlang'ich badalining 25% qoplanadi 2027-yil 1-ya",
+   "views": 10
+  },
+  "132": {
+   "date": "2026-12-24T06:13:50",
+   "text": "🇺🇿 ✈️ Istanbul aeroportida 4 o'zbekistonlik qaytariladi Bosh konsulxona: 24-dekabr kuni 4 ",
    "views": 7
+  },
+  "133": {
+   "date": "2026-12-24T07:00:44",
+   "text": "🇺🇿 🏆 Xusanov: «Orzuyim — barcha kuboklarni yutish» Manchester Siti himoyachisi o'tgan mavs",
+   "views": 3
   },
   "14": {
    "date": "2026-02-25T18:17:45",
@@ -12174,6 +12198,10 @@
   [
    1798092050,
    1928
+  ],
+  [
+   1798095715,
+   1944
   ]
  ],
  "views_last": {
@@ -12192,14 +12220,14 @@
   "111": 23,
   "112": 28,
   "113": 30,
-  "114": 25,
+  "114": 26,
   "115": 22,
   "116": 19,
   "117": 15,
   "118": 14,
   "119": 13,
-  "120": 11,
-  "121": 12,
+  "120": 12,
+  "121": 13,
   "122": 11,
   "123": 12,
   "124": 12,
@@ -12210,7 +12238,9 @@
   "129": 11,
   "13": 18,
   "130": 9,
-  "131": 7,
+  "131": 10,
+  "132": 7,
+  "133": 3,
   "14": 22,
   "16": 21,
   "17": 51,
