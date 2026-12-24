@@ -551,7 +551,7 @@
   "2026-12-24": {
    "community_tips": 2,
    "drafts": 12,
-   "expired": 3,
+   "expired": 4,
    "ig_posts": 6,
    "left": 1,
    "members": 88,
@@ -1761,7 +1761,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAeZrLN9te5Vd0c8f-uYZ2JCt-YEI8gACfiNrG8KvaEnNl0uKhJlHHgEAAwIAA3kAAz0E",
    "ru_text": "Когда банк списывает кредит с карты автоматически, на всех картах в сумме должно остаться не меньше 680 тысяч сумов. Рассрочку ограничат 12 месяцами и 110 млн сумов.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>💳 10-yanvardan kartada kamida 680 ming so‘m qoladi</b>\nBank kredit uchun kartadan pulni avtomatik yechganda, kartalarda jami kamida 680 ming so‘m qolishi shart. Muddatli to‘lov esa 12 oy va 110 mln so‘mgacha cheklanadi.\n\n🇷🇺 <b>💳 С 10 января на карте оставят минимум 680 тыс. сумов</b>\nКогда банк списывает кредит с карты автоматически, на всех картах в сумме должно остаться не меньше 680 тысяч сумов. Рассрочку ограничат 12 месяцами и 110 млн сумов.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/24/2027-yil-1-yanvardan-ozbekistonda-nimalar-ozgaradi-65267\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "💳 С 10 января на карте оставят минимум 680 тыс. сумов",
    "topic": "money"
@@ -4026,11 +4026,6 @@
    "ts": 1797942101
   },
   {
-   "agent": "analyst",
-   "text": "➕ подписчик добавлен админом",
-   "ts": 1797942101
-  },
-  {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 22",
    "ts": 1797942111
@@ -5479,6 +5474,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🌙 Главное за день",
    "ts": 1798124504
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798125360
   }
  ],
  "goals": {
