@@ -589,7 +589,7 @@
    "views": 107
   },
   "2026-12-25": {
-   "expired": 2,
+   "expired": 3,
    "members": 88
   }
  },
@@ -2417,7 +2417,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAfNrLUH7Bn8PTNar2aXhq57A-gGs8gACuCNrG8KvcEmWg67WV4k7hwEAAwIAA3kAAz0E",
    "ru_text": "По данным World Chess, Жавохир Синдаров стал самым богатым шахматистом года: $2 039 061. Больше всего принесла победа в матче за звание чемпиона мира. Вот это ход!",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>♟ Sindarov yil davomida 2 mln dollardan oshiq topdi</b>\nWorld Chess ma'lumotiga ko'ra, Javohir Sindarov yilning eng daromadli shaxmatchisi bo'ldi: 2 039 061 dollar. Jahon chempionligi bahsidagi g'alaba asosiy hissani qo'shdi. Mana bu yurish!\n\n🇷🇺 <b>♟ Синдаров за год заработал больше $2 млн</b>\nПо данным World Chess, Жавохир Синдаров стал самым богатым шахматистом года: $2 039 061. Больше всего принесла победа в матче за звание чемпиона мира. Вот это ход!\n\n🔗 <a href=\"https://kun.uz/news/2026/12/24/javohir-sindarov-yilning-eng-serdaromad-shaxmatchisi-boldi-66338\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "♟ Синдаров за год заработал больше $2 млн",
    "topic": "sport"
@@ -3975,11 +3975,6 @@
  ],
  "events": [
   {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 0",
-   "ts": 1797942137
-  },
-  {
    "agent": "artist",
    "text": "нарисовал иллюстраций: 2",
    "ts": 1797942137
@@ -5473,6 +5468,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798146953
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798150557
   }
  ],
  "goals": {
