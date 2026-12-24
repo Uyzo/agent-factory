@@ -550,7 +550,7 @@
    "ig_posts": 1,
    "members": 89,
    "published": 2,
-   "views": 29
+   "views": 36
   }
  },
  "drafts": {
@@ -575,12 +575,12 @@
      "voice": "Edge, 19 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3099,
+     "ig_reels_avg_watch_time": 3045,
      "likes": 1,
-     "reach": 32,
+     "reach": 33,
      "saved": 0,
      "shares": 0,
-     "views": 38
+     "views": 41
     },
     "ts": 1798021166.3059797,
     "video_url": "https://uyzo.github.io/agent-factory/img/b61b9667028c2181.mp4"
@@ -2026,6 +2026,14 @@
      "shots": "ИИ-кадры",
      "voice": "Edge, 21 с"
     },
+    "stats": {
+     "ig_reels_avg_watch_time": 5983,
+     "likes": 1,
+     "reach": 42,
+     "saved": 0,
+     "shares": 2,
+     "views": 89
+    },
     "ts": 1798087845.7051034,
     "video_url": "https://uyzo.github.io/agent-factory/img/94468bb1d1b177f1.mp4"
    },
@@ -3353,7 +3361,7 @@
      "reach": 104,
      "saved": 0,
      "shares": 0,
-     "views": 129
+     "views": 130
     },
     "ts": 1798023574.5524998,
     "video_url": "https://uyzo.github.io/agent-factory/img/82e2fa65b13a277d.mp4"
@@ -3811,11 +3819,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ☀️ Доброе утро, Узбекистан!",
-   "ts": 1797904888
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 3",
@@ -5310,6 +5313,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🔬 В Китае запустили «супермикроскоп» ярче Солнца в трлн раз",
    "ts": 1798090272
+  },
+  {
+   "agent": "growth",
+   "text": "напомнил о задачах: не отправлено 10, молчат 4",
+   "ts": 1798092071
   }
  ],
  "goals": {
@@ -5586,10 +5594,10 @@
    "45": "Tashkent_SkyNews",
    "47": "Tashkent_SkyNews"
   },
-  "nudge_day": "2026-12-23"
+  "nudge_day": "2026-12-24"
  },
  "ig": {
-  "checked": 1798087559.8526208,
+  "checked": 1798092050.4089098,
   "followers": 85,
   "history": {
    "2026-12-15": 81,
@@ -5603,7 +5611,7 @@
    "2026-12-23": 85,
    "2026-12-24": 85
   },
-  "media": 38,
+  "media": 39,
   "posts": 38,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
@@ -6482,10 +6490,14 @@
   [
    1798087558,
    89
+  ],
+  [
+   1798092049,
+   89
   ]
  ],
  "metrics": {
-  "last": 1798087557.900096
+  "last": 1798092048.8444366
  },
  "posts": [
   {
@@ -7418,6 +7430,7 @@
   "116": {
    "date": "2026-12-23T05:36:49",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -9,9°, kunduzi -0,3° gacha, kechasi -10",
+   "v24": 19,
    "views": 19
   },
   "117": {
@@ -7428,7 +7441,7 @@
   "118": {
    "date": "2026-12-23T07:30:40",
    "text": "🇺🇿 🚀 Starship ikkala qismi ilk bor butun qaytdi SpaceX Starship raketasining ham kemasini,",
-   "views": 13
+   "views": 14
   },
   "119": {
    "date": "2026-12-23T08:00:47",
@@ -7458,12 +7471,12 @@
   "124": {
    "date": "2026-12-23T12:09:52",
    "text": "🇺🇿 🛂 Toshkentda yangi VFS Global filiali ochiladi 2027-yil yanvarda Uchtepa tumanidagi Int",
-   "views": 11
+   "views": 12
   },
   "125": {
    "date": "2026-12-23T13:00:49",
    "text": "🇺🇿 🏥 Germaniyadan Romitanga 200 kg tibbiy yordam Germaniyada ishlovchi o'zbek shifokori Oy",
-   "views": 11
+   "views": 12
   },
   "126": {
    "date": "2026-12-23T13:45:52",
@@ -7494,7 +7507,12 @@
   "130": {
    "date": "2026-12-24T04:01:03",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -11°, kunduzi -0,4° gacha, kechasi -11°",
-   "views": 5
+   "views": 9
+  },
+  "131": {
+   "date": "2026-12-24T04:46:22",
+   "text": "🇺🇿 🏥 1 yanvardan shifokorlarga ipoteka boshlang'ich badalining 25% qoplanadi 2027-yil 1-ya",
+   "views": 7
   },
   "14": {
    "date": "2026-02-25T18:17:45",
@@ -12036,6 +12054,10 @@
   [
    1798087559,
    1914
+  ],
+  [
+   1798092050,
+   1928
   ]
  ],
  "views_last": {
@@ -12058,20 +12080,21 @@
   "115": 22,
   "116": 19,
   "117": 15,
-  "118": 13,
+  "118": 14,
   "119": 13,
   "120": 11,
   "121": 12,
   "122": 11,
   "123": 12,
-  "124": 11,
-  "125": 11,
+  "124": 12,
+  "125": 12,
   "126": 11,
   "127": 10,
   "128": 11,
   "129": 11,
   "13": 18,
-  "130": 5,
+  "130": 9,
+  "131": 7,
   "14": 22,
   "16": 21,
   "17": 51,
