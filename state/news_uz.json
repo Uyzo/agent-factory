@@ -400,14 +400,14 @@
  "channel_id": "-1002557441427",
  "content_mix": {
   "perf": {
-   "curious": 12,
+   "curious": 13,
    "money": 14,
    "people": 18,
    "places": 19,
-   "sport": 9,
+   "sport": 11,
    "tech": 15,
    "transport": 14,
-   "travel": 14
+   "travel": 16
   },
   "week": {
    "curious": 6,
@@ -552,12 +552,12 @@
    "expired": 3,
    "ig_posts": 6,
    "left": 1,
-   "members": 89,
+   "members": 88,
    "published": 8,
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
-   "views": 56
+   "views": 79
   }
  },
  "drafts": {
@@ -582,12 +582,12 @@
      "voice": "Edge, 19 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2842,
+     "ig_reels_avg_watch_time": 2948,
      "likes": 1,
-     "reach": 37,
+     "reach": 39,
      "saved": 0,
      "shares": 0,
-     "views": 45
+     "views": 47
     },
     "ts": 1798021166.3059797,
     "video_url": "https://uyzo.github.io/agent-factory/img/b61b9667028c2181.mp4"
@@ -1215,12 +1215,12 @@
      "voice": "Google, 17 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 0,
-     "likes": 0,
-     "reach": 0,
+     "ig_reels_avg_watch_time": 4104,
+     "likes": 2,
+     "reach": 73,
      "saved": 0,
      "shares": 0,
-     "views": 0
+     "views": 112
     },
     "ts": 1798103986.6268556,
     "video_url": "https://uyzo.github.io/agent-factory/img/b4a60780f652e7c9.mp4"
@@ -1520,6 +1520,14 @@
      "said": "В Дубае предложили башню в тысяча метров на трёх «ногах». Российское бюро KPLN показало проект небоскрёба из трёх наклонных башен высотой тысяча метров. Он выше Бурдж-Халифа на сто семьдесят два метра. Пока это лишь концепция: Бурдж может выдохнуть",
      "shots": "ИИ-кадры",
      "voice": "Edge, 18 с"
+    },
+    "stats": {
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 1
     },
     "ts": 1798106656.8634906,
     "video_url": "https://uyzo.github.io/agent-factory/img/91196eee2be6f0e4.mp4"
@@ -2081,12 +2089,12 @@
      "voice": "Edge, 21 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4513,
+     "ig_reels_avg_watch_time": 4479,
      "likes": 1,
-     "reach": 100,
+     "reach": 101,
      "saved": 0,
      "shares": 2,
-     "views": 132
+     "views": 133
     },
     "ts": 1798087845.7051034,
     "video_url": "https://uyzo.github.io/agent-factory/img/94468bb1d1b177f1.mp4"
@@ -2157,12 +2165,12 @@
      "voice": "Edge, 10 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4120,
+     "ig_reels_avg_watch_time": 4091,
      "likes": 1,
-     "reach": 101,
+     "reach": 102,
      "saved": 0,
      "shares": 0,
-     "views": 125
+     "views": 126
     },
     "ts": 1798093018.7933855,
     "video_url": "https://uyzo.github.io/agent-factory/img/086e7832e8eebad3.mp4"
@@ -2422,12 +2430,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4576,
+     "ig_reels_avg_watch_time": 5123,
      "likes": 0,
-     "reach": 26,
+     "reach": 30,
      "saved": 0,
      "shares": 0,
-     "views": 26
+     "views": 31
     },
     "ts": 1798098532.898557,
     "video_url": "https://uyzo.github.io/agent-factory/img/89871ac70106d72d.mp4"
@@ -3285,12 +3293,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 1237,
-     "likes": 0,
-     "reach": 14,
+     "ig_reels_avg_watch_time": 2464,
+     "likes": 1,
+     "reach": 29,
      "saved": 0,
      "shares": 0,
-     "views": 26
+     "views": 40
     },
     "ts": 1798101273.1062415,
     "video_url": "https://uyzo.github.io/agent-factory/img/1b93e15b57535d0a.mp4"
@@ -5509,12 +5517,12 @@
  ],
  "goals": {
   "days_left": 96,
-  "err_now": 18,
+  "err_now": 17,
   "err_pct": 35,
   "need_per_day": 9.4,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 89,
+  "subscribers_now": 88,
   "subscribers_target": 1000,
   "views_per_post": 31
  },
@@ -5784,8 +5792,8 @@
   "nudge_day": "2026-12-24"
  },
  "ig": {
-  "checked": 1798104413.4791684,
-  "followers": 86,
+  "checked": 1798108252.0492423,
+  "followers": 88,
   "history": {
    "2026-12-15": 81,
    "2026-12-16": 81,
@@ -5796,9 +5804,9 @@
    "2026-12-21": 83,
    "2026-12-22": 84,
    "2026-12-23": 85,
-   "2026-12-24": 86
+   "2026-12-24": 88
   },
-  "media": 43,
+  "media": 44,
   "posts": 43,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
@@ -6693,10 +6701,14 @@
   [
    1798104412,
    89
+  ],
+  [
+   1798108251,
+   88
   ]
  ],
  "metrics": {
-  "last": 1798104411.0308325
+  "last": 1798108250.175189
  },
  "posts": [
   {
@@ -7696,7 +7708,7 @@
    "date": "2026-12-23T07:30:40",
    "text": "🇺🇿 🚀 Starship ikkala qismi ilk bor butun qaytdi SpaceX Starship raketasining ham kemasini,",
    "v24": 14,
-   "views": 15
+   "views": 16
   },
   "119": {
    "date": "2026-12-23T08:00:47",
@@ -7708,27 +7720,29 @@
    "date": "2026-12-23T08:46:16",
    "text": "🇺🇿 ⛽️ Taksi va kuryerlarga benzin QQSi qaytariladi Rasmiy ishlayotgan taksichi va kuryerla",
    "v24": 12,
-   "views": 12
+   "views": 13
   },
   "121": {
    "date": "2026-12-23T09:30:49",
    "text": "🇺🇿 🚧 «O‘zbekiston ovozi» ko‘chasi 17 kunga yopiladi 25-dekabrdan 10-yanvargacha Shastri ko",
+   "v24": 13,
    "views": 13
   },
   "122": {
    "date": "2026-12-23T10:16:03",
    "text": "🇺🇿 🤖 Robot qo‘li bir soatda 846 ta yukni joylab, rekord qo‘ydi Xitoylik robot qo‘li bir so",
-   "views": 11
+   "v24": 12,
+   "views": 12
   },
   "123": {
    "date": "2026-12-23T10:56:03",
    "text": "🇺🇿 ✈️ Namangandan Saudiya Arabistoniga lowkost reys bo'ladi Air Arabia Dammam 22-dekabrda ",
-   "views": 13
+   "views": 14
   },
   "124": {
    "date": "2026-12-23T12:09:52",
    "text": "🇺🇿 🛂 Toshkentda yangi VFS Global filiali ochiladi 2027-yil yanvarda Uchtepa tumanidagi Int",
-   "views": 12
+   "views": 13
   },
   "125": {
    "date": "2026-12-23T13:00:49",
@@ -7743,7 +7757,7 @@
   "127": {
    "date": "2026-12-23T14:30:48",
    "text": "🇺🇿 ☀️ Quyosh panellari uchun 1000 so'mlik tarif o'zgarishi mumkin Davlat aholidan ortiqcha",
-   "views": 10
+   "views": 11
   },
   "128": {
    "date": "2026-12-23T15:33:48",
@@ -7764,37 +7778,42 @@
   "130": {
    "date": "2026-12-24T04:01:03",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -11°, kunduzi -0,4° gacha, kechasi -11°",
-   "views": 10
+   "views": 11
   },
   "131": {
    "date": "2026-12-24T04:46:22",
    "text": "🇺🇿 🏥 1 yanvardan shifokorlarga ipoteka boshlang'ich badalining 25% qoplanadi 2027-yil 1-ya",
-   "views": 12
+   "views": 14
   },
   "132": {
    "date": "2026-12-24T06:13:50",
    "text": "🇺🇿 ✈️ Istanbul aeroportida 4 o'zbekistonlik qaytariladi Bosh konsulxona: 24-dekabr kuni 4 ",
-   "views": 9
+   "views": 11
   },
   "133": {
    "date": "2026-12-24T07:00:44",
    "text": "🇺🇿 🏆 Xusanov: «Orzuyim — barcha kuboklarni yutish» Manchester Siti himoyachisi o'tgan mavs",
-   "views": 8
+   "views": 10
   },
   "134": {
    "date": "2026-12-24T07:45:45",
    "text": "🇺🇿 🔬 Xitoyda Quyoshdan trillion marta yorqin nur beradigan qurilma ishga tushdi Xitoyda HE",
-   "views": 7
+   "views": 9
   },
   "135": {
    "date": "2026-12-24T08:30:50",
    "text": "🇺🇿 💸 O'zini o'zi band qilganlar soliq to'laydi Senat qonun loyihasini ma'qulladi: 2027-yil",
-   "views": 6
+   "views": 9
   },
   "136": {
    "date": "2026-12-24T09:15:52",
    "text": "🇺🇿 🚌 Toshkent ko'chalariga 500 ta elektrobus chiqishi mumkin Shahar hokimligi Xitoyning BY",
-   "views": 4
+   "views": 9
+  },
+  "137": {
+   "date": "2026-12-24T10:00:51",
+   "text": "🇺🇿 🏙 Dubayda 1000 metrlik «uch oyoqli» osmono'par taklif qilindi Rossiyalik arxitektorlar ",
+   "views": 7
   },
   "14": {
    "date": "2026-02-25T18:17:45",
@@ -12416,6 +12435,10 @@
   [
    1798104413,
    1975
+  ],
+  [
+   1798108252,
+   2005
   ]
  ],
  "views_last": {
@@ -12438,26 +12461,27 @@
   "115": 22,
   "116": 19,
   "117": 16,
-  "118": 15,
+  "118": 16,
   "119": 13,
-  "120": 12,
+  "120": 13,
   "121": 13,
-  "122": 11,
-  "123": 13,
-  "124": 12,
+  "122": 12,
+  "123": 14,
+  "124": 13,
   "125": 12,
   "126": 11,
-  "127": 10,
+  "127": 11,
   "128": 11,
   "129": 12,
   "13": 18,
-  "130": 10,
-  "131": 12,
-  "132": 9,
-  "133": 8,
-  "134": 7,
-  "135": 6,
-  "136": 4,
+  "130": 11,
+  "131": 14,
+  "132": 11,
+  "133": 10,
+  "134": 9,
+  "135": 9,
+  "136": 9,
+  "137": 7,
   "14": 22,
   "16": 21,
   "17": 51,
