@@ -401,11 +401,13 @@
  "content_mix": {
   "perf": {
    "curious": 12,
-   "money": 17,
+   "money": 14,
    "people": 18,
    "places": 19,
    "sport": 9,
-   "travel": 13
+   "tech": 15,
+   "transport": 14,
+   "travel": 14
   },
   "week": {
    "curious": 5,
@@ -551,7 +553,7 @@
    "ig_posts": 5,
    "members": 89,
    "published": 7,
-   "views": 42
+   "views": 56
   }
  },
  "drafts": {
@@ -576,12 +578,12 @@
      "voice": "Edge, 19 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2877,
+     "ig_reels_avg_watch_time": 2842,
      "likes": 1,
-     "reach": 36,
+     "reach": 37,
      "saved": 0,
      "shares": 0,
-     "views": 44
+     "views": 45
     },
     "ts": 1798021166.3059797,
     "video_url": "https://uyzo.github.io/agent-factory/img/b61b9667028c2181.mp4"
@@ -642,12 +644,12 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4829,
+     "ig_reels_avg_watch_time": 4822,
      "likes": 0,
-     "reach": 96,
+     "reach": 97,
      "saved": 0,
      "shares": 1,
-     "views": 117
+     "views": 118
     },
     "ts": 1798015804.2138834,
     "video_url": "https://uyzo.github.io/agent-factory/img/571513a5063f270a.mp4"
@@ -1208,6 +1210,14 @@
      "shots": "ИИ-кадры",
      "voice": "Google, 17 с"
     },
+    "stats": {
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0
+    },
     "ts": 1798103986.6268556,
     "video_url": "https://uyzo.github.io/agent-factory/img/b4a60780f652e7c9.mp4"
    },
@@ -1304,12 +1314,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4881,
+     "ig_reels_avg_watch_time": 4884,
      "likes": 1,
-     "reach": 102,
+     "reach": 103,
      "saved": 0,
      "shares": 0,
-     "views": 131
+     "views": 132
     },
     "ts": 1797755117.8985422,
     "video_url": "https://uyzo.github.io/agent-factory/img/353c85cfe41af9b7.mp4"
@@ -2388,12 +2398,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 0,
+     "ig_reels_avg_watch_time": 4576,
      "likes": 0,
-     "reach": 1,
+     "reach": 26,
      "saved": 0,
      "shares": 0,
-     "views": 1
+     "views": 26
     },
     "ts": 1798098532.898557,
     "video_url": "https://uyzo.github.io/agent-factory/img/89871ac70106d72d.mp4"
@@ -3183,12 +3193,12 @@
      "voice": "Google, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3808,
+     "ig_reels_avg_watch_time": 3820,
      "likes": 2,
-     "reach": 95,
+     "reach": 96,
      "saved": 0,
      "shares": 0,
-     "views": 111
+     "views": 113
     },
     "ts": 1797948335.681626,
     "video_url": "https://uyzo.github.io/agent-factory/img/24d34c21a605908f.mp4"
@@ -3249,6 +3259,14 @@
      "said": "Самозанятых обяжут платить соцналог. Сенат одобрил законопроект: с две тысячи двадцать седьмого года соцналог для самозанятых станет обязательным. Минимум - одна базовая расчётная величина в год, заплатить нужно до тридцать первого декабря",
      "shots": "ИИ-кадры",
      "voice": "Edge, 16 с"
+    },
+    "stats": {
+     "ig_reels_avg_watch_time": 1237,
+     "likes": 0,
+     "reach": 14,
+     "saved": 0,
+     "shares": 0,
+     "views": 26
     },
     "ts": 1798101273.1062415,
     "video_url": "https://uyzo.github.io/agent-factory/img/1b93e15b57535d0a.mp4"
@@ -5467,7 +5485,7 @@
  ],
  "goals": {
   "days_left": 96,
-  "err_now": 19,
+  "err_now": 18,
   "err_pct": 35,
   "need_per_day": 9.4,
   "new_per_day": 10,
@@ -5742,7 +5760,7 @@
   "nudge_day": "2026-12-24"
  },
  "ig": {
-  "checked": 1798100163.7608721,
+  "checked": 1798104413.4791684,
   "followers": 86,
   "history": {
    "2026-12-15": 81,
@@ -5756,7 +5774,7 @@
    "2026-12-23": 85,
    "2026-12-24": 86
   },
-  "media": 41,
+  "media": 43,
   "posts": 42,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
@@ -6647,10 +6665,14 @@
   [
    1798100163,
    89
+  ],
+  [
+   1798104412,
+   89
   ]
  ],
  "metrics": {
-  "last": 1798100162.3424056
+  "last": 1798104411.0308325
  },
  "posts": [
   {
@@ -7635,13 +7657,13 @@
    "date": "2026-12-23T06:31:16",
    "text": "🇺🇿 🚧 Chinoz tumanida M-39 yo'lida ko'prik ta'mirlanmoqda Sirdaryodan Toshkentga ketayotgan",
    "v24": 15,
-   "views": 15
+   "views": 16
   },
   "118": {
    "date": "2026-12-23T07:30:40",
    "text": "🇺🇿 🚀 Starship ikkala qismi ilk bor butun qaytdi SpaceX Starship raketasining ham kemasini,",
    "v24": 14,
-   "views": 14
+   "views": 15
   },
   "119": {
    "date": "2026-12-23T08:00:47",
@@ -7652,6 +7674,7 @@
   "120": {
    "date": "2026-12-23T08:46:16",
    "text": "🇺🇿 ⛽️ Taksi va kuryerlarga benzin QQSi qaytariladi Rasmiy ishlayotgan taksichi va kuryerla",
+   "v24": 12,
    "views": 12
   },
   "121": {
@@ -7667,7 +7690,7 @@
   "123": {
    "date": "2026-12-23T10:56:03",
    "text": "🇺🇿 ✈️ Namangandan Saudiya Arabistoniga lowkost reys bo'ladi Air Arabia Dammam 22-dekabrda ",
-   "views": 12
+   "views": 13
   },
   "124": {
    "date": "2026-12-23T12:09:52",
@@ -7697,7 +7720,7 @@
   "129": {
    "date": "2026-12-23T16:31:21",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚧 Chinoz tumanida M-39 trassasidagi ko‘prik ta’mirlanmoqda 🚧 «O‘zbek",
-   "views": 11
+   "views": 12
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -7708,22 +7731,37 @@
   "130": {
    "date": "2026-12-24T04:01:03",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -11°, kunduzi -0,4° gacha, kechasi -11°",
-   "views": 9
+   "views": 10
   },
   "131": {
    "date": "2026-12-24T04:46:22",
    "text": "🇺🇿 🏥 1 yanvardan shifokorlarga ipoteka boshlang'ich badalining 25% qoplanadi 2027-yil 1-ya",
-   "views": 10
+   "views": 12
   },
   "132": {
    "date": "2026-12-24T06:13:50",
    "text": "🇺🇿 ✈️ Istanbul aeroportida 4 o'zbekistonlik qaytariladi Bosh konsulxona: 24-dekabr kuni 4 ",
-   "views": 7
+   "views": 9
   },
   "133": {
    "date": "2026-12-24T07:00:44",
    "text": "🇺🇿 🏆 Xusanov: «Orzuyim — barcha kuboklarni yutish» Manchester Siti himoyachisi o'tgan mavs",
-   "views": 3
+   "views": 8
+  },
+  "134": {
+   "date": "2026-12-24T07:45:45",
+   "text": "🇺🇿 🔬 Xitoyda Quyoshdan trillion marta yorqin nur beradigan qurilma ishga tushdi Xitoyda HE",
+   "views": 7
+  },
+  "135": {
+   "date": "2026-12-24T08:30:50",
+   "text": "🇺🇿 💸 O'zini o'zi band qilganlar soliq to'laydi Senat qonun loyihasini ma'qulladi: 2027-yil",
+   "views": 6
+  },
+  "136": {
+   "date": "2026-12-24T09:15:52",
+   "text": "🇺🇿 🚌 Toshkent ko'chalariga 500 ta elektrobus chiqishi mumkin Shahar hokimligi Xitoyning BY",
+   "views": 4
   },
   "14": {
    "date": "2026-02-25T18:17:45",
@@ -12320,6 +12358,10 @@
   [
    1798100164,
    1944
+  ],
+  [
+   1798104413,
+   1975
   ]
  ],
  "views_last": {
@@ -12341,24 +12383,27 @@
   "114": 26,
   "115": 22,
   "116": 19,
-  "117": 15,
-  "118": 14,
+  "117": 16,
+  "118": 15,
   "119": 13,
   "120": 12,
   "121": 13,
   "122": 11,
-  "123": 12,
+  "123": 13,
   "124": 12,
   "125": 12,
   "126": 11,
   "127": 10,
   "128": 11,
-  "129": 11,
+  "129": 12,
   "13": 18,
-  "130": 9,
-  "131": 10,
-  "132": 7,
-  "133": 3,
+  "130": 10,
+  "131": 12,
+  "132": 9,
+  "133": 8,
+  "134": 7,
+  "135": 6,
+  "136": 4,
   "14": 22,
   "16": 21,
   "17": 51,
