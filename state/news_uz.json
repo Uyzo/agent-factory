@@ -544,9 +544,11 @@
    "views": 127
   },
   "2026-12-24": {
+   "community_tips": 1,
    "drafts": 1,
    "expired": 3,
    "members": 89,
+   "published": 1,
    "views": 24
   }
  },
@@ -2053,10 +2055,11 @@
    "image_prompt": "A smiling doctor in a white coat holding a small model house and a set of keys in the foreground, in the upper two thirds of the frame. Behind them is a modern Tashkent residential neighborhood with new apartment buildings under bright, warm morning light. Clean, friendly flat illustration style, no text, no letters, no logos, no recognizable real people.",
    "link": "https://nuz.uz/2026/12/22/medrabotnikam-kompensiruyut-25-pervonachalnogo-vznosa-po-ipoteke/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAdRrLHz75uSLJeWpW65xi8u0PIWY0gACdSJrG8KvaElGwbevH32blQEAAwIAA3kAAz0E",
+   "publish_at": 1798087563.6224105,
    "ru_text": "С 1 января 2027 года ежегодно 1 500 медиков и фармацевтов смогут вернуть 25% первоначального взноса по ипотеке, но не больше 22 млн сумов. Врачам, переехавшим в глубинку, дадут по 50 млн.",
    "rubric": "Что изменится",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🏥 1 yanvardan shifokorlarga ipoteka boshlang'ich badalining 25% qoplanadi</b>\n2027-yil 1-yanvardan har yili 1 500 tibbiyot va farmatsevtika xodimi ipoteka boshlang'ich badalining 25 foizini, lekin 22 mln so'mgacha qaytarib oladi. Chekka tumanga ko'chgan shifokorga 50 mln so'm beriladi.\n\n🇷🇺 <b>🏥 С 1 января медикам вернут 25% первоначального взноса</b>\nС 1 января 2027 года ежегодно 1 500 медиков и фармацевтов смогут вернуть 25% первоначального взноса по ипотеке, но не больше 22 млн сумов. Врачам, переехавшим в глубинку, дадут по 50 млн.\n\n🔗 <a href=\"https://nuz.uz/2026/12/22/medrabotnikam-kompensiruyut-25-pervonachalnogo-vznosa-po-ipoteke/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🏥 С 1 января медикам вернут 25% первоначального взноса",
    "topic": null
@@ -3746,19 +3749,26 @@
    "title": "☀️ Доброе утро, Узбекистан!"
   },
   "Утро-2026-12-24": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 469,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 471,
+   "channel_msg_id": 130,
    "cover": [
     "Доброе утро, Узбекистан!"
    ],
    "created": 1798077691.5191278,
    "id": "Утро-2026-12-24",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798084864,
+    "why": "рубрика «Утро»"
+   },
    "image_prompt": "A cozy winter morning in Tashkent, Uzbekistan: clear blue sky with a bright rising sun, frost-covered trees and rooftops, a warmly dressed person in a puffy jacket, hat and scarf walking down a quiet city street, soft golden light, steam rising from a cup of hot tea, flat modern illustration style, warm and friendly mood, no text, no letters, no numbers",
    "link": "#",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAdVrLHz8J5fcjGglxBqJ0OJ4_akUNwACdiJrG8KvaEn7Jt00nM-2zgEAAwIAA3kAAz0E",
+   "published": 1798084863.622407,
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n\n🌡 Toshkentda hozir -11°, kunduzi -0,4° gacha, kechasi -11° atrofida. Havo ochiq, yog'in kutilmaydi. Issiqroq kiying: qalin kurtka, qalpoq, sharf va qo'lqop.\n💱 MB kursi: 💵 USD 12 064,88 ▲6,84 | 💶 EUR 12 886,50 ▼14,40 | 🇷🇺 RUB 145,87 ▼0,21\n\n✨ Sovuq tong, lekin quyosh bilan iliq kun bo'lsin!\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n\n🌡 В Ташкенте сейчас -11°, днём до -0,4°, ночью около -11°. Ясно, осадков не ожидается. Одевайтесь теплее: пуховик, шапка, шарф и перчатки.\n💱 Курс ЦБ: 💵 USD 12 064,88 ▲6,84 | 💶 EUR 12 886,50 ▼14,40 | 🇷🇺 RUB 145,87 ▼0,21\n\n✨ Утро морозное, а день пусть будет тёплым и солнечным!\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -3781,26 +3791,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "scorer",
-   "text": "оценил 9, отобрал с учётом микса тем: 0",
-   "ts": 1797867060
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка · неизвестно (пришли до учёта)",
-   "ts": 1797867646
-  },
-  {
-   "agent": "analyst",
-   "text": "прислал итог дня",
-   "ts": 1797868854
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 13",
-   "ts": 1797870656
-  },
   {
    "agent": "scorer",
    "text": "оценил 13, отобрал с учётом микса тем: 0",
@@ -5280,6 +5270,26 @@
    "agent": "scorer",
    "text": "оценил 2, отобрал с учётом микса тем: 0",
    "ts": 1798082158
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1798084864
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1798084864
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: рубрика «Утро» — ☀️ Доброе утро, Узбекистан!",
+   "ts": 1798084864
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 09:46: 🏥 С 1 января медикам вернут 25% первоначального взноса",
+   "ts": 1798084865
   }
  ],
  "goals": {
@@ -7258,6 +7268,15 @@
    "title": "🌙 Главное за день",
    "topic": null,
    "ts": 1798043482.0377378
+  },
+  {
+   "id": "Утро-2026-12-24",
+   "msg_id": 130,
+   "rubric": "Утро",
+   "score": 9,
+   "title": "☀️ Доброе утро, Узбекистан!",
+   "topic": null,
+   "ts": 1798084863.6224105
   }
  ],
  "posts_stats": {
