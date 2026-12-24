@@ -587,6 +587,9 @@
     "неизвестно (пришли до учёта)": 1
    },
    "views": 107
+  },
+  "2026-12-25": {
+   "members": 88
   }
  },
  "drafts": {
@@ -2090,12 +2093,12 @@
      "voice": "Edge, 21 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4425,
-     "likes": 1,
-     "reach": 104,
+     "ig_reels_avg_watch_time": 4571,
+     "likes": 2,
+     "reach": 106,
      "saved": 0,
      "shares": 2,
-     "views": 138
+     "views": 140
     },
     "ts": 1798087845.7051034,
     "video_url": "https://uyzo.github.io/agent-factory/img/94468bb1d1b177f1.mp4"
@@ -2439,12 +2442,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4963,
+     "ig_reels_avg_watch_time": 4787,
      "likes": 1,
-     "reach": 45,
+     "reach": 48,
      "saved": 0,
      "shares": 0,
-     "views": 50
+     "views": 55
     },
     "ts": 1798098532.898557,
     "video_url": "https://uyzo.github.io/agent-factory/img/89871ac70106d72d.mp4"
@@ -2529,7 +2532,7 @@
      "reach": 103,
      "saved": 0,
      "shares": 0,
-     "views": 133
+     "views": 135
     },
     "ts": 1798018484.0555263,
     "video_url": "https://uyzo.github.io/agent-factory/img/fd35b95a3cdbb1c6.mp4"
@@ -2791,7 +2794,7 @@
      "reach": 88,
      "saved": 0,
      "shares": 0,
-     "views": 102
+     "views": 104
     },
     "ts": 1797935595.7986877,
     "video_url": "https://uyzo.github.io/agent-factory/img/47024f93d774fad3.mp4"
@@ -3226,12 +3229,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3423,
+     "ig_reels_avg_watch_time": 3397,
      "likes": 2,
-     "reach": 49,
+     "reach": 50,
      "saved": 0,
      "shares": 0,
-     "views": 63
+     "views": 64
     },
     "ts": 1798101273.1062415,
     "video_url": "https://uyzo.github.io/agent-factory/img/1b93e15b57535d0a.mp4"
@@ -5749,7 +5752,7 @@
   "nudge_day": "2026-12-24"
  },
  "ig": {
-  "checked": 1798137049.138463,
+  "checked": 1798140655.9246361,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -5761,7 +5764,8 @@
    "2026-12-21": 83,
    "2026-12-22": 84,
    "2026-12-23": 85,
-   "2026-12-24": 89
+   "2026-12-24": 89,
+   "2026-12-25": 89
   },
   "media": 44,
   "posts": 43,
@@ -6690,10 +6694,14 @@
   [
    1798137048,
    88
+  ],
+  [
+   1798140654,
+   88
   ]
  ],
  "metrics": {
-  "last": 1798137047.5194943
+  "last": 1798140653.0444276
  },
  "posts": [
   {
@@ -12481,6 +12489,10 @@
   ],
   [
    1798137049,
+   2043
+  ],
+  [
+   1798140655,
    2043
   ]
  ],
