@@ -416,7 +416,7 @@
    "sport": 2,
    "tech": 2,
    "transport": 2,
-   "travel": 4
+   "travel": 5
   }
  },
  "costs": {
@@ -547,9 +547,9 @@
    "community_tips": 1,
    "drafts": 4,
    "expired": 3,
-   "ig_posts": 1,
+   "ig_posts": 2,
    "members": 89,
-   "published": 2,
+   "published": 3,
    "views": 36
   }
  },
@@ -2083,20 +2083,40 @@
    "topic": "tech"
   },
   "995de21d4491": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 472,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 477,
+   "channel_msg_id": 132,
    "cover": [
     "ISTANBULDAN QAYTARILMOQDA",
     "ИЗ СТАМБУЛА ВЕРНУТ 4 ЧЕЛ."
    ],
    "created": 1798086680.8249116,
    "id": "995de21d4491",
+   "ig": {
+    "id": "18045069071893042",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhUibdmiM2n/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "Из Стамбула вернут домой четыре узбекистанцев. Генконсульство: двадцать четвёртого декабря обратно отправят четыре граждан, причины выясняют",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 10 с"
+    },
+    "ts": 1798093018.7933855,
+    "video_url": "https://uyzo.github.io/agent-factory/img/086e7832e8eebad3.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798092831,
+    "why": "тема travel"
+   },
    "image_prompt": "Close-up of a traveler's hand holding a passport with a boarding pass and a small suitcase beside it, in a bright modern airport terminal with a large window showing an airplane on the runway. Warm daylight, calm composition, main objects in the upper two thirds of the frame. No text, no letters, no logos, no recognizable people.",
    "link": "https://kun.uz/news/2026/12/24/turkiyaga-borayotgan-ozbekistonliklar-ogohlantirildi-66187",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAdhrLKAZ-VTxDSant7CHcFhXHH4EdwACkCJrG8KvaEkzFxOsdLI9tgEAAwIAA3kAAz0E",
+   "published": 1798092831.0979455,
    "ru_text": "Генконсульство: 24 декабря обратно отправят 4 граждан, причины выясняют. Обратный билет, деньги и бронь жилья в чемодане уже лежат?",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>✈️ Istanbul aeroportida 4 o'zbekistonlik qaytariladi</b>\nBosh konsulxona: 24-dekabr kuni 4 fuqaro Istanbuldan ortga qaytariladi, sabablari aniqlanmoqda. Chiptangiz, pulingiz va yashash joyingiz haqidagi hujjatlar tayyormi?\n\n🇷🇺 <b>✈️ Из Стамбула вернут домой 4 узбекистанцев</b>\nГенконсульство: 24 декабря обратно отправят 4 граждан, причины выясняют. Обратный билет, деньги и бронь жилья в чемодане уже лежат?\n\n🔗 <a href=\"https://kun.uz/news/2026/12/24/turkiyaga-borayotgan-ozbekistonliklar-ogohlantirildi-66187\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "✈️ Из Стамбула вернут домой 4 узбекистанцев",
    "topic": "travel"
@@ -2304,9 +2324,10 @@
    "image_prompt": "A young football defender in a sky-blue club kit holding two shiny golden trophies up close, smiling confidently. Behind him a big stadium with cheering fans waving blue and white flags at golden hour. Main subject in the upper two thirds of the frame, no text, no letters, no logos, not a recognizable real person.",
    "link": "https://daryo.uz/ru/2026/12/24/moya-mechta-viigrat-vse-trofei-abdukodir-xusanov/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAdlrLKAaGowRWHsH4tXAYuEMlDzhYQACkSJrG8KvaEkpI_U3rJoUegEAAwIAA3kAAz0E",
+   "publish_at": 1798095531.0979478,
    "ru_text": "Защитник «Манчестер Сити» выиграл два трофея за сезон, но лучше всего помнит первый. Холланн шутил, что боится его на тренировках, а Хусанов отправил вопросы к Эрлингу.",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🏆 Xusanov: «Orzuyim — barcha kuboklarni yutish»</b>\nManchester Siti himoyachisi o'tgan mavsumda ikki kubok yutdi va eng esda qolgani birinchisi ekanini aytdi. Holland esa mashg'ulotda uni biroz qo'rqishini hazillashgan edi.\n\n🇷🇺 <b>🏆 Хусанов: «Мечта — выиграть все трофеи»</b>\nЗащитник «Манчестер Сити» выиграл два трофея за сезон, но лучше всего помнит первый. Холланн шутил, что боится его на тренировках, а Хусанов отправил вопросы к Эрлингу.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/24/moya-mechta-viigrat-vse-trofei-abdukodir-xusanov/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🏆 Хусанов: «Мечта — выиграть все трофеи»",
    "topic": "sport"
@@ -3820,21 +3841,6 @@
  ],
  "events": [
   {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 3",
-   "ts": 1797909373
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 3, отобрал с учётом микса тем: 0",
-   "ts": 1797909375
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 13",
-   "ts": 1797913000
-  },
-  {
    "agent": "scorer",
    "text": "оценил 13, отобрал с учётом микса тем: 2",
    "ts": 1797913007
@@ -5318,6 +5324,21 @@
    "agent": "growth",
    "text": "напомнил о задачах: не отправлено 10, молчат 4",
    "ts": 1798092071
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ✈️ Из Стамбула вернут домой 4 узбекистанцев",
+   "ts": 1798092831
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): ✈️ Из Стамбула вернут домой 4 узбекистанцев",
+   "ts": 1798093019
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 11:58: 🏆 Хусанов: «Мечта — выиграть все трофеи»",
+   "ts": 1798093020
   }
  ],
  "goals": {
@@ -5612,7 +5633,7 @@
    "2026-12-24": 85
   },
   "media": 39,
-  "posts": 38,
+  "posts": 39,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -7322,6 +7343,15 @@
    "title": "🏥 С 1 января медикам вернут 25% первоначального взноса",
    "topic": null,
    "ts": 1798087582.204618
+  },
+  {
+   "id": "995de21d4491",
+   "msg_id": 132,
+   "rubric": null,
+   "score": 8,
+   "title": "✈️ Из Стамбула вернут домой 4 узбекистанцев",
+   "topic": "travel",
+   "ts": 1798092831.0979478
   }
  ],
  "posts_stats": {
