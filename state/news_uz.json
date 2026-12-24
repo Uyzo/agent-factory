@@ -1479,9 +1479,10 @@
    "image_prompt": "A futuristic kilometer-high skyscraper made of three slanted towers leaning on each other like a tripod, rising over the Dubai skyline with a shorter Burj Khalifa-like tower beside it for scale. Golden-hour light, clear sky, the giant tripod tower as the main object in the upper two thirds of the frame, green park with a pond at its base. No text, no letters, no logos, no people.",
    "link": "https://kun.uz/news/2026/12/24/dubayda-bir-kilometr-balandlikdagi-uch-oyoqli-bino-qurish-taklif-etildi-66245",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAeRrLM6OBD3n5tvpFVMsB5sEkVrLTgACKiNrG8KvaEktwWI815o66AEAAwIAA3kAAz0E",
+   "publish_at": 1798106331.0979478,
    "ru_text": "Российское бюро KPLN показало проект небоскрёба из трёх наклонных башен высотой 1000 метров. Он выше Бурдж-Халифа на 172 метра. Пока это лишь концепция: Бурдж может выдохнуть.",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🏙 Dubayda 1000 metrlik «uch oyoqli» osmono'par taklif qilindi</b>\nRossiyalik arxitektorlar Dubay uchun uchta qiya minoradan iborat 1000 metrlik bino loyihasini ko'rsatdi. U Burj Xalifadan 172 metr baland. Hozircha bu faqat konsepsiya.\n\n🇷🇺 <b>🏙 В Дубае предложили башню в 1000 метров на трёх «ногах»</b>\nРоссийское бюро KPLN показало проект небоскрёба из трёх наклонных башен высотой 1000 метров. Он выше Бурдж-Халифа на 172 метра. Пока это лишь концепция: Бурдж может выдохнуть.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/24/dubayda-bir-kilometr-balandlikdagi-uch-oyoqli-bino-qurish-taklif-etildi-66245\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🏙 В Дубае предложили башню в 1000 метров на трёх «ногах»",
    "topic": "curious"
@@ -1531,26 +1532,6 @@
    "text": "🇺🇿 <b>🕊 Klint Istvud 96 yoshida vafot etdi</b>\nHollivud afsonasi Klint Istvud Kaliforniyadagi ranchosida tabiiy sabab bilan olamdan o'tdi, deb xabar berdi CNN. U 70 yilga yaqin kino olamida ishladi va 40 ga yaqin film suratga oldi.\n\n🇷🇺 <b>🕊 Умер Клинт Иствуд — ему было 96</b>\nГолливудская легенда Клинт Иствуд мирно ушёл из жизни на своём ранчо в Калифорнии, сообщает CNN. Около 70 лет он работал в кино и снял порядка 40 фильмов.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/23/clint-eastwood/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🕊 Умер Клинт Иствуд — ему было 96",
    "topic": "culture"
-  },
-  "5a515cee6433": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 216,
-   "channel_msg_id": 68,
-   "cover": [
-    "RUHIY SALOMATLIK YORDAMI O'ZGARADI",
-    "ПОМОЩЬ ПСИХИКЕ МЕНЯЕТСЯ"
-   ],
-   "created": 1797495392.7274716,
-   "id": "5a515cee6433",
-   "image_prompt": "A calm Uzbek family sitting together in a bright courtyard of a Tashkent mahalla house, with a warm morning light and a blossoming tree in spring. In the upper part of the frame, a gentle close-up of a friendly doctor's hand holding a simple folder, with soft blue and green tones and no text or logos.",
-   "link": "https://podrobno.uz/cat/obchestvo/v-uzbekistane-vnedryat-novuyu-sistemu-pomoshchi-lyudyam-s-psikhicheskimi-rasstroystvami-i-zavisimost/",
-   "photo": null,
-   "published": 1797497074.5270162,
-   "ru_text": "По указу президента в Узбекистане откроют новые психиатрические и наркологические клиники. Помощь начнут давать и в поликлиниках, махаллях и семьях, а в отдалённых районах врачам будут компенсировать аренду жилья до пяти БРВ.",
-   "score": 7,
-   "status": "published",
-   "text": "🇺🇿 <b>🧠 1 fevraldan yangi psixiatriya markazi ishlaydi</b>\nPrezident qarori bilan psixiatriya va narkologiya yordami o'zgaradi: Milliy ruhiy salomatlik markazi va yangi klinikalar ochiladi. 2027-yil 1-martdan Samarqand va Qashqadaryo viloyatlarida yangi model boshlanadi, 1-avgustdan esa boshqa hududlarda.\n\n🇷🇺 <b>🧠 С 1 февраля 2027 года меняется помощь при психике</b>\nПо указу президента в Узбекистане откроют новые психиатрические и наркологические клиники. Помощь начнут давать и в поликлиниках, махаллях и семьях, а в отдалённых районах врачам будут компенсировать аренду жилья до пяти БРВ.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-uzbekistane-vnedryat-novuyu-sistemu-pomoshchi-lyudyam-s-psikhicheskimi-rasstroystvami-i-zavisimost/\">Podrobno.uz</a>\n📲 @uz_life_today",
-   "title": "🧠 С 1 февраля 2027 года меняется помощь при психике"
   },
   "5f05c8712b68": {
    "admin_chat": "-1005642528094:106",
@@ -1693,26 +1674,6 @@
    "text": "🇺🇿 <b>🦖 Dinozavrdan ham ajoyib 7 ta qadimgi jonzot</b>\nOlimlar qazilmalar orasidan besh ko'zli, jag'i diskli arraga o'xshash va 16 mingdan ortiq linzali ko'z egasi jonzotlarni topgan. Dinozavrlar ham hasad qilarmidi?\n\n🇷🇺 <b>🦖 7 древних существ диковиннее динозавров</b>\nСреди окаменелостей нашли зверя с пятью глазами, акулу с зубами как у дисковой пилы и хищника с 16 тысячами линз в каждом глазу. Динозавры бы удивились.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/21/erda-dinozavrlardan-ham-garoyib-7-ta-jonzot-yashagan-65734\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🦖 7 древних существ диковиннее динозавров",
    "topic": "curious"
-  },
-  "6c8a646f30ce": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 217,
-   "channel_msg_id": 69,
-   "cover": [
-    "CHIRCHIQ BO'YIDA 50 QAVAT",
-    "50 ЭТАЖЕЙ НА ЧИРЧИКЕ"
-   ],
-   "created": 1797495392.0207536,
-   "id": "6c8a646f30ce",
-   "image_prompt": "Wide daytime view of the Chirchiq river bank in Tashkent, Uzbekistan, with two tall modern glass skyscrapers rising in the distance above the tree-lined embankment and calm water. A few joggers walk along a newly paved riverside path in the foreground, soft spring sunlight, realistic architectural illustration style. Main subject placed in the upper two-thirds of the frame, leaving the lower area clear for text.",
-   "link": "https://daryo.uz/ru/2026/12/17/na-beregu-reki-chirchik-v-tashkente-predlagayut-postroit-dva-50-etajnix-zdaniya/",
-   "photo": null,
-   "published": 1797497077.4323807,
-   "ru_text": "Проект постановления предлагает разрешить 50-этажные здания на участке в Бектемирском районе, а землю отдавать инвесторам без конкурса. Инвестор должен вложить не менее $50 млн, а за сотку заплатить $10 тыс.",
-   "score": 8,
-   "status": "published",
-   "text": "🇺🇿 <b>🏗 Chirchiq bo'yida 50 qavatli 2 ta bino qurilishi taklif qilindi</b>\nToshkentda Chirchiq daryosi bo'yida 50 qavatgacha binolar qurish rejalashtirilgan, birinchi bosqichda 2 ta shunday bino uchun hujjat 2 oy ichida rasmiylashtiriladi. Yer uchastkasi investorlarga to'g'ridan-to'g'ri muzokaralar orqali ijaraga beriladi.\n\n🇷🇺 <b>🏗 На Чирчике в Ташкенте предложили построить два 50-этажных дома</b>\nПроект постановления предлагает разрешить 50-этажные здания на участке в Бектемирском районе, а землю отдавать инвесторам без конкурса. Инвестор должен вложить не менее $50 млн, а за сотку заплатить $10 тыс.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/17/na-beregu-reki-chirchik-v-tashkente-predlagayut-postroit-dva-50-etajnix-zdaniya/\">Daryo</a>\n📲 @uz_life_today",
-   "title": "🏗 На Чирчике в Ташкенте предложили построить два 50-этажных дома"
   },
   "6ca7fdf5752f": {
    "admin_chat": "-1005642528094:104",
@@ -1959,26 +1920,6 @@
    "text": "🇺🇿 <b>🚰 Buxoro suv loyihasi 452,5 mln dollarga tushdi, lekin ortda qolmoqda</b>\nAIIB hisobotiga ko'ra, 385 mln dollarlik kreditning atigi 18 foizi o'zlashtirilgan. Loyiha muddati 2028-yilgacha uzaytirildi. Quvurlar tezroq yurarmikan?\n\n🇷🇺 <b>🚰 Водопровод в Бухаре за $452,5 млн сильно отстаёт</b>\nПо данным АБИИ, из кредита в 385 млн долларов освоено лишь 18%. Срок проекта продлили до 2028 года. Вода к жителям пока идёт медленнее, чем хотелось бы.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/21/aiib/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🚰 Водопровод в Бухаре за $452,5 млн сильно отстаёт",
    "topic": "places"
-  },
-  "9559a91eb1aa": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 218,
-   "channel_msg_id": 70,
-   "cover": [
-    "QISHDA POYEZDLAR KO'PAYADI",
-    "ПОЕЗДОВ БУДЕТ БОЛЬШЕ"
-   ],
-   "created": 1797495391.5770073,
-   "id": "9559a91eb1aa",
-   "image_prompt": "A snowy winter railway platform at a train station in Tashkent, Uzbekistan, at dusk, with a long modern passenger train with extra carriages pulling in, its warm windows glowing. Several travelers with suitcases walk toward the train in the foreground, the main train placed in the upper two thirds of the frame, soft cold blue and warm yellow lighting, wide shot, no text or lettering.",
-   "link": "https://daryo.uz/ru/2026/12/17/v-uzbekistane-v-period-zimnix-kanikul-zapustyat-dopolnitelnie-poezda-spisok/",
-   "photo": null,
-   "published": 1797497079.2439008,
-   "ru_text": "С 20 декабря по 21 января к поездам на Бухару, Андижан и Ургенч прицепят 4–6 вагонов. Добавят и рейсы электричек. Билеты лучше брать заранее.",
-   "score": 9,
-   "status": "published",
-   "text": "🇺🇿 <b>🚆 Qishki ta'tilda poyezdlar ko'payadi</b>\n20-dekabrdan 21-yanvargacha Buxoro, Andijon va Urganch poyezdlariga 4–6 tagacha vagon qo'shiladi. Elektrichkalar reyslari ko'payadi. Chiptani oldindan oling.\n\n🇷🇺 <b>🚆 На зимние каникулы — больше поездов и вагонов</b>\nС 20 декабря по 21 января к поездам на Бухару, Андижан и Ургенч прицепят 4–6 вагонов. Добавят и рейсы электричек. Билеты лучше брать заранее.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/17/v-uzbekistane-v-period-zimnix-kanikul-zapustyat-dopolnitelnie-poezda-spisok/\">Daryo</a>\n📲 @uz_life_today",
-   "title": "🚆 На зимние каникулы — больше поездов и вагонов"
   },
   "95ef4b122c51": {
    "admin_chat": "-1005642528094:106",
@@ -3412,9 +3353,10 @@
    "image_prompt": "A person sleeping peacefully in a cozy bed in a Tashkent apartment, with a small vintage record player or violin softly glowing on the nightstand, gentle musical notes shapes drifting as light swirls above. Night city lights and a crescent moon visible through the window behind. Warm, calm blue and amber lighting, main subject in the upper two thirds of the frame, no text, no letters, no logos.",
    "link": "https://kun.uz/news/2026/12/24/olimlar-yaxshiroq-uxlashga-yordam-beradigan-musiqa-turini-aniqladi-66249",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAeNrLM6NZMHJ-6Bhouw1Eng8J61nUQACKSNrG8KvaEkVdN8xBkbcMAEAAwIAA3kAAz0E",
+   "publish_at": 1798109031.0979478,
    "ru_text": "Учёные из Китая и Нидерландов выяснили: под классику ночью меньше лежат без сна, чем под эмбиент. Мозг на неё реагирует слабее. Попробуем Моцарта вместо сериала?",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🎻 Klassik musiqa uyquni yaxshilashi aniqlandi</b>\nXitoy va Niderlandiya olimlari klassik musiqa tinglaganlar tunda kamroq uyg'oq yotganini aniqladi. Embiyent esa miyani ko'proq charchatgan. Bugun Motsartni sinaymizmi?\n\n🇷🇺 <b>🎻 Классика помогает лучше спать, выяснили учёные</b>\nУчёные из Китая и Нидерландов выяснили: под классику ночью меньше лежат без сна, чем под эмбиент. Мозг на неё реагирует слабее. Попробуем Моцарта вместо сериала?\n\n🔗 <a href=\"https://kun.uz/news/2026/12/24/olimlar-yaxshiroq-uxlashga-yordam-beradigan-musiqa-turini-aniqladi-66249\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🎻 Классика помогает лучше спать, выяснили учёные",
    "topic": "curious"
@@ -3963,16 +3905,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1797925592
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 💰 Медикам и педагогам добавят до 4 минимальных зарплат",
-   "ts": 1797925593
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🏷 За уголь семьям вернут деньги",
@@ -5462,6 +5394,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏙 В Дубае предложили башню в 1000 метров на трёх «ногах»",
    "ts": 1798098575
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 14:58: 🏙 В Дубае предложили башню в 1000 метров на трёх «ногах»",
+   "ts": 1798100330
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 15:43: 🎻 Классика помогает лучше спать, выяснили учёные",
+   "ts": 1798100331
   }
  ],
  "goals": {
