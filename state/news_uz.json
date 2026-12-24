@@ -559,7 +559,7 @@
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
-   "views": 103
+   "views": 106
   }
  },
  "drafts": {
@@ -1217,9 +1217,9 @@
      "voice": "Google, 17 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5007,
+     "ig_reels_avg_watch_time": 5011,
      "likes": 3,
-     "reach": 101,
+     "reach": 102,
      "saved": 0,
      "shares": 0,
      "views": 134
@@ -1532,12 +1532,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2594,
+     "ig_reels_avg_watch_time": 6917,
      "likes": 0,
-     "reach": 4,
+     "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 9
+     "views": 14
     },
     "ts": 1798106656.8634906,
     "video_url": "https://uyzo.github.io/agent-factory/img/91196eee2be6f0e4.mp4"
@@ -2429,12 +2429,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5458,
+     "ig_reels_avg_watch_time": 5137,
      "likes": 1,
-     "reach": 35,
+     "reach": 38,
      "saved": 0,
      "shares": 0,
-     "views": 40
+     "views": 43
     },
     "ts": 1798098532.898557,
     "video_url": "https://uyzo.github.io/agent-factory/img/89871ac70106d72d.mp4"
@@ -3292,12 +3292,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3345,
+     "ig_reels_avg_watch_time": 3344,
      "likes": 2,
-     "reach": 40,
+     "reach": 42,
      "saved": 0,
      "shares": 0,
-     "views": 54
+     "views": 57
     },
     "ts": 1798101273.1062415,
     "video_url": "https://uyzo.github.io/agent-factory/img/1b93e15b57535d0a.mp4"
@@ -5799,7 +5799,7 @@
   "nudge_day": "2026-12-24"
  },
  "ig": {
-  "checked": 1798116353.6029088,
+  "checked": 1798120855.5394657,
   "followers": 88,
   "history": {
    "2026-12-15": 81,
@@ -6720,10 +6720,14 @@
   [
    1798116352,
    88
+  ],
+  [
+   1798120854,
+   88
   ]
  ],
  "metrics": {
-  "last": 1798116351.747719
+  "last": 1798120854.025772
  },
  "posts": [
   {
@@ -7791,11 +7795,13 @@
   "125": {
    "date": "2026-12-23T13:00:49",
    "text": "🇺🇿 🏥 Germaniyadan Romitanga 200 kg tibbiy yordam Germaniyada ishlovchi o'zbek shifokori Oy",
+   "v24": 13,
    "views": 13
   },
   "126": {
    "date": "2026-12-23T13:45:52",
    "text": "🇺🇿 💡 Ko'cha chiroqlari 36 mln kVt·soat tejaydi 2026 yilda mamlakatda 97 mingdan ortiq chir",
+   "v24": 12,
    "views": 12
   },
   "127": {
@@ -7867,7 +7873,7 @@
   "139": {
    "date": "2026-12-24T11:34:01",
    "text": "🇺🇿 ⛽️ Qozog'iston benzin eksportini ikki barobar kamaytirdi Yanvar-oktyabrda Qozog'istonda",
-   "views": 6
+   "views": 7
   },
   "14": {
    "date": "2026-02-25T18:17:45",
@@ -7878,7 +7884,7 @@
   "140": {
    "date": "2026-12-24T12:30:54",
    "text": "🇺🇿 📅 2027 yilda 9 ta dam olish kuni bor 2027 yilda O'zbekistonda to'qqizta bayram dam olis",
-   "views": 4
+   "views": 6
   },
   "16": {
    "date": "2026-03-02T18:05:26",
@@ -12543,6 +12549,10 @@
   [
    1798116353,
    2039
+  ],
+  [
+   1798120855,
+   2042
   ]
  ],
  "views_last": {
@@ -12587,9 +12597,9 @@
   "136": 12,
   "137": 10,
   "138": 7,
-  "139": 6,
+  "139": 7,
   "14": 22,
-  "140": 4,
+  "140": 6,
   "16": 21,
   "17": 51,
   "20": 8,
