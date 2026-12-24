@@ -413,7 +413,7 @@
    "money": 4,
    "people": 3,
    "places": 3,
-   "sport": 2,
+   "sport": 3,
    "tech": 2,
    "transport": 2,
    "travel": 5
@@ -549,7 +549,7 @@
    "expired": 3,
    "ig_posts": 2,
    "members": 89,
-   "published": 3,
+   "published": 4,
    "views": 36
   }
  },
@@ -1199,9 +1199,10 @@
    "image_prompt": "A sleek modern white and green electric bus in close-up, driving along a wide Tashkent avenue with green trees and city buildings in the background. Passengers visible smiling through the windows, a charging plug motif subtly shown on the side of the bus. Bright sunny spring morning, soft warm light, main subject in the upper two thirds of the frame, no text, no letters, no logos.",
    "link": "https://kun.uz/news/2026/12/24/toshkent-kochalariga-500-ta-byd-elektrobusi-chiqishi-mumkin-66207",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAd5rLLxRtUskplGg-c9BfsHfRnvSdwAC6iJrG8KvaEkKJG9SntmLGgEAAwIAA3kAAz0E",
+   "publish_at": 1798103631.0979478,
    "ru_text": "Хокимият обсудил с китайской BYD поставку 500 электробусов в столицу. Хотят сократить ожидание на остановках и запустить экспресс-маршруты. Вот бы не ждать автобус час?",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🚌 Toshkent ko'chalariga 500 ta elektrobus chiqishi mumkin</b>\nShahar hokimligi Xitoyning BYD kompaniyasi bilan 500 ta elektrobus yetkazib berishni muhokama qildi. Maqsad: kutish vaqtini qisqartirish va ekspress yo'nalishlar ochish. Bekatda kutish tugasa-chi?\n\n🇷🇺 <b>🚌 Ташкент может получить 500 электробусов BYD</b>\nХокимият обсудил с китайской BYD поставку 500 электробусов в столицу. Хотят сократить ожидание на остановках и запустить экспресс-маршруты. Вот бы не ждать автобус час?\n\n🔗 <a href=\"https://kun.uz/news/2026/12/24/toshkent-kochalariga-500-ta-byd-elektrobusi-chiqishi-mumkin-66207\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚌 Ташкент может получить 500 электробусов BYD",
    "topic": "transport"
@@ -2332,21 +2333,28 @@
    "title": "❄️ 18 декабря в некоторых регионах возможен снег"
   },
   "adb4304e5619": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 473,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 480,
+   "channel_msg_id": 133,
    "cover": [
     "XUSANOV: IKKI KUBOK",
     "ХУСАНОВ: ДВА КУБКА"
    ],
    "created": 1798086681.508645,
    "id": "adb4304e5619",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798095645,
+    "why": "обычная новость: оценка 6 < 8, возьму при доборе, если не хватит"
+   },
    "image_prompt": "A young football defender in a sky-blue club kit holding two shiny golden trophies up close, smiling confidently. Behind him a big stadium with cheering fans waving blue and white flags at golden hour. Main subject in the upper two thirds of the frame, no text, no letters, no logos, not a recognizable real person.",
    "link": "https://daryo.uz/ru/2026/12/24/moya-mechta-viigrat-vse-trofei-abdukodir-xusanov/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAdlrLKAaGowRWHsH4tXAYuEMlDzhYQACkSJrG8KvaEkpI_U3rJoUegEAAwIAA3kAAz0E",
    "publish_at": 1798095531.0979478,
+   "published": 1798095644.8802764,
    "ru_text": "Защитник «Манчестер Сити» выиграл два трофея за сезон, но лучше всего помнит первый. Холланн шутил, что боится его на тренировках, а Хусанов отправил вопросы к Эрлингу.",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🏆 Xusanov: «Orzuyim — barcha kuboklarni yutish»</b>\nManchester Siti himoyachisi o'tgan mavsumda ikki kubok yutdi va eng esda qolgani birinchisi ekanini aytdi. Holland esa mashg'ulotda uni biroz qo'rqishini hazillashgan edi.\n\n🇷🇺 <b>🏆 Хусанов: «Мечта — выиграть все трофеи»</b>\nЗащитник «Манчестер Сити» выиграл два трофея за сезон, но лучше всего помнит первый. Холланн шутил, что боится его на тренировках, а Хусанов отправил вопросы к Эрлингу.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/24/moya-mechta-viigrat-vse-trofei-abdukodir-xusanov/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🏆 Хусанов: «Мечта — выиграть все трофеи»",
    "topic": "sport"
@@ -3198,9 +3206,10 @@
    "image_prompt": "A close-up of a young self-employed Uzbek freelancer working at a laptop in a cozy Tashkent cafe, holding a calculator with a calendar showing the year 2027 beside it. Warm natural daylight from a window, winter atmosphere outside. Main subject in the upper two thirds of the frame, empty space at the bottom. No text, no letters, no logos.",
    "link": "https://podrobno.uz/cat/obchestvo/v-uzbekistane-samozanyatykh-planiruyut-obyazat-platit-sotsialnyy-nalog-s-aprelya-2027-goda/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAd9rLLxSxbcO59E2nPtlomTmN7c7JwAC6yJrG8KvaEniW6SVn1NfDAEAAwIAA3kAAz0E",
+   "publish_at": 1798100931.0979478,
    "ru_text": "Сенат одобрил законопроект: с 2027 года соцналог для самозанятых станет обязательным. Минимум — 1 БРВ в год, заплатить нужно до 31 декабря.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>💸 O'zini o'zi band qilganlar soliq to'laydi</b>\nSenat qonun loyihasini ma'qulladi: 2027-yildan o'zini o'zi band qilganlar ijtimoiy soliqni majburiy to'laydi. Kamida yiliga 1 BHM, muddat — 31 dekabrgacha.\n\n🇷🇺 <b>💸 Самозанятых обяжут платить соцналог</b>\nСенат одобрил законопроект: с 2027 года соцналог для самозанятых станет обязательным. Минимум — 1 БРВ в год, заплатить нужно до 31 декабря.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-uzbekistane-samozanyatykh-planiruyut-obyazat-platit-sotsialnyy-nalog-s-aprelya-2027-goda/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "💸 Самозанятых обяжут платить соцналог",
    "topic": "money"
@@ -3879,26 +3888,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 0",
-   "ts": 1797917492
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1797917492
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🚧 В Ташкенте закрыли улицу Рохат до 5 января",
-   "ts": 1797917493
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🛰 Китай в космосе испытал лазерный резак",
-   "ts": 1797917494
-  },
   {
    "agent": "growth",
    "text": "напомнил о задачах: не отправлено 5, молчат 4",
@@ -5378,6 +5367,26 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 💸 Самозанятых обяжут платить соцналог",
    "ts": 1798093907
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 13:28: 💸 Самозанятых обяжут платить соцналог",
+   "ts": 1798095643
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 14:13: 🚌 Ташкент может получить 500 электробусов BYD",
+   "ts": 1798095644
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏆 Хусанов: «Мечта — выиграть все трофеи»",
+   "ts": 1798095645
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: обычная новость: оценка 6 < 8, возьму при доборе, если не хватит — 🏆 Хусанов: «Мечта — выиграть все трофеи»",
+   "ts": 1798095645
   }
  ],
  "goals": {
@@ -7391,6 +7400,15 @@
    "title": "✈️ Из Стамбула вернут домой 4 узбекистанцев",
    "topic": "travel",
    "ts": 1798092831.0979478
+  },
+  {
+   "id": "adb4304e5619",
+   "msg_id": 133,
+   "rubric": null,
+   "score": 6,
+   "title": "🏆 Хусанов: «Мечта — выиграть все трофеи»",
+   "topic": "sport",
+   "ts": 1798095644.8802779
   }
  ],
  "posts_stats": {
