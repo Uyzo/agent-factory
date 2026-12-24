@@ -586,7 +586,7 @@
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
-   "views": 106
+   "views": 107
   }
  },
  "drafts": {
@@ -1244,9 +1244,9 @@
      "voice": "Google, 17 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5011,
+     "ig_reels_avg_watch_time": 5007,
      "likes": 3,
-     "reach": 102,
+     "reach": 103,
      "saved": 0,
      "shares": 0,
      "views": 135
@@ -2095,7 +2095,7 @@
      "reach": 104,
      "saved": 0,
      "shares": 2,
-     "views": 137
+     "views": 138
     },
     "ts": 1798087845.7051034,
     "video_url": "https://uyzo.github.io/agent-factory/img/94468bb1d1b177f1.mp4"
@@ -2439,12 +2439,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4998,
+     "ig_reels_avg_watch_time": 4963,
      "likes": 1,
-     "reach": 41,
+     "reach": 45,
      "saved": 0,
      "shares": 0,
-     "views": 47
+     "views": 50
     },
     "ts": 1798098532.898557,
     "video_url": "https://uyzo.github.io/agent-factory/img/89871ac70106d72d.mp4"
@@ -3226,12 +3226,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3366,
+     "ig_reels_avg_watch_time": 3423,
      "likes": 2,
-     "reach": 47,
+     "reach": 49,
      "saved": 0,
      "shares": 0,
-     "views": 60
+     "views": 63
     },
     "ts": 1798101273.1062415,
     "video_url": "https://uyzo.github.io/agent-factory/img/1b93e15b57535d0a.mp4"
@@ -5749,7 +5749,7 @@
   "nudge_day": "2026-12-24"
  },
  "ig": {
-  "checked": 1798132556.133471,
+  "checked": 1798137049.138463,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -6686,10 +6686,14 @@
   [
    1798132554,
    88
+  ],
+  [
+   1798137048,
+   88
   ]
  ],
  "metrics": {
-  "last": 1798132554.0718591
+  "last": 1798137047.5194943
  },
  "posts": [
   {
@@ -7849,7 +7853,7 @@
   "140": {
    "date": "2026-12-24T12:30:54",
    "text": "🇺🇿 📅 2027 yilda 9 ta dam olish kuni bor 2027 yilda O'zbekistonda to'qqizta bayram dam olis",
-   "views": 6
+   "views": 7
   },
   "16": {
    "date": "2026-03-02T18:05:26",
@@ -12474,6 +12478,10 @@
   [
    1798132556,
    2042
+  ],
+  [
+   1798137049,
+   2043
   ]
  ],
  "views_last": {
@@ -12520,7 +12528,7 @@
   "138": 7,
   "139": 7,
   "14": 22,
-  "140": 6,
+  "140": 7,
   "16": 21,
   "17": 51,
   "20": 8,
