@@ -410,7 +410,7 @@
    "travel": 16
   },
   "week": {
-   "curious": 6,
+   "curious": 7,
    "energy": 2,
    "law": 2,
    "money": 5,
@@ -553,7 +553,7 @@
    "ig_posts": 6,
    "left": 1,
    "members": 88,
-   "published": 8,
+   "published": 9,
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
@@ -3451,21 +3451,28 @@
    "title": "🌨 В понедельник в большинстве регионов пойдет снег"
   },
   "f5bb18c81ea4": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 483,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 489,
+   "channel_msg_id": 138,
    "cover": [
     "UYQUGA KLASSIKA YORDAM BERADI",
     "КЛАССИКА УЛУЧШАЕТ СОН"
    ],
    "created": 1798098573.0135257,
    "id": "f5bb18c81ea4",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798109157,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "A person sleeping peacefully in a cozy bed in a Tashkent apartment, with a small vintage record player or violin softly glowing on the nightstand, gentle musical notes shapes drifting as light swirls above. Night city lights and a crescent moon visible through the window behind. Warm, calm blue and amber lighting, main subject in the upper two thirds of the frame, no text, no letters, no logos.",
    "link": "https://kun.uz/news/2026/12/24/olimlar-yaxshiroq-uxlashga-yordam-beradigan-musiqa-turini-aniqladi-66249",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAeNrLM6NZMHJ-6Bhouw1Eng8J61nUQACKSNrG8KvaEkVdN8xBkbcMAEAAwIAA3kAAz0E",
    "publish_at": 1798109031.0979478,
+   "published": 1798109157.1540205,
    "ru_text": "Учёные из Китая и Нидерландов выяснили: под классику ночью меньше лежат без сна, чем под эмбиент. Мозг на неё реагирует слабее. Попробуем Моцарта вместо сериала?",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🎻 Klassik musiqa uyquni yaxshilashi aniqlandi</b>\nXitoy va Niderlandiya olimlari klassik musiqa tinglaganlar tunda kamroq uyg'oq yotganini aniqladi. Embiyent esa miyani ko'proq charchatgan. Bugun Motsartni sinaymizmi?\n\n🇷🇺 <b>🎻 Классика помогает лучше спать, выяснили учёные</b>\nУчёные из Китая и Нидерландов выяснили: под классику ночью меньше лежат без сна, чем под эмбиент. Мозг на неё реагирует слабее. Попробуем Моцарта вместо сериала?\n\n🔗 <a href=\"https://kun.uz/news/2026/12/24/olimlar-yaxshiroq-uxlashga-yordam-beradigan-musiqa-turini-aniqladi-66249\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🎻 Классика помогает лучше спать, выяснили учёные",
    "topic": "curious"
@@ -4014,16 +4021,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 19:02: 💧 Водоснабжение Ташкента расписали до 2045 года",
-   "ts": 1797932117
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 27",
-   "ts": 1797933672
-  },
   {
    "agent": "scorer",
    "text": "оценил 27, отобрал с учётом микса тем: 2",
@@ -5513,6 +5510,16 @@
    "agent": "analyst",
    "text": "➖ отписка · неизвестно (пришли до учёта)",
    "ts": 1798106751
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🎻 Классика помогает лучше спать, выяснили учёные",
+   "ts": 1798109157
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🎻 Классика помогает лучше спать, выяснили учёные",
+   "ts": 1798109157
   }
  ],
  "goals": {
@@ -7587,6 +7594,15 @@
    "title": "🏙 В Дубае предложили башню в 1000 метров на трёх «ногах»",
    "topic": "curious",
    "ts": 1798106451.6668591
+  },
+  {
+   "id": "f5bb18c81ea4",
+   "msg_id": 138,
+   "rubric": null,
+   "score": 6,
+   "title": "🎻 Классика помогает лучше спать, выяснили учёные",
+   "topic": "curious",
+   "ts": 1798109157.1540232
   }
  ],
  "posts_stats": {
