@@ -2344,9 +2344,10 @@
    "image_prompt": "A giant ring-shaped scientific facility seen from above, with a brilliant beam of white-blue X-ray light shooting from it towards a tiny glowing sample in a scientist's gloved hand in the foreground. A small sun in the sky looks dim next to the beam. Clean modern futuristic style, bright cool lighting, daytime, main subject in the upper two thirds of the frame, no text, no letters, no logos.",
    "link": "https://kun.uz/news/2026/12/24/xitoyda-quyoshdan-trillion-marta-yorqinroq-nur-sochadigan-supermikroskop-ishga-tushdi-66216",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAdtrLK4gtAfIla4qeJxsQ6nI5Oo-FAACuCJrG8KvaElPfV94_cIZlgEAAwIAA3kAAz0E",
+   "publish_at": 1798098231.0979478,
    "ru_text": "В Китае заработал HEPS — самый яркий источник рентгеновского излучения. Он покажет внутреннее строение материалов с точностью до нанометров. Даже Солнцу есть к чему присмотреться.",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🔬 Xitoyda Quyoshdan trillion marta yorqin nur beradigan qurilma ishga tushdi</b>\nXitoyda HEPS rentgen qurilmasi ishga tushdi. U materiallarning ichki tuzilishini nanometr darajasida ko'rsatadi. Quyosh ham bunday \"chiroq\"dan o'zini yo'qotib qo'yardi-ya?\n\n🇷🇺 <b>🔬 В Китае запустили «супермикроскоп» ярче Солнца в трлн раз</b>\nВ Китае заработал HEPS — самый яркий источник рентгеновского излучения. Он покажет внутреннее строение материалов с точностью до нанометров. Даже Солнцу есть к чему присмотреться.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/24/xitoyda-quyoshdan-trillion-marta-yorqinroq-nur-sochadigan-supermikroskop-ishga-tushdi-66216\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🔬 В Китае запустили «супермикроскоп» ярче Солнца в трлн раз",
    "topic": "tech"
@@ -3841,11 +3842,6 @@
  ],
  "events": [
   {
-   "agent": "scorer",
-   "text": "оценил 13, отобрал с учётом микса тем: 2",
-   "ts": 1797913007
-  },
-  {
    "agent": "writer",
    "text": "написал постов: 2, пропустил пустых: 0",
    "ts": 1797913024
@@ -5339,6 +5335,11 @@
    "agent": "publisher",
    "text": "поставил в очередь на 11:58: 🏆 Хусанов: «Мечта — выиграть все трофеи»",
    "ts": 1798093020
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 12:43: 🔬 В Китае запустили «супермикроскоп» ярче Солнца в трлн раз",
+   "ts": 1798093257
   }
  ],
  "goals": {
