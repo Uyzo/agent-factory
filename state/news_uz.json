@@ -589,6 +589,7 @@
    "views": 107
   },
   "2026-12-25": {
+   "expired": 1,
    "members": 88
   }
  },
@@ -3356,7 +3357,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAfBrLTBCCMTLNJAzZGbDloOg76jjnQACYyVrG8KvaEktIEUmhFSiCgEAAwIAA3kAAz0E",
    "ru_text": "Более 50 тысяч водителей написали о своей мечте в акции Yandex Go. Ташкентец Умид Каримов выиграл BYD Chazor. А вы о чём мечтаете?",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚗 Haydovchilarga 1,5 mlrd so'mlik sovg'alar</b>\nYandex Go aksiyasida 50 mingdan ortiq haydovchi orzusini yozdi. Toshkentlik Umid Karimov BYD Chazor mashinasini yutib oldi. Sizning orzuyingiz nima?\n\n🇷🇺 <b>🚗 Водителям Yandex Go раздали 1,5 млрд сумов</b>\nБолее 50 тысяч водителей написали о своей мечте в акции Yandex Go. Ташкентец Умид Каримов выиграл BYD Chazor. А вы о чём мечтаете?\n\n🔗 <a href=\"https://kun.uz/news/2026/12/24/yandex-go-ozbekistondagi-haydovchilarning-orzularini-amalga-oshirish-uchun-qariyb-15-mlrd-som-yonaltirdi-66295\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚗 Водителям Yandex Go раздали 1,5 млрд сумов",
    "topic": "people"
@@ -3974,11 +3975,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 22",
-   "ts": 1797942111
-  },
   {
    "agent": "scorer",
    "text": "оценил 22, отобрал с учётом микса тем: 2",
@@ -5473,6 +5469,11 @@
    "agent": "scorer",
    "text": "оценил 10, отобрал с учётом микса тем: 0",
    "ts": 1798132586
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798146053
   }
  ],
  "goals": {
