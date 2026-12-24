@@ -401,17 +401,18 @@
  "content_mix": {
   "perf": {
    "curious": 13,
+   "energy": 13,
    "money": 14,
    "people": 18,
    "places": 19,
-   "sport": 11,
+   "sport": 12,
    "tech": 15,
    "transport": 14,
    "travel": 16
   },
   "week": {
    "curious": 7,
-   "energy": 2,
+   "energy": 3,
    "law": 2,
    "money": 5,
    "people": 3,
@@ -553,11 +554,11 @@
    "ig_posts": 6,
    "left": 1,
    "members": 88,
-   "published": 9,
+   "published": 10,
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
-   "views": 79
+   "views": 94
   }
  },
  "drafts": {
@@ -1215,12 +1216,12 @@
      "voice": "Google, 17 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4104,
-     "likes": 2,
-     "reach": 73,
+     "ig_reels_avg_watch_time": 4875,
+     "likes": 3,
+     "reach": 99,
      "saved": 0,
      "shares": 0,
-     "views": 112
+     "views": 130
     },
     "ts": 1798103986.6268556,
     "video_url": "https://uyzo.github.io/agent-factory/img/b4a60780f652e7c9.mp4"
@@ -1243,20 +1244,27 @@
    "topic": "transport"
   },
   "34b6412ce9f7": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 493,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 494,
+   "channel_msg_id": 139,
    "cover": [
     "BENZIN IMPORTI 2 BAROBAR KAMAYDI",
     "БЕНЗИНА ИЗ КАЗАХСТАНА ВДВОЕ МЕНЬШЕ"
    ],
    "created": 1798110993.422257,
    "id": "34b6412ce9f7",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798112041,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "A close-up of a railway tank car loaded with fuel standing at a border railway station in Central Asia, with more tank cars stretching into the distance. Wide steppe landscape, cold overcast winter morning with soft light. The main tank car is in the upper two thirds of the frame, empty space at the bottom. No text, no letters, no logos, no people.",
    "link": "https://www.gazeta.uz/ru/2026/12/24/uzb-kaz-transit/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAe1rLP8Sifj6bUpfSXhSgDhKoujk9AACJCRrG8KvaEkhksLPUzIc5QEAAwIAA3kAAz0E",
+   "published": 1798112041.2763948,
    "ru_text": "За январь-октябрь Казахстан отправил в Узбекистан на 50,4% меньше бензина: 51,6 тысячи тонн вместо 104,1 тысячи. С июля по сентябрь поставок не было вовсе.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>⛽️ Qozog'iston benzin eksportini ikki barobar kamaytirdi</b>\nYanvar-oktyabrda Qozog'istondan O'zbekistonga avtobenzin 50,4% kam yetkazildi: 104,1 ming tonnadan 51,6 ming tonnagacha. Iyul-sentyabrda esa umuman yuborilmagan.\n\n🇷🇺 <b>⛽️ Казахстан вдвое сократил поставки бензина к нам</b>\nЗа январь-октябрь Казахстан отправил в Узбекистан на 50,4% меньше бензина: 51,6 тысячи тонн вместо 104,1 тысячи. С июля по сентябрь поставок не было вовсе.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/24/uzb-kaz-transit/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "⛽️ Казахстан вдвое сократил поставки бензина к нам",
    "topic": "energy"
@@ -1523,12 +1531,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 0,
+     "ig_reels_avg_watch_time": 2473,
      "likes": 0,
-     "reach": 0,
+     "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 1
+     "views": 7
     },
     "ts": 1798106656.8634906,
     "video_url": "https://uyzo.github.io/agent-factory/img/91196eee2be6f0e4.mp4"
@@ -2230,9 +2238,10 @@
    "image_prompt": "A large desk wall calendar for the year 2027 in close-up with several dates circled in bright red marker, next to a cup of tea and a small pot of green wheat sprouts (sumalak style spring symbol). Set in a cozy Tashkent apartment, warm morning sunlight from a window, calendar occupying the upper two thirds of the frame. No text, letters or logos.",
    "link": "https://kun.uz/ru/news/2026/12/24/polnyy-kalendar-prazdnichnykh-i-vykhodnykh-dney-na-2027-god-65131",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAexrLP8RI03y55YwlR5M19EB1ZwacQACIyRrG8KvaEndaAvVCH7TlwEAAwIAA3kAAz0E",
+   "publish_at": 1798114741.2763977,
    "ru_text": "В 2027 году в Узбекистане девять праздничных нерабочих дней. Навруз, День памяти и Курбан хайит выпадают на воскресенье, и отдых перенесут на понедельник. Уже планируете отпуск?",
    "score": 9,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>📅 2027 yilda 9 ta dam olish kuni bor</b>\n2027 yilda O'zbekistonda to'qqizta bayram dam olish kuni bor. Navro'z, Xotira kuni va Qurbon hayit yakshanbaga to'g'ri kelsa, dam olish dushanbaga ko'chadi. Taqvimni oldindan ko'rdingizmi?\n\n🇷🇺 <b>📅 В 2027 году девять праздничных выходных</b>\nВ 2027 году в Узбекистане девять праздничных нерабочих дней. Навруз, День памяти и Курбан хайит выпадают на воскресенье, и отдых перенесут на понедельник. Уже планируете отпуск?\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/24/polnyy-kalendar-prazdnichnykh-i-vykhodnykh-dney-na-2027-god-65131\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "📅 В 2027 году девять праздничных выходных",
    "topic": "holidays"
@@ -2417,7 +2426,7 @@
      "reach": 30,
      "saved": 0,
      "shares": 0,
-     "views": 31
+     "views": 34
     },
     "ts": 1798098532.898557,
     "video_url": "https://uyzo.github.io/agent-factory/img/89871ac70106d72d.mp4"
@@ -2662,7 +2671,7 @@
     "stats": {
      "ig_reels_avg_watch_time": 6352,
      "likes": 3,
-     "reach": 113,
+     "reach": 114,
      "saved": 0,
      "shares": 0,
      "views": 159
@@ -3275,12 +3284,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2464,
-     "likes": 1,
-     "reach": 29,
+     "ig_reels_avg_watch_time": 3167,
+     "likes": 2,
+     "reach": 36,
      "saved": 0,
      "shares": 0,
-     "views": 40
+     "views": 47
     },
     "ts": 1798101273.1062415,
     "video_url": "https://uyzo.github.io/agent-factory/img/1b93e15b57535d0a.mp4"
@@ -4004,21 +4013,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): 🚧 В Ташкенте закрыли улицу Рохат до 5 января",
-   "ts": 1797938337
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 28",
-   "ts": 1797938350
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 28, отобрал с учётом микса тем: 1",
-   "ts": 1797938361
-  },
   {
    "agent": "writer",
    "text": "написал постов: 1, пропустил пустых: 0",
@@ -5503,6 +5497,21 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ⛽️ Казахстан вдвое сократил поставки бензина к нам",
    "ts": 1798110994
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⛽️ Казахстан вдвое сократил поставки бензина к нам",
+   "ts": 1798112041
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — ⛽️ Казахстан вдвое сократил поставки бензина к нам",
+   "ts": 1798112041
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 17:19: 📅 В 2027 году девять праздничных выходных",
+   "ts": 1798112042
   }
  ],
  "goals": {
@@ -5782,7 +5791,7 @@
   "nudge_day": "2026-12-24"
  },
  "ig": {
-  "checked": 1798108252.0492423,
+  "checked": 1798112043.8044715,
   "followers": 88,
   "history": {
    "2026-12-15": 81,
@@ -6695,10 +6704,14 @@
   [
    1798108251,
    88
+  ],
+  [
+   1798112043,
+   88
   ]
  ],
  "metrics": {
-  "last": 1798108250.175189
+  "last": 1798112042.5488727
  },
  "posts": [
   {
@@ -7586,6 +7599,15 @@
    "title": "🎻 Классика помогает лучше спать, выяснили учёные",
    "topic": "curious",
    "ts": 1798109157.1540232
+  },
+  {
+   "id": "34b6412ce9f7",
+   "msg_id": 139,
+   "rubric": null,
+   "score": 8,
+   "title": "⛽️ Казахстан вдвое сократил поставки бензина к нам",
+   "topic": "energy",
+   "ts": 1798112041.2763977
   }
  ],
  "posts_stats": {
@@ -7736,6 +7758,7 @@
   "123": {
    "date": "2026-12-23T10:56:03",
    "text": "🇺🇿 ✈️ Namangandan Saudiya Arabistoniga lowkost reys bo'ladi Air Arabia Dammam 22-dekabrda ",
+   "v24": 14,
    "views": 14
   },
   "124": {
@@ -7746,27 +7769,27 @@
   "125": {
    "date": "2026-12-23T13:00:49",
    "text": "🇺🇿 🏥 Germaniyadan Romitanga 200 kg tibbiy yordam Germaniyada ishlovchi o'zbek shifokori Oy",
-   "views": 12
+   "views": 13
   },
   "126": {
    "date": "2026-12-23T13:45:52",
    "text": "🇺🇿 💡 Ko'cha chiroqlari 36 mln kVt·soat tejaydi 2026 yilda mamlakatda 97 mingdan ortiq chir",
-   "views": 11
+   "views": 12
   },
   "127": {
    "date": "2026-12-23T14:30:48",
    "text": "🇺🇿 ☀️ Quyosh panellari uchun 1000 so'mlik tarif o'zgarishi mumkin Davlat aholidan ortiqcha",
-   "views": 11
+   "views": 12
   },
   "128": {
    "date": "2026-12-23T15:33:48",
    "text": "🇺🇿 🚨 Umra ziyoratchisi libosida 111 mln so'mlik nikotin olib o'tmoqchi bo'ldi Toshkent aer",
-   "views": 11
+   "views": 12
   },
   "129": {
    "date": "2026-12-23T16:31:21",
    "text": "🇺🇿 🌙 Kun yangiliklari 🚧 Chinoz tumanida M-39 trassasidagi ko‘prik ta’mirlanmoqda 🚧 «O‘zbek",
-   "views": 12
+   "views": 13
   },
   "13": {
    "date": "2026-02-25T17:01:46",
@@ -7777,42 +7800,52 @@
   "130": {
    "date": "2026-12-24T04:01:03",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -11°, kunduzi -0,4° gacha, kechasi -11°",
-   "views": 11
+   "views": 12
   },
   "131": {
    "date": "2026-12-24T04:46:22",
    "text": "🇺🇿 🏥 1 yanvardan shifokorlarga ipoteka boshlang'ich badalining 25% qoplanadi 2027-yil 1-ya",
-   "views": 14
+   "views": 15
   },
   "132": {
    "date": "2026-12-24T06:13:50",
    "text": "🇺🇿 ✈️ Istanbul aeroportida 4 o'zbekistonlik qaytariladi Bosh konsulxona: 24-dekabr kuni 4 ",
-   "views": 11
+   "views": 12
   },
   "133": {
    "date": "2026-12-24T07:00:44",
    "text": "🇺🇿 🏆 Xusanov: «Orzuyim — barcha kuboklarni yutish» Manchester Siti himoyachisi o'tgan mavs",
-   "views": 10
+   "views": 11
   },
   "134": {
    "date": "2026-12-24T07:45:45",
    "text": "🇺🇿 🔬 Xitoyda Quyoshdan trillion marta yorqin nur beradigan qurilma ishga tushdi Xitoyda HE",
-   "views": 9
+   "views": 10
   },
   "135": {
    "date": "2026-12-24T08:30:50",
    "text": "🇺🇿 💸 O'zini o'zi band qilganlar soliq to'laydi Senat qonun loyihasini ma'qulladi: 2027-yil",
-   "views": 9
+   "views": 10
   },
   "136": {
    "date": "2026-12-24T09:15:52",
    "text": "🇺🇿 🚌 Toshkent ko'chalariga 500 ta elektrobus chiqishi mumkin Shahar hokimligi Xitoyning BY",
-   "views": 9
+   "views": 11
   },
   "137": {
    "date": "2026-12-24T10:00:51",
    "text": "🇺🇿 🏙 Dubayda 1000 metrlik «uch oyoqli» osmono'par taklif qilindi Rossiyalik arxitektorlar ",
-   "views": 7
+   "views": 9
+  },
+  "138": {
+   "date": "2026-12-24T10:45:56",
+   "text": "🇺🇿 🎻 Klassik musiqa uyquni yaxshilashi aniqlandi Xitoy va Niderlandiya olimlari klassik mu",
+   "views": 5
+  },
+  "139": {
+   "date": "2026-12-24T11:34:01",
+   "text": "🇺🇿 ⛽️ Qozog'iston benzin eksportini ikki barobar kamaytirdi Yanvar-oktyabrda Qozog'istonda",
+   "views": 1
   },
   "14": {
    "date": "2026-02-25T18:17:45",
@@ -12423,6 +12456,10 @@
   [
    1798108252,
    2005
+  ],
+  [
+   1798112044,
+   2026
   ]
  ],
  "views_last": {
@@ -12452,20 +12489,22 @@
   "122": 12,
   "123": 14,
   "124": 13,
-  "125": 12,
-  "126": 11,
-  "127": 11,
-  "128": 11,
-  "129": 12,
+  "125": 13,
+  "126": 12,
+  "127": 12,
+  "128": 12,
+  "129": 13,
   "13": 18,
-  "130": 11,
-  "131": 14,
-  "132": 11,
-  "133": 10,
-  "134": 9,
-  "135": 9,
-  "136": 9,
-  "137": 7,
+  "130": 12,
+  "131": 15,
+  "132": 12,
+  "133": 11,
+  "134": 10,
+  "135": 10,
+  "136": 11,
+  "137": 9,
+  "138": 5,
+  "139": 1,
   "14": 22,
   "16": 21,
   "17": 51,
