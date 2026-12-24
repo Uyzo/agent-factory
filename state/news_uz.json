@@ -416,7 +416,7 @@
    "places": 3,
    "sport": 3,
    "tech": 3,
-   "transport": 2,
+   "transport": 3,
    "travel": 5
   }
  },
@@ -548,9 +548,9 @@
    "community_tips": 2,
    "drafts": 9,
    "expired": 3,
-   "ig_posts": 4,
+   "ig_posts": 5,
    "members": 89,
-   "published": 6,
+   "published": 7,
    "views": 42
   }
  },
@@ -1189,21 +1189,41 @@
    "topic": "money"
   },
   "2f7783530265": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 478,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 487,
+   "channel_msg_id": 136,
    "cover": [
     "500 TA ELEKTROBUS",
     "500 ЭЛЕКТРОБУСОВ BYD"
    ],
    "created": 1798093904.607191,
    "id": "2f7783530265",
+   "ig": {
+    "id": "18117586433203269",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhU3Wi3hc3j/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "Ташке́нт может получить пятьсот электробусов BYD. Хокимият обсудил с китайской BYD поставку пятьсот электробусов в столицу. Хотят сократить ожидание на остановках и запустить экспресс-маршруты",
+     "shots": "ИИ-кадры",
+     "voice": "Google, 17 с"
+    },
+    "ts": 1798103986.6268556,
+    "video_url": "https://uyzo.github.io/agent-factory/img/b4a60780f652e7c9.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798103752,
+    "why": "транспорт по Ташкенту или стране"
+   },
    "image_prompt": "A sleek modern white and green electric bus in close-up, driving along a wide Tashkent avenue with green trees and city buildings in the background. Passengers visible smiling through the windows, a charging plug motif subtly shown on the side of the bus. Bright sunny spring morning, soft warm light, main subject in the upper two thirds of the frame, no text, no letters, no logos.",
    "link": "https://kun.uz/news/2026/12/24/toshkent-kochalariga-500-ta-byd-elektrobusi-chiqishi-mumkin-66207",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAd5rLLxRtUskplGg-c9BfsHfRnvSdwAC6iJrG8KvaEkKJG9SntmLGgEAAwIAA3kAAz0E",
    "publish_at": 1798103631.0979478,
+   "published": 1798103752.1478994,
    "ru_text": "Хокимият обсудил с китайской BYD поставку 500 электробусов в столицу. Хотят сократить ожидание на остановках и запустить экспресс-маршруты. Вот бы не ждать автобус час?",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🚌 Toshkent ko'chalariga 500 ta elektrobus chiqishi mumkin</b>\nShahar hokimligi Xitoyning BYD kompaniyasi bilan 500 ta elektrobus yetkazib berishni muhokama qildi. Maqsad: kutish vaqtini qisqartirish va ekspress yo'nalishlar ochish. Bekatda kutish tugasa-chi?\n\n🇷🇺 <b>🚌 Ташкент может получить 500 электробусов BYD</b>\nХокимият обсудил с китайской BYD поставку 500 электробусов в столицу. Хотят сократить ожидание на остановках и запустить экспресс-маршруты. Вот бы не ждать автобус час?\n\n🔗 <a href=\"https://kun.uz/news/2026/12/24/toshkent-kochalariga-500-ta-byd-elektrobusi-chiqishi-mumkin-66207\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚌 Ташкент может получить 500 электробусов BYD",
    "topic": "transport"
@@ -3946,16 +3966,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "опубликовал: 🌿 Заповедники Узбекистана покажут в VR",
-   "ts": 1797931958
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): 🌿 Заповедники Узбекистана покажут в VR",
-   "ts": 1797932109
-  },
-  {
-   "agent": "publisher",
    "text": "поставил в очередь на 15:17: 🏺 В Египте нашли гробницу сына Рамсеса II",
    "ts": 1797932110
   },
@@ -5443,6 +5453,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 💳 С 10 января на карте оставят минимум 680 тыс. сумов",
    "ts": 1798102893
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚌 Ташкент может получить 500 электробусов BYD",
+   "ts": 1798103752
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🚌 Ташкент может получить 500 электробусов BYD",
+   "ts": 1798103987
   }
  ],
  "goals": {
@@ -5737,7 +5757,7 @@
    "2026-12-24": 86
   },
   "media": 41,
-  "posts": 41,
+  "posts": 42,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -7491,6 +7511,15 @@
    "title": "💸 Самозанятых обяжут платить соцналог",
    "topic": "money",
    "ts": 1798101050.8818724
+  },
+  {
+   "id": "2f7783530265",
+   "msg_id": 136,
+   "rubric": null,
+   "score": 8,
+   "title": "🚌 Ташкент может получить 500 электробусов BYD",
+   "topic": "transport",
+   "ts": 1798103752.1479023
   }
  ],
  "posts_stats": {
