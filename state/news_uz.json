@@ -631,7 +631,7 @@
    "views": 53
   },
   "2026-12-26": {
-   "expired": 3,
+   "expired": 4,
    "members": 85,
    "views": 3
   }
@@ -2177,7 +2177,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAh5rLqUL6Quz0UI7mKFKCde7GGdoqQACmCdrGytbeEmvk9TNLeeTLgEAAwIAA3kAAz0E",
    "ru_text": "В Угам-Чаткальском нацпарке растёт 1734 вида растений и живёт 325 видов позвоночных. В Красную книгу занесены 66 видов растений и 42 вида животных, есть и снежный барс.",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏔 Ugom-Chotqolda 1734 tur o'simlik topildi</b>\nUgom-Chotqol bog'ida 1734 tur o'simlik va 325 tur umurtqali hayvon bor. 66 turi o'simlik va 42 turi hayvon Qizil kitobga kiritilgan. Qor qoploni ham shu yerda.\n\n🇷🇺 <b>🏔 В Угам-Чаткале нашли 1734 вида растений</b>\nВ Угам-Чаткальском нацпарке растёт 1734 вида растений и живёт 325 видов позвоночных. В Красную книгу занесены 66 видов растений и 42 вида животных, есть и снежный барс.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/25/ugom-chotqol-tabiatuz-obektivi-nigohida-66574\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🏔 В Угам-Чаткале нашли 1734 вида растений",
    "topic": "places"
@@ -4245,11 +4245,6 @@
  ],
  "events": [
   {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 17",
-   "ts": 1798023674
-  },
-  {
    "agent": "scorer",
    "text": "оценил 17, отобрал с учётом микса тем: 3",
    "ts": 1798023681
@@ -5743,6 +5738,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798234241
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798241447
   }
  ],
  "goals": {
