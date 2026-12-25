@@ -442,7 +442,7 @@
    "energy": 3,
    "holidays": 1,
    "law": 2,
-   "money": 6,
+   "money": 7,
    "people": 3,
    "places": 4,
    "sport": 3,
@@ -592,10 +592,10 @@
    "community_tips": 2,
    "drafts": 19,
    "expired": 7,
-   "ig_posts": 4,
+   "ig_posts": 5,
    "left": 2,
    "members": 86,
-   "published": 6,
+   "published": 7,
    "rejected": 1,
    "src_left": {
     "добавлены админом": 1,
@@ -899,20 +899,40 @@
    "title": "🚗 Таксистам и курьерам дадут кредитные каникулы"
   },
   "1b8a0ee78355": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 532,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 533,
+   "channel_msg_id": 147,
    "cover": [
     "SOLIQLAR 2027: YANGILIKLAR",
     "НАЛОГИ 2027: МЕНЬШЕ ОТЧЁТОВ"
    ],
    "created": 1798207319.0686922,
    "id": "1b8a0ee78355",
+   "ig": {
+    "id": "17925064800541589",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhX9BlSM7gx/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "С две тысячи двадцать седьмого года налоговой отчётности станет меньше. Сенат одобрил поправки: налоговая сама сформирует часть отчётов, а для туроператоров НДС на услуги иностранным туристам будет ноль процентов. Льготы получат и ряд отраслей",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 16 с"
+    },
+    "ts": 1798207621.846243,
+    "video_url": "https://uyzo.github.io/agent-factory/img/b6c94e23731538b4.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798207430,
+    "why": "тема money"
+   },
    "image_prompt": "A friendly business owner in a small Tashkent cafe happily looking at a tablet showing a simple checkmark-style report, with a large calendar page reading only a year-like blank design and a small stack of papers shrinking beside them. Warm daylight through the cafe window, cozy modern interior, subject large in the upper two thirds of the frame. No text, no letters, no logos, no recognizable people.}",
    "link": "https://nuz.uz/2026/12/25/menshe-otchyotnosti-novye-lgoty-kak-izmenyatsya-nalogi-v-uzbekistane-v-2027-godu/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAhRrLndX276XhVhwAzG_YS4hjfwJxQACMyZrGytbeEm9qH9Gfkf-mgEAAwIAA3kAAz0E",
+   "published": 1798207430.4678378,
    "ru_text": "Сенат одобрил поправки: налоговая сама сформирует часть отчётов, а для туроператоров НДС на услуги иностранным туристам будет 0%. Льготы получат и ряд отраслей.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🏷 2027-yildan soliq hisoboti kamayadi, yangi imtiyozlar bor</b>\nSenat soliq qonuniga o'zgartirishlar ma'qulladi. Soliq xizmati ayrim hisobotlarni o'zi tuzadi, turoperatorlarning xorijlik turistlarga xizmatlariga QQS 0% bo'ladi.\n\n🇷🇺 <b>🏷 С 2027 года налоговой отчётности станет меньше</b>\nСенат одобрил поправки: налоговая сама сформирует часть отчётов, а для туроператоров НДС на услуги иностранным туристам будет 0%. Льготы получат и ряд отраслей.\n\n🔗 <a href=\"https://nuz.uz/2026/12/25/menshe-otchyotnosti-novye-lgoty-kak-izmenyatsya-nalogi-v-uzbekistane-v-2027-godu/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🏷 С 2027 года налоговой отчётности станет меньше",
    "topic": "money"
@@ -1809,9 +1829,10 @@
    "image_prompt": "A small white six-wheeled delivery robot rover with an open cargo compartment rolling along a clean sidewalk in central Tashkent, shown in close-up in the upper two thirds of the frame. Tree-lined street with modern buildings softly blurred in the background, a pedestrian stepping aside in the distance. Warm daylight, early autumn, friendly cheerful mood, no text or logos.",
    "link": "https://www.gazeta.uz/ru/2026/12/25/lavka-rovers/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAhJrLleuiECmZAIQcZh8ZhUhLVVI-wACNCVrGytbeEmdpeoBWybL8gEAAwIAA3kAAz0E",
+   "publish_at": 1798212830.4678407,
    "ru_text": "Yandex Lavka запустила роботов-курьеров в районе улицы Фурката. Доставка бесплатная, робот ждёт у подъезда до 15 минут. Не обгонит ли он вас пешком?",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🤖 Toshkentda buyurtmani robot olib keladi</b>\nYandex Lavka Furqat ko'chasi atrofida robot-kuryerlarni ishga tushirdi. Robot yetkazib berishi bepul, 15 daqiqagacha kutadi. Pitsa sovub qolmasa, robotga omad!\n\n🇷🇺 <b>🤖 В Ташкенте заказы теперь возит робот</b>\nYandex Lavka запустила роботов-курьеров в районе улицы Фурката. Доставка бесплатная, робот ждёт у подъезда до 15 минут. Не обгонит ли он вас пешком?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/25/lavka-rovers/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🤖 В Ташкенте заказы теперь возит робот",
    "topic": "tech"
@@ -3201,9 +3222,10 @@
    "image_prompt": "A bright modern sports complex in Tashkent's Olympic City: in the foreground a judo mat with a white judo gi and black belt, behind it an ice arena with a curved glass roof and a colorful go-kart track with a kart. Wide composition, main objects in the upper two thirds, clear sunny spring sky, warm natural light. No text, no letters, no logos, no recognizable people.",
    "link": "https://podrobno.uz/cat/sport/v-uzbekistane-postroyat-tsentr-dzyudo-ledovyy-dvorets-i-kartingovuyu-trassu/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAhNrLmXQVXMb0UgXoesPSHlVr_H-xgACqyVrGytbeEkiSHh9S0I1dQEAAwIAA3kAAz0E",
+   "publish_at": 1798210130.4678407,
    "ru_text": "В Олимпийском городке Ташкента появятся центр дзюдо, ледовый дворец и картинговая трасса. А в следующем году страна примет ЧМ по футболу U-20 и по пара-атлетике.",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🥋 Toshkentda dzyudo markazi, muz saroyi va kart trassasi quriladi</b>\nToshkentdagi Olimpiya shaharchasida dzyudo markazi, muz saroyi va kartingchilar uchun trassa quriladi. Kelasi yili yurtimiz U-20 futbol va para-atletika bo'yicha jahon chempionatlarini ham kutib oladi.\n\n🇷🇺 <b>🥋 В Ташкенте построят центр дзюдо, ледовый дворец и трассу</b>\nВ Олимпийском городке Ташкента появятся центр дзюдо, ледовый дворец и картинговая трасса. А в следующем году страна примет ЧМ по футболу U-20 и по пара-атлетике.\n\n🔗 <a href=\"https://podrobno.uz/cat/sport/v-uzbekistane-postroyat-tsentr-dzyudo-ledovyy-dvorets-i-kartingovuyu-trassu/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🥋 В Ташкенте построят центр дзюдо, ледовый дворец и трассу",
    "topic": "sport"
@@ -4148,26 +4170,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 25",
-   "ts": 1798007677
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 25, отобрал с учётом микса тем: 4",
-   "ts": 1798007688
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 0",
-   "ts": 1798007705
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798007705
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: ✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
@@ -5647,6 +5649,26 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏷 С 2027 года налоговой отчётности станет меньше",
    "ts": 1798207320
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏷 С 2027 года налоговой отчётности станет меньше",
+   "ts": 1798207430
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🏷 С 2027 года налоговой отчётности станет меньше",
+   "ts": 1798207622
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 19:48: 🥋 В Ташкенте построят центр дзюдо, ледовый дворец и трассу",
+   "ts": 1798207623
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 20:33: 🤖 В Ташкенте заказы теперь возит робот",
+   "ts": 1798207624
   }
  ],
  "goals": {
@@ -5942,7 +5964,7 @@
    "2026-12-25": 89
   },
   "media": 48,
-  "posts": 47,
+  "posts": 48,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -7903,6 +7925,15 @@
    "title": "🚀 Марсоход Curiosity проработал на Марсе 5253 дня",
    "topic": "curious",
    "ts": 1798184743.5253344
+  },
+  {
+   "id": "1b8a0ee78355",
+   "msg_id": 147,
+   "rubric": null,
+   "score": 8,
+   "title": "🏷 С 2027 года налоговой отчётности станет меньше",
+   "topic": "money",
+   "ts": 1798207430.4678407
   }
  ],
  "posts_stats": {
