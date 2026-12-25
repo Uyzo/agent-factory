@@ -593,7 +593,7 @@
    "drafts": 5,
    "expired": 3,
    "members": 88,
-   "published": 1,
+   "published": 2,
    "views": 6
   }
  },
@@ -2013,22 +2013,29 @@
    "title": "🚄 Студентам скидка 50% на билеты на скоростные поезда"
   },
   "8a48e04d6436": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 504,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 509,
+   "channel_msg_id": 142,
    "cover": [
     "IS GAZIDAN 7 KISHI HALOK BO‘LDI",
     "УГАРНЫЙ ГАЗ: 7 ЖЕРТВ"
    ],
    "created": 1798167669.0603034,
    "id": "8a48e04d6436",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798173971,
+    "why": "слово «погиб» (погода, отключения, происшествия)"
+   },
    "image_prompt": "A cozy but silent village house in Uzbekistan in winter at dusk, with a small homemade metal stove and a pipe in the foreground, faint ghostly gray fumes drifting through a dim room. Warm window light contrasts with cold blue snowy yard outside. Somber, respectful mood, no people visible, no text or logos, main object in the upper two thirds of the frame.",
    "link": "https://kun.uz/ru/news/2026/12/24/v-bukharskoy-oblasti-ot-ugarnogo-gaza-pogibli-chetyre-chlena-odnoy-semi-v-navoiyskoy-troe-66265",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAfhrLdx1uEuVQTReeD0xmv6OAAEuJigAAmIsaxsrW3BJgoJifz4v664BAAMCAAN5AAM9BA",
    "publish_at": 1798173409.4674013,
+   "published": 1798173971.2143097,
    "ru_text": "23 декабря в Гиждуване Бухарской области погибли четверо из одной семьи, в Карманинском районе Навоийской области мать и две дочери. В Гиждуване в доме нашли самодельное отопление.",
    "rubric": "Регионы",
    "score": 7,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>⚡️ Buxoro va Navoiyda tutun gazidan 7 kishi halok bo‘ldi</b>\n23-dekabr kuni Buxoroning G‘ijduvon tumanida bir oila 4 a’zosi, Navoiyning Karmana tumanida ona va ikki qizi is gazidan zaharlanib vafot etdi. G‘ijduvonda uyda o‘zi yasalgan isitish tizimi topilgan.\n\n🇷🇺 <b>⚡️ В Бухарской и Навоийской областях от угарного газа погибли 7 человек</b>\n23 декабря в Гиждуване Бухарской области погибли четверо из одной семьи, в Карманинском районе Навоийской области мать и две дочери. В Гиждуване в доме нашли самодельное отопление.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/24/v-bukharskoy-oblasti-ot-ugarnogo-gaza-pogibli-chetyre-chlena-odnoy-semi-v-navoiyskoy-troe-66265\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "⚡️ В Бухарской и Навоийской областях от угарного газа погибли 7 человек",
    "topic": null
@@ -3316,12 +3323,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3944,
+     "ig_reels_avg_watch_time": 3963,
      "likes": 2,
-     "reach": 61,
+     "reach": 62,
      "saved": 0,
      "shares": 0,
-     "views": 76
+     "views": 77
     },
     "ts": 1798101273.1062415,
     "video_url": "https://uyzo.github.io/agent-factory/img/1b93e15b57535d0a.mp4"
@@ -3559,12 +3566,12 @@
      "voice": "Edge, 13 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5805,
+     "ig_reels_avg_watch_time": 5991,
      "likes": 0,
-     "reach": 108,
+     "reach": 109,
      "saved": 0,
      "shares": 0,
-     "views": 134
+     "views": 136
     },
     "ts": 1798023574.5524998,
     "video_url": "https://uyzo.github.io/agent-factory/img/82e2fa65b13a277d.mp4"
@@ -4004,16 +4011,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🏺 Риштанские гончары попали в японские газеты",
-   "ts": 1797946293
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🥊 5 боксёров Узбекистана возглавили мировой рейтинг",
-   "ts": 1797946294
-  },
   {
    "agent": "analyst",
    "text": "➖ отписка · добавлены админом",
@@ -5503,6 +5500,16 @@
    "agent": "publisher",
    "text": "поставил в очередь на 11:06: 🕶 В Нидерландах запретили продавать умные очки Meta",
    "ts": 1798172259
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⚡️ В Бухарской и Навоийской областях от угарного газа погибли 7 человек",
+   "ts": 1798173971
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: слово «погиб» (погода, отключения, происшествия) — ⚡️ В Бухарской и Навоийской областях от угарного газа погибли 7 человек",
+   "ts": 1798173971
   }
  ],
  "goals": {
@@ -5782,7 +5789,7 @@
   "nudge_day": "2026-12-24"
  },
  "ig": {
-  "checked": 1798170345.4112246,
+  "checked": 1798173951.7438438,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -7678,6 +7685,15 @@
    "title": "☀️ Доброе утро, Узбекистан!",
    "topic": null,
    "ts": 1798170709.4674013
+  },
+  {
+   "id": "8a48e04d6436",
+   "msg_id": 142,
+   "rubric": "Регионы",
+   "score": 7,
+   "title": "⚡️ В Бухарской и Навоийской областях от угарного газа погибли 7 человек",
+   "topic": null,
+   "ts": 1798173971.214312
   }
  ],
  "posts_stats": {
