@@ -429,7 +429,7 @@
   "perf": {
    "curious": 13,
    "energy": 13,
-   "money": 14,
+   "money": 13,
    "people": 18,
    "places": 19,
    "sport": 13,
@@ -445,7 +445,7 @@
    "money": 7,
    "people": 3,
    "places": 4,
-   "sport": 3,
+   "sport": 4,
    "tech": 4,
    "transport": 3,
    "travel": 5
@@ -453,8 +453,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 407,
-   "usd": 2.395148
+   "calls": 408,
+   "usd": 2.427072
   }
  },
  "daily": {
@@ -595,13 +595,13 @@
    "ig_posts": 5,
    "left": 2,
    "members": 86,
-   "published": 7,
+   "published": 8,
    "rejected": 1,
    "src_left": {
     "добавлены админом": 1,
     "неизвестно (пришли до учёта)": 1
    },
-   "views": 37
+   "views": 43
   }
  },
  "drafts": {
@@ -918,6 +918,14 @@
      "shots": "ИИ-кадры",
      "voice": "Edge, 16 с"
     },
+    "stats": {
+     "ig_reels_avg_watch_time": 1181,
+     "likes": 0,
+     "reach": 4,
+     "saved": 0,
+     "shares": 0,
+     "views": 11
+    },
     "ts": 1798207621.846243,
     "video_url": "https://uyzo.github.io/agent-factory/img/b6c94e23731538b4.mp4"
    },
@@ -1068,10 +1076,10 @@
     "stats": {
      "ig_reels_avg_watch_time": 4562,
      "likes": 2,
-     "reach": 113,
+     "reach": 114,
      "saved": 0,
      "shares": 0,
-     "views": 135
+     "views": 137
     },
     "ts": 1798007665.833312,
     "video_url": "https://uyzo.github.io/agent-factory/img/e12953be91333ed5.mp4"
@@ -1896,12 +1904,12 @@
      "voice": "Edge, 19 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4143,
+     "ig_reels_avg_watch_time": 4408,
      "likes": 1,
-     "reach": 67,
+     "reach": 69,
      "saved": 0,
      "shares": 0,
-     "views": 86
+     "views": 88
     },
     "ts": 1798184941.973751,
     "video_url": "https://uyzo.github.io/agent-factory/img/8c410e1e5fb056c7.mp4"
@@ -2563,12 +2571,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4379,
+     "ig_reels_avg_watch_time": 4329,
      "likes": 1,
-     "reach": 56,
+     "reach": 57,
      "saved": 0,
      "shares": 0,
-     "views": 77
+     "views": 79
     },
     "ts": 1798179527.2182865,
     "video_url": "https://uyzo.github.io/agent-factory/img/d72af04dd3ceceff.mp4"
@@ -3211,21 +3219,28 @@
    "topic": "transport"
   },
   "d8efa5bcb00b": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 531,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 534,
+   "channel_msg_id": 148,
    "cover": [
     "DZYUDO, MUZ SAROYI, KARTING",
     "ЛЕДОВЫЙ ДВОРЕЦ И КАРТИНГ"
    ],
    "created": 1798202831.2226653,
    "id": "d8efa5bcb00b",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798210875,
+    "why": "обычная новость: оценка 6 < 8, возьму при доборе, если не хватит"
+   },
    "image_prompt": "A bright modern sports complex in Tashkent's Olympic City: in the foreground a judo mat with a white judo gi and black belt, behind it an ice arena with a curved glass roof and a colorful go-kart track with a kart. Wide composition, main objects in the upper two thirds, clear sunny spring sky, warm natural light. No text, no letters, no logos, no recognizable people.",
    "link": "https://podrobno.uz/cat/sport/v-uzbekistane-postroyat-tsentr-dzyudo-ledovyy-dvorets-i-kartingovuyu-trassu/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAhNrLmXQVXMb0UgXoesPSHlVr_H-xgACqyVrGytbeEkiSHh9S0I1dQEAAwIAA3kAAz0E",
    "publish_at": 1798210130.4678407,
+   "published": 1798210875.2010534,
    "ru_text": "В Олимпийском городке Ташкента появятся центр дзюдо, ледовый дворец и картинговая трасса. А в следующем году страна примет ЧМ по футболу U-20 и по пара-атлетике.",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🥋 Toshkentda dzyudo markazi, muz saroyi va kart trassasi quriladi</b>\nToshkentdagi Olimpiya shaharchasida dzyudo markazi, muz saroyi va kartingchilar uchun trassa quriladi. Kelasi yili yurtimiz U-20 futbol va para-atletika bo'yicha jahon chempionatlarini ham kutib oladi.\n\n🇷🇺 <b>🥋 В Ташкенте построят центр дзюдо, ледовый дворец и трассу</b>\nВ Олимпийском городке Ташкента появятся центр дзюдо, ледовый дворец и картинговая трасса. А в следующем году страна примет ЧМ по футболу U-20 и по пара-атлетике.\n\n🔗 <a href=\"https://podrobno.uz/cat/sport/v-uzbekistane-postroyat-tsentr-dzyudo-ledovyy-dvorets-i-kartingovuyu-trassu/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🥋 В Ташкенте построят центр дзюдо, ледовый дворец и трассу",
    "topic": "sport"
@@ -3851,26 +3866,6 @@
    "title": "🥇 Турабоев снова выиграл «Мастерс»",
    "topic": "sport"
   },
-  "Вечер-2026-12-18": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 277,
-   "admin_photo_msg": 276,
-   "channel_msg_id": 82,
-   "cover": [
-    "Главное за день"
-   ],
-   "created": 1797606054.4588897,
-   "id": "Вечер-2026-12-18",
-   "image_prompt": "Evening view of Tashkent, Uzbekistan, warm golden sunset light over modern city skyline and traditional domes, glowing street lamps and lit windows, a festive New Year atmosphere with a decorated Christmas tree in a city square, cozy warm tones, cinematic illustration, no text, no letters, no writing",
-   "link": "#",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACARJrJUqng6ZNREREZwrblOWZ41RqOQACByNrGztwKEkbUVc_y9m51AEAAwIAA3kAAz0E",
-   "published": 1797607245.4621792,
-   "rubric": "Вечер",
-   "score": 9,
-   "status": "published",
-   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n🎓 <a href=\"https://t.me/uz_life_today/77\">Talabalarga ichki reyslarga 50% gacha chegirma</a>\n⛽️ <a href=\"https://t.me/uz_life_today/78\">Qishda gaz aholiga beriladi, Xitoyga emas</a>\n🚧 <a href=\"https://t.me/uz_life_today/80\">Samarqandni chetlab 75 km yangi yo'l qurilishi rejalashtirilmoqda</a>\n🎄 <a href=\"https://t.me/uz_life_today/79\">Toshkentda bosh archa 21-dekabr, 18 ta maydonda</a>\n👵 <a href=\"https://t.me/uz_life_today/81\">Pensiyani onlayn 5 daqiqada oshirish mumkin</a>\n\n💬 Qaysi yangilik sizni ko'proq qiziqtirdi? Pastda yozing!\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n🎓 <a href=\"https://t.me/uz_life_today/77\">Студентам скидка до 50% на внутренние рейсы</a>\n⛽️ <a href=\"https://t.me/uz_life_today/78\">Зимний газ пойдет людям, а не в Китай</a>\n🚧 <a href=\"https://t.me/uz_life_today/80\">В обход Самарканда хотят построить 75-км трассу</a>\n🎄 <a href=\"https://t.me/uz_life_today/79\">Ташкент: главная елка 21 декабря, 18 площадок</a>\n👵 <a href=\"https://t.me/uz_life_today/81\">Пенсию можно повысить онлайн за 5 минут</a>\n\n💬 Какая новость дня зацепила вас больше всего? Пишите в комментариях!\n\n📲 @uz_life_today",
-   "title": "🌙 Главное за день"
-  },
   "Вечер-2026-12-19": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 310,
@@ -3983,6 +3978,24 @@
    "score": 9,
    "status": "expired",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/131\">🏥 1-yanvardan tibbiyot xodimlariga boshlang'ich badalning 25 foizi qaytariladi</a>\n<a href=\"https://t.me/uz_life_today/132\">✈️ Istanbuldan 4 nafar o'zbekistonlik yurtiga qaytariladi</a>\n<a href=\"https://t.me/uz_life_today/136\">🚌 Toshkent 500 ta BYD elektrobusiga ega bo'lishi mumkin</a>\n<a href=\"https://t.me/uz_life_today/135\">💸 O'zini o'zi band qilganlar ijtimoiy soliq to'lashga majbur bo'ladi</a>\n<a href=\"https://t.me/uz_life_today/133\">🏆 Xusanov tan oldi: orzum — barcha kuboklarni yutish</a>\n\nQaysi biri ko'proq hayratga soldi — 500 ta elektrobus yoki 25 foiz badalni qaytarish? 🙂\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/131\">🏥 С 1 января медикам вернут 25% первоначального взноса</a>\n<a href=\"https://t.me/uz_life_today/132\">✈️ Из Стамбула вернут домой четверых узбекистанцев</a>\n<a href=\"https://t.me/uz_life_today/136\">🚌 Ташкент может получить 500 электробусов BYD</a>\n<a href=\"https://t.me/uz_life_today/135\">💸 Самозанятых в Узбекистане обяжут платить соцналог</a>\n<a href=\"https://t.me/uz_life_today/133\">🏆 Хусанов признался: мечта — выиграть все трофеи</a>\n\nЧто удивило больше — 500 электробусов или возврат 25% взноса? 🙂\n\n📲 @uz_life_today",
+   "title": "🌙 Главное за день"
+  },
+  "Вечер-2026-12-25": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 536,
+   "admin_photo_msg": 535,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1798210899.412873,
+   "id": "Вечер-2026-12-25",
+   "image_prompt": "Calm evening in Tashkent at dusk: soft blue and purple twilight sky over the city skyline with the Tashkent TV Tower in the distance, warm glowing streetlights, quiet tree-lined avenue with a few passersby, gentle reflections on a wet pavement, peaceful and slightly reflective mood, cinematic illustration style, no text, no letters, no logos",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAhdrLoVUoPFbhQRdiCdAGl58rX_amgACkyZrGytbeEmeo1nO-xhqjAEAAwIAA3kAAz0E",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n⚡️ <a href=\"https://t.me/uz_life_today/142\">Buxoro va Navoiy viloyatlarida is gazidan 7 kishi halok bo‘ldi</a>\n💸 <a href=\"https://t.me/uz_life_today/143\">Ayrim o‘qituvchilarga 100% gacha qo‘shimcha haq to‘lanadi</a>\n🕶 <a href=\"https://t.me/uz_life_today/144\">Niderlandiyada Meta aqlli ko‘zoynaklari sotuvi taqiqlandi</a>\n🏖 <a href=\"https://t.me/uz_life_today/145\">Toshkent dengizida 4 km dam olish zonasi quriladi</a>\n🏷 <a href=\"https://t.me/uz_life_today/147\">2027-yildan boshlab soliq hisobotlari soni kamayadi</a>\n\nBugun qaysi yangilik sizni ko‘proq o‘ylantirdi? Fikringizni yozing. O‘zingizni va yaqinlaringizni asrang 🤍\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n⚡️ <a href=\"https://t.me/uz_life_today/142\">Угарный газ унёс 7 жизней в Бухарской и Навоийской областях</a>\n💸 <a href=\"https://t.me/uz_life_today/143\">Некоторым учителям будут доплачивать до 100%</a>\n🕶 <a href=\"https://t.me/uz_life_today/144\">В Нидерландах запретили продавать умные очки Meta</a>\n🏖 <a href=\"https://t.me/uz_life_today/145\">На Ташкентском море сделают 4 км зоны отдыха</a>\n🏷 <a href=\"https://t.me/uz_life_today/147\">С 2027 года налоговой отчётности станет меньше</a>\n\nКакая новость сегодня зацепила вас больше всего? Напишите, что думаете. Берегите себя и близких 🤍\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
   "Выходные-2026-12-24": {
@@ -4170,26 +4183,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🤖 Рука-робот за час переложила 846 посылок — рекорд",
-   "ts": 1798007707
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка · добавлены админом",
-   "ts": 1798007828
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка · добавлены админом",
-   "ts": 1798008644
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка · добавлены админом",
-   "ts": 1798008644
-  },
   {
    "agent": "publisher",
    "text": "поставил в очередь на 15:06: 🤖 Рука-робот за час переложила 846 посылок — рекорд",
@@ -5669,6 +5662,26 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798209944
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🥋 В Ташкенте построят центр дзюдо, ледовый дворец и трассу",
+   "ts": 1798210875
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: обычная новость: оценка 6 < 8, возьму при доборе, если не хватит — 🥋 В Ташкенте построят центр дзюдо, ледовый дворец и трассу",
+   "ts": 1798210875
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1798210899
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1798210901
   }
  ],
  "goals": {
@@ -5948,7 +5961,7 @@
   "nudge_day": "2026-12-25"
  },
  "ig": {
-  "checked": 1798207248.9971917,
+  "checked": 1798210850.9179251,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -5963,7 +5976,7 @@
    "2026-12-24": 89,
    "2026-12-25": 89
   },
-  "media": 48,
+  "media": 49,
   "posts": 48,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
@@ -6962,10 +6975,14 @@
   [
    1798207247,
    86
+  ],
+  [
+   1798210849,
+   86
   ]
  ],
  "metrics": {
-  "last": 1798207246.6308272
+  "last": 1798210848.339974
  },
  "posts": [
   {
@@ -7934,6 +7951,15 @@
    "title": "🏷 С 2027 года налоговой отчётности станет меньше",
    "topic": "money",
    "ts": 1798207430.4678407
+  },
+  {
+   "id": "d8efa5bcb00b",
+   "msg_id": 148,
+   "rubric": null,
+   "score": 6,
+   "title": "🥋 В Ташкенте построят центр дзюдо, ледовый дворец и трассу",
+   "topic": "sport",
+   "ts": 1798210875.201056
   }
  ],
  "posts_stats": {
@@ -8145,25 +8171,25 @@
    "date": "2026-12-24T06:13:50",
    "text": "🇺🇿 ✈️ Istanbul aeroportida 4 o'zbekistonlik qaytariladi Bosh konsulxona: 24-dekabr kuni 4 ",
    "v24": 12,
-   "views": 12
+   "views": 13
   },
   "133": {
    "date": "2026-12-24T07:00:44",
    "text": "🇺🇿 🏆 Xusanov: «Orzuyim — barcha kuboklarni yutish» Manchester Siti himoyachisi o'tgan mavs",
    "v24": 12,
-   "views": 12
+   "views": 13
   },
   "134": {
    "date": "2026-12-24T07:45:45",
    "text": "🇺🇿 🔬 Xitoyda Quyoshdan trillion marta yorqin nur beradigan qurilma ishga tushdi Xitoyda HE",
    "v24": 11,
-   "views": 11
+   "views": 12
   },
   "135": {
    "date": "2026-12-24T08:30:50",
    "text": "🇺🇿 💸 O'zini o'zi band qilganlar soliq to'laydi Senat qonun loyihasini ma'qulladi: 2027-yil",
    "v24": 11,
-   "views": 11
+   "views": 12
   },
   "136": {
    "date": "2026-12-24T09:15:52",
@@ -8219,7 +8245,7 @@
   "144": {
    "date": "2026-12-25T06:15:41",
    "text": "🇺🇿 🕶 Niderlandiyada Meta aqlli ko‘zoynaklari savdosi taqiqlandi Amsterdam sudi Metaga yash",
-   "views": 7
+   "views": 8
   },
   "145": {
    "date": "2026-12-25T07:01:00",
@@ -8229,7 +8255,12 @@
   "146": {
    "date": "2026-12-25T07:45:43",
    "text": "🇺🇿 🚀 Curiosity Marsda 5253 kun ishlab rekord yangiladi 23 oyga mo'ljallangan NASA marsoxod",
-   "views": 5
+   "views": 6
+  },
+  "147": {
+   "date": "2026-12-25T14:03:50",
+   "text": "🇺🇿 🏷 2027-yildan soliq hisoboti kamayadi, yangi imtiyozlar bor Senat soliq qonuniga o'zgar",
+   "views": 6
   },
   "16": {
    "date": "2026-03-02T18:05:26",
@@ -11962,7 +11993,7 @@
   }
  },
  "specials": {
-  "evening": "2026-12-24",
+  "evening": "2026-12-25",
   "morning": "2026-12-25",
   "weekend": "2026-12-24"
  },
@@ -12964,6 +12995,10 @@
   [
    1798207248,
    2103
+  ],
+  [
+   1798210850,
+   2115
   ]
  ],
  "views_last": {
@@ -13001,10 +13036,10 @@
   "13": 18,
   "130": 14,
   "131": 15,
-  "132": 12,
-  "133": 12,
-  "134": 11,
-  "135": 11,
+  "132": 13,
+  "133": 13,
+  "134": 12,
+  "135": 12,
   "136": 13,
   "137": 10,
   "138": 8,
@@ -13014,9 +13049,10 @@
   "141": 9,
   "142": 10,
   "143": 9,
-  "144": 7,
+  "144": 8,
   "145": 7,
-  "146": 5,
+  "146": 6,
+  "147": 6,
   "16": 21,
   "17": 51,
   "20": 8,
