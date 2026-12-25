@@ -591,7 +591,7 @@
   "2026-12-25": {
    "community_tips": 2,
    "drafts": 19,
-   "expired": 7,
+   "expired": 9,
    "ig_posts": 5,
    "left": 2,
    "members": 86,
@@ -1153,7 +1153,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAgprLinosdlTAzxT0HHC-6k56PoWygAC8CNrGytbeElzgUsYWryjRwEAAwIAA3kAAz0E",
    "ru_text": "Президент прямо сказал, что добыча газа в стране год за годом падает. К 2030 году выработку света хотят довести до 130 млрд кВт·ч, а людей призвали экономить.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>💡 2030-yilgacha 22 ming MVt yangi quvvat kerak</b>\nPrezident gaz qazib olish yil sayin kamayayotganini ochiq aytdi. 2030-yilga borib elektr ishlab chiqarishni 130 mlrd kVt·soatga yetkazish kerak, aholi esa tejashga chaqirildi.\n\n🇷🇺 <b>💡 К 2030 году нужно ещё 22 тысячи МВт мощностей</b>\nПрезидент прямо сказал, что добыча газа в стране год за годом падает. К 2030 году выработку света хотят довести до 130 млрд кВт·ч, а людей призвали экономить.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/25/energy-uzbekistan/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "💡 К 2030 году нужно ещё 22 тысячи МВт мощностей",
    "topic": "energy"
@@ -3680,7 +3680,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAgtrLinpC5hybIY6xz0GpZBfIg6nKQAC8SNrGytbeEldj6Zu6NPQWAEAAwIAA3kAAz0E",
    "ru_text": "Президент вручил ордена Жавохиру Синдарову, его маме и дедушке. А в 2027 году в Новом Ташкенте построят шахматную школу его имени.",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏆 Sindarov oilasi davlat mukofotlarini oldi</b>\nPrezident Javohir Sindarov, onasi va bobosiga orden topshirdi. 2027-yilda Yangi Toshkentda uning nomidagi shaxmat maktabi qurilishi aytildi.\n\n🇷🇺 <b>🏆 Семья Синдарова получила госордена</b>\nПрезидент вручил ордена Жавохиру Синдарову, его маме и дедушке. А в 2027 году в Новом Ташкенте построят шахматную школу его имени.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/25/prezident-nagradil-javoxira-sindarova-ego-mat-i-dedushku-gosudarstvennimi-ordenami/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🏆 Семья Синдарова получила госордена",
    "topic": "people"
@@ -4170,11 +4170,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
-   "ts": 1798007706
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🤖 Рука-робот за час переложила 846 посылок — рекорд",
@@ -5669,6 +5664,11 @@
    "agent": "publisher",
    "text": "поставил в очередь на 20:33: 🤖 В Ташкенте заказы теперь возит робот",
    "ts": 1798207624
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798209944
   }
  ],
  "goals": {
