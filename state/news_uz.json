@@ -2150,9 +2150,10 @@
    "image_prompt": "A cheerful close-up of a hand holding a cinema ticket and a festive New Year ornament, with a glowing decorated gastronomic street in Tashkent in the background at winter dusk. Warm string lights, light snow, cozy festive mood. Main subject in the upper two thirds of the frame, empty space at the bottom. No text, no letters, no logos.",
    "link": "https://www.gazeta.uz/ru/2026/12/25/afisha/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAh1rLqUI568WPzUZwDv_wlc1XzG-IwAClydrGytbeEnava94xilBpQEAAwIAA3kAAz0E",
+   "publish_at": 1798250400.8418505,
    "ru_text": "26 и 27 декабря в Ташкенте ждут семь кинопремьер, новогодний квартирник, спектакли, ярмарка хендмейда и шоу «Прожарка Деда Мороза». Диван переживёт?",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🎄 Dam olish kunlari Toshkentda: 7 ta kino premyera</b>\n26 va 27 dekabr kunlari Toshkentda yetti kino premyera, yangi yil kvartirnigi, spektakllar, qo'l mehnati yarmarkasi va \"Ded Moroz prajarkasi\" shousi bor. Divanda yotishga ulgurasizmi?\n\n🇷🇺 <b>🎄 Выходные в Ташкенте: 7 кинопремьер и не только</b>\n26 и 27 декабря в Ташкенте ждут семь кинопремьер, новогодний квартирник, спектакли, ярмарка хендмейда и шоу «Прожарка Деда Мороза». Диван переживёт?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/25/afisha/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🎄 Выходные в Ташкенте: 7 кинопремьер и не только",
    "topic": "culture"
@@ -4240,11 +4241,6 @@
  ],
  "events": [
   {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 15",
-   "ts": 1798020054
-  },
-  {
    "agent": "scorer",
    "text": "оценил 15, отобрал с учётом микса тем: 1",
    "ts": 1798020063
@@ -5738,6 +5734,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798221650
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 07:00: 🎄 Выходные в Ташкенте: 7 кинопремьер и не только",
+   "ts": 1798221771
   }
  ],
  "goals": {
