@@ -432,9 +432,9 @@
    "money": 14,
    "people": 18,
    "places": 19,
-   "sport": 12,
+   "sport": 13,
    "tech": 15,
-   "transport": 14,
+   "transport": 15,
    "travel": 16
   },
   "week": {
@@ -593,9 +593,14 @@
    "drafts": 8,
    "expired": 3,
    "ig_posts": 2,
-   "members": 88,
+   "left": 1,
+   "members": 87,
    "published": 4,
-   "views": 10
+   "rejected": 1,
+   "src_left": {
+    "добавлены админом": 1
+   },
+   "views": 21
   }
  },
  "drafts": {
@@ -1426,9 +1431,10 @@
    "image_prompt": "Close-up of a bright electric dredger working on a calm reservoir near Tashkent, with a sandy beach, a walking path and a small family gazebo taking shape on the shore behind it. Green hills in the background, warm sunny late-spring afternoon, wide composition. The main subject sits in the upper two thirds of the frame, leaving the bottom area calm. No text, no letters, no logos, no recognizable people.",
    "link": "https://podrobno.uz/cat/obchestvo/na-tashkentskom-more-ochistyat-dno-i-obustroyat-chetyrekhkilometrovuyu-zonu-otdykha/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAf5rLfxCIwr1dk6wbMMrB6PqePU9ugACvSxrGytbcElaahTto8ohbwEAAwIAA3kAAz0E",
+   "publish_at": 1798182041.895259,
    "ru_text": "Дно Туябугузского водохранилища чистят от ила. На берегу появятся пляжи, дорожки для прогулок и детские площадки. Искупаемся летом?",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🏖 Toshkent dengizida 4 km uzunlikda dam olish zonasi qurilmoqda</b>\nToʻyabugʻiz suv ombori tubi balchiqdan tozalanmoqda. Qirgʻoqda plyaj, sayr yoʻlaklari va bolalar maydonchalari boʻladi. Yozda choʻmilamizmi?\n\n🇷🇺 <b>🏖 На Ташкентском море сделают 4 км зоны отдыха</b>\nДно Туябугузского водохранилища чистят от ила. На берегу появятся пляжи, дорожки для прогулок и детские площадки. Искупаемся летом?\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/na-tashkentskom-more-ochistyat-dno-i-obustroyat-chetyrekhkilometrovuyu-zonu-otdykha/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🏖 На Ташкентском море сделают 4 км зоны отдыха",
    "topic": "places"
@@ -1818,9 +1824,10 @@
    "image_prompt": "A close-up of a six-wheeled Mars rover standing proudly on a rocky slope of a reddish Martian mountain, with a small golden trophy-like glow on its robotic arm. Dusty orange sky, distant crater and layered mountain in the background, soft warm sunlight. The rover is in the upper two thirds of the frame, empty rocky ground at the bottom, no text or logos.",
    "link": "https://kun.uz/news/2026/12/25/23-oyga-moljallangan-curiosity-marsda-14-yildan-beri-ishlamoqda-66410",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAgRrLgrtsFLJhE6TJNTJ6h_sgxjd4AACFC1rGytbcEl35X89FMOr3QEAAwIAA3kAAz0E",
+   "publish_at": 1798184741.895259,
    "ru_text": "Марсоход NASA, рассчитанный на 23 месяца, работает уже 14 лет и побил рекорд Opportunity. Ученые говорят, что он может ехать и в 2030-х. Вот это гарантия!",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🚀 Curiosity Marsda 5253 kun ishlab rekord yangiladi</b>\n23 oyga mo'ljallangan NASA marsoxodi Marsda 14 yildan beri ishlayapti va Opportunity rekordini yangiladi. Olimlar aytishicha, u 2030-yillargacha ham ishlashi mumkin. Pensiyaga shoshilmayapti!\n\n🇷🇺 <b>🚀 Марсоход Curiosity проработал на Марсе 5253 дня</b>\nМарсоход NASA, рассчитанный на 23 месяца, работает уже 14 лет и побил рекорд Opportunity. Ученые говорят, что он может ехать и в 2030-х. Вот это гарантия!\n\n🔗 <a href=\"https://kun.uz/news/2026/12/25/23-oyga-moljallangan-curiosity-marsda-14-yildan-beri-ishlamoqda-66410\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚀 Марсоход Curiosity проработал на Марсе 5253 дня",
    "topic": "curious"
@@ -2425,8 +2432,8 @@
    "topic": "law"
   },
   "a67511d3bbb8": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 515,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 517,
    "cover": [
     "TASHMORE'DA PLYAJLAR",
     "ПЛЯЖИ НА ТАШМОРЕ"
@@ -2438,7 +2445,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAgNrLgrtI84ZwU1M7yItmEJe1ZlITgACEy1rGytbcEmkVCFCQh8B5AEAAwIAA3kAAz0E",
    "ru_text": "Вдоль берега на 4 км появятся пляжи, детские и спортивные площадки и айваны, всего благоустроят 16 га. Дно тем временем чистят от ила. Возьмёте купальник?",
    "score": 7,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>🏖 Toshkent dengizida plyajlar quriladi</b>\nTo'yabo'g'iz suv ombori bo'yida 4 km uzunlikdagi dam olish zonasi: plyaj, bolalar maydonchasi va ayvonlar. 16 gektar obod bo'ladi. Choyxona ham sig'adi shekilli?\n\n🇷🇺 <b>🏖 На Ташморе построят пляжи и зоны отдыха</b>\nВдоль берега на 4 км появятся пляжи, детские и спортивные площадки и айваны, всего благоустроят 16 га. Дно тем временем чистят от ила. Возьмёте купальник?\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/25/tashmore-beach/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "🏖 На Ташморе построят пляжи и зоны отдыха",
    "topic": "places"
@@ -4042,26 +4049,6 @@
  ],
  "events": [
   {
-   "agent": "scorer",
-   "text": "оценил 19, отобрал с учётом микса тем: 0",
-   "ts": 1797958006
-  },
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
-   "ts": 1797960647
-  },
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
-   "ts": 1797964247
-  },
-  {
-   "agent": "growth",
-   "text": "создал пригласительную ссылку «PR Fargonaliklar_fargona_bozor»",
-   "ts": 1797966128
-  },
-  {
    "agent": "growth",
    "text": "создал пригласительную ссылку «PR Fargona_trk»",
    "ts": 1797966129
@@ -5540,6 +5527,26 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚀 Марсоход Curiosity проработал на Марсе 5253 дня",
    "ts": 1798179566
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 12:00: 🏖 На Ташкентском море сделают 4 км зоны отдыха",
+   "ts": 1798179702
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🏖 На Ташморе построят пляжи и зоны отдыха",
+   "ts": 1798179703
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 12:45: 🚀 Марсоход Curiosity проработал на Марсе 5253 дня",
+   "ts": 1798179705
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка · добавлены админом",
+   "ts": 1798179706
   }
  ],
  "goals": {
@@ -5549,9 +5556,9 @@
   "need_per_day": 9.5,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 88,
+  "subscribers_now": 87,
   "subscribers_target": 1000,
-  "views_per_post": 31
+  "views_per_post": 30
  },
  "growth": {
   "contacts": {
@@ -6801,10 +6808,14 @@
   [
    1798175743,
    88
+  ],
+  [
+   1798179706,
+   87
   ]
  ],
  "metrics": {
-  "last": 1798175742.865734
+  "last": 1798179705.6421301
  },
  "posts": [
   {
@@ -7945,7 +7956,7 @@
    "date": "2026-12-24T04:01:03",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -11°, kunduzi -0,4° gacha, kechasi -11°",
    "v24": 13,
-   "views": 13
+   "views": 14
   },
   "131": {
    "date": "2026-12-24T04:46:22",
@@ -7956,27 +7967,28 @@
   "132": {
    "date": "2026-12-24T06:13:50",
    "text": "🇺🇿 ✈️ Istanbul aeroportida 4 o'zbekistonlik qaytariladi Bosh konsulxona: 24-dekabr kuni 4 ",
+   "v24": 12,
    "views": 12
   },
   "133": {
    "date": "2026-12-24T07:00:44",
    "text": "🇺🇿 🏆 Xusanov: «Orzuyim — barcha kuboklarni yutish» Manchester Siti himoyachisi o'tgan mavs",
-   "views": 11
+   "views": 12
   },
   "134": {
    "date": "2026-12-24T07:45:45",
    "text": "🇺🇿 🔬 Xitoyda Quyoshdan trillion marta yorqin nur beradigan qurilma ishga tushdi Xitoyda HE",
-   "views": 10
+   "views": 11
   },
   "135": {
    "date": "2026-12-24T08:30:50",
    "text": "🇺🇿 💸 O'zini o'zi band qilganlar soliq to'laydi Senat qonun loyihasini ma'qulladi: 2027-yil",
-   "views": 10
+   "views": 11
   },
   "136": {
    "date": "2026-12-24T09:15:52",
    "text": "🇺🇿 🚌 Toshkent ko'chalariga 500 ta elektrobus chiqishi mumkin Shahar hokimligi Xitoyning BY",
-   "views": 12
+   "views": 13
   },
   "137": {
    "date": "2026-12-24T10:00:51",
@@ -8007,11 +8019,21 @@
   "141": {
    "date": "2026-12-25T03:51:49",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -10,1°, kunduzi -0,9° gacha, kechasi -1",
-   "views": 5
+   "views": 6
   },
   "142": {
    "date": "2026-12-25T04:46:11",
    "text": "🇺🇿 ⚡️ Buxoro va Navoiyda tutun gazidan 7 kishi halok bo‘ldi 23-dekabr kuni Buxoroning G‘ij",
+   "views": 9
+  },
+  "143": {
+   "date": "2026-12-25T05:30:43",
+   "text": "🇺🇿 💸 Ba'zi o'qituvchilarga maosh 100 foizgacha oshadi Texnikum va akademik litsey o'qituvc",
+   "views": 8
+  },
+  "144": {
+   "date": "2026-12-25T06:15:41",
+   "text": "🇺🇿 🕶 Niderlandiyada Meta aqlli ko‘zoynaklari savdosi taqiqlandi Amsterdam sudi Metaga yash",
    "views": 4
   },
   "16": {
@@ -11701,8 +11723,8 @@
  "sources": {
   "добавлены админом": {
    "joined": 29,
-   "left": 14,
-   "left_7d": 14
+   "left": 15,
+   "left_7d": 15
   },
   "неизвестно (пришли до учёта)": {
    "joined": 0,
@@ -11768,10 +11790,6 @@
    1797942101
   ],
   "e8db585933b4": [
-   "добавлены админом",
-   1797942101
-  ],
-  "f56ba21bf642": [
    "добавлены админом",
    1797942101
   ]
@@ -12684,6 +12702,10 @@
   [
    1798175744,
    2058
+  ],
+  [
+   1798179707,
+   2081
   ]
  ],
  "views_last": {
@@ -12719,20 +12741,22 @@
   "128": 12,
   "129": 14,
   "13": 18,
-  "130": 13,
+  "130": 14,
   "131": 15,
   "132": 12,
-  "133": 11,
-  "134": 10,
-  "135": 10,
-  "136": 12,
+  "133": 12,
+  "134": 11,
+  "135": 11,
+  "136": 13,
   "137": 10,
   "138": 7,
   "139": 9,
   "14": 22,
   "140": 9,
-  "141": 5,
-  "142": 4,
+  "141": 6,
+  "142": 9,
+  "143": 8,
+  "144": 4,
   "16": 21,
   "17": 51,
   "20": 8,
