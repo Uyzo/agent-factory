@@ -601,7 +601,7 @@
     "добавлены админом": 1,
     "неизвестно (пришли до учёта)": 1
    },
-   "views": 31
+   "views": 37
   }
  },
  "drafts": {
@@ -6962,10 +6962,14 @@
   [
    1798191226,
    86
+  ],
+  [
+   1798195544,
+   86
   ]
  ],
  "metrics": {
-  "last": 1798191225.5189147
+  "last": 1798195543.2262905
  },
  "posts": [
   {
@@ -8165,6 +8169,7 @@
   "137": {
    "date": "2026-12-24T10:00:51",
    "text": "🇺🇿 🏙 Dubayda 1000 metrlik «uch oyoqli» osmono'par taklif qilindi Rossiyalik arxitektorlar ",
+   "v24": 10,
    "views": 10
   },
   "138": {
@@ -8191,7 +8196,7 @@
   "141": {
    "date": "2026-12-25T03:51:49",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -10,1°, kunduzi -0,9° gacha, kechasi -1",
-   "views": 8
+   "views": 9
   },
   "142": {
    "date": "2026-12-25T04:46:11",
@@ -8206,17 +8211,17 @@
   "144": {
    "date": "2026-12-25T06:15:41",
    "text": "🇺🇿 🕶 Niderlandiyada Meta aqlli ko‘zoynaklari savdosi taqiqlandi Amsterdam sudi Metaga yash",
-   "views": 6
+   "views": 7
   },
   "145": {
    "date": "2026-12-25T07:01:00",
    "text": "🇺🇿 🏖 Toshkent dengizida 4 km uzunlikda dam olish zonasi qurilmoqda Toʻyabugʻiz suv ombori ",
-   "views": 5
+   "views": 7
   },
   "146": {
    "date": "2026-12-25T07:45:43",
    "text": "🇺🇿 🚀 Curiosity Marsda 5253 kun ishlab rekord yangiladi 23 oyga mo'ljallangan NASA marsoxod",
-   "views": 3
+   "views": 5
   },
   "16": {
    "date": "2026-03-02T18:05:26",
@@ -12983,6 +12988,10 @@
   [
    1798191227,
    2097
+  ],
+  [
+   1798195544,
+   2103
   ]
  ],
  "views_last": {
@@ -13030,12 +13039,12 @@
   "139": 9,
   "14": 22,
   "140": 10,
-  "141": 8,
+  "141": 9,
   "142": 10,
   "143": 9,
-  "144": 6,
-  "145": 5,
-  "146": 3,
+  "144": 7,
+  "145": 7,
+  "146": 5,
   "16": 21,
   "17": 51,
   "20": 8,
