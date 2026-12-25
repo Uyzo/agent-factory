@@ -601,7 +601,7 @@
     "добавлены админом": 1,
     "неизвестно (пришли до учёта)": 1
    },
-   "views": 28
+   "views": 31
   }
  },
  "drafts": {
@@ -5670,7 +5670,7 @@
  ],
  "goals": {
   "days_left": 95,
-  "err_now": 18,
+  "err_now": 17,
   "err_pct": 35,
   "need_per_day": 9.6,
   "new_per_day": 10,
@@ -6939,10 +6939,14 @@
   [
    1798187446,
    86
+  ],
+  [
+   1798191226,
+   86
   ]
  ],
  "metrics": {
-  "last": 1798187445.429145
+  "last": 1798191225.5189147
  },
  "posts": [
   {
@@ -8130,11 +8134,13 @@
   "135": {
    "date": "2026-12-24T08:30:50",
    "text": "🇺🇿 💸 O'zini o'zi band qilganlar soliq to'laydi Senat qonun loyihasini ma'qulladi: 2027-yil",
+   "v24": 11,
    "views": 11
   },
   "136": {
    "date": "2026-12-24T09:15:52",
    "text": "🇺🇿 🚌 Toshkent ko'chalariga 500 ta elektrobus chiqishi mumkin Shahar hokimligi Xitoyning BY",
+   "v24": 13,
    "views": 13
   },
   "137": {
@@ -8166,7 +8172,7 @@
   "141": {
    "date": "2026-12-25T03:51:49",
    "text": "🇺🇿 ☀️ Xayrli tong, O'zbekiston! 🌡 Toshkentda hozir -10,1°, kunduzi -0,9° gacha, kechasi -1",
-   "views": 7
+   "views": 8
   },
   "142": {
    "date": "2026-12-25T04:46:11",
@@ -8186,12 +8192,12 @@
   "145": {
    "date": "2026-12-25T07:01:00",
    "text": "🇺🇿 🏖 Toshkent dengizida 4 km uzunlikda dam olish zonasi qurilmoqda Toʻyabugʻiz suv ombori ",
-   "views": 4
+   "views": 5
   },
   "146": {
    "date": "2026-12-25T07:45:43",
    "text": "🇺🇿 🚀 Curiosity Marsda 5253 kun ishlab rekord yangiladi 23 oyga mo'ljallangan NASA marsoxod",
-   "views": 2
+   "views": 3
   },
   "16": {
    "date": "2026-03-02T18:05:26",
@@ -12922,6 +12928,10 @@
   [
    1798187447,
    2094
+  ],
+  [
+   1798191227,
+   2097
   ]
  ],
  "views_last": {
@@ -12969,12 +12979,12 @@
   "139": 9,
   "14": 22,
   "140": 10,
-  "141": 7,
+  "141": 8,
   "142": 10,
   "143": 9,
   "144": 6,
-  "145": 4,
-  "146": 2,
+  "145": 5,
+  "146": 3,
   "16": 21,
   "17": 51,
   "20": 8,
