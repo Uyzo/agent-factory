@@ -628,7 +628,7 @@
     "добавлены админом": 1,
     "неизвестно (пришли до учёта)": 2
    },
-   "views": 48
+   "views": 53
   }
  },
  "drafts": {
@@ -720,12 +720,12 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4822,
+     "ig_reels_avg_watch_time": 4845,
      "likes": 0,
-     "reach": 97,
+     "reach": 98,
      "saved": 0,
      "shares": 1,
-     "views": 118
+     "views": 123
     },
     "ts": 1798015804.2138834,
     "video_url": "https://uyzo.github.io/agent-factory/img/571513a5063f270a.mp4"
@@ -946,12 +946,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3166,
+     "ig_reels_avg_watch_time": 3310,
      "likes": 0,
-     "reach": 12,
+     "reach": 13,
      "saved": 0,
      "shares": 0,
-     "views": 19
+     "views": 22
     },
     "ts": 1798207621.846243,
     "video_url": "https://uyzo.github.io/agent-factory/img/b6c94e23731538b4.mp4"
@@ -2967,12 +2967,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6310,
+     "ig_reels_avg_watch_time": 6304,
      "likes": 3,
-     "reach": 115,
+     "reach": 116,
      "saved": 0,
      "shares": 0,
-     "views": 161
+     "views": 165
     },
     "ts": 1797938336.6113243,
     "video_url": "https://uyzo.github.io/agent-factory/img/2a3f9ee92967e205.mp4"
@@ -6018,7 +6018,7 @@
   "nudge_day": "2026-12-25"
  },
  "ig": {
-  "checked": 1798218947.1182132,
+  "checked": 1798223440.5042412,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -7044,10 +7044,14 @@
   [
    1798218945,
    85
+  ],
+  [
+   1798223439,
+   85
   ]
  ],
  "metrics": {
-  "last": 1798218944.6829722
+  "last": 1798223438.55475
  },
  "posts": [
   {
@@ -8324,7 +8328,7 @@
   "145": {
    "date": "2026-12-25T07:01:00",
    "text": "🇺🇿 🏖 Toshkent dengizida 4 km uzunlikda dam olish zonasi qurilmoqda Toʻyabugʻiz suv ombori ",
-   "views": 7
+   "views": 8
   },
   "146": {
    "date": "2026-12-25T07:45:43",
@@ -8339,12 +8343,12 @@
   "148": {
    "date": "2026-12-25T15:01:14",
    "text": "🇺🇿 🥋 Toshkentda dzyudo markazi, muz saroyi va kart trassasi quriladi Toshkentdagi Olimpiya",
-   "views": 5
+   "views": 7
   },
   "149": {
    "date": "2026-12-25T15:45:43",
    "text": "🇺🇿 🤖 Toshkentda buyurtmani robot olib keladi Yandex Lavka Furqat ko'chasi atrofida robot-k",
-   "views": 3
+   "views": 5
   },
   "16": {
    "date": "2026-03-02T18:05:26",
@@ -13091,6 +13095,10 @@
   [
    1798218946,
    2128
+  ],
+  [
+   1798223440,
+   2133
   ]
  ],
  "views_last": {
@@ -13142,11 +13150,11 @@
   "142": 10,
   "143": 9,
   "144": 9,
-  "145": 7,
+  "145": 8,
   "146": 6,
   "147": 7,
-  "148": 5,
-  "149": 3,
+  "148": 7,
+  "149": 5,
   "16": 21,
   "17": 51,
   "20": 8,
