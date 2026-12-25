@@ -2234,6 +2234,14 @@
      "shots": "ИИ-кадры",
      "voice": "Edge, 16 с"
     },
+    "stats": {
+     "ig_reels_avg_watch_time": 446,
+     "likes": 1,
+     "reach": 1,
+     "saved": 0,
+     "shares": 0,
+     "views": 27
+    },
     "ts": 1798176816.6926346,
     "video_url": "https://uyzo.github.io/agent-factory/img/ff7706366276e5a9.mp4"
    },
@@ -2521,12 +2529,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4907,
+     "ig_reels_avg_watch_time": 4910,
      "likes": 1,
-     "reach": 51,
+     "reach": 53,
      "saved": 0,
      "shares": 0,
-     "views": 58
+     "views": 62
     },
     "ts": 1798098532.898557,
     "video_url": "https://uyzo.github.io/agent-factory/img/89871ac70106d72d.mp4"
@@ -3156,7 +3164,7 @@
      "reach": 116,
      "saved": 0,
      "shares": 1,
-     "views": 146
+     "views": 147
     },
     "ts": 1797825837.2748766,
     "video_url": "https://uyzo.github.io/agent-factory/img/7d6fc501bd3aa0fb.mp4"
@@ -3287,12 +3295,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3963,
+     "ig_reels_avg_watch_time": 4148,
      "likes": 2,
-     "reach": 62,
+     "reach": 65,
      "saved": 0,
      "shares": 0,
-     "views": 77
+     "views": 82
     },
     "ts": 1798101273.1062415,
     "video_url": "https://uyzo.github.io/agent-factory/img/1b93e15b57535d0a.mp4"
@@ -3975,11 +3983,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 13",
-   "ts": 1797949876
-  },
   {
    "agent": "scorer",
    "text": "оценил 13, отобрал с учётом микса тем: 0",
@@ -5474,6 +5477,11 @@
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v3): 💸 Некоторым учителям доплатят до 100%",
    "ts": 1798176817
+  },
+  {
+   "agent": "growth",
+   "text": "напомнил о задачах: не отправлено 10, молчат 4",
+   "ts": 1798178465
   }
  ],
  "goals": {
@@ -5750,10 +5758,10 @@
    "45": "Tashkent_SkyNews",
    "47": "Tashkent_SkyNews"
   },
-  "nudge_day": "2026-12-24"
+  "nudge_day": "2026-12-25"
  },
  "ig": {
-  "checked": 1798173951.7438438,
+  "checked": 1798178440.3459973,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -5768,7 +5776,7 @@
    "2026-12-24": 89,
    "2026-12-25": 89
   },
-  "media": 44,
+  "media": 45,
   "posts": 44,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
