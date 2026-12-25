@@ -480,8 +480,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 417,
-   "usd": 2.474447
+   "calls": 421,
+   "usd": 2.627032
   }
  },
  "daily": {
@@ -4241,36 +4241,6 @@
  ],
  "events": [
   {
-   "agent": "scorer",
-   "text": "оценил 15, отобрал с учётом микса тем: 1",
-   "ts": 1798020063
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 1, пропустил пустых: 0",
-   "ts": 1798020072
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 1",
-   "ts": 1798020072
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 💸 За ноябрь мошенники украли с карт 33 млрд сумов",
-   "ts": 1798020073
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🤖 Рука-робот за час переложила 846 посылок — рекорд",
-   "ts": 1798020963
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): 🤖 Рука-робот за час переложила 846 посылок — рекорд",
-   "ts": 1798021166
-  },
-  {
    "agent": "publisher",
    "text": "опубликовал: ✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
    "ts": 1798023364
@@ -5739,6 +5709,36 @@
    "agent": "publisher",
    "text": "поставил в очередь на 07:00: 🎄 Выходные в Ташкенте: 7 кинопремьер и не только",
    "ts": 1798221771
+  },
+  {
+   "agent": "growth",
+   "text": "создал пригласительную ссылку «PR novostisamarkanda»",
+   "ts": 1798226326
+  },
+  {
+   "agent": "growth",
+   "text": "создал пригласительную ссылку «PR tashjobs»",
+   "ts": 1798226327
+  },
+  {
+   "agent": "growth",
+   "text": "создал пригласительную ссылку «PR Kvartiritashkenta»",
+   "ts": 1798226328
+  },
+  {
+   "agent": "growth",
+   "text": "создал пригласительную ссылку «PR Avtomastera_Tashkenta»",
+   "ts": 1798226329
+  },
+  {
+   "agent": "growth",
+   "text": "создал пригласительную ссылку «PR edulanduz»",
+   "ts": 1798226330
+  },
+  {
+   "agent": "growth",
+   "text": "нашёл каналов для взаимопиара: 5",
+   "ts": 1798226333
   }
  ],
  "goals": {
@@ -5754,6 +5754,17 @@
  },
  "growth": {
   "contacts": {
+   "Avtomastera_Tashkenta": {
+    "created": 1798226329.285132,
+    "dialog": [],
+    "invite": "https://t.me/+MEMDMustKac5ZjUy",
+    "members": 3347,
+    "msg_id": 547,
+    "pitch": "Здравствуйте! Мы канал @uz_life_today о жизни города, пока совсем молодой. Предлагаем взаимное упоминание или репост, можем опубликовать первыми. Интересно?",
+    "status": "new",
+    "title": "Автомастера Ташкента",
+    "why": "Авто-канал Ташкента: городские читатели, которым важна повседневная жизнь в городе."
+   },
    "Fargona_trk": {
     "created": 1797966129.2676954,
     "deadline": 1798034400.1770058,
@@ -5777,6 +5788,17 @@
     "status": "new",
     "title": "Fargona Bozor",
     "why": "Городская барахолка и объявления Ферганы, аудитория того же региона и возраста, что и у нас."
+   },
+   "Kvartiritashkenta": {
+    "created": 1798226328.4036026,
+    "dialog": [],
+    "invite": "https://t.me/+fc_sWH-Fod9hNWY6",
+    "members": 1243,
+    "msg_id": 546,
+    "pitch": "Здравствуйте! Мы канал @uz_life_today о жизни города, пока молодой. Предлагаем взаимное упоминание или репост, готовы опубликовать первыми. Будем рады обмену!",
+    "status": "new",
+    "title": "Недвижимость Ташкента",
+    "why": "Недвижимость Ташкента: читатели, которых интересуют жизнь и переезды в городе, близки к нашей аудитории."
    },
    "Samarqand_Uylari_SamarkandUyjoy": {
     "created": 1797966131.1449354,
@@ -5843,6 +5865,17 @@
     "title": "Знакомства в Ташкенте",
     "why": "Молодая аудитория Ташкента, тематика отличается, но возраст и город совпадают."
    },
+   "edulanduz": {
+    "created": 1798226333.1618686,
+    "dialog": [],
+    "invite": "https://t.me/+jXqORFCqa7AxOGI6",
+    "members": 1968,
+    "msg_id": 548,
+    "pitch": "Здравствуйте! Мы канал @uz_life_today о жизни города, пока молодой. Предлагаем взаимное упоминание или репост в обе стороны, готовы сделать первыми. Будем рады обмену!",
+    "status": "new",
+    "title": "Eduland.uz Частные сады, школы и ВУЗы Ташкента",
+    "why": "Образование Ташкента: родители и студенты, которые живут в городе и читают про его жизнь."
+   },
    "ferganauzbekistan": {
     "created": 1797706962.389114,
     "deadline": 1797775200.3961904,
@@ -5886,6 +5919,17 @@
     "title": "Мои́ Ташкент",
     "updated": 1797506553.402954,
     "why": "Афиша и события города привлекают тех же людей, которые читают про жизнь Ташкента."
+   },
+   "novostisamarkanda": {
+    "created": 1798226326.6382613,
+    "dialog": [],
+    "invite": "https://t.me/+VuZNfKFWG1ExOWUy",
+    "members": 315,
+    "msg_id": 544,
+    "pitch": "Здравствуйте! Мы молодой канал @uz_life_today о жизни в Узбекистане. Пишем полезное и про города. Предлагаем взаимное упоминание или репост, готовы сделать первыми. Интересно?",
+    "status": "new",
+    "title": "НОВОСТИ САМАРКАНДА",
+    "why": "Городские новости Самарканда совпадают с вашим регионом и интересами жителей города."
    },
    "relocationuzbekistan": {
     "created": 1797706962.8399906,
@@ -5931,6 +5975,17 @@
     "status": "new",
     "title": "Ташкент - Снос",
     "why": "Читателей, которых интересует реновация и снос в Ташкенте, часто волнуют и другие городские новости, которые мы публикуем."
+   },
+   "tashjobs": {
+    "created": 1798226327.5084567,
+    "dialog": [],
+    "invite": "https://t.me/+KWltjMfRiK40Y2My",
+    "members": 3125,
+    "msg_id": 545,
+    "pitch": "Здравствуйте! Мы молодой канал @uz_life_today о жизни в Узбекистане. Ваши вакансии полезны и нашим читателям. Предлагаем взаимное упоминание или репост, готовы сделать первыми. Будем рады сотрудничеству.",
+    "status": "new",
+    "title": "Tash Jobs | Работа в Ташкенте",
+    "why": "Вакансии в Ташкенте интересны молодой городской аудитории, которая может читать и наш канал."
    },
    "tashkent_gogo": {
     "created": 1797447815.680729,
@@ -5992,7 +6047,7 @@
     "why": "Тематика города и повседневной жизни Ташкента почти полностью совпадает с нашей."
    }
   },
-  "last_run": 1797966067.523766,
+  "last_run": 1798226193.1179056,
   "msg_map": {
    "188": "tashkentvokrug",
    "189": "my_tash",
@@ -6013,7 +6068,12 @@
    "423": "Samarqand_Uylari_SamarkandUyjoy",
    "424": "samcity_uz_official",
    "45": "Tashkent_SkyNews",
-   "47": "Tashkent_SkyNews"
+   "47": "Tashkent_SkyNews",
+   "544": "novostisamarkanda",
+   "545": "tashjobs",
+   "546": "Kvartiritashkenta",
+   "547": "Avtomastera_Tashkenta",
+   "548": "edulanduz"
   },
   "nudge_day": "2026-12-25"
  },
@@ -6050,6 +6110,10 @@
   "username": "uz_life_today"
  },
  "invites": {
+  "PR Avtomastera_Tashkenta": {
+   "created": 1798226329,
+   "url": "https://t.me/+MEMDMustKac5ZjUy"
+  },
   "PR Fargona_trk": {
    "created": 1797966129,
    "url": "https://t.me/+UhSStVqK6XtkZWQ6"
@@ -6057,6 +6121,10 @@
   "PR Fargonaliklar_fargona_bozor": {
    "created": 1797966128,
    "url": "https://t.me/+ryAoC0Nyb-g2ZDJi"
+  },
+  "PR Kvartiritashkenta": {
+   "created": 1798226328,
+   "url": "https://t.me/+fc_sWH-Fod9hNWY6"
   },
   "PR Samarqand_Uylari_SamarkandUyj": {
    "created": 1797966131,
@@ -6066,9 +6134,21 @@
    "created": 1797966130,
    "url": "https://t.me/+8shAxCSeajo4YzIy"
   },
+  "PR edulanduz": {
+   "created": 1798226330,
+   "url": "https://t.me/+jXqORFCqa7AxOGI6"
+  },
+  "PR novostisamarkanda": {
+   "created": 1798226326,
+   "url": "https://t.me/+VuZNfKFWG1ExOWUy"
+  },
   "PR samcity_uz_official": {
    "created": 1797966132,
    "url": "https://t.me/+vlc2ZiWhVc5kNWJi"
+  },
+  "PR tashjobs": {
+   "created": 1798226327,
+   "url": "https://t.me/+KWltjMfRiK40Y2My"
   },
   "instagram": {
    "created": 1797793185,
