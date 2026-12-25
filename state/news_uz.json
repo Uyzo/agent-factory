@@ -442,7 +442,7 @@
    "energy": 3,
    "holidays": 1,
    "law": 2,
-   "money": 5,
+   "money": 6,
    "people": 3,
    "places": 3,
    "sport": 3,
@@ -592,8 +592,9 @@
    "community_tips": 1,
    "drafts": 6,
    "expired": 3,
+   "ig_posts": 1,
    "members": 88,
-   "published": 2,
+   "published": 3,
    "views": 10
   }
  },
@@ -2214,21 +2215,41 @@
    "topic": "travel"
   },
   "996d277881c4": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 507,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 511,
+   "channel_msg_id": 143,
    "cover": [
     "USTAMA 100 FOIZGACHA",
     "ДОПЛАТА ДО 100%"
    ],
    "created": 1798171306.9209225,
    "id": "996d277881c4",
+   "ig": {
+    "id": "18113116775528770",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhXCRJyBADY/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "Некоторым учителям доплатят до ста процентов. В техникумах и академлицеях вводят новую систему доплат. Учитель техникума, который преподаёт на иностранном языке и имеет сертификат C1, получит надбавку сто процентов",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 16 с"
+    },
+    "ts": 1798176816.6926346,
+    "video_url": "https://uyzo.github.io/agent-factory/img/ff7706366276e5a9.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798176644,
+    "why": "тема money"
+   },
    "image_prompt": "A smiling teacher standing at a blackboard in a bright modern Uzbek college classroom, holding a language certificate, with a stack of banknotes and a golden upward arrow beside them. Students at desks are softly blurred in the background. Warm daylight from large windows, autumn-winter mood, main subject in the upper two thirds of the frame, no text or letters.",
    "link": "https://kun.uz/news/2026/12/25/ozbekistonda-ayrim-oqituvchilarga-100-foiz-ustama-belgilandi-66359",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAftrLeqrpmo3zKYuilSRGZVWjYYk_AACfyxrGytbcEnwHVOLbIlAAgEAAwIAA3kAAz0E",
    "publish_at": 1798176109.4674013,
+   "published": 1798176643.7446673,
    "ru_text": "В техникумах и академлицеях вводят новую систему доплат. Учитель техникума, который преподаёт на иностранном языке и имеет сертификат C1, получит надбавку 100%.",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>💸 Ba'zi o'qituvchilarga maosh 100 foizgacha oshadi</b>\nTexnikum va akademik litsey o'qituvchilariga ustama joriy etilmoqda. Chet tilida dars beruvchi texnikum o'qituvchisi C1 sertifikat uchun 100 foiz ustama oladi.\n\n🇷🇺 <b>💸 Некоторым учителям доплатят до 100%</b>\nВ техникумах и академлицеях вводят новую систему доплат. Учитель техникума, который преподаёт на иностранном языке и имеет сертификат C1, получит надбавку 100%.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/25/ozbekistonda-ayrim-oqituvchilarga-100-foiz-ustama-belgilandi-66359\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "💸 Некоторым учителям доплатят до 100%",
    "topic": "money"
@@ -3955,16 +3976,6 @@
  ],
  "events": [
   {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): 💧 Водоснабжение Ташкента расписали до 2045 года",
-   "ts": 1797948661
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка · добавлены админом",
-   "ts": 1797948707
-  },
-  {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 13",
    "ts": 1797949876
@@ -5453,6 +5464,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏖 На Ташкентском море сделают 4 км зоны отдыха",
    "ts": 1798175811
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 💸 Некоторым учителям доплатят до 100%",
+   "ts": 1798176644
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 💸 Некоторым учителям доплатят до 100%",
+   "ts": 1798176817
   }
  ],
  "goals": {
@@ -5748,7 +5769,7 @@
    "2026-12-25": 89
   },
   "media": 44,
-  "posts": 43,
+  "posts": 44,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -7641,6 +7662,15 @@
    "title": "⚡️ В Бухарской и Навоийской областях от угарного газа погибли 7 человек",
    "topic": null,
    "ts": 1798173971.214312
+  },
+  {
+   "id": "996d277881c4",
+   "msg_id": 143,
+   "rubric": null,
+   "score": 8,
+   "title": "💸 Некоторым учителям доплатят до 100%",
+   "topic": "money",
+   "ts": 1798176643.7446704
   }
  ],
  "posts_stats": {
