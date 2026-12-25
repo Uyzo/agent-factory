@@ -2235,9 +2235,10 @@
    "image_prompt": "A smiling teacher standing at a blackboard in a bright modern Uzbek college classroom, holding a language certificate, with a stack of banknotes and a golden upward arrow beside them. Students at desks are softly blurred in the background. Warm daylight from large windows, autumn-winter mood, main subject in the upper two thirds of the frame, no text or letters.",
    "link": "https://kun.uz/news/2026/12/25/ozbekistonda-ayrim-oqituvchilarga-100-foiz-ustama-belgilandi-66359",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAftrLeqrpmo3zKYuilSRGZVWjYYk_AACfyxrGytbcEnwHVOLbIlAAgEAAwIAA3kAAz0E",
+   "publish_at": 1798176109.4674013,
    "ru_text": "В техникумах и академлицеях вводят новую систему доплат. Учитель техникума, который преподаёт на иностранном языке и имеет сертификат C1, получит надбавку 100%.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>💸 Ba'zi o'qituvchilarga maosh 100 foizgacha oshadi</b>\nTexnikum va akademik litsey o'qituvchilariga ustama joriy etilmoqda. Chet tilida dars beruvchi texnikum o'qituvchisi C1 sertifikat uchun 100 foiz ustama oladi.\n\n🇷🇺 <b>💸 Некоторым учителям доплатят до 100%</b>\nВ техникумах и академлицеях вводят новую систему доплат. Учитель техникума, который преподаёт на иностранном языке и имеет сертификат C1, получит надбавку 100%.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/25/ozbekistonda-ayrim-oqituvchilarga-100-foiz-ustama-belgilandi-66359\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "💸 Некоторым учителям доплатят до 100%",
    "topic": "money"
@@ -2416,9 +2417,10 @@
    "image_prompt": "Close-up of a pair of modern smart glasses with a tiny camera lens on the frame, placed on a shelf in a European shop, with a large red prohibition sign glowing behind them. Soft cool daylight, clean minimalist composition, main object in the upper two thirds of the frame, empty space at the bottom. No text, no letters, no logos, no real people.",
    "link": "https://kun.uz/news/2026/12/25/niderlandiyada-odamlarni-yashirincha-videoga-olishga-imkon-beruvchi-kozoynaklar-savdosi-taqiqlandi-66361",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAfxrLeqsLbObOWjmRAL371yGd7HcbgACgCxrGytbcElHIK2w4YyEQwEAAwIAA3kAAz0E",
+   "publish_at": 1798178809.4674013,
    "ru_text": "Суд Амстердама велел Meta прекратить продажу очков из-за риска скрытой съёмки людей. За неисполнение штраф до 10 млн евро. Камера в очках явно не стесняется.",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🕶 Niderlandiyada Meta aqlli ko‘zoynaklari savdosi taqiqlandi</b>\nAmsterdam sudi Metaga yashirincha tasvirga olish xavfi sabab ko‘zoynak sotishni to‘xtatishni buyurdi. Bo‘ysunmasa, jarima 10 mln yevrogacha. Kamera ham “ko‘rmayapman” demaydi-da.\n\n🇷🇺 <b>🕶 В Нидерландах запретили продавать умные очки Meta</b>\nСуд Амстердама велел Meta прекратить продажу очков из-за риска скрытой съёмки людей. За неисполнение штраф до 10 млн евро. Камера в очках явно не стесняется.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/25/niderlandiyada-odamlarni-yashirincha-videoga-olishga-imkon-beruvchi-kozoynaklar-savdosi-taqiqlandi-66361\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🕶 В Нидерландах запретили продавать умные очки Meta",
    "topic": "tech"
@@ -4003,16 +4005,6 @@
  ],
  "events": [
   {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 0",
-   "ts": 1797946292
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1797946292
-  },
-  {
    "agent": "publisher",
    "text": "прислал на одобрение: 🏺 Риштанские гончары попали в японские газеты",
    "ts": 1797946293
@@ -5501,6 +5493,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🕶 В Нидерландах запретили продавать умные очки Meta",
    "ts": 1798171309
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 10:21: 💸 Некоторым учителям доплатят до 100%",
+   "ts": 1798172258
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 11:06: 🕶 В Нидерландах запретили продавать умные очки Meta",
+   "ts": 1798172259
   }
  ],
  "goals": {
