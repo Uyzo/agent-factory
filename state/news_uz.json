@@ -2024,10 +2024,11 @@
    "image_prompt": "A cozy but silent village house in Uzbekistan in winter at dusk, with a small homemade metal stove and a pipe in the foreground, faint ghostly gray fumes drifting through a dim room. Warm window light contrasts with cold blue snowy yard outside. Somber, respectful mood, no people visible, no text or logos, main object in the upper two thirds of the frame.",
    "link": "https://kun.uz/ru/news/2026/12/24/v-bukharskoy-oblasti-ot-ugarnogo-gaza-pogibli-chetyre-chlena-odnoy-semi-v-navoiyskoy-troe-66265",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAfhrLdx1uEuVQTReeD0xmv6OAAEuJigAAmIsaxsrW3BJgoJifz4v664BAAMCAAN5AAM9BA",
+   "publish_at": 1798173409.4674013,
    "ru_text": "23 декабря в Гиждуване Бухарской области погибли четверо из одной семьи, в Карманинском районе Навоийской области мать и две дочери. В Гиждуване в доме нашли самодельное отопление.",
    "rubric": "Регионы",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>⚡️ Buxoro va Navoiyda tutun gazidan 7 kishi halok bo‘ldi</b>\n23-dekabr kuni Buxoroning G‘ijduvon tumanida bir oila 4 a’zosi, Navoiyning Karmana tumanida ona va ikki qizi is gazidan zaharlanib vafot etdi. G‘ijduvonda uyda o‘zi yasalgan isitish tizimi topilgan.\n\n🇷🇺 <b>⚡️ В Бухарской и Навоийской областях от угарного газа погибли 7 человек</b>\n23 декабря в Гиждуване Бухарской области погибли четверо из одной семьи, в Карманинском районе Навоийской области мать и две дочери. В Гиждуване в доме нашли самодельное отопление.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/24/v-bukharskoy-oblasti-ot-ugarnogo-gaza-pogibli-chetyre-chlena-odnoy-semi-v-navoiyskoy-troe-66265\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "⚡️ В Бухарской и Навоийской областях от угарного газа погибли 7 человек",
    "topic": null
@@ -3966,11 +3967,6 @@
   {
    "agent": "analyst",
    "text": "➖ отписка · добавлены админом",
-   "ts": 1797943670
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка · добавлены админом",
    "ts": 1797944019
   },
   {
@@ -5462,6 +5458,11 @@
    "agent": "publisher",
    "text": "в Instagram не беру: рубрика «Утро» — ☀️ Доброе утро, Узбекистан!",
    "ts": 1798170710
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 09:36: ⚡️ В Бухарской и Навоийской областях от угарного газа погибли 7 человек",
+   "ts": 1798170817
   }
  ],
  "goals": {
