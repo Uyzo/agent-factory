@@ -446,7 +446,7 @@
    "people": 3,
    "places": 4,
    "sport": 4,
-   "tech": 4,
+   "tech": 5,
    "transport": 3,
    "travel": 5
   }
@@ -591,11 +591,11 @@
   "2026-12-25": {
    "community_tips": 2,
    "drafts": 21,
-   "expired": 9,
+   "expired": 11,
    "ig_posts": 5,
    "left": 2,
    "members": 86,
-   "published": 8,
+   "published": 9,
    "rejected": 1,
    "src_left": {
     "добавлены админом": 1,
@@ -1826,21 +1826,28 @@
    "topic": "curious"
   },
   "699c49c83a25": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 530,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 539,
+   "channel_msg_id": 149,
    "cover": [
     "ROBOT-KURYER TOSHKENTDA",
     "РОБОТ-КУРЬЕР В ТАШКЕНТЕ"
    ],
    "created": 1798199213.760226,
    "id": "699c49c83a25",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798213544,
+    "why": "обычная новость: оценка 7 < 8, возьму при доборе, если не хватит"
+   },
    "image_prompt": "A small white six-wheeled delivery robot rover with an open cargo compartment rolling along a clean sidewalk in central Tashkent, shown in close-up in the upper two thirds of the frame. Tree-lined street with modern buildings softly blurred in the background, a pedestrian stepping aside in the distance. Warm daylight, early autumn, friendly cheerful mood, no text or logos.",
    "link": "https://www.gazeta.uz/ru/2026/12/25/lavka-rovers/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAhJrLleuiECmZAIQcZh8ZhUhLVVI-wACNCVrGytbeEmdpeoBWybL8gEAAwIAA3kAAz0E",
    "publish_at": 1798212830.4678407,
+   "published": 1798213543.920686,
    "ru_text": "Yandex Lavka запустила роботов-курьеров в районе улицы Фурката. Доставка бесплатная, робот ждёт у подъезда до 15 минут. Не обгонит ли он вас пешком?",
    "score": 7,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🤖 Toshkentda buyurtmani robot olib keladi</b>\nYandex Lavka Furqat ko'chasi atrofida robot-kuryerlarni ishga tushirdi. Robot yetkazib berishi bepul, 15 daqiqagacha kutadi. Pitsa sovub qolmasa, robotga omad!\n\n🇷🇺 <b>🤖 В Ташкенте заказы теперь возит робот</b>\nYandex Lavka запустила роботов-курьеров в районе улицы Фурката. Доставка бесплатная, робот ждёт у подъезда до 15 минут. Не обгонит ли он вас пешком?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/25/lavka-rovers/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🤖 В Ташкенте заказы теперь возит робот",
    "topic": "tech"
@@ -2051,7 +2058,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAg9rLjgG3hZgTOlApDl6fxbD7iLjpgACRCRrGytbeEmCxE3g3jq7CAEAAwIAA3kAAz0E",
    "ru_text": "В Узбекистане будут создавать Туранскую область и новый город Туран. На карте страны станет на один регион больше, учебникам географии придётся обновиться.",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🗺 O'zbekistonda Turon viloyati va yangi Turon shahri paydo bo'ladi</b>\nO'zbekistonda yangi Turon viloyati tashkil etilishi va Turon nomli yangi shahar qurilishi kutilmoqda. Xaritaga yana bitta viloyat qo'shilsa, geografiya darsi ham yangilanadi-da?\n\n🇷🇺 <b>🗺 В Узбекистане появится Туранская область и город Туран</b>\nВ Узбекистане будут создавать Туранскую область и новый город Туран. На карте страны станет на один регион больше, учебникам географии придётся обновиться.\n\n🔗 <a href=\"https://upl.uz/president/69305-news.html\">UPL</a>\n📲 @uz_life_today",
    "title": "🗺 В Узбекистане появится Туранская область и город Туран",
    "topic": "places"
@@ -2117,7 +2124,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAg5rLjgF6NBH1dnMmA0HaWbth4VXhAACQyRrGytbeEkBWBw1XBg_7AEAAwIAA3kAAz0E",
    "ru_text": "С нового учебного года в Навоийской и Ташкентской областях проверят систему: оценки, интерес к профессии и активность помогут поступить в техникум, лицей или вуз без доп. экзаменов.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🎓 Imtihonsiz o‘qishga kirish: tajriba boshlanadi</b>\nYangi o‘quv yilidan Navoiy va Toshkent viloyatlarida maktab baholari, kasbga qiziqish va faollik bo‘yicha texnikum, litsey va OTMga qo‘shimcha imtihonsiz kirish sinovdan o‘tadi.\n\n🇷🇺 <b>🎓 В вуз без экзаменов: старт эксперимента</b>\nС нового учебного года в Навоийской и Ташкентской областях проверят систему: оценки, интерес к профессии и активность помогут поступить в техникум, лицей или вуз без доп. экзаменов.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/25/shkolniki-v-uzbekistane-smogut-postupat-v-vuzi-bez-dopolnitelnix-ekzamenov-po-rezultatam-uchyobi/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🎓 В вуз без экзаменов: старт эксперимента",
    "topic": "education"
@@ -4222,21 +4229,6 @@
  ],
  "events": [
   {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 0",
-   "ts": 1798012006
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798012006
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🕊 Умер Клинт Иствуд — ему было 96",
-   "ts": 1798012006
-  },
-  {
    "agent": "publisher",
    "text": "прислал на одобрение: ⛽️ Таксистам и курьерам вернут НДС с бензина",
    "ts": 1798012007
@@ -5720,6 +5712,21 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🇫🇷 Французы показали Самарканд и плов на весь экран",
    "ts": 1798211788
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798213543
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🤖 В Ташкенте заказы теперь возит робот",
+   "ts": 1798213544
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: обычная новость: оценка 7 < 8, возьму при доборе, если не хватит — 🤖 В Ташкенте заказы теперь возит робот",
+   "ts": 1798213544
   }
  ],
  "goals": {
@@ -7998,6 +8005,15 @@
    "title": "🥋 В Ташкенте построят центр дзюдо, ледовый дворец и трассу",
    "topic": "sport",
    "ts": 1798210875.201056
+  },
+  {
+   "id": "699c49c83a25",
+   "msg_id": 149,
+   "rubric": null,
+   "score": 7,
+   "title": "🤖 В Ташкенте заказы теперь возит робот",
+   "topic": "tech",
+   "ts": 1798213543.9206877
   }
  ],
  "posts_stats": {
