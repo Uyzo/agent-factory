@@ -949,12 +949,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3549,
+     "ig_reels_avg_watch_time": 3333,
      "likes": 0,
-     "reach": 15,
+     "reach": 17,
      "saved": 0,
      "shares": 0,
-     "views": 24
+     "views": 26
     },
     "ts": 1798207621.846243,
     "video_url": "https://uyzo.github.io/agent-factory/img/b6c94e23731538b4.mp4"
@@ -1456,12 +1456,12 @@
     "kind": "reel v2",
     "link": "https://www.instagram.com/reel/DhXMlYDBzVL/",
     "stats": {
-     "ig_reels_avg_watch_time": 3857,
+     "ig_reels_avg_watch_time": 3848,
      "likes": 2,
-     "reach": 108,
+     "reach": 109,
      "saved": 0,
      "shares": 0,
-     "views": 135
+     "views": 136
     },
     "ts": 1798182223.4421804,
     "video_url": "https://uyzo.github.io/agent-factory/img/c1acd861bcc5ef16.mp4"
@@ -1923,12 +1923,12 @@
      "voice": "Edge, 19 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4359,
+     "ig_reels_avg_watch_time": 4320,
      "likes": 1,
-     "reach": 71,
+     "reach": 72,
      "saved": 0,
      "shares": 0,
-     "views": 90
+     "views": 91
     },
     "ts": 1798184941.973751,
     "video_url": "https://uyzo.github.io/agent-factory/img/8c410e1e5fb056c7.mp4"
@@ -2648,12 +2648,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4307,
+     "ig_reels_avg_watch_time": 4215,
      "likes": 1,
-     "reach": 66,
+     "reach": 68,
      "saved": 0,
      "shares": 0,
-     "views": 89
+     "views": 91
     },
     "ts": 1798179527.2182865,
     "video_url": "https://uyzo.github.io/agent-factory/img/d72af04dd3ceceff.mp4"
@@ -6081,7 +6081,7 @@
   "nudge_day": "2026-12-25"
  },
  "ig": {
-  "checked": 1798227052.5046422,
+  "checked": 1798231544.9984944,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -7136,10 +7136,14 @@
   [
    1798227051,
    85
+  ],
+  [
+   1798231544,
+   85
   ]
  ],
  "metrics": {
-  "last": 1798227050.1397178
+  "last": 1798231543.2058387
  },
  "posts": [
   {
@@ -13190,6 +13194,10 @@
   ],
   [
    1798227052,
+   2133
+  ],
+  [
+   1798231544,
    2133
   ]
  ],
