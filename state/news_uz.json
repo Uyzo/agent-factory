@@ -618,7 +618,7 @@
   "2026-12-25": {
    "community_tips": 2,
    "drafts": 23,
-   "expired": 12,
+   "expired": 13,
    "ig_posts": 5,
    "left": 3,
    "members": 85,
@@ -2884,7 +2884,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAhFrLletyeZZBXqshnt8v6E5IRM3mAACMyVrGytbeEmA2eNFu-9hpwEAAwIAA3kAAz0E",
    "ru_text": "Вводят «Карты культуры»: 5,3 млн молодых людей от 14 до 22 лет смогут бесплатно ходить в театры и музеи за счёт государства. Куда пойдёте первым делом?",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🎭 14–22 yoshlilar teatr va muzeyga bepul kiradi</b>\n«Madaniyat kartalari» joriy etiladi: 14 yoshdan 22 yoshgacha bo'lgan 5,3 million yosh teatr va muzeylarga davlat hisobidan kiradi. Bugun spektakl, ertaga muzey?\n\n🇷🇺 <b>🎭 Молодёжь 14–22 лет пойдёт в театры бесплатно</b>\nВводят «Карты культуры»: 5,3 млн молодых людей от 14 до 22 лет смогут бесплатно ходить в театры и музеи за счёт государства. Куда пойдёте первым делом?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/25/maps/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🎭 Молодёжь 14–22 лет пойдёт в театры бесплатно",
    "topic": "culture"
@@ -4239,11 +4239,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➖ отписка · добавлены админом",
-   "ts": 1798018550
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 15",
@@ -5738,6 +5733,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏔 В Угам-Чаткале нашли 1734 вида растений",
    "ts": 1798219020
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798221650
   }
  ],
  "goals": {
