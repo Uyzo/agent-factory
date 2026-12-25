@@ -591,7 +591,7 @@
   "2026-12-25": {
    "community_tips": 2,
    "drafts": 18,
-   "expired": 5,
+   "expired": 7,
    "ig_posts": 4,
    "left": 2,
    "members": 86,
@@ -1555,7 +1555,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAgdrLhvLV7iSk8Pqh79hxTawWiVXcAACYS1rGytbcEkexPS6UMqRbQEAAwIAA3kAAz0E",
    "ru_text": "С 10 января банки не смогут автоматически списывать деньги за кредит, если после этого на всех ваших картах останется меньше 680 тыс. сумов, то есть 50% МРОТ.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🔒 Kartada 680 ming so'mdan kam qolsa, bank pul yecholmaydi</b>\n10 yanvardan banklar kredit uchun kartadagi pulni avtomatik yechib ola olmaydi, agar barcha kartalarda qoldiq eng kam ish haqining 50 foizidan, ya'ni 680 ming so'mdan kam bo'lib qolsa.\n\n🇷🇺 <b>🔒 Банки не смогут списать последние 680 тыс. сумов</b>\nС 10 января банки не смогут автоматически списывать деньги за кредит, если после этого на всех ваших картах останется меньше 680 тыс. сумов, то есть 50% МРОТ.\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/25/january-27/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "🔒 Банки не смогут списать последние 680 тыс. сумов",
    "topic": "law"
@@ -3082,7 +3082,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAghrLhvLcexOFKXbnS3Gpcf-08feKwACYi1rGytbcEn2bj0jLuS1_AEAAwIAA3kAAz0E",
    "ru_text": "На церемонии Мирзиёев поручил министру обороны беречь кубок чемпиона мира Синдарова: больше его никому не отдадим. Задача у министра ясная и приятная.",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>♟ Sindarov kubogini mudofaa vaziri qo'riqlaydi</b>\nPrezident mudofaa vaziriga shaxmat chempioni Sindarov olib kelgan kubokni qo'riqlashni topshirdi: endi uni hech kimga bermaymiz. Vazir omadli, vazifa aniq.\n\n🇷🇺 <b>♟ Кубок Синдарова будет охранять министр обороны</b>\nНа церемонии Мирзиёев поручил министру обороны беречь кубок чемпиона мира Синдарова: больше его никому не отдадим. Задача у министра ясная и приятная.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/25/javokhir-sindarov/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "♟ Кубок Синдарова будет охранять министр обороны",
    "topic": "sport"
@@ -4187,11 +4187,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 14:21: 🚧 «Узбекистан овози» закроют для машин на 17 дней",
-   "ts": 1798004216
-  },
   {
    "agent": "analyst",
    "text": "➖ отписка · добавлены админом",
@@ -5686,6 +5681,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🥋 В Ташкенте построят центр дзюдо, ледовый дворец и трассу",
    "ts": 1798202833
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798206346
   }
  ],
  "goals": {
