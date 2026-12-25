@@ -631,7 +631,7 @@
    "views": 53
   },
   "2026-12-26": {
-   "expired": 1,
+   "expired": 3,
    "members": 85
   }
  },
@@ -2033,7 +2033,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAhprLojLIKseulQRgwbUihBdO3HC7AACqSZrGytbeElWdyAysQkPJAEAAwIAA3kAAz0E",
    "ru_text": "Канал France-2 снял репортаж об Узбекистане: Регистан, шёлк, самаркандская бумага и плов. Турпоток за 10 лет вырос в 4 раза и превысил 10 млн в год.",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🇫🇷 Fransiya telekanali Samarqand va oshni dunyoga ko'rsatdi</b>\nFrance-2 O'zbekiston haqida reportaj efirga berdi: Registon, ipak va qog'oz ustalari, osh. Turistlar oqimi 10 yilda 4 barobar oshib, yiliga 10 mln dan oshdi.\n\n🇷🇺 <b>🇫🇷 Французы показали Самарканд и плов на весь экран</b>\nКанал France-2 снял репортаж об Узбекистане: Регистан, шёлк, самаркандская бумага и плов. Турпоток за 10 лет вырос в 4 раза и превысил 10 млн в год.\n\n🔗 <a href=\"https://uza.uz/ru/posts/francuzskiy-telekanal-predstavil-reportazh-o-turisticheskom-potenciale-uzbekistana_964356\">UzA</a>\n📲 @uz_life_today",
    "title": "🇫🇷 Французы показали Самарканд и плов на весь экран",
    "topic": "travel"
@@ -2908,7 +2908,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAhlrLojK24Ln_WGCIK7Wr4reoC98wwACqCZrGytbeEkEjIr28HTT7gEAAwIAA3kAAz0E",
    "ru_text": "В Узбекистане банки обяжут возвращать клиентам деньги, которые списали со счёта без их разрешения. Если пропали деньги с карты, платить придётся банку.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏦 Ruxsatsiz yechilgan pul bank hisobidan qaytariladi</b>\nOʻzbekistonda banklar mijozning ruxsatisiz hisobdan yechilgan pulni qoplab berishi shart boʻladi. Endi pulingiz oʻgʻirlansa, uni bank qaytaradi.\n\n🇷🇺 <b>🏦 Списали деньги без спроса — банк вернёт</b>\nВ Узбекистане банки обяжут возвращать клиентам деньги, которые списали со счёта без их разрешения. Если пропали деньги с карты, платить придётся банку.\n\n🔗 <a href=\"https://upl.uz/obshestvo/69314-news.html\">UPL</a>\n📲 @uz_life_today",
    "title": "🏦 Списали деньги без спроса — банк вернёт",
    "topic": "law"
@@ -4243,11 +4243,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): ✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
-   "ts": 1798023575
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 17",
@@ -5742,6 +5737,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798233182
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798234241
   }
  ],
  "goals": {
