@@ -438,7 +438,7 @@
    "travel": 16
   },
   "week": {
-   "curious": 7,
+   "curious": 8,
    "energy": 3,
    "holidays": 1,
    "law": 2,
@@ -592,10 +592,10 @@
    "community_tips": 2,
    "drafts": 10,
    "expired": 3,
-   "ig_posts": 3,
+   "ig_posts": 4,
    "left": 2,
    "members": 86,
-   "published": 5,
+   "published": 6,
    "rejected": 1,
    "src_left": {
     "добавлены админом": 1,
@@ -1847,21 +1847,41 @@
    "topic": "money"
   },
   "6e8b035fb1ba": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 516,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 521,
+   "channel_msg_id": 146,
    "cover": [
     "23 OY EMAS, 5253 KUN",
     "23 МЕСЯЦА, А ПРОШЛО 5253 ДНЯ"
    ],
    "created": 1798179565.423859,
    "id": "6e8b035fb1ba",
+   "ig": {
+    "id": "17921079759328859",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhXRxGihHhA/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "Марсоход Curiosity проработал на Марсе пять тысяч двести пятьдесят три дня. Марсоход NASA, рассчитанный на двадцать три месяца, работает уже четырнадцать лет и побил рекорд Opportunity. Ученые говорят, что он может ехать и в две тысячи тридцатых. Вот это гарантия!",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 19 с"
+    },
+    "ts": 1798184941.973751,
+    "video_url": "https://uyzo.github.io/agent-factory/img/8c410e1e5fb056c7.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798184744,
+    "why": "тема curious"
+   },
    "image_prompt": "A close-up of a six-wheeled Mars rover standing proudly on a rocky slope of a reddish Martian mountain, with a small golden trophy-like glow on its robotic arm. Dusty orange sky, distant crater and layered mountain in the background, soft warm sunlight. The rover is in the upper two thirds of the frame, empty rocky ground at the bottom, no text or logos.",
    "link": "https://kun.uz/news/2026/12/25/23-oyga-moljallangan-curiosity-marsda-14-yildan-beri-ishlamoqda-66410",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAgRrLgrtsFLJhE6TJNTJ6h_sgxjd4AACFC1rGytbcEl35X89FMOr3QEAAwIAA3kAAz0E",
    "publish_at": 1798184741.895259,
+   "published": 1798184743.5253315,
    "ru_text": "Марсоход NASA, рассчитанный на 23 месяца, работает уже 14 лет и побил рекорд Opportunity. Ученые говорят, что он может ехать и в 2030-х. Вот это гарантия!",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🚀 Curiosity Marsda 5253 kun ishlab rekord yangiladi</b>\n23 oyga mo'ljallangan NASA marsoxodi Marsda 14 yildan beri ishlayapti va Opportunity rekordini yangiladi. Olimlar aytishicha, u 2030-yillargacha ham ishlashi mumkin. Pensiyaga shoshilmayapti!\n\n🇷🇺 <b>🚀 Марсоход Curiosity проработал на Марсе 5253 дня</b>\nМарсоход NASA, рассчитанный на 23 месяца, работает уже 14 лет и побил рекорд Opportunity. Ученые говорят, что он может ехать и в 2030-х. Вот это гарантия!\n\n🔗 <a href=\"https://kun.uz/news/2026/12/25/23-oyga-moljallangan-curiosity-marsda-14-yildan-beri-ishlamoqda-66410\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚀 Марсоход Curiosity проработал на Марсе 5253 дня",
    "topic": "curious"
@@ -4110,16 +4130,6 @@
  ],
  "events": [
   {
-   "agent": "writer",
-   "text": "рубрика «Авиация»: 🌫 Туман в Намангане: приём самолётов ограничен",
-   "ts": 1797991282
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 1, пропустил пустых: 1",
-   "ts": 1797991282
-  },
-  {
    "agent": "artist",
    "text": "нарисовал иллюстраций: 1",
    "ts": 1797991282
@@ -5608,6 +5618,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ♟ Кубок Синдарова будет охранять министр обороны",
    "ts": 1798183884
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚀 Марсоход Curiosity проработал на Марсе 5253 дня",
+   "ts": 1798184744
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🚀 Марсоход Curiosity проработал на Марсе 5253 дня",
+   "ts": 1798184942
   }
  ],
  "goals": {
@@ -5903,7 +5923,7 @@
    "2026-12-25": 89
   },
   "media": 46,
-  "posts": 46,
+  "posts": 47,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -7831,6 +7851,15 @@
    "title": "🏖 На Ташкентском море сделают 4 км зоны отдыха",
    "topic": "places",
    "ts": 1798182060.443747
+  },
+  {
+   "id": "6e8b035fb1ba",
+   "msg_id": 146,
+   "rubric": null,
+   "score": 6,
+   "title": "🚀 Марсоход Curiosity проработал на Марсе 5253 дня",
+   "topic": "curious",
+   "ts": 1798184743.5253344
   }
  ],
  "posts_stats": {
