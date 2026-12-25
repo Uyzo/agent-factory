@@ -444,7 +444,7 @@
    "law": 2,
    "money": 6,
    "people": 3,
-   "places": 3,
+   "places": 4,
    "sport": 3,
    "tech": 4,
    "transport": 3,
@@ -592,10 +592,10 @@
    "community_tips": 2,
    "drafts": 8,
    "expired": 3,
-   "ig_posts": 2,
+   "ig_posts": 3,
    "left": 1,
    "members": 87,
-   "published": 4,
+   "published": 5,
    "rejected": 1,
    "src_left": {
     "добавлены админом": 1
@@ -1420,21 +1420,35 @@
    "topic": "places"
   },
   "41a73d16f4ad": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 510,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 518,
+   "channel_msg_id": 145,
    "cover": [
     "TOSHKENT DENGIZI TOZALANADI",
     "ТАШКЕНТСКОЕ МОРЕ ОЧИЩАЮТ"
    ],
    "created": 1798175810.3455012,
    "id": "41a73d16f4ad",
+   "ig": {
+    "id": "18114127229322517",
+    "kind": "reel v2",
+    "link": "https://www.instagram.com/reel/DhXMlYDBzVL/",
+    "ts": 1798182223.4421804,
+    "video_url": "https://uyzo.github.io/agent-factory/img/c1acd861bcc5ef16.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798182060,
+    "why": "тема places"
+   },
    "image_prompt": "Close-up of a bright electric dredger working on a calm reservoir near Tashkent, with a sandy beach, a walking path and a small family gazebo taking shape on the shore behind it. Green hills in the background, warm sunny late-spring afternoon, wide composition. The main subject sits in the upper two thirds of the frame, leaving the bottom area calm. No text, no letters, no logos, no recognizable people.",
    "link": "https://podrobno.uz/cat/obchestvo/na-tashkentskom-more-ochistyat-dno-i-obustroyat-chetyrekhkilometrovuyu-zonu-otdykha/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAf5rLfxCIwr1dk6wbMMrB6PqePU9ugACvSxrGytbcElaahTto8ohbwEAAwIAA3kAAz0E",
    "publish_at": 1798182041.895259,
+   "published": 1798182060.4437442,
    "ru_text": "Дно Туябугузского водохранилища чистят от ила. На берегу появятся пляжи, дорожки для прогулок и детские площадки. Искупаемся летом?",
    "score": 7,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🏖 Toshkent dengizida 4 km uzunlikda dam olish zonasi qurilmoqda</b>\nToʻyabugʻiz suv ombori tubi balchiqdan tozalanmoqda. Qirgʻoqda plyaj, sayr yoʻlaklari va bolalar maydonchalari boʻladi. Yozda choʻmilamizmi?\n\n🇷🇺 <b>🏖 На Ташкентском море сделают 4 км зоны отдыха</b>\nДно Туябугузского водохранилища чистят от ила. На берегу появятся пляжи, дорожки для прогулок и детские площадки. Искупаемся летом?\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/na-tashkentskom-more-ochistyat-dno-i-obustroyat-chetyrekhkilometrovuyu-zonu-otdykha/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🏖 На Ташкентском море сделают 4 км зоны отдыха",
    "topic": "places"
@@ -2214,12 +2228,12 @@
      "voice": "Edge, 10 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4079,
+     "ig_reels_avg_watch_time": 4075,
      "likes": 2,
-     "reach": 103,
+     "reach": 104,
      "saved": 0,
      "shares": 0,
-     "views": 127
+     "views": 128
     },
     "ts": 1798093018.7933855,
     "video_url": "https://uyzo.github.io/agent-factory/img/086e7832e8eebad3.mp4"
@@ -2261,12 +2275,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 446,
+     "ig_reels_avg_watch_time": 3595,
      "likes": 1,
-     "reach": 1,
+     "reach": 99,
      "saved": 0,
      "shares": 0,
-     "views": 27
+     "views": 125
     },
     "ts": 1798176816.6926346,
     "video_url": "https://uyzo.github.io/agent-factory/img/ff7706366276e5a9.mp4"
@@ -2489,6 +2503,14 @@
      "shots": "ИИ-кадры",
      "voice": "Edge, 16 с"
     },
+    "stats": {
+     "ig_reels_avg_watch_time": 2324,
+     "likes": 0,
+     "reach": 1,
+     "saved": 0,
+     "shares": 0,
+     "views": 30
+    },
     "ts": 1798179527.2182865,
     "video_url": "https://uyzo.github.io/agent-factory/img/d72af04dd3ceceff.mp4"
    },
@@ -2594,9 +2616,9 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4910,
+     "ig_reels_avg_watch_time": 4938,
      "likes": 1,
-     "reach": 53,
+     "reach": 54,
      "saved": 0,
      "shares": 0,
      "views": 62
@@ -3224,9 +3246,9 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5384,
+     "ig_reels_avg_watch_time": 5368,
      "likes": 0,
-     "reach": 116,
+     "reach": 117,
      "saved": 0,
      "shares": 1,
      "views": 147
@@ -3365,7 +3387,7 @@
      "reach": 65,
      "saved": 0,
      "shares": 0,
-     "views": 82
+     "views": 84
     },
     "ts": 1798101273.1062415,
     "video_url": "https://uyzo.github.io/agent-factory/img/1b93e15b57535d0a.mp4"
@@ -4048,21 +4070,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "growth",
-   "text": "создал пригласительную ссылку «PR Fargona_trk»",
-   "ts": 1797966129
-  },
-  {
-   "agent": "growth",
-   "text": "создал пригласительную ссылку «PR ZnakoUz»",
-   "ts": 1797966130
-  },
-  {
-   "agent": "growth",
-   "text": "создал пригласительную ссылку «PR Samarqand_Uylari_SamarkandUyj»",
-   "ts": 1797966131
-  },
   {
    "agent": "growth",
    "text": "создал пригласительную ссылку «PR samcity_uz_official»",
@@ -5547,6 +5554,21 @@
    "agent": "analyst",
    "text": "➖ отписка · добавлены админом",
    "ts": 1798179706
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏖 На Ташкентском море сделают 4 км зоны отдыха",
+   "ts": 1798182060
+  },
+  {
+   "agent": "publisher",
+   "text": "ролик v3 не собрался, делаю простой: ffmpeg: ",
+   "ts": 1798182123
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v2): 🏖 На Ташкентском море сделают 4 км зоны отдыха",
+   "ts": 1798182223
   }
  ],
  "goals": {
@@ -5826,7 +5848,7 @@
   "nudge_day": "2026-12-25"
  },
  "ig": {
-  "checked": 1798178440.3459973,
+  "checked": 1798182044.131048,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -5841,8 +5863,8 @@
    "2026-12-24": 89,
    "2026-12-25": 89
   },
-  "media": 45,
-  "posts": 45,
+  "media": 46,
+  "posts": 46,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -7757,6 +7779,15 @@
    "title": "🕶 В Нидерландах запретили продавать умные очки Meta",
    "topic": "tech",
    "ts": 1798179341.895259
+  },
+  {
+   "id": "41a73d16f4ad",
+   "msg_id": 145,
+   "rubric": null,
+   "score": 7,
+   "title": "🏖 На Ташкентском море сделают 4 км зоны отдыха",
+   "topic": "places",
+   "ts": 1798182060.443747
   }
  ],
  "posts_stats": {
