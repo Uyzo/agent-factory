@@ -589,9 +589,11 @@
    "views": 107
   },
   "2026-12-25": {
+   "community_tips": 1,
    "drafts": 3,
    "expired": 3,
    "members": 88,
+   "published": 1,
    "views": 4
   }
  },
@@ -3919,19 +3921,26 @@
    "title": "☀️ Доброе утро, Узбекистан!"
   },
   "Утро-2026-12-25": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 503,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 506,
+   "channel_msg_id": 141,
    "cover": [
     "Доброе утро, Узбекистан!"
    ],
    "created": 1798164111.9729545,
    "id": "Утро-2026-12-25",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798170710,
+    "why": "рубрика «Утро»"
+   },
    "image_prompt": "A cold, calm winter morning in Tashkent, Uzbekistan. Soft pale sunrise glowing behind a layer of grey clouds, frost-covered bare trees and a quiet tree-lined street with a few people in warm coats and scarves, a steaming cup of tea in the foreground. Cozy, warm-toned lighting against a cool blue-grey palette, illustration style, no text, no letters, no numbers.",
    "link": "#",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAfdrLc6Su43czWzx67pneh-vIU70EwACTixrGytbcEnY6ptnlhSDeAEAAwIAA3kAAz0E",
+   "published": 1798170709.4673977,
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n\n🌡 Toshkentda hozir -10,1°, kunduzi -0,9° gacha, kechasi -10,2° gacha. Bulutli ☁️, yog'ingarchilik kutilmaydi. Issiq kiyining: pufak kurtka, qalpoq va sharf kerak bo'ladi.\n💵 MB kursi: USD 12 106,23 ▲41,35 · EUR 12 942,77 ▲56,27 · RUB 147,60 ▲1,73\n\nKuningiz iliq va yaxshi o'tsin! 🤍\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n\n🌡 В Ташкенте сейчас -10,1°, днём до -0,9°, ночью до -10,2°. Пасмурно ☁️, осадков не ожидается. Одевайтесь теплее: пуховик, шапка и шарф пригодятся.\n💵 Курс ЦБ: USD 12 106,23 ▲41,35 · EUR 12 942,77 ▲56,27 · RUB 147,60 ▲1,73\n\nПусть день будет тёплым и добрым! 🤍\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -3954,21 +3963,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 💰 Медикам и педагогам добавят до 4 минимальных зарплат",
-   "ts": 1797943362
-  },
-  {
-   "agent": "growth",
-   "text": "предложил переслать в чаты: 💰 Медикам и педагогам добавят до 4 минимальных зарплат",
-   "ts": 1797943362
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): 💰 Медикам и педагогам добавят до 4 минимальных зарплат",
-   "ts": 1797943569
-  },
   {
    "agent": "analyst",
    "text": "➖ отписка · добавлены админом",
@@ -5453,6 +5447,21 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ⚡️ В Бухарской и Навоийской областях от угарного газа погибли 7 человек",
    "ts": 1798167670
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1798170709
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1798170710
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: рубрика «Утро» — ☀️ Доброе утро, Узбекистан!",
+   "ts": 1798170710
   }
  ],
  "goals": {
@@ -7615,6 +7624,15 @@
    "title": "📅 В 2027 году девять праздничных выходных",
    "topic": "holidays",
    "ts": 1798115454.240793
+  },
+  {
+   "id": "Утро-2026-12-25",
+   "msg_id": 141,
+   "rubric": "Утро",
+   "score": 9,
+   "title": "☀️ Доброе утро, Узбекистан!",
+   "topic": null,
+   "ts": 1798170709.4674013
   }
  ],
  "posts_stats": {
