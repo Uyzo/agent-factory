@@ -631,6 +631,7 @@
    "views": 53
   },
   "2026-12-26": {
+   "expired": 1,
    "members": 85
   }
  },
@@ -4043,7 +4044,6 @@
   "Вечер-2026-12-25": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 536,
-   "admin_photo_msg": 535,
    "cover": [
     "Главное за день"
    ],
@@ -4054,7 +4054,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAhdrLoVUoPFbhQRdiCdAGl58rX_amgACkyZrGytbeEmeo1nO-xhqjAEAAwIAA3kAAz0E",
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n⚡️ <a href=\"https://t.me/uz_life_today/142\">Buxoro va Navoiy viloyatlarida is gazidan 7 kishi halok bo‘ldi</a>\n💸 <a href=\"https://t.me/uz_life_today/143\">Ayrim o‘qituvchilarga 100% gacha qo‘shimcha haq to‘lanadi</a>\n🕶 <a href=\"https://t.me/uz_life_today/144\">Niderlandiyada Meta aqlli ko‘zoynaklari sotuvi taqiqlandi</a>\n🏖 <a href=\"https://t.me/uz_life_today/145\">Toshkent dengizida 4 km dam olish zonasi quriladi</a>\n🏷 <a href=\"https://t.me/uz_life_today/147\">2027-yildan boshlab soliq hisobotlari soni kamayadi</a>\n\nBugun qaysi yangilik sizni ko‘proq o‘ylantirdi? Fikringizni yozing. O‘zingizni va yaqinlaringizni asrang 🤍\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n⚡️ <a href=\"https://t.me/uz_life_today/142\">Угарный газ унёс 7 жизней в Бухарской и Навоийской областях</a>\n💸 <a href=\"https://t.me/uz_life_today/143\">Некоторым учителям будут доплачивать до 100%</a>\n🕶 <a href=\"https://t.me/uz_life_today/144\">В Нидерландах запретили продавать умные очки Meta</a>\n🏖 <a href=\"https://t.me/uz_life_today/145\">На Ташкентском море сделают 4 км зоны отдыха</a>\n🏷 <a href=\"https://t.me/uz_life_today/147\">С 2027 года налоговой отчётности станет меньше</a>\n\nКакая новость сегодня зацепила вас больше всего? Напишите, что думаете. Берегите себя и близких 🤍\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
@@ -4243,11 +4243,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: ✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
-   "ts": 1798023364
-  },
   {
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v3): ✈️ Из Намангана полетят в Саудовскую Аравию лоукостом",
@@ -5742,6 +5737,11 @@
    "agent": "growth",
    "text": "нашёл каналов для взаимопиара: 5",
    "ts": 1798226333
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798233182
   }
  ],
  "goals": {
