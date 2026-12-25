@@ -618,7 +618,7 @@
   "2026-12-25": {
    "community_tips": 2,
    "drafts": 21,
-   "expired": 11,
+   "expired": 12,
    "ig_posts": 5,
    "left": 3,
    "members": 85,
@@ -694,7 +694,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAhBrLkYcaGGuiqWAfiNuYRbJD5QeGwACvyRrGytbeEnnx14T3GV-8wEAAwIAA3kAAz0E",
    "ru_text": "В списке Франкфурт, Париж, Мюнхен и Лондон. Полетят и иностранные авиакомпании, а ещё построят 200 отелей и 5 тысяч кафе. Чемодан уже собрали?",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>✈️ 2027-yilda 10 ta yirik shaharga har kuni reys</b>\nFrankfurt, Parij, Myunxen va London ham ro'yxatda. Prezident aytishicha, parvozlarga xorijiy aviakompaniyalar jalb qilinadi, yana 200 ta mehmonxona quriladi. Chamodon tayyormi?\n\n🇷🇺 <b>✈️ С 2027 года рейсы в 10 мегаполисов каждый день</b>\nВ списке Франкфурт, Париж, Мюнхен и Лондон. Полетят и иностранные авиакомпании, а ещё построят 200 отелей и 5 тысяч кафе. Чемодан уже собрали?\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/25/tourism-2027/\">Spot.uz</a>\n📲 @uz_life_today",
    "title": "✈️ С 2027 года рейсы в 10 мегаполисов каждый день",
    "topic": "travel"
@@ -4257,11 +4257,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "опубликовал: ⛽️ Таксистам и курьерам вернут 12% за бензин",
-   "ts": 1798015576
-  },
-  {
-   "agent": "publisher",
    "text": "опубликовал в Instagram (reel v3): ⛽️ Таксистам и курьерам вернут 12% за бензин",
    "ts": 1798015804
   },
@@ -5754,6 +5749,11 @@
    "agent": "scorer",
    "text": "оценил 11, отобрал с учётом микса тем: 0",
    "ts": 1798215359
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798217145
   }
  ],
  "goals": {
