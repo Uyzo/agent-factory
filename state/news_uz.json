@@ -937,12 +937,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4244,
+     "ig_reels_avg_watch_time": 4630,
      "likes": 0,
-     "reach": 22,
+     "reach": 24,
      "saved": 0,
      "shares": 0,
-     "views": 34
+     "views": 36
     },
     "ts": 1798207621.846243,
     "video_url": "https://uyzo.github.io/agent-factory/img/b6c94e23731538b4.mp4"
@@ -2130,6 +2130,14 @@
      "said": "Выходные в Ташке́нте: семь кинопремьер и не только. двадцать шесть и двадцать седьмого декабря в Ташке́нте ждут семь кинопремьер, новогодний квартирник, спектакли, ярмарка хендмейда и шоу «Прожарка Деда Мороза»",
      "shots": "ИИ-кадры",
      "voice": "Edge, 14 с"
+    },
+    "stats": {
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0
     },
     "ts": 1798250600.3422694,
     "video_url": "https://uyzo.github.io/agent-factory/img/6f6753f38fcc31bc.mp4"
@@ -6070,7 +6078,7 @@
   "nudge_day": "2026-12-25"
  },
  "ig": {
-  "checked": 1798247764.420511,
+  "checked": 1798252250.6108615,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -6086,7 +6094,7 @@
    "2026-12-25": 89,
    "2026-12-26": 89
   },
-  "media": 49,
+  "media": 50,
   "posts": 49,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
