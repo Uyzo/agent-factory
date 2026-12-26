@@ -521,7 +521,7 @@
    "curious": 10,
    "energy": 4,
    "holidays": 1,
-   "law": 3,
+   "law": 4,
    "money": 8,
    "people": 3,
    "places": 4,
@@ -690,7 +690,7 @@
    "ig_posts": 6,
    "left": 1,
    "members": 84,
-   "published": 10,
+   "published": 11,
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
@@ -1227,20 +1227,27 @@
    "topic": "sport"
   },
   "2d232fd565a8": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 579,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 581,
+   "channel_msg_id": 160,
    "cover": [
     "PRAVA BERISH TO‘XTAMAYDI",
     "ПРАВА ВЫДАЮТ КАК ОБЫЧНО"
    ],
    "created": 1798302685.6808803,
    "id": "2d232fd565a8",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798303850,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "Close-up of a hand holding a modern Uzbekistan-style driver's license card with a large green check mark glowing beside it, with a calm driving school car blurred in the background on a sunny Tashkent street. Main object in the upper two thirds of the frame, bright warm daylight, reassuring mood. No text, no letters, no logos, no recognizable people.",
    "link": "https://kun.uz/news/2026/12/26/2027-yildan-prava-berish-toxtatilishi-haqidagi-xabarlar-rad-etildi-66662",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAkNrL-veSoRVpE_YRyC5fmtJNWnQ9wAC7CVrG4tAgUl9MEk9Dhlh6AEAAwIAA3kAAz0E",
+   "published": 1798303849.8122268,
    "ru_text": "Служба безопасности дорожного движения опровергла слухи, что с 1 января 2027 года права выдавать не будут. Выдача и экзамены продолжатся как обычно, спешить не нужно.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🚗 2027-yildan “prava” berilmaydi degan gap yolg‘on</b>\nYHXX 1-yanvardan haydovchilik guvohnomasi berish to‘xtatiladi degan xabarlarni rad etdi. 2027-yilda ham guvohnoma berish va imtihonlar odatdagidek davom etadi.\n\n🇷🇺 <b>🚗 Права в 2027 году выдавать не перестанут</b>\nСлужба безопасности дорожного движения опровергла слухи, что с 1 января 2027 года права выдавать не будут. Выдача и экзамены продолжатся как обычно, спешить не нужно.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/26/2027-yildan-prava-berish-toxtatilishi-haqidagi-xabarlar-rad-etildi-66662\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚗 Права в 2027 году выдавать не перестанут",
    "topic": "law"
@@ -4483,19 +4490,14 @@
    "text": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
    "ts": 1798303737.8405807,
    "where": "adapters.py:711"
+  },
+  {
+   "text": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "ts": 1798303851.4720345,
+   "where": "adapters.py:711"
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798098573
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🎻 Классика помогает лучше спать, выяснили учёные",
-   "ts": 1798098574
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🏙 В Дубае предложили башню в 1000 метров на трёх «ногах»",
@@ -5985,6 +5987,16 @@
    "agent": "artist",
    "text": "нарисовал иллюстраций: 2",
    "ts": 1798303737
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚗 Права в 2027 году выдавать не перестанут",
+   "ts": 1798303850
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🚗 Права в 2027 году выдавать не перестанут",
+   "ts": 1798303850
   }
  ],
  "goals": {
@@ -8540,6 +8552,15 @@
    "title": "🏆 Урок в Фергане попал в Книгу рекордов Гиннесса",
    "topic": "curious",
    "ts": 1798298155.1834738
+  },
+  {
+   "id": "2d232fd565a8",
+   "msg_id": 160,
+   "rubric": null,
+   "score": 8,
+   "title": "🚗 Права в 2027 году выдавать не перестанут",
+   "topic": "law",
+   "ts": 1798303849.8122294
   }
  ],
  "posts_stats": {
