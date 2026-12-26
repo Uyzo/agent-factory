@@ -633,7 +633,7 @@
   },
   "2026-12-26": {
    "drafts": 6,
-   "expired": 4,
+   "expired": 6,
    "ig_posts": 3,
    "members": 85,
    "published": 3,
@@ -2535,7 +2535,7 @@
    "ru_text": "С 10 января 2027 года банк, списывая долг по кредиту с карты, обязан оставить на ней не меньше 680 тысяч сумов. Сам долг не пропадёт, остаток просто останется за вами.",
    "rubric": "Что изменится",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>💳 10 yanvardan kartada 680 ming so'm qolishi shart</b>\n2027-yil 10-yanvardan bank kredit uchun kartadan pulni avtomatik yechganda kamida 680 ming so'm qoldirishi kerak. Qarz esa yo'qolmaydi, qolgan qismi qarz bo'lib turadi.\n\n🇷🇺 <b>💳 С 10 января на карте оставят 680 тысяч сумов</b>\nС 10 января 2027 года банк, списывая долг по кредиту с карты, обязан оставить на ней не меньше 680 тысяч сумов. Сам долг не пропадёт, остаток просто останется за вами.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/24/chto-izmenitsya-v-uzbekistane-s-1-yanvarya-2027-goda\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "💳 С 10 января на карте оставят 680 тысяч сумов",
    "topic": null
@@ -4264,7 +4264,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAidrLyCSZYOcvPckjDQOPL19hf5QMwAChylrGytbeEmHJwfFtO4YDwEAAwIAA3kAAz0E",
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n\n🌡 Toshkentda hozir -7,3°, kunduzi -1°, kechasi -7,4°. Bulutli ☁️, yog'ingarchilik kutilmaydi. Issiq kiyining: kurtka, shapka, sharf va qo'lqop.\n💱 MB kursi: USD 12 186,46 ▲80,23 · EUR 13 038,29 ▲95,52 · RUB 148,52 ▲0,92\n\nKuningiz iliq va yaxshi o'tsin! 🤍\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n\n🌡 В Ташкенте сейчас -7,3°, днём -1°, ночью -7,4°. Пасмурно ☁️, осадков не ждём. Одевайтесь тепло: пуховик, шапка, шарф и перчатки.\n💱 Курс ЦБ: USD 12 186,46 ▲80,23 · EUR 13 038,29 ▲95,52 · RUB 148,52 ▲0,92\n\nПусть день будет тёплым и добрым! 🤍\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -4287,11 +4287,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🚨 Под видом паломницы везла табак на 111 млн сумов",
-   "ts": 1798040029
-  },
   {
    "agent": "publisher",
    "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🚨 Под видом паломницы везла табак на 111 млн сумов",
@@ -5786,6 +5781,11 @@
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v3): 🎭 5,3 млн молодых узбекистанцев пойдут в театры бесплатно",
    "ts": 1798272227
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798272948
   }
  ],
  "goals": {
