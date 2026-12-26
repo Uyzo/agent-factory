@@ -698,6 +698,7 @@
    "views": 54
   },
   "2026-12-27": {
+   "expired": 2,
    "members": 84,
    "views": 1
   }
@@ -922,12 +923,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3680,
+     "ig_reels_avg_watch_time": 3859,
      "likes": 0,
-     "reach": 57,
+     "reach": 59,
      "saved": 0,
      "shares": 0,
-     "views": 73
+     "views": 76
     },
     "ts": 1798274928.4107392,
     "video_url": "https://uyzo.github.io/agent-factory/img/c9d09ce5054fa27f.mp4"
@@ -1560,7 +1561,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAj1rL8w-NndNOPaWWP_ngwv4HlmSswACwyJrG4tAeUm_TFJYyKiD4gEAAwIAA3kAAz0E",
    "ru_text": "Мукаддам из Шафиркана Машхурбек Махмудов получил около 40 отказов, но не сдался. Год подготовки, и его приняли в американский Cornell. Вот это упорство!",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🎓 40 ta rad javobidan so'ng Cornell'ga kirdi</b>\nShofirkonlik Mashhurbek Mahmudov 40 ga yaqin rad javobi olsa ham taslim bo'lmadi. Bir yil tayyorlanib, AQShdagi nufuzli Cornell universitetiga qabul qilindi. Sabr mukofotlandi!\n\n🇷🇺 <b>🎓 После 40 отказов он поступил в Cornell</b>\nМукаддам из Шафиркана Машхурбек Махмудов получил около 40 отказов, но не сдался. Год подготовки, и его приняли в американский Cornell. Вот это упорство!\n\n🔗 <a href=\"https://kun.uz/news/2026/12/26/shofirkondan-cornellgacha-aqshning-nufuzli-universitetiga-qabul-qilingan-mashhurbek-mahmudov-hikoyasi-66647\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🎓 После 40 отказов он поступил в Cornell",
    "topic": "people"
@@ -2268,7 +2269,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAjxrL8w9a-Fi3dd_QKK-fzf4CCQyRAACwiJrG4tAeUkAASbPHsn2540BAAMCAAN5AAM9BA",
    "ru_text": "Праздник пройдёт на 256 площадках, гостей ждут около 3 млн. Если ребёнок потеряется, с ним посидят инспекторы-психологи, пока не придут родители.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🛡 Yangi yil bayramini 20 mingdan ortiq xodim qo'riqlaydi</b>\nRespublika bo'ylab 256 maydonda bayram bo'ladi, ularga 3 mln kishi kelishi kutilmoqda. Bolalar adashib qolsa, ota-onasi kelguncha psixolog inspektorlar qarab turadi.\n\n🇷🇺 <b>🛡 Новый год в Узбекистане охраняют 20 тысяч силовиков</b>\nПраздник пройдёт на 256 площадках, гостей ждут около 3 млн. Если ребёнок потеряется, с ним посидят инспекторы-психологи, пока не придут родители.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/26/v-uzbekistane-obespechivat-bezopasnost-novogodnix-meropriyatiy-budut-bolee-20-tis-pravooxraniteley/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🛡 Новый год в Узбекистане охраняют 20 тысяч силовиков",
    "topic": "holidays"
@@ -3368,12 +3369,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5494,
+     "ig_reels_avg_watch_time": 5436,
      "likes": 0,
-     "reach": 36,
+     "reach": 38,
      "saved": 0,
      "shares": 0,
-     "views": 58
+     "views": 59
     },
     "ts": 1798272227.4798133,
     "video_url": "https://uyzo.github.io/agent-factory/img/344b99170b3b14a8.mp4"
@@ -3854,7 +3855,7 @@
     "stats": {
      "ig_reels_avg_watch_time": 5172,
      "likes": 1,
-     "reach": 96,
+     "reach": 97,
      "saved": 0,
      "shares": 0,
      "views": 125
@@ -4130,12 +4131,12 @@
      "voice": "Google, 20 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4775,
+     "ig_reels_avg_watch_time": 4749,
      "likes": 2,
-     "reach": 71,
+     "reach": 74,
      "saved": 0,
      "shares": 0,
-     "views": 91
+     "views": 92
     },
     "ts": 1798290275.6114936,
     "video_url": "https://uyzo.github.io/agent-factory/img/10569ec17e94cf62.mp4"
@@ -4509,11 +4510,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 15:43: 🎻 Классика помогает лучше спать, выяснили учёные",
-   "ts": 1798100331
-  },
   {
    "agent": "publisher",
    "text": "опубликовал: 💸 Самозанятых обяжут платить соцналог",
@@ -6008,6 +6004,11 @@
    "agent": "publisher",
    "text": "опубликовал: 🎬 Marvel закроет мультивселенную к 2028 году",
    "ts": 1798307151
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798317063
   }
  ],
  "goals": {
@@ -6352,7 +6353,7 @@
   "nudge_day": "2026-12-26"
  },
  "ig": {
-  "checked": 1798312549.2962925,
+  "checked": 1798317049.2152162,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
