@@ -473,7 +473,7 @@
    "money": 7,
    "people": 3,
    "places": 4,
-   "sport": 4,
+   "sport": 5,
    "tech": 5,
    "transport": 4,
    "travel": 5
@@ -636,7 +636,7 @@
    "expired": 6,
    "ig_posts": 4,
    "members": 85,
-   "published": 4,
+   "published": 5,
    "views": 15
   }
  },
@@ -860,12 +860,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3239,
+     "ig_reels_avg_watch_time": 2947,
      "likes": 0,
-     "reach": 15,
+     "reach": 22,
      "saved": 0,
      "shares": 0,
-     "views": 23
+     "views": 33
     },
     "ts": 1798274928.4107392,
     "video_url": "https://uyzo.github.io/agent-factory/img/c9d09ce5054fa27f.mp4"
@@ -927,12 +927,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4761,
+     "ig_reels_avg_watch_time": 4571,
      "likes": 0,
-     "reach": 34,
+     "reach": 38,
      "saved": 0,
      "shares": 0,
-     "views": 52
+     "views": 54
     },
     "ts": 1798207621.846243,
     "video_url": "https://uyzo.github.io/agent-factory/img/b6c94e23731538b4.mp4"
@@ -979,7 +979,7 @@
      "reach": 105,
      "saved": 0,
      "shares": 0,
-     "views": 127
+     "views": 130
     },
     "ts": 1797827929.8021176,
     "video_url": "https://uyzo.github.io/agent-factory/img/c8e3d9d3257b2232.mp4"
@@ -1135,20 +1135,27 @@
    "topic": "energy"
   },
   "2b12c2d8c574": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 564,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 565,
+   "channel_msg_id": 154,
    "cover": [
     "SINDAROV: 2,04 MLN DOLLAR",
     "СИНДАРОВ: 2,04 МЛН $"
    ],
    "created": 1798282888.6502554,
    "id": "2b12c2d8c574",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798284526,
+    "why": "обычная новость: оценка 6 < 8, возьму при доборе, если не хватит"
+   },
    "image_prompt": "A close-up of a golden chess king piece standing triumphantly on a chessboard, with neatly stacked gold coins and a glossy trophy beside it. Soft warm studio light, blurred Tashkent skyline with blue-domed architecture in the background at sunset, winter feeling. Main subject in the upper two thirds of the frame, empty space at the bottom, no text, no logos, no real people.",
    "link": "https://www.gazeta.uz/ru/2026/12/26/sindarov-prize-money/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAjRrL56Jo7pATL-zET3MZpDK5zm1CAACoidrGytbgElFOiBhJBegmwEAAwIAA3kAAz0E",
+   "published": 1798284526.381612,
    "ru_text": "Жавохир Синдаров возглавил рейтинг World Chess по призовым: 2,04 млн долларов за 16 турниров. Больше 2 млн не набрал никто другой. Вот это ходы!",
    "score": 6,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>♟ Sindarov 2 mln dollardan oshdi: birinchi o'rin</b>\nWorld Chess reytingida Javohir Sindarov mukofotlar bo'yicha birinchi bo'ldi: 16 turnirda 2,04 mln dollar. Bu 2 mln dan oshgan yagona shaxmatchi. Cho'ntak yo'qolmasin-a?\n\n🇷🇺 <b>♟ Синдаров заработал больше 2 млн долларов</b>\nЖавохир Синдаров возглавил рейтинг World Chess по призовым: 2,04 млн долларов за 16 турниров. Больше 2 млн не набрал никто другой. Вот это ходы!\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/26/sindarov-prize-money/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "♟ Синдаров заработал больше 2 млн долларов",
    "topic": "sport"
@@ -1971,9 +1978,10 @@
    "image_prompt": "A close-up of a person's hands holding a smartphone showing a generic case-tracking screen with a progress bar and a checkmark, no readable text. Behind them, a blurred modern Tashkent street in daylight with a police car in the background. Bright, clear winter daylight, composition with the phone in the upper two thirds of the frame.",
    "link": "https://www.gazeta.uz/ru/2026/12/26/reduction-of-crime/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAjNrL56IG9mWvXiMCF_Mrn2uT3zsYAACoSdrGytbgEnCz87t8wfK3wEAAwIAA3kAAz0E",
+   "publish_at": 1798287226.381615,
    "ru_text": "Каждому заявлению о преступлении дадут свой номер. Через личный кабинет можно будет увидеть, у какого сотрудника оно и какое по нему решение.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>📲 Ariza taqdirini telefondan kuzatasiz</b>\nHar bir jinoyat haqidagi arizaga alohida raqam beriladi. Shaxsiy kabinet orqali ariza kimda ekanini va qanday qaror chiqqanini ko‘rish mumkin bo‘ladi.\n\n🇷🇺 <b>📲 Заявление в полицию теперь можно отследить</b>\nКаждому заявлению о преступлении дадут свой номер. Через личный кабинет можно будет увидеть, у какого сотрудника оно и какое по нему решение.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/26/reduction-of-crime/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "📲 Заявление в полицию теперь можно отследить",
    "topic": "law"
@@ -2198,12 +2206,12 @@
      "voice": "Edge, 17 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3875,
+     "ig_reels_avg_watch_time": 3855,
      "likes": 0,
      "reach": 108,
      "saved": 0,
      "shares": 1,
-     "views": 130
+     "views": 131
     },
     "ts": 1797943568.65368,
     "video_url": "https://uyzo.github.io/agent-factory/img/579af64ea3d365ab.mp4"
@@ -2341,12 +2349,12 @@
      "voice": "Edge, 10 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4055,
+     "ig_reels_avg_watch_time": 4129,
      "likes": 2,
-     "reach": 105,
+     "reach": 106,
      "saved": 0,
      "shares": 0,
-     "views": 129
+     "views": 131
     },
     "ts": 1798093018.7933855,
     "video_url": "https://uyzo.github.io/agent-factory/img/086e7832e8eebad3.mp4"
@@ -3034,12 +3042,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3946,
+     "ig_reels_avg_watch_time": 3924,
      "likes": 1,
      "reach": 98,
      "saved": 0,
      "shares": 0,
-     "views": 121
+     "views": 122
     },
     "ts": 1798268926.813266,
     "video_url": "https://uyzo.github.io/agent-factory/img/1937e8a7a73d8d22.mp4"
@@ -3242,12 +3250,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6846,
+     "ig_reels_avg_watch_time": 7732,
      "likes": 0,
-     "reach": 14,
+     "reach": 15,
      "saved": 0,
      "shares": 0,
-     "views": 22
+     "views": 26
     },
     "ts": 1798272227.4798133,
     "video_url": "https://uyzo.github.io/agent-factory/img/344b99170b3b14a8.mp4"
@@ -3419,9 +3427,10 @@
    "image_prompt": "A close-up of a warm radiator in a cozy Tashkent apartment, with a hand resting on it and a cup of tea beside it. Through the window behind it, a snowy winter evening with festive lights on apartment blocks. Warm golden indoor light contrasting with cool blue snowy outside, main subject in the upper two thirds of the frame, no text or logos.",
    "link": "https://daryo.uz/ru/2026/12/26/v-novogodnie-prazdniki-v-uzbekistane-budut-dejurit-105-brigad-dlya-ustraneniya-pereboev-s-otopleniem/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAjFrL3-cDB6RmfnKPom2Psq52JWOuwACriZrGytbgEkPJebQPqJ_OwEAAwIAA3kAAz0E",
+   "publish_at": 1798292626.381615,
    "ru_text": "На Новый год от перебоев с отоплением будут дежурить 105 бригад. Если в доме остыли батареи, звоните: 55 516-10-04 или 71 207-02-54.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🔥 Bayramda 105 brigada isitish uchun navbatchilik qiladi</b>\nYangi yil bayramlarida isitishdagi uzilishlarni tuzatish uchun 105 brigada navbatchi. Muammo bo'lsa, 55 516-10-04 yoki 71 207-02-54 raqamiga qo'ng'iroq qiling.\n\n🇷🇺 <b>🔥 В праздники за теплом в домах следят 105 бригад</b>\nНа Новый год от перебоев с отоплением будут дежурить 105 бригад. Если в доме остыли батареи, звоните: 55 516-10-04 или 71 207-02-54.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/26/v-novogodnie-prazdniki-v-uzbekistane-budut-dejurit-105-brigad-dlya-ustraneniya-pereboev-s-otopleniem/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🔥 В праздники за теплом в домах следят 105 бригад",
    "topic": "energy"
@@ -3957,9 +3966,10 @@
    "image_prompt": "A close-up of a clean green municipal waste container with a tied trash bag beside it on a tidy Tashkent residential street, with Soviet-style apartment blocks in the background. Cold winter morning with soft daylight and a light dusting of snow. The main object sits in the upper two thirds of the frame, no text, no letters, no logos.",
    "link": "https://podrobno.uz/cat/obchestvo/ot-pensionnykh-vyplat-do-nauchnykh-stepeney-chto-izmenitsya-v-uzbekistane-s-1-yanvarya/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAjJrL3-d9aXXf2juiYNsD-ers617CAACryZrGytbgElzhss6M5cYPgEAAwIAA3kAAz0E",
+   "publish_at": 1798289926.381615,
    "ru_text": "С 1 января в Ташкенте тариф на вывоз бытовых отходов вырастет с 8 400 до 11 200 сумов в месяц на человека с учётом НДС.",
    "score": 9,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🗑 Toshkentda chiqindi uchun to‘lov 11 200 so‘mga oshadi</b>\n1-yanvardan Toshkentda maishiy chiqindini olib ketish tarifi bir kishiga oyiga 8 400 so‘mdan 11 200 so‘mgacha (QQS bilan) ko‘tariladi.\n\n🇷🇺 <b>🗑 В Ташкенте вывоз мусора подорожает до 11 200 сумов</b>\nС 1 января в Ташкенте тариф на вывоз бытовых отходов вырастет с 8 400 до 11 200 сумов в месяц на человека с учётом НДС.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/ot-pensionnykh-vyplat-do-nauchnykh-stepeney-chto-izmenitsya-v-uzbekistane-s-1-yanvarya/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🗑 В Ташкенте вывоз мусора подорожает до 11 200 сумов",
    "topic": "money"
@@ -4323,31 +4333,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
-   "ts": 1798069547
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 3",
-   "ts": 1798077656
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 3, отобрал с учётом микса тем: 0",
-   "ts": 1798077658
-  },
-  {
-   "agent": "writer",
-   "text": "рубрика «Что изменится»: 🏥 С 1 января медикам вернут 25% первоначального взноса",
-   "ts": 1798077668
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 1, пропустил пустых: 0",
-   "ts": 1798077668
-  },
   {
    "agent": "artist",
    "text": "нарисовал иллюстраций: 1",
@@ -5822,6 +5807,31 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ♟ Синдаров заработал больше 2 млн долларов",
    "ts": 1798282890
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ♟ Синдаров заработал больше 2 млн долларов",
+   "ts": 1798284526
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: обычная новость: оценка 6 < 8, возьму при доборе, если не хватит — ♟ Синдаров заработал больше 2 млн долларов",
+   "ts": 1798284526
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 17:13: 📲 Заявление в полицию теперь можно отследить",
+   "ts": 1798284527
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 17:58: 🗑 В Ташкенте вывоз мусора подорожает до 11 200 сумов",
+   "ts": 1798284528
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 18:43: 🔥 В праздники за теплом в домах следят 105 бригад",
+   "ts": 1798284529
   }
  ],
  "goals": {
@@ -6166,7 +6176,7 @@
   "nudge_day": "2026-12-26"
  },
  "ig": {
-  "checked": 1798280147.6336708,
+  "checked": 1798284530.0091362,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -8303,6 +8313,15 @@
    "title": "🚄 К Новому году добавили рейсы «Афросиаба»",
    "topic": "transport",
    "ts": 1798274749.226384
+  },
+  {
+   "id": "2b12c2d8c574",
+   "msg_id": 154,
+   "rubric": null,
+   "score": 6,
+   "title": "♟ Синдаров заработал больше 2 млн долларов",
+   "topic": "sport",
+   "ts": 1798284526.381615
   }
  ],
  "posts_stats": {
