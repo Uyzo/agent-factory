@@ -465,7 +465,7 @@
    "travel": 16
   },
   "week": {
-   "culture": 1,
+   "culture": 2,
    "curious": 9,
    "energy": 3,
    "holidays": 1,
@@ -634,9 +634,9 @@
   "2026-12-26": {
    "drafts": 6,
    "expired": 4,
-   "ig_posts": 2,
+   "ig_posts": 3,
    "members": 85,
-   "published": 2,
+   "published": 3,
    "views": 9
   }
  },
@@ -3232,21 +3232,41 @@
    "topic": "people"
   },
   "d45f1ea68f03": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 552,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 559,
+   "channel_msg_id": 152,
    "cover": [
     "TEATR VA MUZEY BEPUL",
     "ТЕАТРЫ И МУЗЕИ БЕСПЛАТНО"
    ],
    "created": 1798263078.9217134,
    "id": "d45f1ea68f03",
+   "ig": {
+    "id": "18137810692775153",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhZ4PX9qmuh/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "пять миллионов триста тысяч молодых узбекистанцев пойдут в театры бесплатно. В Узбекистане пять миллионов триста тысяч молодых людей смогут бесплатно ходить в театры и музеи",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 11 с"
+    },
+    "ts": 1798272227.4798133,
+    "video_url": "https://uyzo.github.io/agent-factory/img/344b99170b3b14a8.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798272045,
+    "why": "тема culture"
+   },
    "image_prompt": "Close-up of a happy young Uzbek couple holding open hands with no tickets, standing at the grand entrance of a classical theater building in Tashkent, with a museum facade softly visible behind them. Bright, warm daylight in spring, main subjects in the upper two thirds of the frame, cheerful and inviting mood. No text, no letters, no logos, no recognizable real people.",
    "link": "https://upl.uz/culture/69324-news.html",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAihrL1EnYblyzwq7DdttOfYU67e4cAAChSVrGytbgEnEBlEQ4clmAwEAAwIAA3kAAz0E",
    "publish_at": 1798271388.9004817,
+   "published": 1798272045.0252237,
    "ru_text": "В Узбекистане 5,3 млн молодых людей смогут бесплатно ходить в театры и музеи. Деньги на билет теперь можно потратить на кофе, не так ли?",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🎭 5,3 mln yosh teatr va muzeylarga bepul kiradi</b>\nO‘zbekistonda 5,3 million yosh teatr va muzeylarga bepul borish imkoniyatiga ega bo‘ladi. Chipta pulini kino va kofega qoldirsa bo‘ladi, a?\n\n🇷🇺 <b>🎭 5,3 млн молодых узбекистанцев пойдут в театры бесплатно</b>\nВ Узбекистане 5,3 млн молодых людей смогут бесплатно ходить в театры и музеи. Деньги на билет теперь можно потратить на кофе, не так ли?\n\n🔗 <a href=\"https://upl.uz/culture/69324-news.html\">UPL</a>\n📲 @uz_life_today",
    "title": "🎭 5,3 млн молодых узбекистанцев пойдут в театры бесплатно",
    "topic": "culture"
@@ -4267,16 +4287,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 1",
-   "ts": 1798039011
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🚨 Под видом паломницы везла табак на 111 млн сумов",
-   "ts": 1798039012
-  },
   {
    "agent": "publisher",
    "text": "опубликовал: 🚨 Под видом паломницы везла табак на 111 млн сумов",
@@ -5766,6 +5776,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 👁 В Ташкенте немецкий профессор примет бесплатно",
    "ts": 1798271266
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🎭 5,3 млн молодых узбекистанцев пойдут в театры бесплатно",
+   "ts": 1798272045
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🎭 5,3 млн молодых узбекистанцев пойдут в театры бесплатно",
+   "ts": 1798272227
   }
  ],
  "goals": {
@@ -6127,7 +6147,7 @@
    "2026-12-26": 89
   },
   "media": 51,
-  "posts": 50,
+  "posts": 51,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -8217,6 +8237,15 @@
    "title": "🏺 В Греции нашли деревянный инструмент возрастом 430 тыс. лет",
    "topic": "curious",
    "ts": 1798268688.9004817
+  },
+  {
+   "id": "d45f1ea68f03",
+   "msg_id": 152,
+   "rubric": null,
+   "score": 8,
+   "title": "🎭 5,3 млн молодых узбекистанцев пойдут в театры бесплатно",
+   "topic": "culture",
+   "ts": 1798272045.0252266
   }
  ],
  "posts_stats": {
