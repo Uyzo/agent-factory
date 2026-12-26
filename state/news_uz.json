@@ -862,12 +862,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3073,
+     "ig_reels_avg_watch_time": 3020,
      "likes": 0,
-     "reach": 25,
+     "reach": 27,
      "saved": 0,
      "shares": 0,
-     "views": 36
+     "views": 39
     },
     "ts": 1798274928.4107392,
     "video_url": "https://uyzo.github.io/agent-factory/img/c9d09ce5054fa27f.mp4"
@@ -949,12 +949,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4414,
+     "ig_reels_avg_watch_time": 4336,
      "likes": 0,
-     "reach": 40,
+     "reach": 41,
      "saved": 0,
      "shares": 0,
-     "views": 56
+     "views": 57
     },
     "ts": 1798207621.846243,
     "video_url": "https://uyzo.github.io/agent-factory/img/b6c94e23731538b4.mp4"
@@ -1212,7 +1212,7 @@
      "voice": "Google, 17 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5133,
+     "ig_reels_avg_watch_time": 5105,
      "likes": 3,
      "reach": 105,
      "saved": 0,
@@ -1531,7 +1531,7 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5489,
+     "ig_reels_avg_watch_time": 5498,
      "likes": 1,
      "reach": 115,
      "saved": 0,
@@ -2815,9 +2815,9 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6040,
+     "ig_reels_avg_watch_time": 6014,
      "likes": 2,
-     "reach": 105,
+     "reach": 106,
      "saved": 0,
      "shares": 0,
      "views": 138
@@ -3241,12 +3241,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 7732,
+     "ig_reels_avg_watch_time": 6908,
      "likes": 0,
-     "reach": 15,
+     "reach": 22,
      "saved": 0,
      "shares": 0,
-     "views": 34
+     "views": 38
     },
     "ts": 1798272227.4798133,
     "video_url": "https://uyzo.github.io/agent-factory/img/344b99170b3b14a8.mp4"
@@ -3889,7 +3889,7 @@
      "reach": 112,
      "saved": 0,
      "shares": 0,
-     "views": 140
+     "views": 141
     },
     "ts": 1798023574.5524998,
     "video_url": "https://uyzo.github.io/agent-factory/img/82e2fa65b13a277d.mp4"
@@ -3984,6 +3984,14 @@
      "said": "В Ташке́нте вывоз мусора подорожает до одиннадцати тысяч двухсот сумов. С первого января в Ташке́нте тариф на вывоз бытовых отходов вырастет с восьми тысяч четырёхсот до одиннадцати тысяч двухсот сумов в месяц на человека с учётом НДС",
      "shots": "ИИ-кадры",
      "voice": "Google, 20 с"
+    },
+    "stats": {
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 19
     },
     "ts": 1798290275.6114936,
     "video_url": "https://uyzo.github.io/agent-factory/img/10569ec17e94cf62.mp4"
@@ -6189,7 +6197,7 @@
   "nudge_day": "2026-12-26"
  },
  "ig": {
-  "checked": 1798288249.5539806,
+  "checked": 1798291866.6138072,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -6205,7 +6213,7 @@
    "2026-12-25": 89,
    "2026-12-26": 89
   },
-  "media": 53,
+  "media": 54,
   "posts": 53,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
