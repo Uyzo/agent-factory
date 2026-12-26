@@ -3,9 +3,14 @@ name: reel-preview
 # Тестовый ролик в редакцию Telegram (не в каналы и не в Instagram), state не меняется.
 on:
   workflow_dispatch:
+    inputs:
+      send:
+        description: "Прислать ролики в редакцию"
+        type: boolean
+        default: false
   push:
-    branches: [voice-fixes-2]
-    paths: ["factory/speech.py", "factory/reels.py", "tools/reel_preview.py"]
+    branches: [reels-retention-places]
+    paths: ["factory/reels4.py", "tools/reel_preview.py"]
 
 permissions:
   contents: read
@@ -33,4 +38,10 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SEND: ${{ inputs.send && '1' || '0' }}
         run: python tools/reel_preview.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preview
+          path: preview/
+          retention-days: 7

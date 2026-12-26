@@ -48,7 +48,7 @@ HELP = ("🏭 <b>Фабрика агентов</b>\n"
         "/growth — найти 5 каналов для взаимопиара, /growth 10 — десять\n"
         "/report — недельный отчёт аналитика, /day — итог дня сейчас\n"
         "/rubric — пост рубрики (например, «Авиация») прямо сейчас\n"
-        "/morning, /evening, /weekend — утренняя сводка, дайджест дня, «Выходные» сейчас\n"
+        "/morning, /evening, /weekend, /deals — утренняя сводка, дайджест дня, «Выходные», «Скидки недели» сейчас\n"
         "/welcome — приветственный пост (после публикации закрепится)\n"
         "/reel — пробный ролик для Instagram из последнего поста (только посмотреть)\n"
         "/tasks — задачи по росту с дедлайнами (сами приходят каждый день в 11:00)\n"
@@ -303,7 +303,8 @@ def expire_stale(cfg, s):
         return
     n = 0
     for draft in s.get("drafts", {}).values():
-        if draft["status"] != "pending" or time.time() - draft.get("created", time.time()) < ttl * 3600:
+        hours = (cfg.get("rubric_ttl_hours") or {}).get(draft.get("rubric"), ttl)  # подборки живут дольше новости
+        if draft["status"] != "pending" or time.time() - draft.get("created", time.time()) < hours * 3600:
             continue
         draft["status"] = "expired"
         n += 1
@@ -578,7 +579,7 @@ def handle_update(upd, bot, states, cfgs):
         n = re.search(r"\d+", text)
         FORCED["growth"] = max(1, min(20, int(n.group()) if n else cfgs[dept]["growth"].get("per_request", 5)))
         tg.send(here, f"🌱 Ищу {FORCED['growth']} каналов для взаимопиара — пришлю через 2–5 минут.")
-    elif cmd in ("/morning", "/evening", "/weekend", "/welcome"):
+    elif cmd in ("/morning", "/evening", "/weekend", "/deals", "/welcome"):
         FORCED.setdefault("specials", []).append(cmd[1:])
         tg.send(here, "🗂 Готовлю — черновик придёт через 1–3 минуты.")
     elif cmd == "/rubric":

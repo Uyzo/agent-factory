@@ -186,6 +186,11 @@ def _frame(t, hook_lines, caps, cta, total):
     return img
 
 
+def need_ffmpeg():
+    if not shutil.which("ffmpeg"):  # на раннере GitHub ставим по необходимости
+        subprocess.run(["sudo", "apt-get", "install", "-y", "-qq", "ffmpeg"], check=True, capture_output=True)
+
+
 def _music():
     files = sorted(glob.glob(os.path.join(os.path.dirname(__file__), "..", "assets", "music", "*.mp3")))
     return random.choice(files) if files else None
@@ -321,8 +326,7 @@ def make(card, prompt, hook, text="", cta="", voice="", pronounce=None, stress=F
     global SHOTS, PHRASES, RATE, QUESTION_PITCH, QUESTION_MODE, QTEXT
     RATE, QUESTION_PITCH, QUESTION_MODE, QTEXT = rate, question_pitch, question_mode, ""
     PHRASES = []
-    if not shutil.which("ffmpeg"):
-        subprocess.run(["sudo", "apt-get", "install", "-y", "-qq", "ffmpeg"], check=True, capture_output=True)
+    need_ffmpeg()
     LAST.clear()
     try:
         shots = [images.generate(f"{prompt}. {v}. Vertical cinematic frame, no text, no letters")

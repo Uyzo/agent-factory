@@ -115,11 +115,12 @@ def _pollinations(prompt):
     raise RuntimeError(f"ответ {code}")
 
 
-def generate(prompt):
-    """Картинка 1024×1024 (PIL.Image): Cloudflare FLUX.2 → FLUX.1 → Gemini → Pollinations.
+def generate(prompt, size=(1024, 1024)):
+    """Картинка (PIL.Image, по умолчанию 1024×1024): Cloudflare FLUX.2 → FLUX.1 → Gemini → Pollinations.
+    size учитывает только FLUX.2 (для вертикальных кадров Reels), запасные рисуют квадрат.
     FLUX.2 принимает только multipart/form-data."""
-    tries = [("Cloudflare", lambda: _run(MODEL, files={"prompt": (None, prompt), "width": (None, "1024"),
-                                                         "height": (None, "1024")})),
+    tries = [("Cloudflare", lambda: _run(MODEL, files={"prompt": (None, prompt), "width": (None, str(size[0])),
+                                                         "height": (None, str(size[1]))})),
              ("Cloudflare FLUX.1", lambda: _run(FALLBACK, json={"prompt": prompt, "steps": 8}))]
     if GEMINI_KEY:
         tries.append(("gemini", lambda: _gemini(prompt)))

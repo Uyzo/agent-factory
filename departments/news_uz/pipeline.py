@@ -115,13 +115,19 @@ def tone(cfg, topic):
         return "\n\n" + h.get("note", "")
     return "\n\n" + h.get("neutral_note", "")
 
-POST_FIELDS = ("uz_title", "uz_text", "uz_cover", "ru_title", "ru_text", "ru_cover", "image_prompt")
+POST_FIELDS = ("uz_title", "uz_text", "uz_cover", "ru_title", "ru_text", "ru_cover", "image_prompt",
+               "reel_hook", "reel_voice")
 POST_SCHEMA = {
     "type": "object",
     "properties": {"skip": {"type": "boolean"},
-                   **{k: {"type": "string"} for k in POST_FIELDS}},
-    "required": ["skip", *POST_FIELDS], "additionalProperties": False,
+                   **{k: {"type": "string"} for k in POST_FIELDS},
+                   "shots": {"type": "array", "items": {"type": "string"}}},
+    "required": ["skip", *POST_FIELDS, "shots"], "additionalProperties": False,
 }
+BASIC_FIELDS = tuple(f for f in POST_FIELDS if not f.startswith("reel_"))
+BASIC_SCHEMA = {"type": "object",   # запасная схема без полей ролика: пост важнее ролика
+                "properties": {"skip": {"type": "boolean"}, **{k: {"type": "string"} for k in BASIC_FIELDS}},
+                "required": ["skip", *BASIC_FIELDS], "additionalProperties": False}
 
 
 def render(post, item, cfg, credit=""):
@@ -200,12 +206,16 @@ def write(cfg, item, score, cost, stats, extra="", credit="", topic=None):
     body = sources.article_text(item["link"]) or item["summary"]
     material = json.dumps({"title": item["title"], "source": item["source"],
                            "text": body}, ensure_ascii=False)
-    try:
-        post = llm.ask_json(cfg["models"]["writer_model"], cfg["writer_prompt"] + extra,
-                            f"Материал:\n{material}", POST_SCHEMA, cost,
-                            effort=cfg["models"].get("writer_effort"))
-    except Exception as e:
-        print(f"[warn] автор не справился с {item['link']}: {e}")
+    post = None
+    for schema in (POST_SCHEMA, BASIC_SCHEMA):
+        try:
+            post = llm.ask_json(cfg["models"]["writer_model"], cfg["writer_prompt"] + extra,
+                                f"Материал:\n{material}", schema, cost,
+                                effort=cfg["models"].get("writer_effort"))
+            break
+        except Exception as e:
+            print(f"[warn] автор не справился с {item['link']}: {e}")
+    if not post:
         return None
     if post["skip"]:
         stats["skipped"] += 1
@@ -215,6 +225,8 @@ def write(cfg, item, score, cost, stats, extra="", credit="", topic=None):
              "link": item["link"], "title": post["ru_title"], "cover": [post["uz_cover"], post["ru_cover"]],
              "image_prompt": post["image_prompt"], "ru_text": post["ru_text"],  # — для Reels
              "topic": topic}
+    if post.get("reel_hook"):
+        draft["reel"] = {"hook": post["reel_hook"], "voice": post["reel_voice"], "shots": post["shots"][:4]}
     img_cfg = cfg.get("images", {})
     if img_cfg.get("enabled") and images.available():
         draft["image"] = images.make(post["image_prompt"], img_cfg,  # bytes или None
@@ -229,6 +241,8 @@ DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 
 
 def _matches(rubric, item):
+    if rubric.get("sources") and item["source"] not in rubric["sources"]:
+        return False
     text = f"{item['title']} {item['summary']}".lower()
     return any(k.lower() in text for k in rubric["keywords"])
 
