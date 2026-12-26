@@ -1791,6 +1791,8 @@
    "topic": "law"
   },
   "64a50b7908c5": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 583,
    "cover": [
     "MARVEL MULTIKOINOTNI YOPADI",
     "MARVEL ЗАКРОЕТ МУЛЬТИВСЕЛЕННУЮ"
@@ -1799,6 +1801,7 @@
    "id": "64a50b7908c5",
    "image_prompt": "Close-up of a young man in casual clothes sitting in a modern Tashkent cinema hall, holding a popcorn bucket and looking relieved at a large blank glowing screen. Warm cinema lighting, rows of red seats softly blurred behind him. The main subject is in the upper two thirds of the frame, with empty space at the bottom. No text, no logos.",
    "link": "https://www.afisha.uz/ru/cinema/2026/12/26/marvel-multiverse",
+   "photo": null,
    "reel": {
     "hook": "Marvel прощается с мультивселенной в 2027",
     "shots": [
