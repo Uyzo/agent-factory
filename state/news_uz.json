@@ -698,7 +698,7 @@
    "views": 54
   },
   "2026-12-27": {
-   "expired": 2,
+   "expired": 3,
    "members": 84,
    "views": 1
   }
@@ -4302,7 +4302,6 @@
   "Вечер-2026-12-26": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 576,
-   "admin_photo_msg": 575,
    "cover": [
     "Главное за день"
    ],
@@ -4313,7 +4312,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAj9rL9a8GzksAju2AAFRGeAvQJTjSGkAAv4iaxuLQHlJvGkhQB2ZYT8BAAMCAAN5AAM9BA",
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/150\">🎄 Toshkentda dam olish kunlari: 7 ta kinopremyera va boshqalar</a>\n<a href=\"https://t.me/uz_life_today/152\">🎭 5,3 mln yosh o‘zbekistonlik teatrlarga bepul boradi</a>\n<a href=\"https://t.me/uz_life_today/153\">🚄 Yangi yilga «Afrosiyob» reyslari qo‘shildi</a>\n<a href=\"https://t.me/uz_life_today/151\">🏺 Gretsiyada 430 ming yillik yog‘och asbob topildi</a>\n<a href=\"https://t.me/uz_life_today/156\">🗑 Toshkentda chiqindi olib ketish 11 200 so‘mgacha qimmatlashadi</a>\n\n<i>Sizni nima ko‘proq hayratga soldi — 430 ming yillik yog‘och asbobmi yoki yoshlar uchun bepul teatrmi? 😄</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/150\">🎄 Выходные в Ташкенте: семь кинопремьер и не только</a>\n<a href=\"https://t.me/uz_life_today/152\">🎭 5,3 млн молодых узбекистанцев пойдут в театры бесплатно</a>\n<a href=\"https://t.me/uz_life_today/153\">🚄 К Новому году добавили рейсы «Афросиаба»</a>\n<a href=\"https://t.me/uz_life_today/151\">🏺 В Греции нашли деревянный инструмент возрастом 430 тысяч лет</a>\n<a href=\"https://t.me/uz_life_today/156\">🗑 В Ташкенте вывоз мусора подорожает до 11 200 сумов</a>\n\n<i>Что удивило больше — деревянному инструменту 430 тысяч лет или бесплатные театры для молодёжи? 😄</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
@@ -4510,11 +4509,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 💸 Самозанятых обяжут платить соцналог",
-   "ts": 1798101051
-  },
   {
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v3): 💸 Самозанятых обяжут платить соцналог",
@@ -6009,6 +6003,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798317063
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798319772
   }
  ],
  "goals": {
