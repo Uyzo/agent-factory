@@ -918,9 +918,10 @@
    "image_prompt": "A large football with a half-open stadium-style ceremony backdrop: a bright green pitch with fireworks above a modern stadium in Uzbekistan, with a golden trophy-like cup in the foreground at the center. Wide cinematic composition, main subject in the upper two thirds of the frame, warm golden evening light, early autumn atmosphere. No text, no letters, no logos, no real people.",
    "link": "https://daryo.uz/ru/2026/12/26/otkritie-chempionata-mira-u-20-mojet-sostoyatsya-v-uzbekistane-a-final-v-azerbaydjane/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAjdrL6zVvNJY2ly2svuvsnE08rxdZgACHShrGytbgEkKh7p5CmOSDwEAAwIAA3kAAz0E",
+   "publish_at": 1798295326.381615,
    "ru_text": "Открытие, возможно, примем мы, а финал сыграют в Азербайджане. Матчи пройдут в четырёх городах: ФИФА оставила по два на страну. Кто заберёт финал?",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>⚽️ U-20 jahon chempionati ochilishi Toshkentda bo'lishi mumkin</b>\nOchilish marosimi O'zbekistonda, final esa Ozarbayjonda o'tishi mumkin. O'yinlar to'rt shaharda bo'ladi, FIFA har bir davlatdan ikkitadan shahar yetarli dedi. Final kimga nasib qilar ekan?\n\n🇷🇺 <b>⚽️ Открытие ЧМ-U20 может пройти в Узбекистане</b>\nОткрытие, возможно, примем мы, а финал сыграют в Азербайджане. Матчи пройдут в четырёх городах: ФИФА оставила по два на страну. Кто заберёт финал?\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/26/otkritie-chempionata-mira-u-20-mojet-sostoyatsya-v-uzbekistane-a-final-v-azerbaydjane/\">Daryo</a>\n📲 @uz_life_today",
    "title": "⚽️ Открытие ЧМ-U20 может пройти в Узбекистане",
    "topic": "sport"
@@ -3724,9 +3725,10 @@
    "image_prompt": "A large group of farmers in a sunny Fergana Valley cotton field, listening to a teacher beside a board, while a golden record certificate with a trophy floats prominently in the upper part of the frame. Warm late-summer daylight, wide composition, cotton plants and green fields in the background. No text, no letters, no logos, no recognizable real people; keep the main subject in the top two thirds of the image.",
    "link": "https://podrobno.uz/cat/obchestvo/provedennyy-v-fergane-urok-po-selskomu-khozyaystvu-popal-v-knigu-rekordov-ginnessa/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAjZrL6zM3T3UfI1NNkOlbFy77EDn0wACHChrGytbgEnv78_DuUL9SQEAAwIAA3kAAz0E",
+   "publish_at": 1798298026.381615,
    "ru_text": "Узбекистан получил сертификат Гиннесса за самый крупный урок по сельскому хозяйству. Его провели в Фергане. Фермеры учились, а рекорд записали заодно.",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🏆 Farg'onadagi dars Guinness rekordlar kitobiga kirdi</b>\nO'zbekiston qishloq xo'jaligi bo'yicha eng yirik dars uchun Guinness sertifikatini oldi. Dars Farg'onada o'tgan edi. Bu safar daftar emas, rekord to'ldi, shunday emasmi?\n\n🇷🇺 <b>🏆 Урок в Фергане попал в Книгу рекордов Гиннесса</b>\nУзбекистан получил сертификат Гиннесса за самый крупный урок по сельскому хозяйству. Его провели в Фергане. Фермеры учились, а рекорд записали заодно.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/provedennyy-v-fergane-urok-po-selskomu-khozyaystvu-popal-v-knigu-rekordov-ginnessa/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🏆 Урок в Фергане попал в Книгу рекордов Гиннесса",
    "topic": "curious"
@@ -4322,16 +4324,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "в Instagram не беру: рубрика «Утро» — ☀️ Доброе утро, Узбекистан!",
-   "ts": 1798084864
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 09:46: 🏥 С 1 января медикам вернут 25% первоначального взноса",
-   "ts": 1798084865
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 17",
@@ -5821,6 +5813,16 @@
    "agent": "publisher",
    "text": "в Instagram не беру: обычная новость: последние 2 места держу под приоритетные темы — 📲 Заявление в полицию теперь можно отследить",
    "ts": 1798287357
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 19:28: ⚽️ Открытие ЧМ-U20 может пройти в Узбекистане",
+   "ts": 1798287585
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 20:13: 🏆 Урок в Фергане попал в Книгу рекордов Гиннесса",
+   "ts": 1798287586
   }
  ],
  "goals": {
