@@ -4182,11 +4182,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "опубликовал: 💡 Фонари сэкономят 36 млн кВт·ч в год",
-   "ts": 1798033552
-  },
-  {
-   "agent": "publisher",
    "text": "в Instagram не беру: лимит 6 роликов на сегодня — 💡 Фонари сэкономят 36 млн кВт·ч в год",
    "ts": 1798033552
   },
@@ -5679,6 +5674,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏺 В Греции нашли деревянный инструмент возрастом 430 тыс. лет",
    "ts": 1798263080
+  },
+  {
+   "agent": "growth",
+   "text": "напомнил о задачах: не отправлено 15, молчат 4",
+   "ts": 1798264873
   }
  ],
  "goals": {
@@ -5696,6 +5696,7 @@
   "contacts": {
    "Avtomastera_Tashkenta": {
     "created": 1798226329.285132,
+    "deadline": 1798293600.3686678,
     "dialog": [],
     "invite": "https://t.me/+MEMDMustKac5ZjUy",
     "members": 3347,
@@ -5731,6 +5732,7 @@
    },
    "Kvartiritashkenta": {
     "created": 1798226328.4036026,
+    "deadline": 1798293600.3686678,
     "dialog": [],
     "invite": "https://t.me/+fc_sWH-Fod9hNWY6",
     "members": 1243,
@@ -5807,6 +5809,7 @@
    },
    "edulanduz": {
     "created": 1798226333.1618686,
+    "deadline": 1798293600.3686678,
     "dialog": [],
     "invite": "https://t.me/+jXqORFCqa7AxOGI6",
     "members": 1968,
@@ -5862,6 +5865,7 @@
    },
    "novostisamarkanda": {
     "created": 1798226326.6382613,
+    "deadline": 1798293600.3686678,
     "dialog": [],
     "invite": "https://t.me/+VuZNfKFWG1ExOWUy",
     "members": 315,
@@ -5918,6 +5922,7 @@
    },
    "tashjobs": {
     "created": 1798226327.5084567,
+    "deadline": 1798293600.3686678,
     "dialog": [],
     "invite": "https://t.me/+KWltjMfRiK40Y2My",
     "members": 3125,
@@ -6015,7 +6020,7 @@
    "547": "Avtomastera_Tashkenta",
    "548": "edulanduz"
   },
-  "nudge_day": "2026-12-25"
+  "nudge_day": "2026-12-26"
  },
  "ig": {
   "checked": 1798263945.1792624,
