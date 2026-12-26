@@ -517,7 +517,7 @@
    "travel": 16
   },
   "week": {
-   "culture": 2,
+   "culture": 3,
    "curious": 10,
    "energy": 4,
    "holidays": 1,
@@ -690,7 +690,7 @@
    "ig_posts": 6,
    "left": 1,
    "members": 84,
-   "published": 11,
+   "published": 12,
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
@@ -1791,8 +1791,9 @@
    "topic": "law"
   },
   "64a50b7908c5": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 583,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 584,
+   "channel_msg_id": 161,
    "cover": [
     "MARVEL MULTIKOINOTNI YOPADI",
     "MARVEL ЗАКРОЕТ МУЛЬТИВСЕЛЕННУЮ"
@@ -1803,6 +1804,7 @@
    "link": "https://www.afisha.uz/ru/cinema/2026/12/26/marvel-multiverse",
    "photo": null,
    "publish_at": 1798306549.8122294,
+   "published": 1798307151.1291387,
    "reel": {
     "hook": "Marvel прощается с мультивселенной в 2027",
     "shots": [
@@ -1815,7 +1817,7 @@
    },
    "ru_text": "Кевин Файги сообщил, что «Мстители: Секретные войны» в 2027-м завершат сагу о мультивселенной. С 2028 года студия вернётся к единой вселенной. Без домашки перед кино?",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🎬 Marvel 2028-yilda multikoinotdan voz kechadi</b>\nKevin Faygi aytishicha, 2027-yilgi «Qasoskorlar: Maxfiy urushlar» multikoinot sagasini yakunlaydi. 2028-yildan yagona koinotga qaytishadi. Uy vazifasiz kinoga borsak bo'ladimi?\n\n🇷🇺 <b>🎬 Marvel закроет мультивселенную к 2028 году</b>\nКевин Файги сообщил, что «Мстители: Секретные войны» в 2027-м завершат сагу о мультивселенной. С 2028 года студия вернётся к единой вселенной. Без домашки перед кино?\n\n🔗 <a href=\"https://www.afisha.uz/ru/cinema/2026/12/26/marvel-multiverse\">Afisha.uz</a>\n📲 @uz_life_today",
    "title": "🎬 Marvel закроет мультивселенную к 2028 году",
    "topic": "culture"
@@ -4504,11 +4506,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "поставил в очередь на 14:58: 🏙 В Дубае предложили башню в 1000 метров на трёх «ногах»",
-   "ts": 1798100330
-  },
-  {
-   "agent": "publisher",
    "text": "поставил в очередь на 15:43: 🎻 Классика помогает лучше спать, выяснили учёные",
    "ts": 1798100331
   },
@@ -6001,6 +5998,11 @@
    "agent": "publisher",
    "text": "поставил в очередь на 22:35: 🎬 Marvel закроет мультивселенную к 2028 году",
    "ts": 1798304110
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🎬 Marvel закроет мультивселенную к 2028 году",
+   "ts": 1798307151
   }
  ],
  "goals": {
@@ -8569,6 +8571,15 @@
    "title": "🚗 Права в 2027 году выдавать не перестанут",
    "topic": "law",
    "ts": 1798303849.8122294
+  },
+  {
+   "id": "64a50b7908c5",
+   "msg_id": 161,
+   "rubric": null,
+   "score": 6,
+   "title": "🎬 Marvel закроет мультивселенную к 2028 году",
+   "topic": "culture",
+   "ts": 1798307151.1291418
   }
  ],
  "posts_stats": {
