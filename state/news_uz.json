@@ -474,7 +474,7 @@
    "money": 8,
    "people": 3,
    "places": 4,
-   "sport": 5,
+   "sport": 6,
    "tech": 5,
    "transport": 4,
    "travel": 5
@@ -638,7 +638,7 @@
    "expired": 8,
    "ig_posts": 5,
    "members": 85,
-   "published": 8,
+   "published": 9,
    "views": 42
   }
  },
@@ -862,12 +862,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3020,
+     "ig_reels_avg_watch_time": 2929,
      "likes": 0,
-     "reach": 27,
+     "reach": 33,
      "saved": 0,
      "shares": 0,
-     "views": 39
+     "views": 43
     },
     "ts": 1798274928.4107392,
     "video_url": "https://uyzo.github.io/agent-factory/img/c9d09ce5054fa27f.mp4"
@@ -909,21 +909,28 @@
    "topic": "curious"
   },
   "17410f7b8e3a": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 567,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 574,
+   "channel_msg_id": 158,
    "cover": [
     "U-20 OCHILISHI O'ZBEKISTONDA?",
     "ОТКРЫТИЕ ЧМ-U20 У НАС?"
    ],
    "created": 1798286540.8818786,
    "id": "17410f7b8e3a",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798295486,
+    "why": "обычная новость: оценка 6 < 8, возьму при доборе, если не хватит"
+   },
    "image_prompt": "A large football with a half-open stadium-style ceremony backdrop: a bright green pitch with fireworks above a modern stadium in Uzbekistan, with a golden trophy-like cup in the foreground at the center. Wide cinematic composition, main subject in the upper two thirds of the frame, warm golden evening light, early autumn atmosphere. No text, no letters, no logos, no real people.",
    "link": "https://daryo.uz/ru/2026/12/26/otkritie-chempionata-mira-u-20-mojet-sostoyatsya-v-uzbekistane-a-final-v-azerbaydjane/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAjdrL6zVvNJY2ly2svuvsnE08rxdZgACHShrGytbgEkKh7p5CmOSDwEAAwIAA3kAAz0E",
    "publish_at": 1798295326.381615,
+   "published": 1798295486.2961469,
    "ru_text": "Открытие, возможно, примем мы, а финал сыграют в Азербайджане. Матчи пройдут в четырёх городах: ФИФА оставила по два на страну. Кто заберёт финал?",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>⚽️ U-20 jahon chempionati ochilishi Toshkentda bo'lishi mumkin</b>\nOchilish marosimi O'zbekistonda, final esa Ozarbayjonda o'tishi mumkin. O'yinlar to'rt shaharda bo'ladi, FIFA har bir davlatdan ikkitadan shahar yetarli dedi. Final kimga nasib qilar ekan?\n\n🇷🇺 <b>⚽️ Открытие ЧМ-U20 может пройти в Узбекистане</b>\nОткрытие, возможно, примем мы, а финал сыграют в Азербайджане. Матчи пройдут в четырёх городах: ФИФА оставила по два на страну. Кто заберёт финал?\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/26/otkritie-chempionata-mira-u-20-mojet-sostoyatsya-v-uzbekistane-a-final-v-azerbaydjane/\">Daryo</a>\n📲 @uz_life_today",
    "title": "⚽️ Открытие ЧМ-U20 может пройти в Узбекистане",
    "topic": "sport"
@@ -1596,7 +1603,7 @@
      "reach": 6,
      "saved": 0,
      "shares": 0,
-     "views": 15
+     "views": 17
     },
     "ts": 1798106656.8634906,
     "video_url": "https://uyzo.github.io/agent-factory/img/91196eee2be6f0e4.mp4"
@@ -2102,12 +2109,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5119,
+     "ig_reels_avg_watch_time": 5087,
      "likes": 1,
-     "reach": 107,
+     "reach": 108,
      "saved": 0,
      "shares": 0,
-     "views": 137
+     "views": 138
     },
     "ts": 1798250600.3422694,
     "video_url": "https://uyzo.github.io/agent-factory/img/6f6753f38fcc31bc.mp4"
@@ -3279,12 +3286,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6908,
+     "ig_reels_avg_watch_time": 6728,
      "likes": 0,
-     "reach": 22,
+     "reach": 23,
      "saved": 0,
      "shares": 0,
-     "views": 38
+     "views": 39
     },
     "ts": 1798272227.4798133,
     "video_url": "https://uyzo.github.io/agent-factory/img/344b99170b3b14a8.mp4"
@@ -3929,12 +3936,12 @@
      "voice": "Edge, 13 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6002,
+     "ig_reels_avg_watch_time": 6065,
      "likes": 0,
-     "reach": 112,
+     "reach": 114,
      "saved": 0,
      "shares": 0,
-     "views": 141
+     "views": 143
     },
     "ts": 1798023574.5524998,
     "video_url": "https://uyzo.github.io/agent-factory/img/82e2fa65b13a277d.mp4"
@@ -4031,12 +4038,12 @@
      "voice": "Google, 20 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 0,
-     "likes": 0,
-     "reach": 0,
+     "ig_reels_avg_watch_time": 5108,
+     "likes": 2,
+     "reach": 52,
      "saved": 0,
      "shares": 0,
-     "views": 19
+     "views": 66
     },
     "ts": 1798290275.6114936,
     "video_url": "https://uyzo.github.io/agent-factory/img/10569ec17e94cf62.mp4"
@@ -4399,16 +4406,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: ✈️ Из Стамбула вернут домой 4 узбекистанцев",
-   "ts": 1798092831
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): ✈️ Из Стамбула вернут домой 4 узбекистанцев",
-   "ts": 1798093019
-  },
   {
    "agent": "publisher",
    "text": "поставил в очередь на 11:58: 🏆 Хусанов: «Мечта — выиграть все трофеи»",
@@ -5898,6 +5895,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🎓 После 40 отказов он поступил в Cornell",
    "ts": 1798294590
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⚽️ Открытие ЧМ-U20 может пройти в Узбекистане",
+   "ts": 1798295486
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: обычная новость: оценка 6 < 8, возьму при доборе, если не хватит — ⚽️ Открытие ЧМ-U20 может пройти в Узбекистане",
+   "ts": 1798295486
   }
  ],
  "goals": {
@@ -6242,7 +6249,7 @@
   "nudge_day": "2026-12-26"
  },
  "ig": {
-  "checked": 1798291866.6138072,
+  "checked": 1798295469.008534,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -8427,6 +8434,15 @@
    "title": "🔥 В праздники за теплом в домах следят 105 бригад",
    "topic": "energy",
    "ts": 1798292746.3595614
+  },
+  {
+   "id": "17410f7b8e3a",
+   "msg_id": 158,
+   "rubric": null,
+   "score": 6,
+   "title": "⚽️ Открытие ЧМ-U20 может пройти в Узбекистане",
+   "topic": "sport",
+   "ts": 1798295486.29615
   }
  ],
  "posts_stats": {
