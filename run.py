@@ -201,7 +201,14 @@ def send_draft(dept, cfg, draft):
            f"ответьте текстом или фото, чтобы заменить</i>"
     photo = draft.pop("image", None) or draft.get("photo")  # bytes не храним в state
     meta = {}
-    msg_id, file_id = tg.send_post(room("queue"), draft["text"] + note, photo, buttons(dept, draft["id"]), meta)
+    for attempt in range(3):
+        try:
+            msg_id, file_id = tg.send_post(room("queue"), draft["text"] + note, photo, buttons(dept, draft["id"]), meta)
+            break
+        except requests.ConnectionError:  # Telegram иногда рвёт связь: в редакцию повторяем (в канал — никогда)
+            if attempt == 2:
+                raise
+            time.sleep(4 * (attempt + 1))
     draft["admin_msg_id"], draft["photo"], draft["admin_chat"] = msg_id, file_id, room("queue")
     draft.pop("admin_photo_msg", None)
     if meta.get("photo_msg"):
@@ -778,8 +785,11 @@ def run_department(dept, cfg, s, force):
             if not enqueue(dept, cfg, s, draft):
                 publish(dept, cfg, s, draft)
         else:
-            send_draft(dept, cfg, draft)
-            st.event(s, "publisher", f"прислал на одобрение: {draft.get('title', '')}")
+            try:  # один недошедший черновик не должен терять остальные: он уйдёт в следующий запуск
+                send_draft(dept, cfg, draft)
+                st.event(s, "publisher", f"прислал на одобрение: {draft.get('title', '')}")
+            except Exception as e:
+                report_error(s, e)
 
 
 def redact(text):
