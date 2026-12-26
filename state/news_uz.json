@@ -469,7 +469,7 @@
    "curious": 9,
    "energy": 3,
    "holidays": 1,
-   "law": 2,
+   "law": 3,
    "money": 7,
    "people": 3,
    "places": 4,
@@ -636,7 +636,7 @@
    "expired": 6,
    "ig_posts": 4,
    "members": 85,
-   "published": 5,
+   "published": 6,
    "views": 26
   }
  },
@@ -1948,21 +1948,28 @@
    "topic": "incidents"
   },
   "766bffae90dc": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 563,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 568,
+   "channel_msg_id": 155,
    "cover": [
     "ARIZANI ONLAYN KUZATING",
     "ЗАЯВЛЕНИЕ — ПОД КОНТРОЛЕМ"
    ],
    "created": 1798282887.4803863,
    "id": "766bffae90dc",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798287357,
+    "why": "обычная новость: последние 2 места держу под приоритетные темы"
+   },
    "image_prompt": "A close-up of a person's hands holding a smartphone showing a generic case-tracking screen with a progress bar and a checkmark, no readable text. Behind them, a blurred modern Tashkent street in daylight with a police car in the background. Bright, clear winter daylight, composition with the phone in the upper two thirds of the frame.",
    "link": "https://www.gazeta.uz/ru/2026/12/26/reduction-of-crime/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAjNrL56IG9mWvXiMCF_Mrn2uT3zsYAACoSdrGytbgEnCz87t8wfK3wEAAwIAA3kAAz0E",
    "publish_at": 1798287226.381615,
+   "published": 1798287356.8280258,
    "ru_text": "Каждому заявлению о преступлении дадут свой номер. Через личный кабинет можно будет увидеть, у какого сотрудника оно и какое по нему решение.",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>📲 Ariza taqdirini telefondan kuzatasiz</b>\nHar bir jinoyat haqidagi arizaga alohida raqam beriladi. Shaxsiy kabinet orqali ariza kimda ekanini va qanday qaror chiqqanini ko‘rish mumkin bo‘ladi.\n\n🇷🇺 <b>📲 Заявление в полицию теперь можно отследить</b>\nКаждому заявлению о преступлении дадут свой номер. Через личный кабинет можно будет увидеть, у какого сотрудника оно и какое по нему решение.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/26/reduction-of-crime/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "📲 Заявление в полицию теперь можно отследить",
    "topic": "law"
@@ -4317,16 +4324,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "опубликовал: ☀️ Доброе утро, Узбекистан!",
-   "ts": 1798084864
-  },
-  {
-   "agent": "growth",
-   "text": "предложил переслать в чаты: ☀️ Доброе утро, Узбекистан!",
-   "ts": 1798084864
-  },
-  {
-   "agent": "publisher",
    "text": "в Instagram не беру: рубрика «Утро» — ☀️ Доброе утро, Узбекистан!",
    "ts": 1798084864
   },
@@ -5814,6 +5811,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ⚽️ Открытие ЧМ-U20 может пройти в Узбекистане",
    "ts": 1798286549
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 📲 Заявление в полицию теперь можно отследить",
+   "ts": 1798287357
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: обычная новость: последние 2 места держу под приоритетные темы — 📲 Заявление в полицию теперь можно отследить",
+   "ts": 1798287357
   }
  ],
  "goals": {
@@ -8308,6 +8315,15 @@
    "title": "♟ Синдаров заработал больше 2 млн долларов",
    "topic": "sport",
    "ts": 1798284526.381615
+  },
+  {
+   "id": "766bffae90dc",
+   "msg_id": 155,
+   "rubric": null,
+   "score": 8,
+   "title": "📲 Заявление в полицию теперь можно отследить",
+   "topic": "law",
+   "ts": 1798287356.8280287
   }
  ],
  "posts_stats": {
