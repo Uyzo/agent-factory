@@ -454,7 +454,7 @@
  "channel_id": "-1002557441427",
  "content_mix": {
   "perf": {
-   "curious": 13,
+   "curious": 12,
    "energy": 13,
    "money": 13,
    "people": 18,
@@ -7159,10 +7159,14 @@
   [
    1798266647,
    85
+  ],
+  [
+   1798270246,
+   85
   ]
  ],
  "metrics": {
-  "last": 1798266646.136279
+  "last": 1798270246.1872163
  },
  "posts": [
   {
@@ -8461,6 +8465,7 @@
   "145": {
    "date": "2026-12-25T07:01:00",
    "text": "🇺🇿 🏖 Toshkent dengizida 4 km uzunlikda dam olish zonasi qurilmoqda Toʻyabugʻiz suv ombori ",
+   "v24": 8,
    "views": 8
   },
   "146": {
@@ -8487,6 +8492,11 @@
    "date": "2026-12-26T02:00:41",
    "text": "🇺🇿 🎄 Dam olish kunlari Toshkentda: 7 ta kino premyera 26 va 27 dekabr kunlari Toshkentda y",
    "views": 4
+  },
+  "151": {
+   "date": "2026-12-26T07:04:48",
+   "text": "🇺🇿 🏺 Gretsiyada 430 ming yillik yog'och qurol topildi Olimlar Gretsiyada 430 ming yillik y",
+   "views": 3
   },
   "16": {
    "date": "2026-03-02T18:05:26",
@@ -13269,6 +13279,10 @@
   [
    1798266647,
    2144
+  ],
+  [
+   1798270247,
+   2147
   ]
  ],
  "views_last": {
@@ -13326,6 +13340,7 @@
   "148": 8,
   "149": 6,
   "150": 4,
+  "151": 3,
   "16": 21,
   "17": 51,
   "20": 8,
