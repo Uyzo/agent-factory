@@ -635,7 +635,7 @@
   "2026-12-26": {
    "community_tips": 1,
    "drafts": 12,
-   "expired": 6,
+   "expired": 8,
    "ig_posts": 5,
    "members": 85,
    "published": 8,
@@ -2287,7 +2287,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAi1rL3EgzATjT3GMVgNGDV-axI9uJQACTyZrGytbgEmKr7B4FhsZiQEAAwIAA3kAAz0E",
    "ru_text": "Центробанк назвал 23 банка, которые работают в выходные. Там можно обменять валюту и отправить или получить перевод. Перед визитом лучше уточнить график отделения.",
    "score": 8,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>💱 26 va 27-dekabr kuni 23 bankda valyuta ayirboshlash ishlaydi</b>\nMarkaziy bank dam olish kunlari ishlaydigan 23 ta bank ro'yxatini e'lon qildi. Valyuta ayirboshlash va pul o'tkazmalari bor. Borishdan oldin ish vaqtini aniqlab oling.\n\n🇷🇺 <b>💱 26 и 27 декабря обмен валюты в 23 банках</b>\nЦентробанк назвал 23 банка, которые работают в выходные. Там можно обменять валюту и отправить или получить перевод. Перед визитом лучше уточнить график отделения.\n\n🔗 <a href=\"https://nuz.uz/2026/12/26/v-uzbekistane-26-i-27-dekabrya-v-23-bankah-budut-rabotat-punkty-obmena-valyuty-i-denezhnyh-perevodov/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "💱 26 и 27 декабря обмен валюты в 23 банках",
    "topic": "money"
@@ -3690,7 +3690,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAi5rL3Ei3l5k4HpxzLVUGhlCLefDXgACUCZrGytbgEnUbG_vdYk_qQEAAwIAA3kAAz0E",
    "ru_text": "В Нацмедцентре немецкий офтальмолог Йоханн Ройдер с 17 января по 5 февраля даст бесплатные консультации и проведёт сложные операции на глазах. Успеете записаться?",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>👁 Toshkentda nemis professor bepul ko'rik o'tkazadi</b>\nMilliy tibbiyot markazida nemis oftalmologi Yohann Royder 17 yanvardan 5 fevralgacha bepul maslahat beradi. Murakkab ko'z operatsiyalari ham qilinadi. Yozilib qo'ydingizmi?\n\n🇷🇺 <b>👁 В Ташкенте немецкий профессор примет бесплатно</b>\nВ Нацмедцентре немецкий офтальмолог Йоханн Ройдер с 17 января по 5 февраля даст бесплатные консультации и проведёт сложные операции на глазах. Успеете записаться?\n\n🔗 <a href=\"https://uza.uz/ru/posts/proekt-issledovatelnicy-iz-uzbekistana-vyshel-v-final-mezhdunarodnoy-programmy_964509\">UzA</a>\n📲 @uz_life_today",
    "title": "👁 В Ташкенте немецкий профессор примет бесплатно",
    "topic": "people"
@@ -4361,11 +4361,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): 🏥 С 1 января медикам вернут 25% первоначального взноса",
-   "ts": 1798087846
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 22",
@@ -5860,6 +5855,11 @@
    "agent": "publisher",
    "text": "в Instagram не беру: обычная новость: последние 2 места держу под приоритетные темы — 🔥 В праздники за теплом в домах следят 105 бригад",
    "ts": 1798292746
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798293659
   }
  ],
  "goals": {
