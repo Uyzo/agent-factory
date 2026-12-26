@@ -466,7 +466,7 @@
   },
   "week": {
    "culture": 1,
-   "curious": 8,
+   "curious": 9,
    "energy": 3,
    "holidays": 1,
    "law": 2,
@@ -634,9 +634,9 @@
   "2026-12-26": {
    "drafts": 4,
    "expired": 4,
-   "ig_posts": 1,
+   "ig_posts": 2,
    "members": 85,
-   "published": 1,
+   "published": 2,
    "views": 9
   }
  },
@@ -869,9 +869,10 @@
    "image_prompt": "A sleek white high-speed passenger train pulling into a snowy railway station in Uzbekistan, shown large in the upper two thirds of the frame. Cheerful travelers with suitcases on the platform, garlands of warm festive lights above. Cold winter evening, soft golden light from the station against a blue twilight sky, no text or logos.",
    "link": "https://kun.uz/news/2026/12/26/yangi-yilga-afrosiyob-va-jaloliddin-manguberdi-qatnovlari-kopaytirildi-66624",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAitrL18zLFMwktPr-j9xzXJz0OGuVQACnyVrGytbgEnCVyrvIW-hPwEAAwIAA3kAAz0E",
+   "publish_at": 1798274088.9004817,
    "ru_text": "На праздничные выходные запустили дополнительные рейсы «Афросиаба» и «Джалалиддина Мангуберды». Билеты продают в железнодорожных кассах и на сайте eticket.railway.uz.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🚄 Yangi yilga «Afrosiyob» qatnovlari ko‘paydi</b>\nBayram dam olish kunlari uchun «Afrosiyob» va «Jaloliddin Manguberdi» poyezdlarining qo‘shimcha reyslari qo‘yildi. Chipta temir yo‘l kassalarida yoki eticket.railway.uz saytida sotiladi.\n\n🇷🇺 <b>🚄 К Новому году добавили рейсы «Афросиаба»</b>\nНа праздничные выходные запустили дополнительные рейсы «Афросиаба» и «Джалалиддина Мангуберды». Билеты продают в железнодорожных кассах и на сайте eticket.railway.uz.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/26/yangi-yilga-afrosiyob-va-jaloliddin-manguberdi-qatnovlari-kopaytirildi-66624\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚄 К Новому году добавили рейсы «Афросиаба»",
    "topic": "transport"
@@ -3004,20 +3005,40 @@
    "topic": "law"
   },
   "ca659c9e68fb": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 553,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 556,
+   "channel_msg_id": 151,
    "cover": [
     "430 MING YILLIK TAYOQ",
     "ПАЛКЕ 430 ТЫСЯЧ ЛЕТ"
    ],
    "created": 1798263079.658939,
    "id": "ca659c9e68fb",
+   "ig": {
+    "id": "18023813003970580",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhZx9BBNBMd/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "В Греции нашли деревянный инструмент возрастом четыреста тридцать тысяч лет. В Греции нашли деревянную палку для копания, которой около четырёхсот тридцати тысяч лет. Это самое древнее известное деревянное орудие труда. Каменный век был ещё и деревянным",
+     "shots": "ИИ-кадры",
+     "voice": "Edge, 18 с"
+    },
+    "ts": 1798268926.813266,
+    "video_url": "https://uyzo.github.io/agent-factory/img/1937e8a7a73d8d22.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798268689,
+    "why": "тема curious"
+   },
    "image_prompt": "Close-up of an ancient weathered wooden digging stick lying on dark soil at an archaeological excavation site, with a soft brush beside it. Background shows a sunlit Mediterranean hillside with excavation grid ropes. Warm golden morning light, the stick large in the upper two thirds of the frame, no text, no logos, no people.",
    "link": "https://kun.uz/news/2026/12/26/2026-yilning-eng-hayratlanarli-7-ta-arxeologik-kashfiyoti-66602",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAilrL1EoA7Z7GgeuYkum1nH14hdWWQAChiVrGytbgEl3JYbVN3ZU4wEAAwIAA3kAAz0E",
+   "published": 1798268688.9004786,
    "ru_text": "В Греции нашли деревянную палку для копания, которой около 430 тысяч лет. Это самое древнее известное деревянное орудие труда. Каменный век был ещё и деревянным.",
    "score": 7,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🏺 Gretsiyada 430 ming yillik yog'och qurol topildi</b>\nOlimlar Gretsiyada 430 ming yillik yog'och qazish tayog'ini topdi. Bu hozircha ma'lum eng qadimgi yog'och mehnat quroli. Tosh davri odami ham ishni yog'ochdan boshlagan ekan.\n\n🇷🇺 <b>🏺 В Греции нашли деревянный инструмент возрастом 430 тыс. лет</b>\nВ Греции нашли деревянную палку для копания, которой около 430 тысяч лет. Это самое древнее известное деревянное орудие труда. Каменный век был ещё и деревянным.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/26/2026-yilning-eng-hayratlanarli-7-ta-arxeologik-kashfiyoti-66602\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🏺 В Греции нашли деревянный инструмент возрастом 430 тыс. лет",
    "topic": "curious"
@@ -3195,9 +3216,10 @@
    "image_prompt": "Close-up of a happy young Uzbek couple holding open hands with no tickets, standing at the grand entrance of a classical theater building in Tashkent, with a museum facade softly visible behind them. Bright, warm daylight in spring, main subjects in the upper two thirds of the frame, cheerful and inviting mood. No text, no letters, no logos, no recognizable real people.",
    "link": "https://upl.uz/culture/69324-news.html",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAihrL1EnYblyzwq7DdttOfYU67e4cAAChSVrGytbgEnEBlEQ4clmAwEAAwIAA3kAAz0E",
+   "publish_at": 1798271388.9004817,
    "ru_text": "В Узбекистане 5,3 млн молодых людей смогут бесплатно ходить в театры и музеи. Деньги на билет теперь можно потратить на кофе, не так ли?",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🎭 5,3 mln yosh teatr va muzeylarga bepul kiradi</b>\nO‘zbekistonda 5,3 million yosh teatr va muzeylarga bepul borish imkoniyatiga ega bo‘ladi. Chipta pulini kino va kofega qoldirsa bo‘ladi, a?\n\n🇷🇺 <b>🎭 5,3 млн молодых узбекистанцев пойдут в театры бесплатно</b>\nВ Узбекистане 5,3 млн молодых людей смогут бесплатно ходить в театры и музеи. Деньги на билет теперь можно потратить на кофе, не так ли?\n\n🔗 <a href=\"https://upl.uz/culture/69324-news.html\">UPL</a>\n📲 @uz_life_today",
    "title": "🎭 5,3 млн молодых узбекистанцев пойдут в театры бесплатно",
    "topic": "culture"
@@ -4199,26 +4221,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798035413
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ⚡️ 7 человек погибли от угарного газа",
-   "ts": 1798035414
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🚕 Таксист из Андижана выжил после 7 ударов ножом",
-   "ts": 1798035416
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: ☀️ Тариф 1000 сумов за солнечный свет могут изменить",
-   "ts": 1798036248
-  },
   {
    "agent": "publisher",
    "text": "в Instagram не беру: лимит 6 роликов на сегодня — ☀️ Тариф 1000 сумов за солнечный свет могут изменить",
@@ -5698,6 +5700,26 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚄 К Новому году добавили рейсы «Афросиаба»",
    "ts": 1798266675
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏺 В Греции нашли деревянный инструмент возрастом 430 тыс. лет",
+   "ts": 1798268689
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🏺 В Греции нашли деревянный инструмент возрастом 430 тыс. лет",
+   "ts": 1798268927
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 12:49: 🎭 5,3 млн молодых узбекистанцев пойдут в театры бесплатно",
+   "ts": 1798268928
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 13:34: 🚄 К Новому году добавили рейсы «Афросиаба»",
+   "ts": 1798268929
   }
  ],
  "goals": {
@@ -6059,7 +6081,7 @@
    "2026-12-26": 89
   },
   "media": 50,
-  "posts": 49,
+  "posts": 50,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -8136,6 +8158,15 @@
    "title": "🎄 Выходные в Ташкенте: 7 кинопремьер и не только",
    "topic": "culture",
    "ts": 1798250441.8935792
+  },
+  {
+   "id": "ca659c9e68fb",
+   "msg_id": 151,
+   "rubric": null,
+   "score": 7,
+   "title": "🏺 В Греции нашли деревянный инструмент возрастом 430 тыс. лет",
+   "topic": "curious",
+   "ts": 1798268688.9004817
   }
  ],
  "posts_stats": {
