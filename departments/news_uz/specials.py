@@ -29,7 +29,7 @@ REEL_SCHEMA = {"type": "object",
                               "shots": {"type": "array", "items": {"type": "string"}}},
                "required": ["uz", "ru", "image_prompt", "reel_hook", "reel_voice", "shots"],
                "additionalProperties": False}
-REEL_TASK = ("\nДля ролика: reel_hook — до 40 знаков, без эмодзи; reel_voice — 1–2 предложения по-русски до 130 знаков, "
+REEL_TASK = ("\nДля ролика: reel_hook — до 40 знаков, без эмодзи; reel_voice — 1–2 предложения по-русски до 110 знаков, "
              "которые прочтёт диктор, без ссылок; shots — ровно 4 разных кадра на английском, без текста и логотипов.")
 
 
@@ -195,7 +195,7 @@ def deals(cfg, state, cost):
     for x in active_deals(html, today):
         if x["ссылка"] in shown or len(found) >= 8:
             continue
-        body = sources.article_text(x["ссылка"], 900)
+        body = sources.article_text(x["ссылка"], 900).split("Воспроизводство, копирование")[0].strip()
         if re.search(r"\d\s*%|\d[\d\s]*сум|1\s*\+\s*1|2\s*\+\s*2|в подарок", body.lower()):  # нет размера выгоды — не берём
             found.append({**x, "условия": body})
     if len(found) < 3:

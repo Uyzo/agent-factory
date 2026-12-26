@@ -13,7 +13,7 @@ on:
     paths: ["factory/reels4.py", "tools/reel_preview.py"]
 
 permissions:
-  contents: read
+  contents: write      # только чтобы положить пробные ролики в отдельную ветку preview-reels
 
 concurrency:
   group: reel-preview
@@ -40,8 +40,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SEND: ${{ inputs.send && '1' || '0' }}
         run: python tools/reel_preview.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: preview
-          path: preview/
-          retention-days: 7
+      - name: Ролики в ветку preview-reels
+        run: |
+          git config user.name "agent-factory-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan preview-reels && git rm -rfq --cached .
+          git add -f preview && git commit -qm "Пробные ролики" && git push -f origin preview-reels

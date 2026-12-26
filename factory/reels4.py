@@ -14,6 +14,7 @@ import random
 import re
 import subprocess
 import tempfile
+import time
 
 from PIL import Image, ImageDraw
 
@@ -132,8 +133,10 @@ def _overlay(t, total, hook, tag, phrases, caps, question, cta):
 
 
 def _shots(prompts):
-    out, errs = [], []
+    out, errs, t0 = [], [], time.time()
     for p in prompts:
+        if len(out) >= 2 and time.time() - t0 > 120:   # художник тормозит — хватит того, что есть (запуск ≤ 10 мин)
+            break
         try:
             out.append(images.generate(p, size=(768, 1344)))
         except Exception as e:

@@ -23,8 +23,7 @@ ITEMS = [
         "title": "🗑 В Ташкенте вывоз мусора подорожает до 11 200 сумов", "topic": "money",
         "ru_text": "", "image_prompt": "Household waste collection in a Tashkent residential courtyard in winter",
         "reel": {"hook": "Мусор в Ташкенте подорожает на треть",
-                 "voice": "С 1 января платить будем 11 200 сумов в месяц с человека. Сейчас 8 400. "
-                          "На семью из четырёх это плюс 11 200.",
+                 "voice": "С 1 января с каждого человека 11 200 сумов в месяц вместо 8 400. Проверьте январскую платёжку.",
                  "shots": ["A municipal garbage truck emptying a green container in a snowy courtyard between Tashkent apartment blocks",
                            "Close-up of hands holding a utility bill and a smartphone at a kitchen table, numbers blurred",
                            "A young Uzbek woman in a winter coat carrying a tied trash bag out of an apartment entrance",
@@ -33,8 +32,7 @@ ITEMS = [
         "title": "☕️ В метро Ташкента открылась первая кофейня", "topic": "places", "rubric": "Новое место",
         "ru_text": "", "image_prompt": "A small coffee shop inside a metro underpass in Tashkent",
         "reel": {"hook": "Кофейня прямо в метро Ташкента",
-                 "voice": "Jeton открылся в бывшей кассе на станции Беруни. Эспрессо от 14 тысяч сумов, пирожок 7 тысяч. "
-                          "Работает с семи утра до одиннадцати вечера.",
+                 "voice": "Она в бывшей кассе на станции Беруни. Эспрессо от 14 тысяч сумов, открыто с семи утра до одиннадцати вечера.",
                  "shots": ["A small cozy coffee shop built into a marble metro underpass, people walking past, warm light",
                            "Close-up of a barista pouring milk into a cappuccino behind a counter",
                            "A young man in a winter jacket taking a paper coffee cup in a metro station hall",
