@@ -1,0 +1,24 @@
+name: source-probe
+
+# Проверка источников с сервера фабрики. Ничего не публикует, секретов не использует.
+on:
+  workflow_dispatch:
+  push:
+    branches: [reels-retention-places]
+    paths: ["tools/source_probe.py"]
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python tools/source_probe.py

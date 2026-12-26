@@ -16,7 +16,7 @@ from factory import state as st
 
 DEFAULT = {
     "priority_topics": ["money", "people", "places", "curious", "culture", "travel"],
-    "priority_rubrics": ["Что изменится"],
+    "priority_rubrics": ["Что изменится", "Скидки", "Новое место", "Отдых", "Выходные"],
     "priority_keywords": ["с 1 января", "с нового года", "вступает в силу", "вступят в силу", "подорожа", "подешев",
                           "цена", "цены", "цен ", "тариф", "зарплат", "пенси", "пособи", "штраф", "1-yanvardan",
                           "kuchga kiradi", "narx"],
@@ -34,6 +34,10 @@ DEFAULT = {
     "regional_ok_topics": ["money", "people", "places", "curious", "culture", "travel"],
     "countrywide_keywords": ["ташкент", "узбекистан", "по стране", "по всей стране", "регионах", "регионами",
                              "областях", "по республике", "направлени", "toshkent", "o'zbekiston", "viloyatlar"],
+    # Чужие новости (Китай, Марс, Дубай) Instagram показывает меньшему числу людей: медиана охвата 78 против 106
+    # у новостей про Узбекистан (33 ролика, 20–25.12). Пропускаем только при доборе.
+    "local_required_topics": ["curious", "tech", "culture", "places", "people"],
+    "local_keywords": ["узбек", "ташкент", "сум", "хоким", "махалл", "сенат", "президент", "в стране"],
     "fill_min_score": 8,
     "fill_reserve": 2,
     "min_score": 6,
@@ -70,10 +74,13 @@ def classify(cfg, draft):
     hits = {k for k in c["regional_keywords"] if k in text}
     countrywide = any(k in text for k in c["countrywide_keywords"]) or len(hits) >= 2
     regional = (rubric == "Регионы" or hits) and not countrywide
-    if regional and topic not in c["regional_ok_topics"]:
+    if regional and topic not in c["regional_ok_topics"] and rubric not in ("Новое место", "Отдых", "Скидки", "Выходные"):
         return "block", "узкая региональная новость"
     if rubric in c["priority_rubrics"]:
         return "priority", f"рубрика «{rubric}»"
+    if topic in c["local_required_topics"] and not hits and not countrywide \
+            and not any(k in text for k in c["local_keywords"]):
+        return "foreign", "новость не про Узбекистан"
     if topic in c["priority_topics"]:
         return "priority", f"тема {topic}"
     if topic == "transport" or any(k in text for k in c["transport_city_keywords"]):
@@ -99,6 +106,8 @@ def decide(cfg, s, draft):
     score = draft.get("score", 0)
     if kind == "block":
         return False, why
+    if kind == "foreign":
+        return False, f"{why}: возьму при доборе, если не хватит"
     if n >= cap:
         return False, f"лимит {cap} роликов на сегодня"
     if score < c["min_score"]:
@@ -128,7 +137,7 @@ def topup_candidate(cfg, s):
             continue
         kind, _ = classify(cfg, d)
         if kind != "block":
-            best.append((kind == "priority", d.get("score", 0), d.get("published", 0), d))
+            best.append(({"priority": 2, "fill": 1}.get(kind, 0), d.get("score", 0), d.get("published", 0), d))
     if not best:
         return None
     return max(best, key=lambda x: x[:3])[3]
@@ -136,7 +145,7 @@ def topup_candidate(cfg, s):
 
 def reason_line(cfg, draft):
     kind, why = classify(cfg, draft)
-    return {"priority": "приоритет", "fill": "обычная", "block": "не для Instagram"}[kind] + f" ({why})"
+    return {"priority": "приоритет", "fill": "обычная", "foreign": "только добор", "block": "не для Instagram"}[kind] + f" ({why})"
 
 
 def stamp(draft, ok, why):

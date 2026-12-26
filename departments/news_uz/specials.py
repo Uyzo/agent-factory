@@ -3,9 +3,12 @@
 Каждая функция возвращает черновик {id, text, title, score, link, rubric, image?} или None.
 Время — по Ташкенту, настройки — config.yaml → schedule.
 """
+import datetime as dt
+import re
 import time
 
 import requests
+from bs4 import BeautifulSoup
 
 from factory import images, llm, sources
 from factory import state as st
@@ -21,6 +24,17 @@ OUTAGE_WORDS = ["отключ", "электроэнерг", "свет ", "газ
 
 POST_SCHEMA = {"type": "object", "properties": {k: {"type": "string"} for k in ("uz", "ru", "image_prompt")},
                "required": ["uz", "ru", "image_prompt"], "additionalProperties": False}
+REEL_SCHEMA = {"type": "object",
+               "properties": {**{k: {"type": "string"} for k in ("uz", "ru", "image_prompt", "reel_hook", "reel_voice")},
+                              "shots": {"type": "array", "items": {"type": "string"}}},
+               "required": ["uz", "ru", "image_prompt", "reel_hook", "reel_voice", "shots"],
+               "additionalProperties": False}
+REEL_TASK = ("\nДля ролика: reel_hook — до 40 знаков, без эмодзи; reel_voice — 1–2 предложения по-русски до 110 знаков, "
+             "которые прочтёт диктор, без ссылок; shots — ровно 4 разных кадра на английском, без текста и логотипов.")
+
+
+def _reel(post):
+    return {"hook": post["reel_hook"], "voice": post["reel_voice"], "shots": post["shots"][:4]}
 
 
 def _draft(cfg, name, title, text_uz, text_ru, image_prompt, score=8, link="#", cover=None):
@@ -36,14 +50,14 @@ def _draft(cfg, name, title, text_uz, text_ru, image_prompt, score=8, link="#", 
     return d
 
 
-def _write(cfg, cost, task, facts):
+def _write(cfg, cost, task, facts, reel=False):
     """Haiku пишет пост на двух языках по готовым фактам (HTML: только <b>, <i>, <a>)."""
     system = (cfg["writer_prompt"].split("Правила:")[0]
               + "Пиши коротко и тепло, как сосед-ташкентец. Только факты из присланных данных, ничего не выдумывай. "
                 "Разметка — Telegram HTML: только <b>, <i>, <a href=...>. Поля uz (латиница) и ru — готовые части поста, "
                 "каждая начинается с флага (🇺🇿 / 🇷🇺) и жирного заголовка. image_prompt — бриф художнику на английском, "
-                "без текста и букв.\n\n" + task)
-    return llm.ask_json(cfg["models"]["writer_model"], system, facts, POST_SCHEMA, cost)
+                "без текста и букв.\n\n" + task + (REEL_TASK if reel else ""))
+    return llm.ask_json(cfg["models"]["writer_model"], system, facts, REEL_SCHEMA if reel else POST_SCHEMA, cost)
 
 
 # ---------- ☀️ Утренняя сводка ----------
@@ -123,8 +137,84 @@ def weekend(cfg, state, cost):
         "Задача: пост «🎉 Выходные в Ташкенте: куда сходить и где скидки». 4–6 пунктов: эмодзи, жирное название, "
         "где и когда, цена или размер скидки, ссылка <a href=...>подробнее</a> из данных. Пункты без ссылки и без "
         "даты не включай. В конце вопрос: куда пойдёте вы? image_prompt: уютная атмосфера выходных в Ташкенте.",
-        f"Найденное:\n{found[:6000]}")
-    return _draft(cfg, "Выходные", "🎉 Выходные в Ташкенте", post["uz"], post["ru"], post["image_prompt"], score=8)
+        f"Найденное:\n{found[:6000]}", reel=True)
+    d = _draft(cfg, "Выходные", "🎉 Выходные в Ташкенте", post["uz"], post["ru"], post["image_prompt"], score=8)
+    d["reel"] = _reel(post)
+    return d
+
+
+# ---------- 🏷 Скидки недели: раздел «Скидки» Afisha.uz, у каждой акции есть даты ----------
+
+DEALS_URL = "https://www.afisha.uz/ru/shops"
+MONTHS = {m: i + 1 for i, m in enumerate(("янв", "фев", "мар", "апр", "мая", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"))}
+
+
+def deal_dates(text, today):
+    """«17–31 декабря», «5 декабря – 5 января 2027», «26 декабря» → (начало, конец) или None.
+    Без года — ближайший год к сегодня. Не разобрали дату — акцию не берём."""
+    mon = r"(янв|фев|мар|апр|мая|июн|июл|авг|сен|окт|ноя|дек)[а-я]*\.?"
+    m = re.search(rf"(\d{{1,2}})(?:\s+{mon})?(?:\s+(20\d\d))?\s*[–—-]\s*(\d{{1,2}})\s+{mon}(?:\s+(20\d\d))?", text.lower())
+    if m:
+        d1, m1, y1, d2, m2, y2 = m.groups()
+    else:
+        m = re.search(rf"(\d{{1,2}})\s+{mon}(?:\s+(20\d\d))?", text.lower())
+        if not m:
+            return None
+        (d2, m2, y2), d1, m1, y1 = m.groups(), m.group(1), m.group(2), m.group(3)
+    try:
+        end = min((dt.date(y, MONTHS[m2], int(d2)) for y in ([int(y2)] if y2 else [today.year - 1, today.year, today.year + 1])),
+                  key=lambda x: abs((x - today).days))
+        start = dt.date(int(y1) if y1 else end.year, MONTHS[m1 or m2], int(d1))
+        if start > end:
+            start = start.replace(year=end.year - 1)
+    except ValueError:
+        return None
+    return start, end
+
+
+def active_deals(html, today, min_days=2):
+    """Акции со страницы Афиши, которые уже идут и продлятся ещё хотя бы min_days дней: [{что, с, до, ссылка}]."""
+    out = []
+    for a in BeautifulSoup(html, "html.parser").select('a[href*="/discount/"]'):
+        text = a.get_text(" ", strip=True)
+        dates = deal_dates(text, today)
+        link = requests.compat.urljoin(DEALS_URL, a["href"])
+        if not dates or not link.startswith("https://www.afisha.uz/") or any(x["ссылка"] == link for x in out):
+            continue
+        if dates[0] <= today and (dates[1] - today).days >= min_days:
+            out.append({"что": text[:160], "с": dates[0].isoformat(), "до": dates[1].isoformat(), "ссылка": link})
+    return out
+
+
+def deals(cfg, state, cost):
+    """Подборка скидок. В пост попадает только акция с датой окончания, размером скидки и ссылкой на источник."""
+    today = dt.date.fromisoformat(st.today())
+    html = requests.get(DEALS_URL, headers=sources.UA, timeout=20).text
+    shown = state.setdefault("deals_shown", {})
+    found = []
+    for x in active_deals(html, today):
+        if x["ссылка"] in shown or len(found) >= 8:
+            continue
+        body = sources.article_text(x["ссылка"], 900).split("Воспроизводство, копирование")[0].strip()
+        if re.search(r"\d\s*%|\d[\d\s]*сум|1\s*\+\s*1|2\s*\+\s*2|в подарок", body.lower()):  # нет размера выгоды — не берём
+            found.append({**x, "условия": body})
+    if len(found) < 3:
+        print(f"[info] скидки: подходящих {len(found)}, пост не делаю")
+        return None
+    end = max(x["до"] for x in found[:6])
+    post = _write(cfg, cost,
+        "Задача: пост «🏷 Скидки недели». 3–6 пунктов: эмодзи, <b>магазин</b>, размер скидки, где, «до ДД месяца», ссылка "
+        "<a href=...>условия</a> из данных. Дату окончания пиши у каждого пункта. Не хвали магазины и не призывай купить. "
+        "Последняя строка в каждой части: «Не реклама. Проверено сегодня, условия уточняйте в магазине».",
+        f"Сегодня {today}. Акции (данные Afisha.uz):\n{found[:6]}", reel=True)
+    d = _draft(cfg, "Скидки", "🏷 Скидки недели: что действует сейчас", post["uz"], post["ru"], post["image_prompt"],
+               score=8, link=DEALS_URL)
+    d["reel"] = _reel(post)
+    d["valid_until"] = end
+    for x in found[:6]:
+        shown[x["ссылка"]] = st.today()
+    state["deals_shown"] = dict(sorted(shown.items(), key=lambda kv: kv[1])[-200:])
+    return d
 
 
 # ---------- 📌 Приветственный пост (закрепляется) ----------
@@ -168,10 +258,10 @@ def due(cfg, state, cost, forced=()):
     done = state.setdefault("specials", {})
     hour, today = st.local_hour(), st.today()
     weekday = DAYS[time.gmtime(time.time() + st.TZ_OFFSET).tm_wday]
-    for name, fn in (("morning", morning), ("evening", evening), ("weekend", weekend)):
+    for name, fn in (("morning", morning), ("evening", evening), ("weekend", weekend), ("deals", deals)):
         c = sch.get(name, {})
         on_time = (c.get("enabled") and hour >= c.get("hour", 0) and done.get(name) != today
-                   and (name != "weekend" or weekday == c.get("day", "thu"))
+                   and ("day" not in c or weekday == c["day"])
                    and hour < c.get("hour", 0) + 3)  # проспали дольше 3 часов — пропускаем
         if name in forced or on_time:
             done[name] = today

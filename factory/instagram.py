@@ -56,9 +56,13 @@ def caption(text, cfg):
     ig = cfg["instagram"]
     t = re.sub(r"<a [^>]*>(.*?)</a>", r"\1", text, flags=re.S)
     t = html.unescape(re.sub(r"<[^>]+>", "", t))
+    # диктор говорит по-русски — в подписи русская часть первой, узбекская следом
+    m = re.match(r"^(🇺🇿.*?)\n\n(🇷🇺.*?)(\n\n.*)?$", t.strip(), flags=re.S)
+    if m:
+        t = f"{m.group(2)}\n\n{m.group(1)}{m.group(3) or ''}"
     t = t.replace(cfg.get("footer", ""), "").strip()
     t += "\n\n" + ig.get("cta", "")
-    t += "\n\n" + " ".join(ig.get("hashtags", []))
+    t += "\n\n" + " ".join(ig.get("hashtags", [])[:5])  # Instagram принимает не больше 5
     return t.strip()[:2200]
 
 
@@ -172,12 +176,36 @@ def variant_args(cfg, draft, variant=None):
     return a
 
 
+def reel4_args(cfg, draft):
+    """Аргументы для reels4.make. У старых черновиков нет поля reel — берём заголовок и текст поста."""
+    ig, r = cfg["instagram"], draft.get("reel") or {}
+    title = re.sub(r"^\W+(?=[\w«])", "", draft.get("title", "")).strip()
+    ctas, tags = ig.get("reel_ctas") or {}, ig.get("reel_tags") or {}
+    key = next((k for k in (draft.get("rubric"), draft.get("topic")) if k in ctas), "default")
+    tag = tags.get(draft.get("rubric")) or tags.get(draft.get("topic")) or tags.get("default", "НОВОСТИ УЗБЕКИСТАНА")
+    voice_text = r.get("voice") or draft.get("ru_text") or title
+    q = re.search(r"[^.!?…]+\?\s*$", draft.get("ru_text") or "")   # вопрос из поста — только на экране
+    if q and "?" not in voice_text:
+        voice_text = voice_text.rstrip(" .!") + ". " + q.group(0).strip()
+    return dict(hook=r.get("hook") or title, text=voice_text, shots=r.get("shots"), tag=tag,
+                cta=ctas.get(key, ""), voice=ig.get("voice", ""), pronounce=ig.get("pronounce") or {},
+                stress=bool(ig.get("stress_marks")), rate=ig.get("reel_rate", "+8%"))
+
+
 def build_reel(cfg, s, draft, photo, variant=None):
     """Собирает ролик и кладёт его по публичной ссылке. → (url, вид, что вошло, кадр обложки, мс)."""
     RUN["reels"] += 1
     card = hosting._bytes(photo)
     video, cover_ms, made, kind_v = None, None, {}, "v2"
-    if draft.get("image_prompt"):
+    if draft.get("image_prompt") and cfg["instagram"].get("reel_style") == "v4" and not variant:
+        try:  # v4: смена кадра каждые ~2 с, короткий голос, заголовок без обрезки
+            from factory import reels4
+            video = reels4.make(draft["image_prompt"], **reel4_args(cfg, draft))
+            kind_v, made = "v4", dict(reels4.LAST)
+            cover_ms = made.get("cover_ms")
+        except Exception as e:
+            st.event(s, "publisher", f"ролик v4 не собрался, делаю v3: {str(e)[:160]}")
+    if not video and draft.get("image_prompt"):
         try:  # v3: три сцены, переходы, текст по словам (импорт здесь: сбой модуля не трогает остальное)
             from factory import reels
             video = reels.make(card, draft["image_prompt"], **variant_args(cfg, draft, variant))
@@ -232,7 +260,7 @@ def publish(cfg, s, draft, photo):
     if kind != "photo":
         draft["ig"]["video_url"] = url
         if made:
-            draft["ig"]["made"] = {k: made.get(k) for k in ("voice", "music", "shots", "said")}
+            draft["ig"]["made"] = {k: made.get(k) for k in ("voice", "music", "shots", "said", "seconds", "cuts") if made.get(k)}
         plan_trials(cfg, s, draft, ["cover"], gap_min=(ig_cfg.get("trials") or {}).get("copy_gap_minutes", 20))
     ig = s.setdefault("ig", {})
     ig["posts"] = ig.get("posts", 0) + 1
