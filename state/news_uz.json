@@ -866,12 +866,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2929,
+     "ig_reels_avg_watch_time": 3678,
      "likes": 0,
-     "reach": 33,
+     "reach": 36,
      "saved": 0,
      "shares": 0,
-     "views": 43
+     "views": 50
     },
     "ts": 1798274928.4107392,
     "video_url": "https://uyzo.github.io/agent-factory/img/c9d09ce5054fa27f.mp4"
@@ -1602,9 +1602,9 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6137,
+     "ig_reels_avg_watch_time": 5571,
      "likes": 0,
-     "reach": 6,
+     "reach": 7,
      "saved": 0,
      "shares": 0,
      "views": 17
@@ -3206,12 +3206,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 9001,
+     "ig_reels_avg_watch_time": 8981,
      "likes": 1,
-     "reach": 123,
+     "reach": 124,
      "saved": 0,
      "shares": 0,
-     "views": 171
+     "views": 172
     },
     "ts": 1797830806.5252602,
     "video_url": "https://uyzo.github.io/agent-factory/img/64e889747529d183.mp4"
@@ -3254,12 +3254,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6728,
+     "ig_reels_avg_watch_time": 6803,
      "likes": 0,
-     "reach": 23,
+     "reach": 24,
      "saved": 0,
      "shares": 0,
-     "views": 39
+     "views": 42
     },
     "ts": 1798272227.4798133,
     "video_url": "https://uyzo.github.io/agent-factory/img/344b99170b3b14a8.mp4"
@@ -3737,6 +3737,14 @@
      "shots": "ИИ-кадры",
      "voice": "Edge, 15 с"
     },
+    "stats": {
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 24
+    },
     "ts": 1798298329.3805726,
     "video_url": "https://uyzo.github.io/agent-factory/img/d7c5cbadfb7f1c92.mp4"
    },
@@ -3906,7 +3914,7 @@
      "voice": "Edge, 13 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6065,
+     "ig_reels_avg_watch_time": 6076,
      "likes": 0,
      "reach": 114,
      "saved": 0,
@@ -4008,12 +4016,12 @@
      "voice": "Google, 20 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5108,
+     "ig_reels_avg_watch_time": 4917,
      "likes": 2,
-     "reach": 52,
+     "reach": 55,
      "saved": 0,
      "shares": 0,
-     "views": 66
+     "views": 69
     },
     "ts": 1798290275.6114936,
     "video_url": "https://uyzo.github.io/agent-factory/img/10569ec17e94cf62.mp4"
@@ -6220,7 +6228,7 @@
   "nudge_day": "2026-12-26"
  },
  "ig": {
-  "checked": 1798295469.008534,
+  "checked": 1798299951.5186174,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -6236,7 +6244,7 @@
    "2026-12-25": 89,
    "2026-12-26": 89
   },
-  "media": 54,
+  "media": 55,
   "posts": 54,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
