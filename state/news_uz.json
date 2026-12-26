@@ -468,7 +468,7 @@
   "week": {
    "culture": 2,
    "curious": 9,
-   "energy": 3,
+   "energy": 4,
    "holidays": 1,
    "law": 3,
    "money": 8,
@@ -638,7 +638,7 @@
    "expired": 6,
    "ig_posts": 5,
    "members": 85,
-   "published": 7,
+   "published": 8,
    "views": 39
   }
  },
@@ -3407,21 +3407,28 @@
    "title": "💸 Продашь без сертификата — заплатишь 50% стоимости"
   },
   "dce6b1c1e9ab": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 561,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 571,
+   "channel_msg_id": 157,
    "cover": [
     "105 BRIGADA NAVBATCHI",
     "105 БРИГАД ДЕЖУРЯТ"
    ],
    "created": 1798274971.5525272,
    "id": "dce6b1c1e9ab",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798292746,
+    "why": "обычная новость: последние 2 места держу под приоритетные темы"
+   },
    "image_prompt": "A close-up of a warm radiator in a cozy Tashkent apartment, with a hand resting on it and a cup of tea beside it. Through the window behind it, a snowy winter evening with festive lights on apartment blocks. Warm golden indoor light contrasting with cool blue snowy outside, main subject in the upper two thirds of the frame, no text or logos.",
    "link": "https://daryo.uz/ru/2026/12/26/v-novogodnie-prazdniki-v-uzbekistane-budut-dejurit-105-brigad-dlya-ustraneniya-pereboev-s-otopleniem/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAjFrL3-cDB6RmfnKPom2Psq52JWOuwACriZrGytbgEkPJebQPqJ_OwEAAwIAA3kAAz0E",
    "publish_at": 1798292626.381615,
+   "published": 1798292746.3595588,
    "ru_text": "На Новый год от перебоев с отоплением будут дежурить 105 бригад. Если в доме остыли батареи, звоните: 55 516-10-04 или 71 207-02-54.",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🔥 Bayramda 105 brigada isitish uchun navbatchilik qiladi</b>\nYangi yil bayramlarida isitishdagi uzilishlarni tuzatish uchun 105 brigada navbatchi. Muammo bo'lsa, 55 516-10-04 yoki 71 207-02-54 raqamiga qo'ng'iroq qiling.\n\n🇷🇺 <b>🔥 В праздники за теплом в домах следят 105 бригад</b>\nНа Новый год от перебоев с отоплением будут дежурить 105 бригад. Если в доме остыли батареи, звоните: 55 516-10-04 или 71 207-02-54.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/26/v-novogodnie-prazdniki-v-uzbekistane-budut-dejurit-105-brigad-dlya-ustraneniya-pereboev-s-otopleniem/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🔥 В праздники за теплом в домах следят 105 бригад",
    "topic": "energy"
@@ -4354,16 +4361,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🏆 Хусанов: «Мечта — выиграть все трофеи»",
-   "ts": 1798086682
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🏥 С 1 января медикам вернут 25% первоначального взноса",
-   "ts": 1798087582
-  },
   {
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v3): 🏥 С 1 января медикам вернут 25% первоначального взноса",
@@ -5853,6 +5850,16 @@
    "agent": "scorer",
    "text": "оценил 13, отобрал с учётом микса тем: 0",
    "ts": 1798290335
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🔥 В праздники за теплом в домах следят 105 бригад",
+   "ts": 1798292746
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: обычная новость: последние 2 места держу под приоритетные темы — 🔥 В праздники за теплом в домах следят 105 бригад",
+   "ts": 1798292746
   }
  ],
  "goals": {
@@ -8369,6 +8376,15 @@
    "title": "🗑 В Ташкенте вывоз мусора подорожает до 11 200 сумов",
    "topic": "money",
    "ts": 1798290051.1338654
+  },
+  {
+   "id": "dce6b1c1e9ab",
+   "msg_id": 157,
+   "rubric": null,
+   "score": 8,
+   "title": "🔥 В праздники за теплом в домах следят 105 бригад",
+   "topic": "energy",
+   "ts": 1798292746.3595614
   }
  ],
  "posts_stats": {
