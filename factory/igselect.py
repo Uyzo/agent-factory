@@ -74,7 +74,7 @@ def classify(cfg, draft):
     hits = {k for k in c["regional_keywords"] if k in text}
     countrywide = any(k in text for k in c["countrywide_keywords"]) or len(hits) >= 2
     regional = (rubric == "Регионы" or hits) and not countrywide
-    if regional and topic not in c["regional_ok_topics"]:
+    if regional and topic not in c["regional_ok_topics"] and rubric not in ("Новое место", "Отдых", "Скидки", "Выходные"):
         return "block", "узкая региональная новость"
     if rubric in c["priority_rubrics"]:
         return "priority", f"рубрика «{rubric}»"
