@@ -5790,7 +5790,7 @@
  ],
  "goals": {
   "days_left": 94,
-  "err_now": 17,
+  "err_now": 16,
   "err_pct": 35,
   "need_per_day": 9.7,
   "new_per_day": 10,
@@ -7229,10 +7229,14 @@
   [
    1798270246,
    85
+  ],
+  [
+   1798273859,
+   85
   ]
  ],
  "metrics": {
-  "last": 1798270246.1872163
+  "last": 1798273858.5553432
  },
  "posts": [
   {
@@ -8546,6 +8550,7 @@
   "146": {
    "date": "2026-12-25T07:45:43",
    "text": "🇺🇿 🚀 Curiosity Marsda 5253 kun ishlab rekord yangiladi 23 oyga mo'ljallangan NASA marsoxod",
+   "v24": 7,
    "views": 7
   },
   "147": {
@@ -8571,6 +8576,11 @@
   "151": {
    "date": "2026-12-26T07:04:48",
    "text": "🇺🇿 🏺 Gretsiyada 430 ming yillik yog'och qurol topildi Olimlar Gretsiyada 430 ming yillik y",
+   "views": 3
+  },
+  "152": {
+   "date": "2026-12-26T08:00:44",
+   "text": "🇺🇿 🎭 5,3 mln yosh teatr va muzeylarga bepul kiradi O‘zbekistonda 5,3 million yosh teatr va",
    "views": 3
   },
   "16": {
@@ -13392,6 +13402,10 @@
   [
    1798270247,
    2147
+  ],
+  [
+   1798273860,
+   2150
   ]
  ],
  "views_last": {
@@ -13450,6 +13464,7 @@
   "149": 6,
   "150": 4,
   "151": 3,
+  "152": 3,
   "16": 21,
   "17": 51,
   "20": 8,
