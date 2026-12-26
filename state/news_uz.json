@@ -637,8 +637,12 @@
    "drafts": 14,
    "expired": 8,
    "ig_posts": 6,
-   "members": 85,
+   "left": 1,
+   "members": 84,
    "published": 10,
+   "src_left": {
+    "неизвестно (пришли до учёта)": 1
+   },
    "views": 42
   }
  },
@@ -4375,11 +4379,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "прислал на одобрение: 🚌 Ташкент может получить 500 электробусов BYD",
-   "ts": 1798093906
-  },
-  {
-   "agent": "publisher",
    "text": "прислал на одобрение: 💸 Самозанятых обяжут платить соцналог",
    "ts": 1798093907
   },
@@ -5872,6 +5871,11 @@
    "agent": "scorer",
    "text": "оценил 7, отобрал с учётом микса тем: 0",
    "ts": 1798298352
+  },
+  {
+   "agent": "analyst",
+   "text": "➖ отписка · неизвестно (пришли до учёта)",
+   "ts": 1798298629
   }
  ],
  "goals": {
@@ -5881,9 +5885,9 @@
   "need_per_day": 9.7,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 85,
+  "subscribers_now": 84,
   "subscribers_target": 1000,
-  "views_per_post": 30
+  "views_per_post": 29
  },
  "growth": {
   "contacts": {
@@ -7339,10 +7343,14 @@
   [
    1798294941,
    85
+  ],
+  [
+   1798298630,
+   84
   ]
  ],
  "metrics": {
-  "last": 1798294940.9164703
+  "last": 1798298629.2131774
  },
  "posts": [
   {
@@ -8731,6 +8739,7 @@
   "148": {
    "date": "2026-12-25T15:01:14",
    "text": "🇺🇿 🥋 Toshkentda dzyudo markazi, muz saroyi va kart trassasi quriladi Toshkentdagi Olimpiya",
+   "v24": 9,
    "views": 9
   },
   "149": {
@@ -8777,6 +8786,16 @@
    "date": "2026-12-26T13:45:46",
    "text": "🇺🇿 🔥 Bayramda 105 brigada isitish uchun navbatchilik qiladi Yangi yil bayramlarida isitish",
    "views": 5
+  },
+  "158": {
+   "date": "2026-12-26T14:31:26",
+   "text": "🇺🇿 ⚽️ U-20 jahon chempionati ochilishi Toshkentda bo'lishi mumkin Ochilish marosimi O'zbek",
+   "views": 4
+  },
+  "159": {
+   "date": "2026-12-26T15:15:55",
+   "text": "🇺🇿 🏆 Farg'onadagi dars Guinness rekordlar kitobiga kirdi O'zbekiston qishloq xo'jaligi bo'",
+   "views": 4
   },
   "16": {
    "date": "2026-03-02T18:05:26",
@@ -12475,7 +12494,7 @@
   },
   "неизвестно (пришли до учёта)": {
    "joined": 0,
-   "left": 12
+   "left": 13
   }
  },
  "specials": {
@@ -13569,6 +13588,10 @@
   [
    1798294942,
    2205
+  ],
+  [
+   1798298630,
+   2213
   ]
  ],
  "views_last": {
@@ -13633,6 +13656,8 @@
   "155": 5,
   "156": 5,
   "157": 5,
+  "158": 4,
+  "159": 4,
   "16": 21,
   "17": 51,
   "20": 8,
