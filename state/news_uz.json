@@ -505,6 +505,7 @@
  "channel_id": "-1002557441427",
  "content_mix": {
   "perf": {
+   "culture": 9,
    "curious": 12,
    "energy": 13,
    "law": 14,
@@ -694,7 +695,7 @@
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
-   "views": 44
+   "views": 54
   }
  },
  "drafts": {
@@ -7482,10 +7483,14 @@
   [
    1798306250,
    84
+  ],
+  [
+   1798309851,
+   84
   ]
  ],
  "metrics": {
-  "last": 1798306249.612774
+  "last": 1798309850.6961973
  },
  "posts": [
   {
@@ -8869,7 +8874,7 @@
    "date": "2026-12-25T06:15:41",
    "text": "🇺🇿 🕶 Niderlandiyada Meta aqlli ko‘zoynaklari savdosi taqiqlandi Amsterdam sudi Metaga yash",
    "v24": 9,
-   "views": 10
+   "views": 11
   },
   "145": {
    "date": "2026-12-25T07:01:00",
@@ -8924,7 +8929,7 @@
   "154": {
    "date": "2026-12-26T11:28:46",
    "text": "🇺🇿 ♟ Sindarov 2 mln dollardan oshdi: birinchi o'rin World Chess reytingida Javohir Sindaro",
-   "views": 6
+   "views": 7
   },
   "155": {
    "date": "2026-12-26T12:15:56",
@@ -8934,22 +8939,22 @@
   "156": {
    "date": "2026-12-26T13:00:51",
    "text": "🇺🇿 🗑 Toshkentda chiqindi uchun to‘lov 11 200 so‘mga oshadi 1-yanvardan Toshkentda maishiy ",
-   "views": 5
+   "views": 6
   },
   "157": {
    "date": "2026-12-26T13:45:46",
    "text": "🇺🇿 🔥 Bayramda 105 brigada isitish uchun navbatchilik qiladi Yangi yil bayramlarida isitish",
-   "views": 5
+   "views": 6
   },
   "158": {
    "date": "2026-12-26T14:31:26",
    "text": "🇺🇿 ⚽️ U-20 jahon chempionati ochilishi Toshkentda bo'lishi mumkin Ochilish marosimi O'zbek",
-   "views": 5
+   "views": 7
   },
   "159": {
    "date": "2026-12-26T15:15:55",
    "text": "🇺🇿 🏆 Farg'onadagi dars Guinness rekordlar kitobiga kirdi O'zbekiston qishloq xo'jaligi bo'",
-   "views": 5
+   "views": 6
   },
   "16": {
    "date": "2026-03-02T18:05:26",
@@ -8960,7 +8965,12 @@
   "160": {
    "date": "2026-12-26T16:50:49",
    "text": "🇺🇿 🚗 2027-yildan “prava” berilmaydi degan gap yolg‘on YHXX 1-yanvardan haydovchilik guvohn",
-   "views": 3
+   "views": 6
+  },
+  "161": {
+   "date": "2026-12-26T17:45:50",
+   "text": "🇺🇿 🎬 Marvel 2028-yilda multikoinotdan voz kechadi Kevin Faygi aytishicha, 2027-yilgi «Qaso",
+   "views": 6
   },
   "17": {
    "date": "2026-03-10T11:08:47",
@@ -13760,6 +13770,10 @@
   [
    1798306251,
    2218
+  ],
+  [
+   1798309852,
+   2234
   ]
  ],
  "views_last": {
@@ -13810,7 +13824,7 @@
   "141": 11,
   "142": 11,
   "143": 10,
-  "144": 10,
+  "144": 11,
   "145": 8,
   "146": 7,
   "147": 8,
@@ -13820,14 +13834,15 @@
   "151": 8,
   "152": 8,
   "153": 8,
-  "154": 6,
+  "154": 7,
   "155": 5,
-  "156": 5,
-  "157": 5,
-  "158": 5,
-  "159": 5,
+  "156": 6,
+  "157": 6,
+  "158": 7,
+  "159": 6,
   "16": 21,
-  "160": 3,
+  "160": 6,
+  "161": 6,
   "17": 51,
   "20": 8,
   "21": 8,
