@@ -34,20 +34,14 @@ for d in news:
         rows.append((len(body), count("x", body) - base, d, body))
 print("@@TOK статьи: знаков", sorted(r[0] for r in rows), "токенов", sorted(r[1] for r in rows), "медиана", statistics.median(r[1] for r in rows))
 rows.sort(key=lambda r: -r[0])
-pick = [rows[1], rows[len(rows) // 2]]
+llm.price, price = (lambda m, u: (print("@@USE", m, "вход", u.input_tokens, "запись", u.cache_creation_input_tokens, "чтение", u.cache_read_input_tokens, "выход", u.output_tokens), price(m, u))[1]), llm.price
 os.makedirs("preview", exist_ok=True)
 out = open("preview/cost.md", "w", encoding="utf-8")
-total = {}
-for size, _, d, body in pick:
-    out.write(f"\n\n######## {d['title']} [{d['topic']}] {size} знаков\n")
-    for name, model, effort, limit in (("сейчас", M, "medium", 6000), ("экономно", M, "low", 2800), ("Haiku", cfg["models"]["light_model"], "medium", 6000)):
-        cost = {}
-        mat = json.dumps({"title": d["title"], "source": "источник", "text": body[:limit]}, ensure_ascii=False)
-        try:
-            p = llm.ask_json(model, cfg["writer_prompt"] + pipeline.tone(cfg, d["topic"]), f"Материал:\n{mat}", pipeline.POST_SCHEMA, cost, effort=effort, max_tokens=4000)
-        except Exception as e:
-            p = {"ошибка": str(e)[:200]}
-        total["usd"] = total.get("usd", 0) + cost.get("usd", 0)
-        print("@@COST", name, d["topic"], size, cost)
-        out.write(f"\n--- {name} ${cost.get('usd')}\n" + json.dumps(p, ensure_ascii=False, indent=1))
-print("@@COST итого", total)
+from factory import images  # noqa: E402
+images.available = lambda: False
+for size, _, d, body in (rows[1], rows[len(rows) // 2], rows[-3]):
+    cost = {}
+    item = {"id": "x", "title": d["title"], "source": "источник", "link": d["link"], "summary": "", "body": body}
+    new = pipeline.write(cfg, item, 7, cost, {"skipped": 0, "images": 0}, extra=pipeline.tone(cfg, d["topic"]), topic=d["topic"])
+    print("@@COST", d["topic"], size, cost)
+    out.write(f"\n\n######## {d['title']} [{d['topic']}] {size} знаков ${cost.get('usd')}\n" + json.dumps(new, ensure_ascii=False, indent=1))

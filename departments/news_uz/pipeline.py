@@ -165,6 +165,15 @@ BASIC_FIELDS = tuple(f for f in POST_FIELDS if not f.startswith("reel_"))
 BASIC_SCHEMA = {"type": "object",   # запасная схема без полей ролика: пост важнее ролика
                 "properties": {"skip": {"type": "boolean"}, **{k: {"type": "string"} for k in BASIC_FIELDS}},
                 "required": ["skip", *BASIC_FIELDS], "additionalProperties": False}
+TEXT_FIELDS = POST_FIELDS[:6]          # это пишет writer_model
+VISUAL_FIELDS = POST_FIELDS[6:]        # это (и shots) — light_model, по готовому тексту
+TEXT_SCHEMA = {"type": "object", "properties": {"skip": {"type": "boolean"}, **{k: {"type": "string"} for k in TEXT_FIELDS}},
+               "required": ["skip", *TEXT_FIELDS], "additionalProperties": False}
+VISUAL_SCHEMA = {"type": "object", "properties": {**{k: {"type": "string"} for k in VISUAL_FIELDS},
+                                                  "shots": {"type": "array", "items": {"type": "string"}}},
+                 "required": [*VISUAL_FIELDS, "shots"], "additionalProperties": False}
+VISUAL_SYSTEM = ("Ты — художник и редактор роликов канала «UZ Life Today». Пост уже написан, придумай к нему картинку и ролик. "
+                 "Факты, цифры и названия бери только из поста и материала, ничего не добавляй.\n")
 
 
 _CYR = dict(zip("абвгдезийклмнопрстуфхъэқғҳў", ["a", "b", "v", "g", "d", "e", "z", "i", "y", "k", "l", "m", "n", "o", "p", "r", "s", "t",
@@ -269,15 +278,30 @@ def collect(cfg, state, cost, dry_run=False):
     return drafts
 
 
+def visual(cfg, post, body, cost):
+    """Картинка и ролик к готовому тексту — на дешёвой модели. Не вышло — пост идёт с простой картинкой и без ролика."""
+    try:
+        got = llm.ask_json(cfg["models"]["light_model"], (VISUAL_SYSTEM + cfg["visual_prompt"],),
+                           json.dumps({"заголовок": post["ru_title"], "пост": post["ru_text"], "материал": body[:2500]},
+                                      ensure_ascii=False),
+                           VISUAL_SCHEMA, cost, effort=cfg["models"].get("light_effort"), max_tokens=8000)
+        return got if got["image_prompt"].strip() else {}
+    except Exception as e:
+        print(f"[warn] картинка и ролик не описаны: {e}")
+        return {}
+
+
 def write(cfg, item, score, cost, stats, extra="", credit="", topic=None, model=None, effort=None):
     """Автор + художник: один материал → черновик (или None, если писать не о чем)."""
     body = item.get("body") or sources.article_text(item["link"]) or item["summary"]
     material = json.dumps({"title": item["title"], "source": item["source"],
                            "text": body}, ensure_ascii=False)
     post = None
-    for schema in (POST_SCHEMA, BASIC_SCHEMA):
+    split = not model and cfg["models"].get("light_model")  # новость: текст — сильная модель, картинка и ролик — дешёвая
+    prompt = cfg["writer_prompt"] if split else cfg["writer_prompt"] + cfg["visual_prompt"]
+    for schema in ((TEXT_SCHEMA, TEXT_SCHEMA) if split else (POST_SCHEMA, BASIC_SCHEMA)):
         try:
-            post = llm.ask_json(model or cfg["models"]["writer_model"], (cfg["writer_prompt"], extra),
+            post = llm.ask_json(model or cfg["models"]["writer_model"], (prompt, extra),
                                 f"Материал:\n{material}", schema, cost,
                                 effort=effort or cfg["models"].get("writer_effort"), max_tokens=8000 if model else 4000)
             break
@@ -289,6 +313,9 @@ def write(cfg, item, score, cost, stats, extra="", credit="", topic=None, model=
         stats["skipped"] += 1
         print(f"[info] автор пропустил (мало фактов): {item['title']}")
         return None
+    if split:
+        post.update({"image_prompt": f"Photorealistic news illustration about: {post['ru_title']}, Uzbekistan",
+                     **visual(cfg, post, body, cost)})
     post.update({k: latin(post[k]) for k in ("uz_title", "uz_text", "uz_cover")})
     draft = {"id": item["id"], "text": render(post, item, cfg, credit), "score": score,
              "link": item["link"], "title": post["ru_title"], "cover": [post["uz_cover"], post["ru_cover"]],
