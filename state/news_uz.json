@@ -1624,9 +1624,9 @@
      "voice": "Edge, 9 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6656,
+     "ig_reels_avg_watch_time": 6600,
      "likes": 2,
-     "reach": 115,
+     "reach": 116,
      "saved": 0,
      "shares": 0,
      "views": 156
@@ -3052,9 +3052,9 @@
      "voice": "Edge, 6 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5930,
+     "ig_reels_avg_watch_time": 5804,
      "likes": 1,
-     "reach": 15,
+     "reach": 16,
      "saved": 0,
      "shares": 0,
      "views": 29
@@ -5917,7 +5917,7 @@
  ],
  "goals": {
   "days_left": 93,
-  "err_now": 16,
+  "err_now": 17,
   "err_pct": 35,
   "need_per_day": 9.8,
   "new_per_day": 10,
@@ -6257,7 +6257,7 @@
   "nudge_day": "2026-12-27"
  },
  "ig": {
-  "checked": 1798391759.29235,
+  "checked": 1798396077.2198758,
   "followers": 90,
   "history": {
    "2026-12-15": 81,
@@ -7482,10 +7482,14 @@
   [
    1798391757,
    83
+  ],
+  [
+   1798396075,
+   83
   ]
  ],
  "metrics": {
-  "last": 1798391757.0358956
+  "last": 1798396074.8823144
  },
  "posts": [
   {
@@ -8994,6 +8998,7 @@
   "161": {
    "date": "2026-12-26T17:45:50",
    "text": "🇺🇿 🎬 Marvel 2028-yilda multikoinotdan voz kechadi Kevin Faygi aytishicha, 2027-yilgi «Qaso",
+   "v24": 11,
    "views": 11
   },
   "162": {
@@ -13751,6 +13756,10 @@
   ],
   [
    1798391758,
+   2270
+  ],
+  [
+   1798396076,
    2270
   ]
  ],
