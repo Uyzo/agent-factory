@@ -179,7 +179,7 @@ def check_numbers(post_text, r, extra=()):
 
 
 def recipe(cfg, state, cost):
-    from departments.news_uz import specials
+    from departments.news_uz import pipeline, specials
     with open(RECIPES, encoding="utf-8") as f:
         book = yaml.safe_load(f)
     day, shown = _today(), state.setdefault("recipes_shown", {})
@@ -213,7 +213,7 @@ def recipe(cfg, state, cost):
         else:
             continue
         source = f'\n\n🔗 <a href="{link}">Рецепт: Еда.ру</a>'
-        d = specials._draft(cfg, "Рецепт", f"🍲 {x['dish']}", re.sub(r"\n{2,}", "\n", post["uz"].strip()),
+        d = specials._draft(cfg, "Рецепт", f"🍲 {x['dish']}", pipeline.latin(re.sub(r"\n{2,}", "\n", post["uz"].strip())),
                             re.sub(r"\n{2,}", "\n", post["ru"].strip()) + source, post["image_prompt"], score=8, link=link)
         d["reel"] = specials._reel(post)
         shown[x["path"]] = st.today()
@@ -231,7 +231,7 @@ JOKE_SCHEMA = {"type": "object", "properties": {
 
 
 def humor(cfg, state, cost):
-    from departments.news_uz import specials
+    from departments.news_uz import pipeline, specials
     from factory.telegram import esc
     day, told = _today(), state.setdefault("jokes_told", [])
     facts = {"сегодня": _human(day)}
@@ -260,7 +260,7 @@ def humor(cfg, state, cost):
     told.append(j["about"][:60])
     del told[:-60]
     flat = lambda t: esc(re.sub(r"\n{2,}", "\n", t.strip()))
-    d = specials._draft(cfg, "Минутка юмора", f"😄 Минутка юмора: {j['about']}", f"🇺🇿 <b>😄 Bir daqiqa kulgi</b>\n{flat(j['uz'])}",
+    d = specials._draft(cfg, "Минутка юмора", f"😄 Минутка юмора: {j['about']}", f"🇺🇿 <b>😄 Bir daqiqa kulgi</b>\n{flat(pipeline.latin(j['uz']))}",
                         f"🇷🇺 <b>😄 Минутка юмора</b>\n{flat(j['ru'])}", res["image_prompt"], score=7,
                         cover=["Bir daqiqa kulgi", "Минутка юмора"])
     d["ru_text"] = j["ru"]

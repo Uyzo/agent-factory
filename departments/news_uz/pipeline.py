@@ -1,5 +1,6 @@
 """Отдел «Новости UZ»: сборщик → отборщик → автор → художник → черновик на одобрение."""
 import json
+import re
 import time
 
 from factory import images, llm, sources
@@ -166,6 +167,22 @@ BASIC_SCHEMA = {"type": "object",   # запасная схема без пол�
                 "required": ["skip", *BASIC_FIELDS], "additionalProperties": False}
 
 
+_CYR = dict(zip("абвгдезийклмнопрстуфхъэқғҳў", ["a", "b", "v", "g", "d", "e", "z", "i", "y", "k", "l", "m", "n", "o", "p", "r", "s", "t",
+                                               "u", "f", "x", "'", "e", "q", "g'", "h", "o'"]),
+            **{"ё": "yo", "ж": "j", "ц": "ts", "ч": "ch", "ш": "sh", "щ": "sh", "ы": "i", "ь": "", "ю": "yu", "я": "ya"})
+
+
+def latin(text):
+    """В узбекской латинице модель иногда вставляет русские буквы внутрь слова («Aytishlarича») — меняем на латинские.
+    Слова целиком на кириллице не трогаем: это названия."""
+    def word(m):
+        w = m.group(0)
+        if not re.search(r"[A-Za-z]", w):
+            return w
+        return "".join(_CYR.get(c, c) if c.islower() else _CYR.get(c.lower(), c).capitalize() for c in w)
+    return re.sub(r"[A-Za-zА-Яа-яЁёҚқҒғҲҳЎў'‘’ʻ]*[А-Яа-яЁёҚқҒғҲҳЎў][A-Za-zА-Яа-яЁёҚқҒғҲҳЎў'‘’ʻ]*", word, text)
+
+
 def render(post, item, cfg, credit=""):
     def part(flag, lang):
         return f"{flag} <b>{esc(post[f'{lang}_title'])}</b>\n{esc(post[f'{lang}_text'])}"
@@ -272,6 +289,7 @@ def write(cfg, item, score, cost, stats, extra="", credit="", topic=None):
         stats["skipped"] += 1
         print(f"[info] автор пропустил (мало фактов): {item['title']}")
         return None
+    post.update({k: latin(post[k]) for k in ("uz_title", "uz_text", "uz_cover")})
     draft = {"id": item["id"], "text": render(post, item, cfg, credit), "score": score,
              "link": item["link"], "title": post["ru_title"], "cover": [post["uz_cover"], post["ru_cover"]],
              "image_prompt": post["image_prompt"], "ru_text": post["ru_text"],  # — для Reels

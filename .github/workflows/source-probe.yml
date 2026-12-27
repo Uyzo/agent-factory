@@ -3,9 +3,6 @@ name: source-probe
 # Проверка источников с сервера фабрики. Ничего не публикует, секретов не использует.
 on:
   workflow_dispatch:
-  push:
-    branches: [daily-rubrics]
-    paths: ["tools/source_probe.py"]
 
 permissions:
   contents: read

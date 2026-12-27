@@ -3,9 +3,6 @@ name: daily-preview
 # Примеры лёгких рубрик (праздник дня, рецепт, юмор). Ничего не публикует: тексты и картинки кладёт в ветку preview-reels.
 on:
   workflow_dispatch:
-  push:
-    branches: [daily-rubrics]
-    paths: ["departments/news_uz/daily.py", "departments/news_uz/recipes.yaml", "tools/daily_preview.py"]
 
 permissions:
   contents: write

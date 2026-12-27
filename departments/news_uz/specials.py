@@ -269,9 +269,14 @@ def due(cfg, state, cost, forced=()):
             done[name] = today
             try:
                 d = fn(cfg, state, cost)
+                state.get("specials_failed", {}).pop(name, None)
             except Exception as e:
                 print(f"[warn] рубрика {name}: {e}")
-                d = None
+                d, failed = None, state.setdefault("specials_failed", {})
+                n = failed.get(name, [today, 0])
+                failed[name] = [today, n[1] + 1 if n[0] == today else 1]
+                if failed[name][1] < 3 and name not in forced:  # сбой сети или ИИ: ещё две попытки в следующие запуски
+                    done.pop(name)
             if d:
                 st.event(state, "writer", f"рубрика «{d['rubric']}» готова")
                 out.append(d)
