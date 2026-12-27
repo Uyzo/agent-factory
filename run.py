@@ -676,7 +676,8 @@ def run_agents(dept, cfg, s):
     g = cfg.get("growth", {})
     if g.get("enabled"):
         due = time.time() - s.setdefault("growth", {}).get("last_run", 0) >= g.get("every_days", 7) * 86400
-        if "growth" in FORCED or due:
+        waiting = sum(c.get("status") == "new" for c in s["growth"].get("contacts", {}).values())
+        if "growth" in FORCED or (due and waiting < g.get("max_unsent", 5)):
             jobs.append(("growth", lambda: run_growth(dept, cfg, s, cost, FORCED.get("growth") or g.get("per_week", 10))))
     if g.get("enabled") and ("tasks" in FORCED or (
             st.local_hour() >= g.get("nudge_hour", 11) and s["growth"].get("nudge_day") != st.today())):
