@@ -35,7 +35,8 @@ def choose(cfg, s, draft, now=None):
     """→ "live" | "still" | None (ролик вне теста: рано, набрали, тема не подходит)."""
     c, n = _cfg(cfg), c_n(s)
     per = c.get("per_arm", 15)
-    if not started(cfg, now) or min(n.values()) >= per or draft.get("topic") in c.get("block_topics", []):
+    if not started(cfg, now) or min(n.values()) >= per or draft.get("topic") in c.get("block_topics", []) \
+            or draft.get("rubric") in c.get("block_rubrics", []):
         return None
     if igselect.classify(cfg, draft)[0] == "block":
         return None

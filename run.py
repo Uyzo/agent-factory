@@ -49,6 +49,7 @@ HELP = ("🏭 <b>Фабрика агентов</b>\n"
         "/report — недельный отчёт аналитика, /day — итог дня сейчас\n"
         "/rubric — пост рубрики (например, «Авиация») прямо сейчас\n"
         "/morning, /evening, /weekend, /deals — утренняя сводка, дайджест дня, «Выходные», «Скидки недели» сейчас\n"
+        "/holiday, /recipe, /humor — праздник дня, рецепт, минутка юмора сейчас\n"
         "/welcome — приветственный пост (после публикации закрепится)\n"
         "/reel — пробный ролик для Instagram из последнего поста (только посмотреть)\n"
         "/tasks — задачи по росту с дедлайнами (сами приходят каждый день в 11:00)\n"
@@ -338,7 +339,7 @@ def community_tip(cfg, s, draft, msg_id):
     """Полезный пост (отключения, цены, дороги…) — просим переслать его в районные чаты, со сроком."""
     c = cfg.get("community", {})
     text = f"{draft.get('title', '')} {draft.get('text', '')}".lower()
-    if not (c.get("enabled") and msg_id and not draft.get("pin")) or draft.get("rubric") in ("Вечер", "Приветствие"):
+    if not (c.get("enabled") and msg_id and not draft.get("pin")) or draft.get("rubric") in ("Вечер", "Приветствие", "Минутка юмора", "Рецепт", "Праздник дня"):
         return
     if draft.get("score", 0) < c.get("min_score", 8) and not any(k in text for k in c.get("keywords", [])):
         return
@@ -586,7 +587,7 @@ def handle_update(upd, bot, states, cfgs):
         n = re.search(r"\d+", text)
         FORCED["growth"] = max(1, min(20, int(n.group()) if n else cfgs[dept]["growth"].get("per_request", 5)))
         tg.send(here, f"🌱 Ищу {FORCED['growth']} каналов для взаимопиара — пришлю через 2–5 минут.")
-    elif cmd in ("/morning", "/evening", "/weekend", "/deals", "/welcome"):
+    elif cmd in ("/morning", "/evening", "/weekend", "/deals", "/welcome", "/holiday", "/recipe", "/humor"):
         FORCED.setdefault("specials", []).append(cmd[1:])
         tg.send(here, "🗂 Готовлю — черновик придёт через 1–3 минуты.")
     elif cmd == "/rubric":

@@ -1,0 +1,37 @@
+name: daily-preview
+
+# Примеры лёгких рубрик (праздник дня, рецепт, юмор). Ничего не публикует: тексты и картинки кладёт в ветку preview-reels.
+on:
+  workflow_dispatch:
+  push:
+    branches: [daily-rubrics]
+    paths: ["departments/news_uz/daily.py", "departments/news_uz/recipes.yaml", "tools/daily_preview.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-preview
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python tools/daily_preview.py
+      - run: |
+          git config user.name "agent-factory-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan preview-reels && git rm -rfq --cached .
+          git add -f preview && git commit -qm "Примеры рубрик" && git push -f origin preview-reels
