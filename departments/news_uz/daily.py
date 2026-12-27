@@ -204,9 +204,9 @@ def recipe(cfg, state, cost):
             "Каждая часть до 750 знаков. Количество, температуру и время бери точно как в данных, числами; ничего не добавляй "
             "и не пересчитывай, единицы не меняй. ½ и ¼ пиши этими знаками. Не обещай пользу для здоровья. "
             "image_prompt: готовое блюдо крупно на столе, домашняя кухня, естественный свет.")
-        for model in (None, None, cfg["models"]["writer_model"]):  # две попытки дешёвой моделью, третья — автором новостей
+        for _ in range(2):
             post = specials._write(cfg, cost, task, f"Сегодня {_human(day)}. Рецепт:\n{json.dumps(r, ensure_ascii=False)}",
-                                   reel=True, model=model)
+                                   reel=True, model=cfg["models"]["writer_model"])
             bad = {k: check_numbers(post[k], r, (str(day.day), str(day.year), str(day.year + 1))) for k in ("ru", "uz")}
             if not any(bad.values()):
                 break

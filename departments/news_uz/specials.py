@@ -65,8 +65,7 @@ def _write(cfg, cost, task, facts, reel=False, model=None):
                 "Разметка — Telegram HTML: только <b>, <i>, <a href=...>. Поля uz (латиница) и ru — готовые части поста, "
                 "каждая начинается с флага (🇺🇿 / 🇷🇺) и жирного заголовка. image_prompt — бриф художнику на английском, "
                 "без текста и букв.\n\n" + task + (REEL_TASK if reel else ""))
-    model = model or light(cfg)
-    effort = cfg["models"].get("light_effort" if model == light(cfg) else "writer_effort")
+    effort, model = cfg["models"].get("writer_effort" if model else "light_effort"), model or light(cfg)
     post = llm.ask_json(model, system, facts, REEL_SCHEMA if reel else POST_SCHEMA, cost, effort=effort)
     post["uz"] = latin(post["uz"])
     return post

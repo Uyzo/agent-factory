@@ -67,10 +67,11 @@ models:
   scorer_model: claude-haiku-5-5
   writer_model: claude-sonnet-5-5   # Sonnet пишет живее; один пост ≈ 1 цент
   writer_effort: medium
-  # Сводки, «Выходные», «Скидки», праздник дня, рецепт и юмор (с 27.12.2026): токены в 20 раз дешевле. Новости, «Регионы»,
-  # «Новое место», «Что изменится» и другие рубрики из новостей пишет writer_model. Вернуть: light_model: claude-sonnet-5-5
+  # Сводки, «Выходные», «Скидки», праздник дня и юмор (с 27.12.2026): токены в 20 раз дешевле. Новости, «Регионы»,
+  # «Новое место», «Что изменится» и рецепты пишет writer_model: в рецептах дешёвая модель путала узбекские кухонные слова.
+  # Вернуть всё как было: light_model: claude-sonnet-5-5
   light_model: claude-haiku-5-5
-  light_effort: high
+  light_effort: medium
 
 sources:
   - {name: "Kun.uz",      url: "https://kun.uz/ru/news/rss"}

@@ -279,7 +279,7 @@ def write(cfg, item, score, cost, stats, extra="", credit="", topic=None, model=
         try:
             post = llm.ask_json(model or cfg["models"]["writer_model"], (cfg["writer_prompt"], extra),
                                 f"Материал:\n{material}", schema, cost,
-                                effort=effort or cfg["models"].get("writer_effort"), max_tokens=4000)
+                                effort=effort or cfg["models"].get("writer_effort"), max_tokens=8000 if model else 4000)
             break
         except Exception as e:
             print(f"[warn] автор не справился с {item['link']}: {e}")
