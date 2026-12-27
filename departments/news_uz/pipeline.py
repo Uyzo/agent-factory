@@ -269,7 +269,7 @@ def collect(cfg, state, cost, dry_run=False):
     return drafts
 
 
-def write(cfg, item, score, cost, stats, extra="", credit="", topic=None):
+def write(cfg, item, score, cost, stats, extra="", credit="", topic=None, model=None, effort=None):
     """Автор + художник: один материал → черновик (или None, если писать не о чем)."""
     body = item.get("body") or sources.article_text(item["link"]) or item["summary"]
     material = json.dumps({"title": item["title"], "source": item["source"],
@@ -277,9 +277,9 @@ def write(cfg, item, score, cost, stats, extra="", credit="", topic=None):
     post = None
     for schema in (POST_SCHEMA, BASIC_SCHEMA):
         try:
-            post = llm.ask_json(cfg["models"]["writer_model"], cfg["writer_prompt"] + extra,
+            post = llm.ask_json(model or cfg["models"]["writer_model"], (cfg["writer_prompt"], extra),
                                 f"Материал:\n{material}", schema, cost,
-                                effort=cfg["models"].get("writer_effort"))
+                                effort=effort or cfg["models"].get("writer_effort"), max_tokens=4000)
             break
         except Exception as e:
             print(f"[warn] автор не справился с {item['link']}: {e}")

@@ -11,6 +11,7 @@ import requests
 from bs4 import BeautifulSoup
 
 from departments.news_uz import daily
+from departments.news_uz.pipeline import latin
 from factory import images, llm, sources
 from factory import state as st
 from factory.telegram import esc
@@ -51,14 +52,24 @@ def _draft(cfg, name, title, text_uz, text_ru, image_prompt, score=8, link="#", 
     return d
 
 
-def _write(cfg, cost, task, facts, reel=False):
-    """Haiku пишет пост на двух языках по готовым фактам (HTML: только <b>, <i>, <a>)."""
+def light(cfg):
+    """Модель для сводок, подборок и лёгких рубрик: в 20 раз дешевле автора новостей (config → models.light_model)."""
+    m = cfg["models"]
+    return m.get("light_model") or m["writer_model"]
+
+
+def _write(cfg, cost, task, facts, reel=False, model=None):
+    """Пост на двух языках по готовым фактам (HTML: только <b>, <i>, <a>)."""
     system = (cfg["writer_prompt"].split("Правила:")[0]
               + "Пиши коротко и тепло, как сосед-ташкентец. Только факты из присланных данных, ничего не выдумывай. "
                 "Разметка — Telegram HTML: только <b>, <i>, <a href=...>. Поля uz (латиница) и ru — готовые части поста, "
                 "каждая начинается с флага (🇺🇿 / 🇷🇺) и жирного заголовка. image_prompt — бриф художнику на английском, "
                 "без текста и букв.\n\n" + task + (REEL_TASK if reel else ""))
-    return llm.ask_json(cfg["models"]["writer_model"], system, facts, REEL_SCHEMA if reel else POST_SCHEMA, cost)
+    model = model or light(cfg)
+    effort = cfg["models"].get("light_effort" if model == light(cfg) else "writer_effort")
+    post = llm.ask_json(model, system, facts, REEL_SCHEMA if reel else POST_SCHEMA, cost, effort=effort)
+    post["uz"] = latin(post["uz"])
+    return post
 
 
 # ---------- ☀️ Утренняя сводка ----------
@@ -125,7 +136,7 @@ def evening(cfg, state, cost):
 # ---------- 🎉 Выходные: куда сходить и скидки ----------
 
 def weekend(cfg, state, cost):
-    found = llm.research(cfg["models"]["writer_model"],
+    found = llm.research(light(cfg),
         "Ты — редактор городского канала Ташкента. Найди в интернете актуальные на ближайшие выходные: "
         "события и места (концерты, выставки, фестивали, ярмарки, новые заведения) и скидки/акции в Ташкенте. "
         "Только то, что проходит именно в эти даты и с проверяемым источником. Верни 4–6 пунктов: что, где, когда, "

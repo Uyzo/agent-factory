@@ -12,6 +12,22 @@ PRICES = {
 # Модели, для которых включаем серверный фолбэк при отказе
 FALLBACK_MODELS = {"claude-opus-5-5", "claude-sonnet-5-5"}
 
+# Длинный запрос (веб-поиск) у Haiku 5.5 дороже: свыше 100 тыс. токенов
+LONG_PRICES = {"claude-haiku-5-5": (100_000, 0.50, 2.50)}
+
+
+def price(model, usage):
+    """Стоимость ответа в $: обычный вход, запись в кэш (×1.25), чтение из кэша (×0.05 у Sonnet 5.5, ×0.1 у остальных), выход."""
+    pin, pout = PRICES.get(model, (0, 0))
+    write = getattr(usage, "cache_creation_input_tokens", 0) or 0
+    read = getattr(usage, "cache_read_input_tokens", 0) or 0
+    limit = LONG_PRICES.get(model)
+    if limit and usage.input_tokens + write + read > limit[0]:
+        _, pin, pout = limit
+    rate = 0.05 if model in ("claude-sonnet-5-5", "claude-opus-5-5") else 0.1
+    return (usage.input_tokens * pin + write * pin * 1.25 + read * pin * rate + usage.output_tokens * pout) / 1_000_000
+
+
 _client = None
 
 
@@ -23,7 +39,12 @@ def client():
 
 
 def ask_json(model, system, user, schema, cost, effort=None, max_tokens=8000):
-    """Запрос к Claude с ответом строго по JSON-схеме. cost — dict, куда копим расходы."""
+    """Запрос к Claude с ответом строго по JSON-схеме. cost — dict, куда копим расходы.
+    system — строка или [общая часть, добавка]: общая часть кэшируется на 5 минут, следующий пост в том же запуске
+    читает её почти бесплатно. Для модели текст тот же самый."""
+    if isinstance(system, (list, tuple)):
+        system = [{"type": "text", "text": system[0], "cache_control": {"type": "ephemeral"}},
+                  *({"type": "text", "text": x} for x in system[1:] if x.strip())]
     kwargs = dict(
         model=model,
         max_tokens=max_tokens,
@@ -40,8 +61,7 @@ def ask_json(model, system, user, schema, cost, effort=None, max_tokens=8000):
     else:
         resp = client().messages.create(**kwargs)
 
-    pin, pout = PRICES.get(model, (0, 0))
-    usd = (resp.usage.input_tokens * pin + resp.usage.output_tokens * pout) / 1_000_000
+    usd = price(model, resp.usage)
     cost["usd"] = round(cost.get("usd", 0) + usd, 6)
     cost["calls"] = cost.get("calls", 0) + 1
 
@@ -69,10 +89,8 @@ def research(model, system, user, cost, max_searches=5, max_tokens=8000):
                 raise
             tools[0]["type"] = "web_search_20250305"  # модель без новой версии поиска
             continue
-        pin, pout = PRICES.get(model, (0, 0))
         searches = getattr(getattr(resp.usage, "server_tool_use", None), "web_search_requests", 0) or 0
-        usd = (resp.usage.input_tokens * pin + resp.usage.output_tokens * pout) / 1_000_000 \
-            + searches * WEB_SEARCH_USD
+        usd = price(model, resp.usage) + searches * WEB_SEARCH_USD
         cost["usd"] = round(cost.get("usd", 0) + usd, 6)
         cost["calls"] = cost.get("calls", 0) + 1
         if resp.stop_reason == "refusal":

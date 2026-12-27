@@ -69,7 +69,7 @@ def parse_holidays(html, base):
 
 
 def holiday(cfg, state, cost):
-    from departments.news_uz import pipeline
+    from departments.news_uz import pipeline, specials
     day = _today()
     url = CALEND.format(day.isoformat())
     r = requests.get(url, headers=sources.UA, timeout=20)
@@ -94,7 +94,8 @@ def holiday(cfg, state, cost):
         if len(body) < 200:
             continue
         d = pipeline.write(cfg, {"id": f"holiday-{day}", "title": f"{x['title']} — {_human(day)}", "source": "Calend.ru",
-                                 "summary": x["descr"], "link": x["link"], "body": body}, 8, cost, stats, extra=(
+                                 "summary": x["descr"], "link": x["link"], "body": body}, 8, cost, stats,
+                           model=specials.light(cfg), effort=cfg["models"].get("light_effort"), extra=(
             f"\n\nЭто пост рубрики «Праздник дня». Сегодня {_human(day)}. В заголовке — «Сегодня …» и название праздника. "
             "В тексте один самый любопытный факт из материала и тёплая шутка или вопрос к читателю. Если праздник "
             "неофициальный или отмечается не везде, не выдавай его за государственный. Не пиши, что его отмечают в "
@@ -203,8 +204,9 @@ def recipe(cfg, state, cost):
             "Каждая часть до 750 знаков. Количество, температуру и время бери точно как в данных, числами; ничего не добавляй "
             "и не пересчитывай, единицы не меняй. ½ и ¼ пиши этими знаками. Не обещай пользу для здоровья. "
             "image_prompt: готовое блюдо крупно на столе, домашняя кухня, естественный свет.")
-        for attempt in range(2):
-            post = specials._write(cfg, cost, task, f"Сегодня {_human(day)}. Рецепт:\n{json.dumps(r, ensure_ascii=False)}", reel=True)
+        for model in (None, None, cfg["models"]["writer_model"]):  # две попытки дешёвой моделью, третья — автором новостей
+            post = specials._write(cfg, cost, task, f"Сегодня {_human(day)}. Рецепт:\n{json.dumps(r, ensure_ascii=False)}",
+                                   reel=True, model=model)
             bad = {k: check_numbers(post[k], r, (str(day.day), str(day.year), str(day.year + 1))) for k in ("ru", "uz")}
             if not any(bad.values()):
                 break
@@ -242,7 +244,7 @@ def humor(cfg, state, cost):
         facts["погода в Ташкенте"] = specials._weather()["погода"]
     except Exception as e:
         print(f"[warn] юмор: погода: {e}")
-    res = llm.ask_json(cfg["models"]["writer_model"],
+    res = llm.ask_json(specials.light(cfg),
         "Ты пишешь рубрику «Минутка юмора» для канала о жизни Узбекистана. Придумай 5 РАЗНЫХ коротких шуток (2–4 строки, до "
         "220 знаков): сценка, диалог или наблюдение из обычной жизни здесь: махалля, маршрутка и такси, тёща и свекровь без злобы, "
         "базар и торг, чай, плов, ремонт, соседи, семейный чат, дети и школа, погода, сборы к празднику. Неожиданный, но понятный "
@@ -253,7 +255,7 @@ def humor(cfg, state, cost):
         "не переводится, выбери другую шутку. about — тема в 2–4 словах. best — номер (с 0) самой смешной и понятной всем. "
         "image_prompt — сцена лучшей шутки на английском, 1–2 предложения, современная обычная жизнь, без текста и букв.",
         f"{json.dumps(facts, ensure_ascii=False)}\nНедавние темы, не повторяй: {'; '.join(told[-30:]) or 'нет'}",
-        JOKE_SCHEMA, cost, effort=cfg["models"].get("writer_effort"))
+        JOKE_SCHEMA, cost, effort=cfg["models"].get("light_effort"))
     if not res["jokes"]:
         return None
     j = res["jokes"][res["best"] if 0 <= res["best"] < len(res["jokes"]) else 0]
