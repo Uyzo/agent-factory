@@ -9,8 +9,8 @@ on:
         type: boolean
         default: false
   push:
-    branches: [reels-retention-places]
-    paths: ["factory/reels4.py", "tools/reel_preview.py"]
+    branches: [live-start]
+    paths: ["factory/alive.py", "factory/reels4.py", "tools/reel_preview.py"]
 
 permissions:
   contents: write      # только чтобы положить пробные ролики в отдельную ветку preview-reels
@@ -29,6 +29,10 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+      - uses: actions/cache@v4      # модель глубины для живого начала (27 МБ)
+        with:
+          path: ~/.cache/agent-factory
+          key: agent-factory-models-v1
       - run: pip install -r requirements.txt
       - run: sudo apt-get install -y -qq ffmpeg
       - name: Reel preview

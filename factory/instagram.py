@@ -22,7 +22,7 @@ import time
 
 import requests
 
-from factory import hosting
+from factory import hosting, livetest
 from factory import state as st
 
 TOKEN = os.environ.get("INSTAGRAM_TOKEN", "")
@@ -200,8 +200,10 @@ def build_reel(cfg, s, draft, photo, variant=None):
     if draft.get("image_prompt") and cfg["instagram"].get("reel_style") == "v4" and not variant:
         try:  # v4: смена кадра каждые ~2 с, короткий голос, заголовок без обрезки
             from factory import reels4
-            video = reels4.make(draft["image_prompt"], **reel4_args(cfg, draft))
+            arm = livetest.choose(cfg, s, draft)          # тест живого начала: "live", "still" или None
+            video = reels4.make(draft["image_prompt"], **reel4_args(cfg, draft), live=arm == "live")
             kind_v, made = "v4", dict(reels4.LAST)
+            made["arm"] = livetest.result(arm, made)
             cover_ms = made.get("cover_ms")
         except Exception as e:
             st.event(s, "publisher", f"ролик v4 не собрался, делаю v3: {str(e)[:160]}")
@@ -260,7 +262,8 @@ def publish(cfg, s, draft, photo):
     if kind != "photo":
         draft["ig"]["video_url"] = url
         if made:
-            draft["ig"]["made"] = {k: made.get(k) for k in ("voice", "music", "shots", "said", "seconds", "cuts") if made.get(k)}
+            draft["ig"]["made"] = {k: made.get(k) for k in ("voice", "music", "shots", "said", "seconds", "cuts", "live", "arm") if made.get(k)}
+        livetest.count(cfg, s, made.get("arm"))
         plan_trials(cfg, s, draft, ["cover"], gap_min=(ig_cfg.get("trials") or {}).get("copy_gap_minutes", 20))
     ig = s.setdefault("ig", {})
     ig["posts"] = ig.get("posts", 0) + 1
@@ -408,3 +411,4 @@ def track(cfg, s):
         for m in [d.get("ig") or {}] + (d.get("ig_trials") or []):
             if m.get("id") and time.time() - m.get("ts", 0) <= 7 * 86400:
                 _insights(m)
+    livetest.log(s)

@@ -27,6 +27,7 @@ HOOK_SEC = 3.0          # сколько держим крупный загол�
 VOICE_DELAY = 0.12
 TAIL = 1.3              # хвост после голоса — призыв
 MAX_SHOTS = 4
+LIVE_SHOTS = 2          # живое начало: сколько первых планов с движением камеры (1,7 + 1,9 с)
 STYLE = ("Realistic documentary news photograph, Uzbekistan in the 2020s, ordinary people in modern everyday clothes, "
          "natural light, sharp focus. Vertical frame. No text, no letters, no logos, no floating objects, no trophies")
 ANGLES = ("wide establishing shot", "close-up of the main object", "people reacting, medium shot",
@@ -146,20 +147,46 @@ def _shots(prompts):
     return out
 
 
-def _render(shots, segs, ov, total, audio_in, audio_f, out, tmp):
-    inputs, vf = [], ""
+def _live(shots, segs, tmp, prompts):
+    """Первые LIVE_SHOTS плана с движением камеры вглубь (factory/alive.py) → {номер плана: файл}.
+    Не вышло — пустой словарь, ролик соберётся обычным."""
+    from factory import alive
+    t0, out = time.time(), {}
+    try:
+        for k, (i, _, dur) in enumerate(segs[:LIVE_SHOTS]):
+            if time.time() - t0 > 100:
+                raise RuntimeError("слишком долго")
+            text = prompts[i].lower().replace(STYLE.lower(), "") if i < len(prompts) else ""
+            snow = any(w in text for w in ("snowy", "snowfall", "falling snow")) and not any(
+                w in text for w in ("inside", "indoor", "kitchen", "cafe", "room", "hall"))
+            out[k] = alive.clip(shots[i], os.path.join(tmp, f"live{k}.mp4"), round(dur * FPS) / FPS, FPS, W, H,
+                                move=k % 2, snow=snow)
+        LAST["live"] = f"{len(out)} плана, {time.time() - t0:.0f} с"
+        return out
+    except Exception as e:
+        print(f"[warn] живое начало не получилось, делаю обычное: {e}")
+        LAST["live"] = f"нет — {str(e)[:160]}"
+        return {}
+
+
+def _render(shots, segs, ov, total, audio_in, audio_f, out, tmp, live=None):
+    inputs, vf, live = [], "", live or {}
     for k, im in enumerate(shots):
         p = os.path.join(tmp, f"s{k}.jpg")
         im.convert("RGB").save(p, quality=94)
     for k, (i, close, dur) in enumerate(segs):
         n = max(1, round(dur * FPS))
+        if k in live:
+            inputs += ["-i", live[k]]
+            vf += f"[{k}:v]trim=end_frame={n},setpts=PTS-STARTPTS,setsar=1,format=yuv420p[v{k}];"
+            continue
         inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{n / FPS:.4f}", "-i", os.path.join(tmp, f"s{i}.jpg")]
         z0, z1 = (1.42, 1.32) if close else (1.0, 1.10)          # крупный план отъезжает, общий наезжает
         px = (0.5, 0.35, 0.65, 0.5)[i % 4] if close else 0.5
         z = f"{z0}+({z1 - z0:.3f})*on/{n}"
         vf += (f"[{k}:v]scale=2160:3840:force_original_aspect_ratio=increase:flags=lanczos,crop=2160:3840,"
                f"zoompan=z='{z}':x='(iw-iw/zoom)*{px}':y='(ih-ih/zoom)*0.45':d=1:s={W}x{H}:fps={FPS},"
-               f"trim=end_frame={n},setpts=PTS-STARTPTS,setsar=1[v{k}];")
+               f"trim=end_frame={n},setpts=PTS-STARTPTS,setsar=1,format=yuv420p[v{k}];")
     m = len(segs)
     vf += "".join(f"[v{k}]" for k in range(m)) + f"concat=n={m}:v=1:a=0[bg];[bg][{m}:v]overlay=0:0:shortest=1,format=yuv420p[v];"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", *inputs, "-framerate", str(FPS), "-i", os.path.join(ov, "%04d.png"),
@@ -172,14 +199,15 @@ def _render(shots, segs, ov, total, audio_in, audio_f, out, tmp):
 
 
 def make(prompt, hook, text, shots=None, tag="НОВОСТИ УЗБЕКИСТАНА", cta="", voice="", pronounce=None, stress=False,
-         rate="+8%", pictures=None):
+         rate="+8%", pictures=None, live=False):
     """→ mp4 (bytes). text читает диктор; вопрос в конце text не озвучивается, а показывается на экране.
     pictures — готовые кадры (для проверки без ИИ-художника)."""
     LAST.clear()
     reels.LAST.clear()
     reels.RATE, reels.QUESTION_MODE = rate, "text"
     reels.need_ffmpeg()
-    pics = pictures or _shots(shot_prompts(prompt, shots))
+    prompts = shot_prompts(prompt, shots)
+    pics = pictures or _shots(prompts)
     LAST["shots"] = f"{len(pics)} ИИ-кадра"
     probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
     hook_fit = fit(probe, reels.clean(hook).upper(), W - 200, 4, (112, 104, 96, 88, 80, 72, 64, 56, 48))
@@ -219,6 +247,6 @@ def make(prompt, hook, text, shots=None, tag="НОВОСТИ УЗБЕКИСТА�
         else:
             af = f"[{{A}}:a]lowpass=f=6000,volume=0.6,afade=out:st={total - 1:.2f}:d=1," + end
         out = os.path.join(tmp, "out.mp4")
-        _render(pics, segs, ov, total, audio, af, out, tmp)
+        _render(pics, segs, ov, total, audio, af, out, tmp, _live(pics, segs, tmp, prompts) if live else None)
         with open(out, "rb") as f:
             return f.read()
