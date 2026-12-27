@@ -700,7 +700,9 @@
   "2026-12-27": {
    "drafts": 2,
    "expired": 4,
+   "ig_posts": 1,
    "members": 84,
+   "published": 1,
    "rejected": 1,
    "views": 11
   }
@@ -3000,17 +3002,39 @@
    "topic": "travel"
   },
   "c449715a2013": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 587,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 590,
+   "channel_msg_id": 162,
    "cover": [
     "MILLIY BOG'DA QISHKI BAYRAM",
     "ЗИМНЕЕ ВЕСЬЕЛЬЕ В МИЛЛИЙ БОГ"
    ],
    "created": 1798341411.5258853,
    "id": "c449715a2013",
+   "ig": {
+    "id": "18363493147173870",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhcjrrGhG_U/",
+    "made": {
+     "cuts": 4,
+     "music": "свой фоновый бит",
+     "said": "С двадцать пятого декабря по третье января в парке Миллий бог ждут мастер-классы, фотозона и игры",
+     "seconds": 7.16,
+     "shots": "4 ИИ-кадра",
+     "voice": "Edge, 6 с"
+    },
+    "ts": 1798362103.7863357,
+    "video_url": "https://uyzo.github.io/agent-factory/img/237e12b77c3a02ee.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798361930,
+    "why": "рубрика «Новое место»"
+   },
    "image_prompt": "A group of young friends in modern winter jackets taking a festive photo in front of a colorful New Year photo zone with glowing garlands and art objects in a snowy Tashkent park. Close-up on the smiling friends in the upper two thirds of the frame, soft evening light with warm string lights, cozy winter atmosphere. No text, no letters, no logos.",
    "link": "https://www.afisha.uz/ru/gorod/2026/12/25/lipton",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAktrMIMk3eyHW9xH-Q5dcXDcW3NEtgAC9ydrG4tAgUkpSz0SnGEnqAEAAwIAA3kAAz0E",
+   "published": 1798361929.9069946,
    "reel": {
     "hook": "Миллий бог: 10 дней зимнего веселья",
     "shots": [
@@ -3024,7 +3048,7 @@
    "ru_text": "С 25 декабря по 3 января в ташкентском парке «Миллий бог» работает зимняя площадка Lipton: мастерская шопперов, фотозона и игры. Пойдёте с друзьями?",
    "rubric": "Новое место",
    "score": 6,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>❄️ Milliy bog'da 10 kunlik qishki bayram</b>\n25-dekabrdan 3-yanvargacha Toshkentdagi Milliy bog'da Lipton'ning qishki maydoni ishlaydi: shopper bezash ustaxonasi, fotozona va o'yin-kulgi bor. Borasizmi?\n\n🇷🇺 <b>❄️ В «Миллий бог» 10 дней зимнего веселья</b>\nС 25 декабря по 3 января в ташкентском парке «Миллий бог» работает зимняя площадка Lipton: мастерская шопперов, фотозона и игры. Пойдёте с друзьями?\n\n🔗 <a href=\"https://www.afisha.uz/ru/gorod/2026/12/25/lipton\">Afisha.uz</a>\n📲 @uz_life_today",
    "title": "❄️ В «Миллий бог» 10 дней зимнего веселья",
    "topic": null
@@ -4415,16 +4439,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 📅 В 2027 году девять праздничных выходных",
-   "ts": 1798115454
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 18",
-   "ts": 1798115465
-  },
   {
    "agent": "scorer",
    "text": "оценил 18, отобрал с учётом микса тем: 0",
@@ -5914,6 +5928,16 @@
    "agent": "writer",
    "text": "написал постов: 0, пропустил пустых: 1",
    "ts": 1798358893
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ❄️ В «Миллий бог» 10 дней зимнего веселья",
+   "ts": 1798361930
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): ❄️ В «Миллий бог» 10 дней зимнего веселья",
+   "ts": 1798362104
   }
  ],
  "goals": {
@@ -6276,7 +6300,7 @@
    "2026-12-27": 90
   },
   "media": 55,
-  "posts": 54,
+  "posts": 55,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -8544,6 +8568,15 @@
    "title": "🎬 Marvel закроет мультивселенную к 2028 году",
    "topic": "culture",
    "ts": 1798307151.1291418
+  },
+  {
+   "id": "c449715a2013",
+   "msg_id": 162,
+   "rubric": "Новое место",
+   "score": 6,
+   "title": "❄️ В «Миллий бог» 10 дней зимнего веселья",
+   "topic": null,
+   "ts": 1798361929.9069974
   }
  ],
  "posts_stats": {
