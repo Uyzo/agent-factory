@@ -534,8 +534,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 463,
-   "usd": 2.911656
+   "calls": 464,
+   "usd": 2.91231
   }
  },
  "daily": {
@@ -726,12 +726,12 @@
      "voice": "Edge, 19 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2996,
+     "ig_reels_avg_watch_time": 2955,
      "likes": 2,
-     "reach": 41,
+     "reach": 42,
      "saved": 0,
      "shares": 0,
-     "views": 50
+     "views": 51
     },
     "ts": 1798021166.3059797,
     "video_url": "https://uyzo.github.io/agent-factory/img/b61b9667028c2181.mp4"
@@ -793,12 +793,12 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4845,
+     "ig_reels_avg_watch_time": 4808,
      "likes": 0,
-     "reach": 98,
+     "reach": 99,
      "saved": 0,
      "shares": 1,
-     "views": 123
+     "views": 124
     },
     "ts": 1798015804.2138834,
     "video_url": "https://uyzo.github.io/agent-factory/img/571513a5063f270a.mp4"
@@ -924,12 +924,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5719,
+     "ig_reels_avg_watch_time": 5679,
      "likes": 1,
-     "reach": 107,
+     "reach": 108,
      "saved": 0,
      "shares": 0,
-     "views": 137
+     "views": 138
     },
     "ts": 1798274928.4107392,
     "video_url": "https://uyzo.github.io/agent-factory/img/c9d09ce5054fa27f.mp4"
@@ -1018,12 +1018,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4267,
+     "ig_reels_avg_watch_time": 4201,
      "likes": 0,
-     "reach": 42,
+     "reach": 43,
      "saved": 0,
      "shares": 0,
-     "views": 58
+     "views": 59
     },
     "ts": 1798207621.846243,
     "video_url": "https://uyzo.github.io/agent-factory/img/b6c94e23731538b4.mp4"
@@ -1065,12 +1065,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4180,
+     "ig_reels_avg_watch_time": 4164,
      "likes": 1,
-     "reach": 106,
+     "reach": 107,
      "saved": 0,
      "shares": 0,
-     "views": 131
+     "views": 132
     },
     "ts": 1797827929.8021176,
     "video_url": "https://uyzo.github.io/agent-factory/img/c8e3d9d3257b2232.mp4"
@@ -1133,12 +1133,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4532,
+     "ig_reels_avg_watch_time": 4508,
      "likes": 2,
-     "reach": 114,
+     "reach": 115,
      "saved": 0,
      "shares": 0,
-     "views": 137
+     "views": 138
     },
     "ts": 1798007665.833312,
     "video_url": "https://uyzo.github.io/agent-factory/img/e12953be91333ed5.mp4"
@@ -1307,12 +1307,12 @@
      "voice": "Google, 17 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5105,
+     "ig_reels_avg_watch_time": 5071,
      "likes": 3,
-     "reach": 105,
+     "reach": 106,
      "saved": 0,
      "shares": 0,
-     "views": 139
+     "views": 140
     },
     "ts": 1798103986.6268556,
     "video_url": "https://uyzo.github.io/agent-factory/img/b4a60780f652e7c9.mp4"
@@ -1418,12 +1418,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4884,
+     "ig_reels_avg_watch_time": 4847,
      "likes": 1,
-     "reach": 103,
+     "reach": 104,
      "saved": 0,
      "shares": 0,
-     "views": 132
+     "views": 133
     },
     "ts": 1797755117.8985422,
     "video_url": "https://uyzo.github.io/agent-factory/img/353c85cfe41af9b7.mp4"
@@ -1459,12 +1459,12 @@
      "voice": "Google, 20 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3198,
+     "ig_reels_avg_watch_time": 3156,
      "likes": 0,
-     "reach": 31,
+     "reach": 32,
      "saved": 0,
      "shares": 0,
-     "views": 44
+     "views": 45
     },
     "ts": 1797948660.6998823,
     "video_url": "https://uyzo.github.io/agent-factory/img/356a4f245109e715.mp4"
@@ -1501,12 +1501,12 @@
     "kind": "reel v2",
     "link": "https://www.instagram.com/reel/DhXMlYDBzVL/",
     "stats": {
-     "ig_reels_avg_watch_time": 3848,
+     "ig_reels_avg_watch_time": 3825,
      "likes": 2,
-     "reach": 109,
+     "reach": 110,
      "saved": 0,
      "shares": 0,
-     "views": 136
+     "views": 137
     },
     "ts": 1798182223.4421804,
     "video_url": "https://uyzo.github.io/agent-factory/img/c1acd861bcc5ef16.mp4"
@@ -1646,12 +1646,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5571,
+     "ig_reels_avg_watch_time": 5061,
      "likes": 0,
-     "reach": 7,
+     "reach": 8,
      "saved": 0,
      "shares": 0,
-     "views": 17
+     "views": 18
     },
     "ts": 1798106656.8634906,
     "video_url": "https://uyzo.github.io/agent-factory/img/91196eee2be6f0e4.mp4"
@@ -1810,12 +1810,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4750,
+     "ig_reels_avg_watch_time": 4724,
      "likes": 0,
-     "reach": 106,
+     "reach": 107,
      "saved": 0,
      "shares": 0,
-     "views": 127
+     "views": 128
     },
     "ts": 1797833896.683481,
     "video_url": "https://uyzo.github.io/agent-factory/img/b8c2b4c448d1bfc6.mp4"
@@ -1923,12 +1923,12 @@
      "voice": "Edge, 19 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4850,
+     "ig_reels_avg_watch_time": 4805,
      "likes": 2,
-     "reach": 85,
+     "reach": 86,
      "saved": 0,
      "shares": 0,
-     "views": 105
+     "views": 106
     },
     "ts": 1798184941.973751,
     "video_url": "https://uyzo.github.io/agent-factory/img/8c410e1e5fb056c7.mp4"
@@ -1991,12 +1991,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3745,
+     "ig_reels_avg_watch_time": 3695,
      "likes": 0,
-     "reach": 49,
+     "reach": 50,
      "saved": 0,
      "shares": 0,
-     "views": 58
+     "views": 59
     },
     "ts": 1797840235.8483536,
     "video_url": "https://uyzo.github.io/agent-factory/img/580cf730b8a83fd4.mp4"
@@ -2123,12 +2123,12 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4479,
+     "ig_reels_avg_watch_time": 4397,
      "likes": 1,
-     "reach": 34,
+     "reach": 35,
      "saved": 0,
      "shares": 0,
-     "views": 52
+     "views": 53
     },
     "ts": 1797932109.114472,
     "video_url": "https://uyzo.github.io/agent-factory/img/ac7dbd4c4ccb4cdf.mp4"
@@ -2189,12 +2189,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5087,
+     "ig_reels_avg_watch_time": 5067,
      "likes": 1,
-     "reach": 108,
+     "reach": 109,
      "saved": 0,
      "shares": 0,
-     "views": 138
+     "views": 139
     },
     "ts": 1798250600.3422694,
     "video_url": "https://uyzo.github.io/agent-factory/img/6f6753f38fcc31bc.mp4"
@@ -2322,12 +2322,12 @@
      "voice": "Edge, 17 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3855,
+     "ig_reels_avg_watch_time": 3832,
      "likes": 0,
-     "reach": 109,
+     "reach": 110,
      "saved": 0,
      "shares": 1,
-     "views": 131
+     "views": 132
     },
     "ts": 1797943568.65368,
     "video_url": "https://uyzo.github.io/agent-factory/img/579af64ea3d365ab.mp4"
@@ -2370,12 +2370,12 @@
      "voice": "Edge, 21 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4571,
+     "ig_reels_avg_watch_time": 4542,
      "likes": 2,
-     "reach": 106,
+     "reach": 107,
      "saved": 0,
      "shares": 2,
-     "views": 140
+     "views": 141
     },
     "ts": 1798087845.7051034,
     "video_url": "https://uyzo.github.io/agent-factory/img/94468bb1d1b177f1.mp4"
@@ -2465,12 +2465,12 @@
      "voice": "Edge, 10 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4129,
+     "ig_reels_avg_watch_time": 4103,
      "likes": 2,
-     "reach": 106,
+     "reach": 107,
      "saved": 0,
      "shares": 0,
-     "views": 131
+     "views": 132
     },
     "ts": 1798093018.7933855,
     "video_url": "https://uyzo.github.io/agent-factory/img/086e7832e8eebad3.mp4"
@@ -2512,12 +2512,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3795,
+     "ig_reels_avg_watch_time": 3772,
      "likes": 2,
-     "reach": 104,
+     "reach": 105,
      "saved": 0,
      "shares": 0,
-     "views": 130
+     "views": 131
     },
     "ts": 1798176816.6926346,
     "video_url": "https://uyzo.github.io/agent-factory/img/ff7706366276e5a9.mp4"
@@ -2612,12 +2612,12 @@
      "voice": "Edge, 21 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4349,
+     "ig_reels_avg_watch_time": 4326,
      "likes": 0,
-     "reach": 111,
+     "reach": 112,
      "saved": 0,
      "shares": 0,
-     "views": 134
+     "views": 135
     },
     "ts": 1797780054.7941093,
     "video_url": "https://uyzo.github.io/agent-factory/img/0338b58120cf0ffc.mp4"
@@ -2675,12 +2675,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2793,
+     "ig_reels_avg_watch_time": 2779,
      "likes": 0,
-     "reach": 107,
+     "reach": 108,
      "saved": 0,
      "shares": 2,
-     "views": 123
+     "views": 124
     },
     "ts": 1798013027.1072903,
     "video_url": "https://uyzo.github.io/agent-factory/img/496deeb38275a966.mp4"
@@ -2761,12 +2761,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4360,
+     "ig_reels_avg_watch_time": 4319,
      "likes": 1,
-     "reach": 72,
+     "reach": 73,
      "saved": 0,
      "shares": 0,
-     "views": 97
+     "views": 98
     },
     "ts": 1798179527.2182865,
     "video_url": "https://uyzo.github.io/agent-factory/img/d72af04dd3ceceff.mp4"
@@ -2885,12 +2885,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5461,
+     "ig_reels_avg_watch_time": 5386,
      "likes": 2,
-     "reach": 60,
+     "reach": 61,
      "saved": 0,
      "shares": 0,
-     "views": 72
+     "views": 73
     },
     "ts": 1798098532.898557,
     "video_url": "https://uyzo.github.io/agent-factory/img/89871ac70106d72d.mp4"
@@ -2952,12 +2952,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6014,
+     "ig_reels_avg_watch_time": 5982,
      "likes": 2,
-     "reach": 106,
+     "reach": 107,
      "saved": 0,
      "shares": 0,
-     "views": 138
+     "views": 139
     },
     "ts": 1798018484.0555263,
     "video_url": "https://uyzo.github.io/agent-factory/img/fd35b95a3cdbb1c6.mp4"
@@ -3107,12 +3107,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6304,
+     "ig_reels_avg_watch_time": 6273,
      "likes": 3,
-     "reach": 116,
+     "reach": 117,
      "saved": 0,
      "shares": 0,
-     "views": 165
+     "views": 166
     },
     "ts": 1797938336.6113243,
     "video_url": "https://uyzo.github.io/agent-factory/img/2a3f9ee92967e205.mp4"
@@ -3182,12 +3182,12 @@
      "voice": "Edge, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3924,
+     "ig_reels_avg_watch_time": 3899,
      "likes": 1,
-     "reach": 99,
+     "reach": 100,
      "saved": 0,
      "shares": 0,
-     "views": 122
+     "views": 123
     },
     "ts": 1798268926.813266,
     "video_url": "https://uyzo.github.io/agent-factory/img/1937e8a7a73d8d22.mp4"
@@ -3275,12 +3275,12 @@
      "voice": "Edge, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2616,
+     "ig_reels_avg_watch_time": 2596,
      "likes": 1,
-     "reach": 89,
+     "reach": 90,
      "saved": 0,
      "shares": 0,
-     "views": 104
+     "views": 105
     },
     "ts": 1797935595.7986877,
     "video_url": "https://uyzo.github.io/agent-factory/img/47024f93d774fad3.mp4"
@@ -3342,12 +3342,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 8981,
+     "ig_reels_avg_watch_time": 8922,
      "likes": 1,
-     "reach": 124,
+     "reach": 125,
      "saved": 0,
      "shares": 0,
-     "views": 172
+     "views": 173
     },
     "ts": 1797830806.5252602,
     "video_url": "https://uyzo.github.io/agent-factory/img/64e889747529d183.mp4"
@@ -3390,12 +3390,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5280,
+     "ig_reels_avg_watch_time": 5036,
      "likes": 0,
-     "reach": 41,
+     "reach": 44,
      "saved": 0,
      "shares": 0,
-     "views": 64
+     "views": 66
     },
     "ts": 1798272227.4798133,
     "video_url": "https://uyzo.github.io/agent-factory/img/344b99170b3b14a8.mp4"
@@ -3438,12 +3438,12 @@
      "voice": "Google, 20 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3732,
+     "ig_reels_avg_watch_time": 3708,
      "likes": 0,
-     "reach": 109,
+     "reach": 110,
      "saved": 0,
      "shares": 0,
-     "views": 125
+     "views": 126
     },
     "ts": 1797842081.743194,
     "video_url": "https://uyzo.github.io/agent-factory/img/486b5f6771aa2b88.mp4"
@@ -3585,12 +3585,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5368,
+     "ig_reels_avg_watch_time": 5335,
      "likes": 0,
-     "reach": 117,
+     "reach": 118,
      "saved": 0,
      "shares": 1,
-     "views": 147
+     "views": 148
     },
     "ts": 1797825837.2748766,
     "video_url": "https://uyzo.github.io/agent-factory/img/7d6fc501bd3aa0fb.mp4"
@@ -3653,12 +3653,12 @@
      "voice": "Google, 18 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3820,
+     "ig_reels_avg_watch_time": 3796,
      "likes": 2,
-     "reach": 97,
+     "reach": 98,
      "saved": 0,
      "shares": 0,
-     "views": 113
+     "views": 114
     },
     "ts": 1797948335.681626,
     "video_url": "https://uyzo.github.io/agent-factory/img/24d34c21a605908f.mp4"
@@ -3721,12 +3721,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4052,
+     "ig_reels_avg_watch_time": 4014,
      "likes": 2,
-     "reach": 69,
+     "reach": 70,
      "saved": 0,
      "shares": 0,
-     "views": 87
+     "views": 88
     },
     "ts": 1798101273.1062415,
     "video_url": "https://uyzo.github.io/agent-factory/img/1b93e15b57535d0a.mp4"
@@ -3834,12 +3834,12 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5169,
+     "ig_reels_avg_watch_time": 5136,
      "likes": 1,
-     "reach": 99,
+     "reach": 100,
      "saved": 0,
      "shares": 0,
-     "views": 126
+     "views": 127
     },
     "ts": 1798298329.3805726,
     "video_url": "https://uyzo.github.io/agent-factory/img/d7c5cbadfb7f1c92.mp4"
@@ -4010,12 +4010,12 @@
      "voice": "Edge, 13 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6082,
+     "ig_reels_avg_watch_time": 6040,
      "likes": 0,
-     "reach": 115,
+     "reach": 116,
      "saved": 0,
      "shares": 0,
-     "views": 144
+     "views": 145
     },
     "ts": 1798023574.5524998,
     "video_url": "https://uyzo.github.io/agent-factory/img/82e2fa65b13a277d.mp4"
@@ -4112,12 +4112,12 @@
      "voice": "Google, 20 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4821,
+     "ig_reels_avg_watch_time": 4644,
      "likes": 2,
-     "reach": 88,
+     "reach": 101,
      "saved": 0,
      "shares": 0,
-     "views": 112
+     "views": 128
     },
     "ts": 1798290275.6114936,
     "video_url": "https://uyzo.github.io/agent-factory/img/10569ec17e94cf62.mp4"
@@ -4490,16 +4490,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798110993
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 📅 В 2027 году девять праздничных выходных",
-   "ts": 1798110993
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: ⛽️ Казахстан вдвое сократил поставки бензина к нам",
@@ -5989,6 +5979,16 @@
    "agent": "growth",
    "text": "напомнил о задачах: не отправлено 15, молчат 4",
    "ts": 1798351248
+  },
+  {
+   "agent": "collector",
+   "text": "прочитал источники: новых материалов 6",
+   "ts": 1798354900
+  },
+  {
+   "agent": "scorer",
+   "text": "оценил 6, отобрал с учётом микса тем: 0",
+   "ts": 1798354904
   }
  ],
  "goals": {
@@ -6333,8 +6333,8 @@
   "nudge_day": "2026-12-27"
  },
  "ig": {
-  "checked": 1798350350.3235855,
-  "followers": 89,
+  "checked": 1798354850.9822783,
+  "followers": 90,
   "history": {
    "2026-12-15": 81,
    "2026-12-16": 81,
@@ -6348,7 +6348,7 @@
    "2026-12-24": 89,
    "2026-12-25": 89,
    "2026-12-26": 89,
-   "2026-12-27": 89
+   "2026-12-27": 90
   },
   "media": 55,
   "posts": 54,
@@ -6412,7 +6412,7 @@
    "url": "https://t.me/+-zMxTlKdrnkwNDYy"
   }
  },
- "last_collect": 1798350365.76156,
+ "last_collect": 1798354886.358896,
  "members": [
   [
    1797185305.388206,
@@ -7513,10 +7513,14 @@
   [
    1798350349,
    84
+  ],
+  [
+   1798354850,
+   84
   ]
  ],
  "metrics": {
-  "last": 1798350348.9424746
+  "last": 1798354849.3999114
  },
  "posts": [
   {
@@ -9468,205 +9472,205 @@
  },
  "recent_stories": [
   "unified_exams",
-  "fx-points-dec27",
-  "navoi_black_ice",
-  "tech-regulation-law",
-  "newyear-heating-brigades",
-  "visa-center-tashkent",
-  "power_outages",
-  "charity-fraud-550",
-  "uzbekistan-ovozi-closure",
-  "student-tickets",
-  "weather_frost_dec",
-  "china-heps-facility",
-  "bloggers-registration",
-  "gas-poisoning-bukhara-navoi",
-  "self-employed-social-tax",
-  "sergeli-gas-outage",
-  "school_categories",
-  "sport-year-2026",
-  "winter_tourism",
-  "bukhara-co-poisoning",
-  "yandex-go-dreams",
-  "ny-security-20k",
-  "crime-reports-online-tracking",
-  "turkey-entry-warning",
-  "new_alphabet_law",
-  "chirchik_high_rise",
-  "fuel-cash-sales",
-  "dangerous_goods_fine",
-  "rail_tickets",
-  "tax_cut_entrepreneurs",
-  "uz_boxers_world_rating",
-  "dubai-orion-tower",
-  "khusanov_value",
-  "currency_rates_dec15",
-  "bekabad_methane_queues",
-  "weather_today",
-  "navoi-checkpoint",
-  "future_materials",
-  "tashkent-street-closures",
-  "weather-cold-week",
-  "fuel_shortage_kz",
-  "turan_region_new_city",
-  "tashkent_bus_extra",
-  "fuel-export-ban",
-  "air-arabia-namangan-dammam",
-  "product_safety_law",
-  "teacher-pay-100-percent",
+  "teacher_holiday_salary",
+  "business-inspections-kpi",
   "sindarov-earnings",
-  "pension_recalc_online",
-  "university-winter-break",
-  "energy-tariffs",
-  "marvel-multiverse-end",
-  "babur-street-house",
-  "direct_flights",
-  "tashkent-air-pollution",
-  "cold-snap-snow-weather",
-  "new_rules_2027",
-  "doctors-mortgage-compensation",
-  "bus_tracking",
-  "sindarov-chess-prizes",
-  "galina-melnikova-interview",
-  "france2_uzbekistan_tourism",
-  "cornell-student",
-  "gasoline-online-tracking",
+  "nurafshan-lights",
+  "gas-shortage",
+  "tashkent_bus_extra",
+  "kindergarten-winter",
   "gta6-ban-iraq",
-  "sindarov-carlsen-nakamura",
-  "license-2027-denial",
-  "airport-demolition",
-  "speed_chess_sindorov",
-  "product-recall-law",
+  "meteorite_goba",
+  "andijan-fog-crash",
+  "uz_boxers_world_rating",
   "tashkent_bus_fines",
-  "clint-eastwood-death",
-  "taxi-vat-fuel",
-  "tashkent-water-plan",
-  "extra-intercity-buses",
-  "weather-tashkent",
-  "scam-officials-messages",
-  "mobile-tariff-constructor",
-  "labor-migration-agreements-2026",
-  "cb-floating-rate",
-  "wc2030-qualifiers",
-  "selfemployed-social-tax",
-  "gold-jewelry-tax-1pct",
-  "tourism_15m",
-  "winter-holiday-students-travel",
+  "u20-world-cup-hosts",
+  "dangerous_goods_fine",
   "tashkent_garbage_tariff",
-  "calendar_2027",
-  "khusanov-interview",
-  "curiosity-mars",
+  "robot_pianist_italy",
+  "tashkent-teen-beating",
+  "charity-fraud-550",
+  "turan_region_new_city",
+  "gasoline-subsidy-veterans",
+  "crime-reports-online-tracking",
+  "starship_booster_intact_return",
+  "university-winter-break",
+  "meat-subsidy",
   "google-maps-transit-uz",
+  "navoi-checkpoint",
+  "extra-intercity-buses",
+  "ancient-organisms-uk",
+  "gas-meter-telegram",
+  "fx-points-dec27",
+  "rebar-marking",
+  "ugom-chotqol-photo",
+  "navoi-school-coal",
+  "fuel-export-ban",
+  "weather_frost_dec",
+  "clint-eastwood-death",
+  "medics-teachers-monthly-bonus",
+  "student_buses",
+  "fuel-shortage-weekly-digest",
+  "mobile-tariff-constructor",
+  "sport-year-2026",
+  "fergana-guinness-lesson",
+  "winter-holiday-students-travel",
+  "china-heps-facility",
+  "dubai-orion-tower",
+  "card-fraud-november",
+  "marketplace-price-discrimination",
+  "chirchik_high_rise",
+  "bank-hack-compensation",
+  "airport-demolition",
+  "pension_recalc_online",
+  "pension_app",
+  "cornell-student",
+  "gas-meter-battery-debt",
+  "meta-glasses-netherlands-ban",
+  "ny_buses_tashkent",
+  "tax_cuts_districts",
+  "lufthansa",
+  "trafficking_turkey",
+  "gasoline-online-tracking",
+  "clint_eastwood_death",
+  "tashkent-water-plan",
+  "doctors-mortgage-compensation",
+  "uz-changes-from-jan-1",
+  "tashkent-air-pollution",
+  "speed_chess_sindorov",
+  "newyear-heating-brigades",
+  "calendar_2027",
+  "sport_complexes",
+  "sindarov-carlsen-nakamura",
+  "selfemployed-social-tax",
+  "school_unified_exam",
+  "uzbekistan-ovozi-closure",
+  "khusanov-interview",
+  "university-rating",
+  "ai92-fuel-shortage",
+  "direct_flights",
+  "cb-floating-rate",
+  "bus_193_tashkent_new_tashkent",
+  "gold-jewelry-tax-1pct",
+  "winter_tourism",
+  "navoi_black_ice",
+  "labor-contract-liability",
   "zomin_forest",
+  "weekly_digest",
+  "recycling-fee-cancel",
+  "kadem-finalist",
+  "currency-rates-dec15",
+  "marvel-multiverse-end",
+  "delivery_robots_tashkent",
+  "tashkent-drug-gang-arrest",
+  "rishtan_pottery_japan",
+  "matiz-son",
+  "tech-regulation-law",
+  "yandex-go-dreams",
+  "weather-tashkent",
+  "ev-incentives",
+  "turan_region",
+  "new_year_holidays",
+  "tashkent-sea-rest-zone",
+  "future_materials",
+  "ai-traffic-lights",
+  "student_buses_dec18",
+  "notary-utility-debts",
+  "self-employed-social-tax",
+  "curiosity-mars",
+  "tax_cut_entrepreneurs",
+  "weather-cold-week",
+  "school_categories",
+  "uz-nature-vr",
+  "banks_weekend",
+  "aristotle_mosaic",
+  "sindarov-chess-prizes",
+  "coal-compensation",
+  "babur-street-house",
+  "ny-security-20k",
+  "sindarov_award",
+  "changes_from_jan_1_2027",
+  "petrol_payments",
+  "teacher-pay-100-percent",
+  "taxi-vat-fuel",
+  "archaeology_2026",
+  "student-tickets",
+  "ev_util_fee",
+  "galina-melnikova-interview",
   "tajik-doctor-success",
+  "utility-debt-notary",
+  "france2_uzbekistan_tourism",
+  "baymak-border",
+  "power_outages",
+  "bugatti_auction",
+  "paternity_leave_five_days",
+  "khusanov_value",
+  "cold-snap-snow-weather",
+  "labor-migration-agreements-2026",
+  "supermoon",
+  "business_power_disconnect",
+  "winter-holidays",
+  "product-recall-law",
+  "fx_rate_dec18",
+  "culture_cards",
+  "hemp-plantation-tashkent",
   "education_salary_advance",
   "young-researcher-flag",
-  "ai92-fuel-shortage",
-  "petrol_payments",
-  "rishtan_pottery_japan",
-  "bank_weekend_hours",
-  "lufthansa",
-  "school_unified_exam",
-  "tax_cuts_districts",
-  "business-inspections-kpi",
-  "ancient-organisms-uk",
-  "fergana-guinness-lesson",
-  "nurafshan-lights",
-  "tashkent-teen-beating",
-  "china_space_laser",
-  "student_buses_dec18",
-  "u20-world-cup-hosts",
-  "winter-holidays",
-  "currency-rates-dec15",
+  "scam-officials-messages",
+  "rail_tickets",
+  "license-2027-denial",
+  "andijan-taxi-driver",
+  "new_rules_2027",
+  "product_safety_law",
+  "caspian-shoreline-retreat",
+  "gas-shortage-jan",
   "winter_holiday_transport",
   "bank_fraud_refund",
-  "meteorite_goba",
-  "card-fraud-november",
-  "gasoline-supply-problems",
-  "bugatti_auction",
-  "medics-teachers-monthly-bonus",
-  "turan_region",
-  "recycling-fee-cancel",
-  "tashkent-weekend-dec26",
-  "clint_eastwood_death",
-  "kindergarten-winter",
+  "fuel-cash-sales",
   "social_benefits_cut",
-  "tashkent_air_quality",
-  "delivery_robots_tashkent",
-  "tashkent-sea-rest-zone",
-  "baymak-border",
-  "uz-nature-vr",
-  "trafficking_turkey",
-  "bloomberg-travel-2027",
-  "natgeo-vegetarian-spider",
-  "gas-shortage-jan",
-  "sindarov_award",
-  "notary-utility-debts",
-  "changes_from_jan_1_2027",
-  "ugom-chotqol-photo",
-  "paternity_leave_five_days",
-  "migrant_pension",
-  "pension_app",
-  "robot_pianist_italy",
-  "teacher_holiday_salary",
-  "rebar-marking",
-  "fireworks-eye-safety",
-  "starship_booster_intact_return",
-  "ai-traffic-lights",
-  "labor-contract-liability",
-  "meta-glasses-netherlands-ban",
-  "tashmor-beaches",
-  "gas_decline",
-  "china-canals",
-  "bus_193_tashkent_new_tashkent",
-  "andijan-taxi-driver",
-  "caspian-shoreline-retreat",
-  "supermoon",
-  "gas-meter-battery-debt",
-  "coal-compensation",
-  "new_year_holidays",
-  "university_admission_no_exams",
-  "business_power_disconnect",
-  "fuel-shortage-weekly-digest",
-  "hemp-plantation-tashkent",
-  "personal-data-law",
-  "university-rating",
-  "student_buses",
-  "utility-debt-notary",
-  "bank-hack-compensation",
-  "eastwood-death",
-  "fx_rate_dec18",
-  "samarkand_bypass_road",
-  "sport_complexes",
-  "kadem-finalist",
-  "nasa-x59",
-  "gas-shortage",
-  "gas-meter-telegram",
-  "navoi-school-coal",
-  "meat-subsidy",
-  "voronezh_compensation",
-  "matiz-son",
-  "uz-changes-from-jan-1",
-  "andijan-fog-crash",
-  "literary_festival_2027",
-  "tashkent-drug-gang-arrest",
-  "fake-call-center-seized",
-  "cybercab",
-  "tashkent-air-quality",
-  "banks_weekend",
-  "archaeology_2026",
   "taxes-2027",
-  "culture_cards",
+  "university_admission_no_exams",
+  "china_space_laser",
+  "tashkent_air_quality",
+  "air-arabia-namangan-dammam",
+  "bank_weekend_hours",
+  "visa-center-tashkent",
+  "bukhara-co-poisoning",
+  "china-canals",
+  "bekabad_methane_queues",
+  "weather_today",
+  "energy-tariffs",
+  "tashkent-weekend-dec26",
+  "eastwood-death",
   "tashkent-tes-mazut",
-  "ev-incentives",
+  "natgeo-vegetarian-spider",
+  "currency_rates_dec15",
+  "migrant_pension",
+  "fireworks-eye-safety",
+  "tashmor-beaches",
+  "wc2030-qualifiers",
+  "samarkand_bypass_road",
+  "cybercab",
   "doctor-germany-bukhara-aid",
-  "aristotle_mosaic",
-  "gasoline-subsidy-veterans",
-  "ny_buses_tashkent",
-  "ev_util_fee",
+  "sergeli-gas-outage",
+  "tashkent-air-quality",
+  "turkey-entry-warning",
+  "nasa-x59",
+  "bloggers-registration",
+  "new_alphabet_law",
+  "gasoline-supply-problems",
+  "literary_festival_2027",
+  "tashkent-street-closures",
+  "bus_tracking",
+  "personal-data-law",
+  "gas-poisoning-bukhara-navoi",
+  "gas_decline",
+  "fuel_shortage_kz",
   "solar-payment-subsidy",
-  "weekly_digest",
-  "marketplace-price-discrimination"
+  "voronezh_compensation",
+  "fake-call-center-seized",
+  "bloomberg-travel-2027",
+  "tourism_15m"
  ],
  "reel_preview": 8,
  "reminders_sent": [
@@ -9674,33 +9678,6 @@
  ],
  "rubric_pool": {
   "Авиация": [
-   {
-    "id": "b353a58d1c4c",
-    "link": "https://nuz.uz/2026/12/24/v-aeroportu-tashkenta-zhenshhina-pytalas-nezakonno-vvezti-nikotinovuyu-produkcziyu-na-111-mln-sumov/",
-    "score": 4,
-    "source": "Nuz.uz",
-    "summary": "В международном аэропорту Ташкента таможенники пресекли попытку незаконного ввоза крупной партии никотиновых паучей и электронных сигарет. Женщина попыталась пройти таможенный контроль под видом паломницы, вернувшейся из умры. Как сообщили в Таможенном комитете, пассажирка прибыла из Объединённых Арабских Эмиратов. После прохождения паспортного контроля она переоделась в одежду паломницы и попыталась пройти через «зелёный» коридор вместе с […] Сообщение В аэропорту Ташкента женщина пыталась неза",
-    "title": "В аэропорту Ташкента женщина пыталась незаконно ввезти никотиновую продукцию на 111 млн сумов",
-    "ts": 1798093886.352996
-   },
-   {
-    "id": "380c3400088a",
-    "link": "https://upl.uz/incidents/69271-news.html",
-    "score": 7,
-    "source": "UPL",
-    "summary": "Пассажир рейса авиакомпании \"Centrum Air\" по направлению \"Ташкент-Стамбул\" скончался по прибытию в столицу Турции. Об этом сообщает Генеральное консульство Узбекистана в Стамбуле. Согласно информации консульства, как только рейс C6301 приземлился, гражданин был срочно доставлен в больницу. Инцидент произошел 23 декабря. Несмотря на оказанную помощь, пассажир скончался. В настоящее время ведется работа по возвращению тела скончавшегося на Родину....",
-    "title": "В Турции скончался узбекистанец",
-    "ts": 1798093886.352996
-   },
-   {
-    "id": "2eed3a7ca2e8",
-    "link": "https://kun.uz/news/2026/12/24/nasaning-soatiga-1800-kilometrdan-tez-uchadigan-samolyoti-50-bor-osmonga-kotarildi-66231",
-    "score": 6,
-    "source": "Kun.uz (uz)",
-    "summary": "NASA’ning tovuşdan tez va kam şovqin bilan parvoz qiliş texnologiyalarini örganiş uçun yaratilgan X-59 eksperimental samolyoti 50-sinov parvozini amalga oşirdi. Soatiga 1800 kilometrdan ortiq tezlikka erişgan uşbu samolyot kelajakda aholi yaşaydigan hududlar uzra tovuşdan tez yölovçi parvozlarini qayta yölga qöyiş imkonini berişi mumkin.",
-    "title": "NASA'ning soatiga 1800 kilometrdan tez uçadigan samolyoti 50-bor osmonga kötarildi",
-    "ts": 1798093886.352996
-   },
    {
     "id": "42c6199c82ff",
     "link": "https://daryo.uz/ru/2026/12/24/passajir-reysa-tashkent-stambul-umer-posle-pribitiya-v-turtsiyu/",
@@ -10246,14 +10223,6 @@
   }
  },
  "runs": [
-  {
-   "candidates": 3,
-   "fetched": 6,
-   "images": 2,
-   "skipped": 1,
-   "ts": 1797743781.3172605,
-   "written": 2
-  },
   {
    "candidates": 5,
    "fetched": 22,
@@ -11045,6 +11014,14 @@
    "skipped": 0,
    "ts": 1798350380.2682805,
    "written": 0
+  },
+  {
+   "candidates": 0,
+   "fetched": 6,
+   "images": 0,
+   "skipped": 0,
+   "ts": 1798354903.846165,
+   "written": 0
   }
  ],
  "seen": {
@@ -11642,6 +11619,7 @@
   "5f92cd835211": 1798183866.8400156,
   "5fe516dbe62a": 1798007688.4064531,
   "5ff80ea52309": 1797909375.39236,
+  "6079b62fe34c": 1798354903.8457496,
   "60811ebe79b3": 1798303704.0305626,
   "60ad9badd1b5": 1797754837.9913096,
   "60df53bf8e17": 1797925576.7127478,
@@ -11803,6 +11781,7 @@
   "77443e4846a9": 1797938360.8200164,
   "77445c155136": 1798175762.5939298,
   "7751e946980d": 1798090263.4541132,
+  "7787a517e9da": 1798354903.8457496,
   "7796b877d806": 1798115474.6447146,
   "779bf186f6f2": 1797754837.9913096,
   "77c282c34936": 1798183866.8400156,
@@ -11901,6 +11880,7 @@
   "86fa1e8175e9": 1797942120.8227985,
   "8708ea752dae": 1798115474.6447146,
   "8714c05f8633": 1797842100.2456424,
+  "87233c708be6": 1798354903.8457496,
   "877390e2d92e": 1798199196.51679,
   "8785cdcfaa97": 1798003885.837356,
   "878ed4f48dad": 1798302676.6875782,
@@ -12038,6 +12018,7 @@
   "9cd65df6e932": 1798282870.0892742,
   "9d3ac892c432": 1798086665.97918,
   "9d53ebd82a62": 1797925576.7127478,
+  "9d58fedc804a": 1798354903.8457496,
   "9d594ea33ab2": 1797870664.7185473,
   "9d84bcfaf31d": 1798027295.1949189,
   "9d8512214b19": 1798090263.4541132,
@@ -12106,6 +12087,7 @@
   "a8240f5c0d4a": 1797917477.6595461,
   "a824d4d1712e": 1798282870.0892742,
   "a84821352596": 1798179548.8502004,
+  "a85b23289c02": 1798354903.8457496,
   "a8c353edaa3b": 1797946272.1220775,
   "a8cd70423880": 1798106674.9164891,
   "a92b842e1360": 1798132586.0206978,
@@ -12515,6 +12497,7 @@
   "e860723a27fd": 1798039000.1575494,
   "e87e637c1345": 1798202822.9512894,
   "e88117402a83": 1797754837.9913096,
+  "e8bd344cdc27": 1798354903.8457496,
   "e8bdce8dc3a4": 1798194706.2817953,
   "e8e308c06100": 1797925576.7127478,
   "e9572f7104bf": 1798194706.2817953,
@@ -13792,6 +13775,10 @@
   ],
   [
    1798350350,
+   2245
+  ],
+  [
+   1798354850,
    2245
   ]
  ],
