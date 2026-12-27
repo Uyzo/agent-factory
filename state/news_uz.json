@@ -923,12 +923,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4017,
-     "likes": 0,
-     "reach": 66,
+     "ig_reels_avg_watch_time": 5713,
+     "likes": 1,
+     "reach": 102,
      "saved": 0,
      "shares": 0,
-     "views": 86
+     "views": 137
     },
     "ts": 1798274928.4107392,
     "video_url": "https://uyzo.github.io/agent-factory/img/c9d09ce5054fa27f.mp4"
@@ -4131,12 +4131,12 @@
      "voice": "Google, 20 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4622,
+     "ig_reels_avg_watch_time": 4547,
      "likes": 2,
-     "reach": 78,
+     "reach": 80,
      "saved": 0,
      "shares": 0,
-     "views": 96
+     "views": 99
     },
     "ts": 1798290275.6114936,
     "video_url": "https://uyzo.github.io/agent-factory/img/10569ec17e94cf62.mp4"
@@ -4509,11 +4509,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): 💸 Самозанятых обяжут платить соцналог",
-   "ts": 1798101273
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 20",
@@ -6008,6 +6003,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798319772
+  },
+  {
+   "agent": "publisher",
+   "text": "проверка пробных Reels: Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Ree",
+   "ts": 1798333262
   }
  ],
  "goals": {
@@ -6352,7 +6352,7 @@
   "nudge_day": "2026-12-26"
  },
  "ig": {
-  "checked": 1798329649.505665,
+  "checked": 1798333261.1709712,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -6377,11 +6377,11 @@
    "manual": "Instagram: Application does not have permission for this action (код 10)"
   },
   "trial_status": {
-   "checked": 1798244162.9179971,
+   "checked": 1798333261.8596423,
    "error": "Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Reels, error_user_msg Аккаунт Instagram не соответствует требованию к числу подписчиков для создания пробных видео Reels.)",
    "followers": 89,
    "ok": false,
-   "retry_at": 1798330562.9179988
+   "retry_at": 1798419661.8596442
   },
   "username": "uz_life_today"
  },
