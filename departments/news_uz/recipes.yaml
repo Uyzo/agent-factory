@@ -1,0 +1,52 @@
+# 🍲 Рубрика «Рецепт»: какое блюдо в какой день. Продукты, количество и шаги фабрика берёт со страницы рецепта
+# (eda.rambler.ru/recepty/ + path) и сверяет числа. Все блюда без свинины и алкоголя, проверены 27.12.2026.
+# dates — «ММ-ДД», к празднику (важнее дня недели); tag — в какой день недели блюдо годится; months — сезон.
+# Одно блюдо не повторяется раньше чем через 45 дней.
+weekdays: {thu: fish, sat: home}
+why:
+  fish: "четверг по старой привычке рыбный день"
+  home: "суббота, все дома, есть время приготовить как следует"
+
+recipes:
+  # Новый год: каждый день с 28 по 31 декабря
+  - {dish: "Оливье с говядиной", path: "salaty/novogodnij-sovetskij-olive-s-govjadinoj-41519", dates: ["12-28"], why: "до Нового года три дня, пора решить, каким будет оливье"}
+  - {dish: "Селёдка под шубой", path: "salaty/prostaja-seledka-pod-shuboj-18320", dates: ["12-29"], why: "до Нового года два дня, без шубы стол не стол"}
+  - {dish: "Медовик со сметанным кремом", path: "vypechka-deserty/medovik-so-smetannim-kremom-40529", dates: ["12-30"], why: "завтра новогодний стол, а медовику как раз полезно постоять ночь"}
+  - {dish: "Карп с картошкой в духовке", path: "osnovnye-blyuda/zapechennij-karp-ili-sazan-s-kartoshkoj-i-lukom-43039", dates: ["12-31"], tag: fish, why: "сегодня новогодний стол, и это горячее готовится само, пока вы наряжаетесь"}
+  - {dish: "Мимоза", path: "salaty/salat-mimoza-s-kartoshkoj-i-ribnimi-konservami-33807", dates: ["12-28", "01-13"], why: "праздники рядом, и какой же стол без мимозы"}
+  - {dish: "Салат с крабовыми палочками", path: "salaty/salat-iz-krabovih-palochek-s-kartofelem-i-morkovju-43455", dates: ["12-29"], why: "до Нового года два дня, а этот салат собирается быстро"}
+  - {dish: "Холодец из говядины", path: "zakuski/holodec-iz-govjadini-26615", dates: ["12-30"], why: "холодец варят накануне, к новогоднему столу он как раз застынет"}
+  # Другие даты
+  - {dish: "Наполеон из готового теста", path: "vypechka-deserty/tort-napoleon-iz-pokupnogo-testa-s-zavarnim-kremom-41770", dates: ["03-08", "12-31"], why: "сегодня праздник, а с готовым тестом торт по силам каждому"}
+  - {dish: "Ферганский плов с ачик-чучуком", path: "osnovnye-blyuda/ferganskij-plov-s-achik-chuchukom-42704", dates: ["03-21"], why: "Навруз, казан достают все"}
+  - {dish: "Узбекский плов с бараниной", path: "osnovnye-blyuda/uzbekskij-plov-s-baraninoj-47162", dates: ["09-01"], why: "День независимости, отличный повод собрать всех за одним ляганом"}
+  - {dish: "Простая пахлава", path: "vypechka-deserty/prostaja-pahlava-30424", dates: ["02-14"], why: "14 февраля, сладкое сегодня обязательно"}
+  # Четверг, рыбный день
+  - {dish: "Сазан жареный", path: "osnovnye-blyuda/sazan-zharenyy-36738", tag: fish}
+  - {dish: "Уха из форели с чесноком", path: "supy/uha-iz-foreli-s-chesnokom-42100", tag: fish}
+  - {dish: "Судак, жаренный с луком", path: "osnovnye-blyuda/sudak-zharenij-s-lukom-42116", tag: fish}
+  - {dish: "Скумбрия в фольге со сладким перцем", path: "osnovnye-blyuda/skumbrija-zapechennaja-v-folge-so-sladkim-percem-42585", tag: fish}
+  - {dish: "Рыбные котлеты из минтая", path: "osnovnye-blyuda/bistrie-ribnie-kotleti-iz-mintaja-41425", tag: fish}
+  - {dish: "Рыба в кляре", path: "osnovnye-blyuda/zharenaja-riba-v-kljare-34925", tag: fish}
+  - {dish: "Рыбные котлеты с подливой", path: "osnovnye-blyuda/ribnie-kotleti-s-podlivoj-42509", tag: fish}
+  - {dish: "Скумбрия пряного посола", path: "zakuski/bistraja-skumbrija-prjanogo-posola-43265", tag: fish}
+  - {dish: "Судак под маринадом", path: "zakuski/sudak-pod-marinadom-33443", tag: fish}
+  - {dish: "Форель с чесноком и базиликом", path: "osnovnye-blyuda/forel-zapechennaja-s-chesnokom-i-bazilikom-43281", tag: fish}
+  # Суббота, дома
+  - {dish: "Шурпа с говядиной", path: "supy/shurpa-s-govjadinoj-25466", tag: home, months: [1, 2, 3, 10, 11, 12]}
+  - {dish: "Мастава", path: "supy/baraniy-sup-mastava-33421", tag: home}
+  - {dish: "Манты по-узбекски", path: "osnovnye-blyuda/manti-po-uzbekski-17694", tag: home}
+  - {dish: "Нахут шурпа", path: "supy/nahut-shurpa-s-baraninoy-33425", tag: home, months: [1, 2, 3, 10, 11, 12]}
+  - {dish: "Слоёная самса с говядиной", path: "vypechka-deserty/sloenaja-samsa-s-govjadinoj-36596", tag: home}
+  - {dish: "Машхурда", path: "osnovnye-blyuda/mashhurda-kasha-iz-masha-28847", tag: home}
+  - {dish: "Чучвара с бараниной", path: "osnovnye-blyuda/chuchvara-47901", tag: home}
+  - {dish: "Казан-кабоб", path: "osnovnye-blyuda/kazan-kabob-33969", tag: home}
+  - {dish: "Кутабы с зеленью", path: "vypechka-deserty/kutabi-s-zelenju-50481", tag: home, months: [3, 4, 5, 6, 9]}
+  - {dish: "Долма с бараниной и мятой", path: "zakuski/dolma-s-baraninoj-i-mjatoj-17247", tag: home}
+  - {dish: "Самса с бараниной", path: "zakuski/samsa-s-baraninoj-40591", tag: home}
+  - {dish: "Тыквенный суп-пюре", path: "supy/tikvennij-sup-pjure-47508", tag: home, months: [9, 10, 11, 12, 1]}
+  - {dish: "Тыква в сметане по-узбекски", path: "osnovnye-blyuda/tykva-tushennaya-v-smetane-po-uzbekski-138968", tag: home, months: [9, 10, 11, 12, 1, 2]}
+  - {dish: "Окрошка на кефире с курицей", path: "supy/okroshka-na-kefire-s-kuricej-37562", tag: home, months: [5, 6, 7, 8]}
+  - {dish: "Чак-чак на молоке", path: "vypechka-deserty/chak-chak-na-moloke-40829", tag: home}
+  - {dish: "Хворост с сахарной пудрой", path: "vypechka-deserty/hvorost-s-saharnoj-pudroj-33139", tag: home}
+  - {dish: "Шарлотка с яблоками и бананами", path: "vypechka-deserty/sharlotka-s-jablokami-bananami-i-koricej-39812", tag: home}

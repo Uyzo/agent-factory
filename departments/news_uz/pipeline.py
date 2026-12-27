@@ -1,5 +1,6 @@
 """Отдел «Новости UZ»: сборщик → отборщик → автор → художник → черновик на одобрение."""
 import json
+import re
 import time
 
 from factory import images, llm, sources
@@ -29,6 +30,9 @@ TOPIC_HELP = ("Темы (topic): energy — свет, газ, топливо, о
 
 # ---------- Микс тем: не повторяться, держать лёгкий контент, учиться на своих просмотрах ----------
 
+NOT_NEWS = ("Утро", "Вечер", "Приветствие", "Праздник дня", "Рецепт", "Минутка юмора", "Выходные", "Скидки")
+
+
 def _today_topics(state):
     """Сколько постов каждой темы уже вышло, в очереди или на проверке сегодня."""
     today, out = st.today(), {}
@@ -41,7 +45,7 @@ def _today_topics(state):
 def _recent(state, days=3):
     """Что публиковали за последние дни — отборщик снижает оценку повторам."""
     cut = time.time() - days * 86400
-    return [p for p in state.get("posts", []) if p["ts"] >= cut and p.get("rubric") not in ("Утро", "Вечер", "Приветствие")]
+    return [p for p in state.get("posts", []) if p["ts"] >= cut and p.get("rubric") not in NOT_NEWS]
 
 
 def topic_perf(state, days=14):
@@ -106,6 +110,39 @@ def pick(cfg, state, scored, by_id, stories):
     return out
 
 
+def news_today(state):
+    """Сколько новостей (без сводок и лёгких рубрик) сегодня уже прислали на одобрение."""
+    return sum(1 for d in state.get("drafts", {}).values()
+               if st.today(d.get("created")) == st.today() and d.get("rubric") not in NOT_NEWS)
+
+
+def reserve(cfg, state, fresh, scored, taken):
+    """Откладываем новости, которые чуть не дотянули до порога: пригодятся, если день окажется тихим."""
+    c, now = cfg.get("content", {}).get("topup") or {}, time.time()
+    if not c.get("enabled"):
+        return
+    pool, by_id = state.setdefault("reserve", {}), {i["id"]: i for i in fresh}
+    for s in scored:
+        if s["id"] in by_id and s["id"] not in taken and s["score"] >= c["min_score"]:
+            i = by_id[s["id"]]
+            pool[s["id"]] = {**{k: i[k] for k in ("id", "title", "summary", "link", "source")}, "ts": now,
+                             "published": i.get("published", now), **{k: s[k] for k in ("score", "topic", "story_key")}}
+    state["reserve"] = {k: v for k, v in pool.items() if now - v["published"] < c.get("max_age_hours", 12) * 3600}
+
+
+def topup(cfg, state, drafted):
+    """Тихий день: к after_hour пришло меньше min_news новостей → [(материал, оценка, тема)] из отложенных, лучшие первыми.
+    Порог ниже обычного, но лимиты тем в день и запрет повторов те же. Сколько из них написать, решает collect."""
+    c = cfg.get("content", {}).get("topup") or {}
+    if not c.get("enabled") or not c["after_hour"] <= st.local_hour() < c.get("until_hour", 21):
+        return []
+    if news_today(state) + drafted >= c["min_news"]:
+        return []
+    pool = {k: v for k, v in state.get("reserve", {}).items() if k not in state.get("drafts", {})}
+    soft = {**cfg, "min_score": c["min_score"]}
+    return pick(soft, state, [{**v, "id": k} for k, v in pool.items()], pool, set(state.get("recent_stories", [])))
+
+
 def tone(cfg, topic):
     """Можно ли шутить: в лёгких и нейтральных темах — да, в тяжёлых — никогда."""
     h = cfg.get("content", {}).get("humor", {})
@@ -128,6 +165,22 @@ BASIC_FIELDS = tuple(f for f in POST_FIELDS if not f.startswith("reel_"))
 BASIC_SCHEMA = {"type": "object",   # запасная схема без полей ролика: пост важнее ролика
                 "properties": {"skip": {"type": "boolean"}, **{k: {"type": "string"} for k in BASIC_FIELDS}},
                 "required": ["skip", *BASIC_FIELDS], "additionalProperties": False}
+
+
+_CYR = dict(zip("абвгдезийклмнопрстуфхъэқғҳў", ["a", "b", "v", "g", "d", "e", "z", "i", "y", "k", "l", "m", "n", "o", "p", "r", "s", "t",
+                                               "u", "f", "x", "'", "e", "q", "g'", "h", "o'"]),
+            **{"ё": "yo", "ж": "j", "ц": "ts", "ч": "ch", "ш": "sh", "щ": "sh", "ы": "i", "ь": "", "ю": "yu", "я": "ya"})
+
+
+def latin(text):
+    """В узбекской латинице модель иногда вставляет русские буквы внутрь слова («Aytishlarича») — меняем на латинские.
+    Слова целиком на кириллице не трогаем: это названия."""
+    def word(m):
+        w = m.group(0)
+        if not re.search(r"[A-Za-z]", w):
+            return w
+        return "".join(_CYR.get(c, c) if c.islower() else _CYR.get(c.lower(), c).capitalize() for c in w)
+    return re.sub(r"[A-Za-zА-Яа-яЁёҚқҒғҲҳЎў'‘’ʻ]*[А-Яа-яЁёҚқҒғҲҳЎў][A-Za-zА-Яа-яЁёҚқҒғҲҳЎў'‘’ʻ]*", word, text)
 
 
 def render(post, item, cfg, credit=""):
@@ -174,6 +227,7 @@ def collect(cfg, state, cost, dry_run=False):
         candidates = pick(cfg, state, scored, by_id, stories)
         state["recent_stories"] = list(stories)[-200:]
         remember_for_rubrics(cfg, state, fresh, {s["id"]: s["score"] for s in scored})
+        reserve(cfg, state, fresh, scored, {i["id"] for i, _, _ in candidates})
         stats["candidates"] = len(candidates)
         st.event(state, "scorer", f"оценил {len(scored)}, отобрал с учётом микса тем: {len(candidates)}")
     print(f"[info] кандидатов: {len(candidates)}")
@@ -189,6 +243,20 @@ def collect(cfg, state, cost, dry_run=False):
     rubric = rubric_draft(cfg, state, cost, stats, {d["id"] for d in drafts})
     if rubric:
         drafts.append(rubric)
+    # 3. Тихий день: добираем из новостей, которые чуть не дотянули до порога
+    extra, need = topup(cfg, state, len(drafts)), (cfg.get("content", {}).get("topup") or {}).get("min_news", 0)
+    for item, score, topic in extra[:6]:
+        if len(drafts) >= cfg["max_drafts_per_run"] or news_today(state) + len(drafts) >= need:
+            break
+        state["reserve"].pop(item["id"], None)
+        if item["id"] in {d["id"] for d in drafts}:
+            continue
+        draft = write(cfg, item, score, cost, stats, extra=tone(cfg, topic), topic=topic)
+        if draft:
+            draft["topup"] = True
+            state.setdefault("recent_stories", []).append(item["story_key"])
+            drafts.append(draft)
+            st.event(state, "writer", f"тихий день, добираю: {draft['title']}")
 
     stats["written"] = len(drafts)
     if drafts or stats["skipped"]:
@@ -203,7 +271,7 @@ def collect(cfg, state, cost, dry_run=False):
 
 def write(cfg, item, score, cost, stats, extra="", credit="", topic=None):
     """Автор + художник: один материал → черновик (или None, если писать не о чем)."""
-    body = sources.article_text(item["link"]) or item["summary"]
+    body = item.get("body") or sources.article_text(item["link"]) or item["summary"]
     material = json.dumps({"title": item["title"], "source": item["source"],
                            "text": body}, ensure_ascii=False)
     post = None
@@ -221,6 +289,7 @@ def write(cfg, item, score, cost, stats, extra="", credit="", topic=None):
         stats["skipped"] += 1
         print(f"[info] автор пропустил (мало фактов): {item['title']}")
         return None
+    post.update({k: latin(post[k]) for k in ("uz_title", "uz_text", "uz_cover")})
     draft = {"id": item["id"], "text": render(post, item, cfg, credit), "score": score,
              "link": item["link"], "title": post["ru_title"], "cover": [post["uz_cover"], post["ru_cover"]],
              "image_prompt": post["image_prompt"], "ru_text": post["ru_text"],  # — для Reels

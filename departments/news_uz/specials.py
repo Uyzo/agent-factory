@@ -10,6 +10,7 @@ import time
 import requests
 from bs4 import BeautifulSoup
 
+from departments.news_uz import daily
 from factory import images, llm, sources
 from factory import state as st
 from factory.telegram import esc
@@ -106,7 +107,7 @@ def evening(cfg, state, cost):
     channel = cfg["channel"].lstrip("@")
     today = st.today()
     posts = [p for p in state.get("posts", []) if st.today(p["ts"]) == today and p.get("msg_id")
-             and p.get("rubric") not in ("Утро", "Вечер")]
+             and p.get("rubric") not in ("Утро", "Вечер", "Минутка юмора", "Рецепт", "Праздник дня")]
     if len(posts) < 2:
         return None
     views = state.get("posts_stats", {})
@@ -258,18 +259,24 @@ def due(cfg, state, cost, forced=()):
     done = state.setdefault("specials", {})
     hour, today = st.local_hour(), st.today()
     weekday = DAYS[time.gmtime(time.time() + st.TZ_OFFSET).tm_wday]
-    for name, fn in (("morning", morning), ("evening", evening), ("weekend", weekend), ("deals", deals)):
+    for name, fn in (("morning", morning), ("evening", evening), ("weekend", weekend), ("deals", deals),
+                     ("holiday", daily.holiday), ("recipe", daily.recipe), ("humor", daily.humor)):
         c = sch.get(name, {})
         on_time = (c.get("enabled") and hour >= c.get("hour", 0) and done.get(name) != today
-                   and ("day" not in c or weekday == c["day"])
+                   and ("day" not in c or weekday == c["day"]) and ("days" not in c or weekday in c["days"])
                    and hour < c.get("hour", 0) + 3)  # проспали дольше 3 часов — пропускаем
         if name in forced or on_time:
             done[name] = today
             try:
                 d = fn(cfg, state, cost)
+                state.get("specials_failed", {}).pop(name, None)
             except Exception as e:
                 print(f"[warn] рубрика {name}: {e}")
-                d = None
+                d, failed = None, state.setdefault("specials_failed", {})
+                n = failed.get(name, [today, 0])
+                failed[name] = [today, n[1] + 1 if n[0] == today else 1]
+                if failed[name][1] < 3 and name not in forced:  # сбой сети или ИИ: ещё две попытки в следующие запуски
+                    done.pop(name)
             if d:
                 st.event(state, "writer", f"рубрика «{d['rubric']}» готова")
                 out.append(d)

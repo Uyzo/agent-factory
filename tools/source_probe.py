@@ -1,13 +1,16 @@
 """Проверка источников с сервера фабрики: какие отвечают, есть ли свежие посты и сколько у них просмотров.
 Ничего не публикует, секретов не требует. Запуск — workflow source-probe."""
+import calendar
 import datetime as dt
 import json
 import re
 import statistics
 import sys
+import time
 
 import feedparser
 import requests
+import yaml
 from bs4 import BeautifulSoup
 
 UA = {"User-Agent": "Mozilla/5.0 (compatible; agent-factory/1.0)"}
@@ -38,6 +41,26 @@ def num(t):
         return 0
     return int(float(re.sub(r"\s", "", m.group(1)).replace(",", ".") or 0) * {"k": 1e3, "m": 1e6}.get(m.group(2).lower(), 1))
 
+
+# Источники фабрики: отвечают ли и насколько свежие новости в ленте
+now = time.time()
+for src in yaml.safe_load(open("departments/news_uz/config.yaml", encoding="utf-8"))["sources"]:
+    try:
+        r = requests.get(src["url"], headers=UA, timeout=20)
+        f = feedparser.parse(r.content)
+        ages, nodate = [], 0
+        for e in f.entries:
+            ts = e.get("published_parsed") or e.get("updated_parsed")
+            if ts:
+                ages.append((now - calendar.timegm(ts)) / 3600)
+            else:
+                nodate += 1
+        ages.sort()
+        print(f"@@FEED {src['name']} код {r.status_code} записей {len(f.entries)} без даты {nodate} свежая {ages[0]:.1f} ч "
+              f"старая {ages[-1]:.1f} ч за 6 ч {sum(a <= 6 for a in ages)} за 24 ч {sum(a <= 24 for a in ages)} "
+              f"дата как есть: {f.entries[0].get('published')}" if ages else f"@@FEED {src['name']} {r.status_code} дат нет {nodate}")
+    except Exception as e:
+        print(f"@@FEED {src['name']} ОШИБКА {str(e)[:200]}")
 
 for u in PAGES:
     try:
