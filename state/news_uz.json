@@ -924,9 +924,9 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5713,
+     "ig_reels_avg_watch_time": 5719,
      "likes": 1,
-     "reach": 102,
+     "reach": 107,
      "saved": 0,
      "shares": 0,
      "views": 137
@@ -4162,12 +4162,12 @@
      "voice": "Google, 20 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4547,
+     "ig_reels_avg_watch_time": 4573,
      "likes": 2,
-     "reach": 80,
+     "reach": 82,
      "saved": 0,
      "shares": 0,
-     "views": 99
+     "views": 100
     },
     "ts": 1798290275.6114936,
     "video_url": "https://uyzo.github.io/agent-factory/img/10569ec17e94cf62.mp4"
@@ -6383,7 +6383,7 @@
   "nudge_day": "2026-12-26"
  },
  "ig": {
-  "checked": 1798333261.1709712,
+  "checked": 1798337751.6685386,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -7547,10 +7547,14 @@
   [
    1798334150,
    84
+  ],
+  [
+   1798337751,
+   84
   ]
  ],
  "metrics": {
-  "last": 1798334149.4975603
+  "last": 1798337750.4042912
  },
  "posts": [
   {
@@ -8969,6 +8973,7 @@
   "150": {
    "date": "2026-12-26T02:00:41",
    "text": "🇺🇿 🎄 Dam olish kunlari Toshkentda: 7 ta kino premyera 26 va 27 dekabr kunlari Toshkentda y",
+   "v24": 9,
    "views": 9
   },
   "151": {
@@ -13843,6 +13848,10 @@
   ],
   [
    1798334150,
+   2235
+  ],
+  [
+   1798337751,
    2235
   ]
  ],
