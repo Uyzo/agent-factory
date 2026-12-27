@@ -28,30 +28,46 @@ def get(u, **k):
     return requests.get(u, headers=UA, timeout=20, **k)
 
 
-for u in ("https://www.calend.ru/day/2026-12-28/", "https://www.calend.ru/day/2027-04-12/"):
-    s = BeautifulSoup(get(u).content, "html.parser")
-    seen = set()
-    for a in s.select("a[href]"):
-        if re.search(r"/holidays/\d+/\d+/\d+/", a["href"]) and a["href"] not in seen and a.get_text(strip=True):
-            seen.add(a["href"])
-            b = a.find_parent("li") or a.parent
-            print("@@DAY", a["href"], "|", a.get_text(" ", strip=True)[:80], "|", b.name, b.get("class"), "|", b.get_text(" ", strip=True)[:260])
-    print("@@DAYCLS", u, [(x.name, x.get("class")) for x in s.select("div.block, div.holidays, ul.itemsNet")][:12])
-    for h in list(seen)[:2]:
-        hs = BeautifulSoup(get(requests.compat.urljoin(u, h)).content, "html.parser")
-        print("@@HOL", h, hs.title.get_text(strip=True)[:100], json.dumps([p.get_text(" ", strip=True)[:300] for p in hs.select("p") if len(p.get_text()) > 60][:6], ensure_ascii=False))
-s = BeautifulSoup(get("https://www.daysoftheyear.com/days/2026/12/28/").content, "html.parser")
-print("@@DOTY", json.dumps([a.get_text(" ", strip=True) for a in s.select("h3 a, h2 a")][:30], ensure_ascii=False))
-for u in ("https://www.gastronom.ru/recipe/68681/prazdnichnyj-garnir-iz-fasoli-holodnyj-salat-iz-fasoli",
-          "https://eda.rambler.ru/recepty/zavtraki/sirniki-iz-tvoroga-18506", "https://povar.ru/recipes/prostye_bliny_na_moloke-43897.html"):
-    s = BeautifulSoup(get(u).content, "html.parser")
-    print("@@REC", u, json.dumps(ld(s), ensure_ascii=False)[:1800])
-for u in ("https://www.gastronom.ru/search?q=оливье", "https://eda.rambler.ru/recipesearch?q=оливье", "https://povar.ru/xmlsearch?query=оливье",
-          "https://www.povarenok.ru/recipes/search/?name=оливье"):
-    r = get(u)
-    s = BeautifulSoup(r.content, "html.parser")
-    print("@@SEARCH", u, r.status_code, json.dumps([(a.get_text(" ", strip=True)[:60], a["href"][:110]) for a in s.select("a[href]")
-          if "ливье" in a.get_text().lower()][:12], ensure_ascii=False))
-for d in ("www.calend.ru", "www.gastronom.ru", "eda.rambler.ru", "povar.ru", "www.povarenok.ru"):
-    t = get(f"https://{d}/robots.txt").text
-    print("@@ROBOTS", d, json.dumps(t[:900], ensure_ascii=False))
+
+import collections
+import gzip
+cats = collections.Counter()
+for u in ("2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-02", "2027-01-05", "2027-03-21", "2027-07-20"):
+    s = BeautifulSoup(get(f"https://www.calend.ru/day/{u}/").content, "html.parser")
+    for li in s.select("div.block.holidays li.three-three"):
+        c = [(x.name, x.get("class"), x.get_text(" ", strip=True)[:50]) for x in li.find_all(True)]
+        t = li.get_text(" | ", strip=True)
+        print("@@DAY", u, t[:150])
+    if u.endswith("28"):
+        print("@@LI", str(li)[:900])
+h = BeautifulSoup(get("https://www.calend.ru/holidays/0/0/3882/").content, "html.parser")
+for d in h.select("div"):
+    t = d.get_text(" ", strip=True)
+    if "Hamster" in t and len(t) < 4500:
+        print("@@HOL", d.get("class"), len(t), t[:2500])
+        break
+t = get("https://eda.rambler.ru/robots.txt").text
+i = t.find("User-agent: *")
+print("@@ROBOTS", json.dumps(t[i:i + 700]), re.findall(r"(?i)sitemap: *(\S+)", t))
+todo, urls = re.findall(r"(?i)sitemap: *(\S+)", t) or ["https://eda.rambler.ru/sitemap.xml"], []
+done = 0
+while todo and done < 60:
+    m = todo.pop(0)
+    done += 1
+    try:
+        c = get(m).content
+        c = (gzip.decompress(c) if c[:2] == b"\x1f\x8b" else c).decode("utf-8", "ignore")
+    except Exception as e:
+        print("@@SM", m, str(e)[:100])
+        continue
+    locs = re.findall(r"<loc>\s*([^<\s]+)", c)
+    if "<sitemapindex" in c:
+        todo += locs
+        print("@@SM", m, len(locs), locs[:6])
+    else:
+        urls += [x for x in locs if "/recepty/" in x]
+print("@@SM всего", len(urls), urls[:3])
+WANT = "olive seld-pod-shuboy seledka-pod mimoza krabov medovik napoleon holodec zalivn vinegret plov samsa manty lagman shurpa dimlama dolma chuchvara mastava halim uha riba-v karp sazan sudak ribnie-kotlet rybnye-kotlet treska skumbr forel losos rybnyj-pirog ribniy bliny okroshka achichuk pahlava chak-chak nishalda kompot uzvar yaichn sharlotka imbir utka-s kurica-v-duhovke kurica-zapech".split()
+for w in WANT:
+    hit = [x.split("/recepty/")[1] for x in urls if w in x]
+    print("@@W", w, len(hit), " ".join(hit[:14]))
