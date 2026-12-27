@@ -776,6 +776,7 @@
    "views": 28
   },
   "2026-12-28": {
+   "expired": 1,
    "members": 83,
    "views": 2
   }
@@ -4240,7 +4241,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAlFrMShc9cZNGNoU-Mjr45mCn4QltwACzitrG4tAiUk13Be1V7ApugEAAwIAA3kAAz0E",
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/162\">❄️ «Milliy bog‘»da 10 kun davomida qishki xursandchilik</a>\n<a href=\"https://t.me/uz_life_today/163\">🌍 2050-yilga kelib top-15 shaharlar — faqat Osiyo va Afrikada</a>\n\nQaysi biri ko‘proq hayratga soldi — qishki bayram yoki 2050-yil prognozi? 😄\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/162\">❄️ В «Миллий бог» 10 дней зимнего веселья</a>\n<a href=\"https://t.me/uz_life_today/163\">🌍 К 2050 году топ-15 городов — только Азия и Африка</a>\n\nЧто удивило больше — зимнее веселье в парке или прогноз на 2050 год? 😄\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
@@ -4437,11 +4438,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🚌 Автобус №193 свяжет Ташкент с Новым Ташкентом",
-   "ts": 1798164111
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: ✈️ В Стамбуле усилили проверки узбекистанцев",
@@ -5936,6 +5932,11 @@
    "agent": "analyst",
    "text": "прислал недельный отчёт",
    "ts": 1798398971
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798406155
   }
  ],
  "goals": {
