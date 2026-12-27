@@ -2541,48 +2541,6 @@
    "title": "📅 В 2027 году девять праздничных выходных",
    "topic": "holidays"
   },
-  "9ea25a4b9192": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 336,
-   "channel_msg_id": 93,
-   "cover": [
-    "TO'Y UCHUN 4,4 MLN JARIMA",
-    "ШТРАФ 4,4 МЛН ЗА СВАДЬБУ"
-   ],
-   "created": 1797770833.6310742,
-   "id": "9ea25a4b9192",
-   "ig": {
-    "id": "17876141949647185",
-    "kind": "reel v3",
-    "link": "https://www.instagram.com/reel/DhLNgSUBfz1/",
-    "made": {
-     "music": "свой фоновый бит",
-     "shots": "ИИ-кадры",
-     "voice": "Edge, 21 с"
-    },
-    "stats": {
-     "ig_reels_avg_watch_time": 4326,
-     "likes": 0,
-     "reach": 112,
-     "saved": 0,
-     "shares": 0,
-     "views": 135
-    },
-    "ts": 1797780054.7941093,
-    "video_url": "https://uyzo.github.io/agent-factory/img/0338b58120cf0ffc.mp4"
-   },
-   "image_prompt": "A large festive Uzbek wedding feast in a village courtyard in Kashkadarya, with huge steaming cauldrons (kazans) in the foreground and long tables full of guests in the background. In the upper part of the frame, a wooden gavel resting on a stack of Uzbek banknotes beside the cauldrons to hint at the fine. Warm late-autumn daylight, no text, no logos, no recognizable people.",
-   "link": "https://kun.uz/ru/news/2026/12/19/v-kashkadare-oshtrafovali-grazhdanina-organizovavshego-svadbu-na-25-tysyachi-chelovek-65516",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAU9rJ85SEt_dbbgl8NfmV-FOXy4tQAACRSdrG5yrQEnfJ040tan-GgEAAwIAA3kAAz0E",
-   "published": 1797770937.572564,
-   "ru_text": "В Касанском районе мужчину оштрафовали на 10 БРВ, то есть 4,4 млн сумов, за свадьбу на 2,5 тысячи гостей. На праздник ушло 2,5 тонны мяса. Знали о правилах?",
-   "rubric": "Регионы",
-   "score": 6,
-   "status": "published",
-   "text": "🇺🇿 <b>💸 Qashqadaryoda 2,5 ming kishilik to'y uchun 4,4 mln so'm jarima</b>\nKasan tumanida bir fuqaro 2,5 ming kishi qatnashgan to'y o'tkazgani uchun 10 BHM, ya'ni 4,4 mln so'm jarimaga tortildi. To'yda 2,5 tonna go'sht ishlatilgan.\n\n🇷🇺 <b>💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн</b>\nВ Касанском районе мужчину оштрафовали на 10 БРВ, то есть 4,4 млн сумов, за свадьбу на 2,5 тысячи гостей. На праздник ушло 2,5 тонны мяса. Знали о правилах?\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/19/v-kashkadare-oshtrafovali-grazhdanina-organizovavshego-svadbu-na-25-tysyachi-chelovek-65516\">Kun.uz</a>\n📲 @uz_life_today",
-   "title": "💸 В Кашкадарье за свадьбу на 2,5 тысячи гостей штраф 4,4 млн",
-   "topic": null
-  },
   "a0a150dadc46": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 550,
@@ -11014,7 +10972,6 @@
   "08427cd19f7b": 1797958005.777218,
   "0857118cfce5": 1797825855.6665483,
   "08c29ea7508d": 1797833918.7927642,
-  "08d0523a13e2": 1797770818.230181,
   "08de4bf169c7": 1797925576.7127478,
   "090f851ba2c4": 1797830161.8407536,
   "094ca6eef9f3": 1797946272.1220775,
@@ -12074,7 +12031,6 @@
   "b1ef229cbae3": 1797849970.4606564,
   "b2278ca34d64": 1798171291.515581,
   "b22a583fa872": 1798207309.7301204,
-  "b242497576a6": 1797770818.230181,
   "b24e17721964": 1797858967.4230754,
   "b24e7e3b3aa0": 1797925576.7127478,
   "b26d182b4e01": 1797854477.6581342,
@@ -12372,7 +12328,6 @@
   "de86be2df6ef": 1798290335.3241534,
   "df931c80794f": 1797838289.6003582,
   "df9bc88d29a5": 1798362991.7190757,
-  "dfd40b73302d": 1797770818.230181,
   "e02ee0743c61": 1797858967.4230754,
   "e03127dd0aab": 1797842100.2456424,
   "e035bf8b3abb": 1797838289.6003582,
