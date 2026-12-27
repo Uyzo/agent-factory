@@ -774,6 +774,10 @@
     "добавлены админом": 1
    },
    "views": 28
+  },
+  "2026-12-28": {
+   "members": 83,
+   "views": 2
   }
  },
  "drafts": {
@@ -3798,12 +3802,12 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5104,
+     "ig_reels_avg_watch_time": 5077,
      "likes": 1,
-     "reach": 101,
+     "reach": 102,
      "saved": 0,
      "shares": 0,
-     "views": 128
+     "views": 129
     },
     "ts": 1798298329.3805726,
     "video_url": "https://uyzo.github.io/agent-factory/img/d7c5cbadfb7f1c92.mp4"
@@ -6276,7 +6280,7 @@
   "nudge_day": "2026-12-27"
  },
  "ig": {
-  "checked": 1798396077.2198758,
+  "checked": 1798399852.8940663,
   "followers": 90,
   "history": {
    "2026-12-15": 81,
@@ -6291,7 +6295,8 @@
    "2026-12-24": 89,
    "2026-12-25": 89,
    "2026-12-26": 89,
-   "2026-12-27": 90
+   "2026-12-27": 90,
+   "2026-12-28": 90
   },
   "live_test": {
    "live": 0,
@@ -7505,10 +7510,14 @@
   [
    1798396075,
    83
+  ],
+  [
+   1798399851,
+   83
   ]
  ],
  "metrics": {
-  "last": 1798396074.8823144
+  "last": 1798399850.4039624
  },
  "posts": [
   {
@@ -9023,12 +9032,12 @@
   "162": {
    "date": "2026-12-27T08:58:49",
    "text": "🇺🇿 ❄️ Milliy bog'da 10 kunlik qishki bayram 25-dekabrdan 3-yanvargacha Toshkentdagi Milliy",
-   "views": 7
+   "views": 8
   },
   "163": {
    "date": "2026-12-27T14:36:01",
    "text": "🇺🇿 🌍 2050-yilga kelib top-15 faqat Osiyo va Afrikada 1950-yilda eng katta 15 shaharning 8 ",
-   "views": 4
+   "views": 5
   },
   "17": {
    "date": "2026-03-10T11:08:47",
@@ -13780,6 +13789,10 @@
   [
    1798396076,
    2270
+  ],
+  [
+   1798399852,
+   2272
   ]
  ],
  "views_last": {
@@ -13849,8 +13862,8 @@
   "16": 21,
   "160": 8,
   "161": 11,
-  "162": 7,
-  "163": 4,
+  "162": 8,
+  "163": 5,
   "17": 51,
   "20": 8,
   "21": 8,
