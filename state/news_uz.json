@@ -1622,12 +1622,12 @@
      "voice": "Edge, 9 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6776,
+     "ig_reels_avg_watch_time": 6656,
      "likes": 2,
-     "reach": 112,
+     "reach": 115,
      "saved": 0,
      "shares": 0,
-     "views": 151
+     "views": 156
     },
     "ts": 1798382362.523335,
     "video_url": "https://uyzo.github.io/agent-factory/img/da3a1439ff217315.mp4"
@@ -3055,7 +3055,7 @@
      "reach": 15,
      "saved": 0,
      "shares": 0,
-     "views": 28
+     "views": 29
     },
     "ts": 1798362103.7863357,
     "video_url": "https://uyzo.github.io/agent-factory/img/237e12b77c3a02ee.mp4"
@@ -6255,7 +6255,7 @@
   "nudge_day": "2026-12-27"
  },
  "ig": {
-  "checked": 1798388151.6414409,
+  "checked": 1798391759.29235,
   "followers": 90,
   "history": {
    "2026-12-15": 81,
@@ -7476,10 +7476,14 @@
   [
    1798388150,
    83
+  ],
+  [
+   1798391757,
+   83
   ]
  ],
  "metrics": {
-  "last": 1798388149.8220482
+  "last": 1798391757.0358956
  },
  "posts": [
   {
@@ -8982,6 +8986,7 @@
   "160": {
    "date": "2026-12-26T16:50:49",
    "text": "🇺🇿 🚗 2027-yildan “prava” berilmaydi degan gap yolg‘on YHXX 1-yanvardan haydovchilik guvohn",
+   "v24": 8,
    "views": 8
   },
   "161": {
@@ -13739,6 +13744,10 @@
   ],
   [
    1798388151,
+   2270
+  ],
+  [
+   1798391758,
    2270
   ]
  ],
