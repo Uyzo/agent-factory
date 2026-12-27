@@ -511,6 +511,19 @@
     "enabled": true,
     "hour": 20
    },
+   "holiday": {
+    "enabled": true,
+    "hour": 8
+   },
+   "humor": {
+    "days": [
+     "wed",
+     "fri",
+     "sun"
+    ],
+    "enabled": true,
+    "hour": 17
+   },
    "morning": {
     "enabled": true,
     "hour": 7,
@@ -520,6 +533,10 @@
     23,
     7
    ],
+   "recipe": {
+    "enabled": true,
+    "hour": 10
+   },
    "weekend": {
     "day": "thu",
     "enabled": true,
