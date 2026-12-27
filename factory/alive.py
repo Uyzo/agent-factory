@@ -16,7 +16,7 @@ import sys
 import requests
 
 MODEL_URL = "https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/main/onnx/model_quantized.onnx"
-MODEL_SHA = ""          # sha256 файла модели: подменённый файл не запускаем
+MODEL_SHA = "fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d"          # sha256 файла модели: подменённый файл не запускаем
 CACHE = os.path.join(os.path.expanduser("~"), ".cache", "agent-factory")
 PACKAGES = ["numpy>=2,<3", "opencv-python-headless>=4.10,<6", "onnxruntime>=1.19,<2"]
 _session = None
@@ -84,15 +84,17 @@ def frames(img, seconds, fps, w, h, move=0, snow=False, near=None):
     import numpy as np
     rgb = _cover(np.asarray(img.convert("RGB")), w, h)
     near = depth(rgb) if near is None else near
-    # край ближнего объекта забирает с собой полоску фона — иначе при сдвиге контур «тянется»
-    near = cv2.GaussianBlur(cv2.dilate(near, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15))), (0, 0), 8)
+    # для размытия и снега нужен точный контур, для сдвига — широкий и плавный: ближний предмет едет целиком,
+    # а тянется только фон вокруг него. С резким краем контур двоится (проверено на кружке с перилами)
+    wide = cv2.GaussianBlur(cv2.dilate(near, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (61, 61))), (0, 0), 22)
+    near = cv2.GaussianBlur(cv2.dilate(near, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9))), (0, 0), 3)
     soft = cv2.GaussianBlur(rgb, (0, 0), 7).astype(np.float32)
     sharp = rgb.astype(np.float32)
     far = np.clip((0.45 - near) / 0.45, 0, 1)[..., None]      # что считать фоном для лёгкого размытия
     q = 2                                                     # поле сдвигов считаем в половинном размере
     sw, sh = w // q, h // q
     gx, gy = np.meshgrid(np.arange(sw, dtype=np.float32) * q, np.arange(sh, dtype=np.float32) * q)
-    small = cv2.resize(near, (sw, sh), interpolation=cv2.INTER_AREA)
+    small, shift = (cv2.resize(m, (sw, sh), interpolation=cv2.INTER_AREA) for m in (near, wide))
     cx, cy, mid = w / 2, h * 0.52, 0.45
     n = max(1, round(seconds * fps))
     rng = np.random.default_rng(7)
@@ -106,13 +108,13 @@ def frames(img, seconds, fps, w, h, move=0, snow=False, near=None):
             a, bx, by = 0.12 - 0.08 * e, -34 + 68 * e, 0
         bx, by = bx * w / 1080, by * w / 1080
         qx, qy = gx, gy
-        for _ in range(3):                                    # обратное отображение: откуда взять пиксель
-            dd = cv2.remap(small, qx / q, qy / q, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+        for _ in range(5):                                    # обратное отображение: откуда взять пиксель
+            dd = cv2.remap(shift, qx / q, qy / q, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
             z = 1.055 * (1 + a * dd)
             qx = cx + (gx - cx - bx * (dd - mid) * 2) / z
             qy = cy + (gy - cy - by * (dd - mid) * 2) / z
         mx, my = (cv2.resize(m, (w, h), interpolation=cv2.INTER_LINEAR) for m in (qx, qy))
-        k = 0.75 * min(1.0, p * 2.5)
+        k = 0.35 * min(1.0, p * 2.5)
         src = np.clip(sharp + (soft - sharp) * far * k, 0, 255).astype(np.uint8)
         out = cv2.remap(src, mx, my, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
         if snow:
