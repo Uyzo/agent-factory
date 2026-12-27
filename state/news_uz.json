@@ -519,7 +519,7 @@
   },
   "week": {
    "culture": 3,
-   "curious": 10,
+   "curious": 11,
    "energy": 4,
    "holidays": 1,
    "law": 4,
@@ -700,10 +700,10 @@
   "2026-12-27": {
    "drafts": 3,
    "expired": 4,
-   "ig_posts": 1,
+   "ig_posts": 2,
    "left": 1,
    "members": 83,
-   "published": 1,
+   "published": 2,
    "rejected": 1,
    "src_left": {
     "добавлены админом": 1
@@ -1575,17 +1575,39 @@
    "topic": "law"
   },
   "531bd30f1c38": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 591,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 592,
+   "channel_msg_id": 163,
    "cover": [
     "TOP-15: FAQAT OSIYO VA AFRIKA",
     "ТОП-15 ТОЛЬКО АЗИЯ И АФРИКА"
    ],
    "created": 1798380139.0171769,
    "id": "531bd30f1c38",
+   "ig": {
+    "id": "18179832970459262",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhdKT58gk6p/",
+    "made": {
+     "cuts": 6,
+     "music": "свой фоновый бит",
+     "said": "В тысяча девятьсот пятидесятом году восемь из пятнадцати крупнейших городов были в Европе и Америке. К две тысячи пятидесятому не останется ни одного",
+     "seconds": 10.68,
+     "shots": "4 ИИ-кадра",
+     "voice": "Edge, 9 с"
+    },
+    "ts": 1798382362.523335,
+    "video_url": "https://uyzo.github.io/agent-factory/img/da3a1439ff217315.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798382164,
+    "why": "добор до 5 в день"
+   },
    "image_prompt": "A large illuminated globe in close-up showing glowing city lights concentrated over Asia and Africa, with a dense futuristic megacity skyline reflected on its surface. Set in a bright modern office in Tashkent with a window view, soft daylight, spring season. The globe is in the upper two thirds of the frame, no text, no letters, no logos.",
    "link": "https://daryo.uz/ru/2026/12/27/kakie-goroda-stanut-krupneyshimi-k-2100-godu-prognoz-po-megapolisam/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAk9rMRpr8XHWcHpLxftIaGKjvLtnCAACZStrG4tAiUkZd8y96PQjRwEAAwIAA3kAAz0E",
+   "published": 1798382161.8190048,
    "reel": {
     "hook": "К 2050 году топ-15 городов только в Азии и Африке",
     "shots": [
@@ -1598,7 +1620,7 @@
    },
    "ru_text": "В 1950 году 8 из 15 крупнейших городов были в Европе и Америке. К 2050-му все они переедут в Азию и Африку. Карта мира явно сменила прописку.",
    "score": 6,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🌍 2050-yilga kelib top-15 faqat Osiyo va Afrikada</b>\n1950-yilda eng katta 15 shaharning 8 tasi Yevropa va Amerikada edi. 2050-yilga borib hammasi Osiyo va Afrikaga ko'chadi. Dunyo xaritasi qanday o'zgarib ketdi-ya?\n\n🇷🇺 <b>🌍 К 2050 году топ-15 городов — только Азия и Африка</b>\nВ 1950 году 8 из 15 крупнейших городов были в Европе и Америке. К 2050-му все они переедут в Азию и Африку. Карта мира явно сменила прописку.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/27/kakie-goroda-stanut-krupneyshimi-k-2100-godu-prognoz-po-megapolisam/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🌍 К 2050 году топ-15 городов — только Азия и Африка",
    "topic": "curious"
@@ -4380,26 +4402,6 @@
  ],
  "events": [
   {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 1",
-   "ts": 1798128123
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ♟ Синдаров за год заработал больше $2 млн",
-   "ts": 1798128124
-  },
-  {
-   "agent": "analyst",
-   "text": "прислал итог дня",
-   "ts": 1798128130
-  },
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
-   "ts": 1798132572
-  },
-  {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 10",
    "ts": 1798132580
@@ -5878,6 +5880,26 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🌍 К 2050 году топ-15 городов — только Азия и Африка",
    "ts": 1798380140
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🌍 К 2050 году топ-15 городов — только Азия и Африка",
+   "ts": 1798382162
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: новость не про Узбекистан: возьму при доборе, если не хватит — 🌍 К 2050 году топ-15 городов — только Азия и Африка",
+   "ts": 1798382162
+  },
+  {
+   "agent": "publisher",
+   "text": "добираю в Instagram: 🌍 К 2050 году топ-15 городов — только Азия и Африка",
+   "ts": 1798382164
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 🌍 К 2050 году топ-15 городов — только Азия и Африка",
+   "ts": 1798382363
   }
  ],
  "goals": {
@@ -6240,7 +6262,7 @@
    "2026-12-27": 90
   },
   "media": 56,
-  "posts": 55,
+  "posts": 56,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -8537,6 +8559,15 @@
    "title": "❄️ В «Миллий бог» 10 дней зимнего веселья",
    "topic": null,
    "ts": 1798361929.9069974
+  },
+  {
+   "id": "531bd30f1c38",
+   "msg_id": 163,
+   "rubric": null,
+   "score": 6,
+   "title": "🌍 К 2050 году топ-15 городов — только Азия и Африка",
+   "topic": "curious",
+   "ts": 1798382161.8190074
   }
  ],
  "posts_stats": {
