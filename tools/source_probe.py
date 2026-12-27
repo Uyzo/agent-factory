@@ -30,17 +30,30 @@ def get(u, **k):
 
 
 
-LIST = """salaty/novogodnij-sovetskij-olive-s-govjadinoj-41519 salaty/prostaja-seledka-pod-shuboj-18320 salaty/salat-mimoza-s-kartoshkoj-i-ribnimi-konservami-33807
-salaty/salat-iz-krabovih-palochek-s-kartofelem-i-morkovju-43455 zakuski/novogodnee-zalivnoe-iz-govjadini-41520 zakuski/zalivnoe-s-kuricej-42209 zakuski/holodec-iz-govjadini-26615
-vypechka-deserty/medovik-so-smetannim-kremom-40529 vypechka-deserty/tort-napoleon-s-zavarnim-kremom-39031 salaty/vinegret-klassicheskij-s-tminom-37688 salaty/vinegret-s-seldju-33209
-osnovnye-blyuda/zapechennij-karp-ili-sazan-s-kartoshkoj-i-lukom-43039 osnovnye-blyuda/sazan-zharenyy-36738 osnovnye-blyuda/karp-v-kislo-sladkom-souse-41737
-osnovnye-blyuda/sudak-zharenij-s-lukom-42116 zakuski/sudak-pod-marinadom-33443 osnovnye-blyuda/bistrie-ribnie-kotleti-iz-mintaja-41425 osnovnye-blyuda/skumbrija-zapechennaja-v-folge-so-sladkim-percem-42585
-zakuski/bistraja-skumbrija-prjanogo-posola-43265 osnovnye-blyuda/forel-zapechennaja-s-chesnokom-i-bazilikom-43281 supy/uha-iz-foreli-s-chesnokom-42100 osnovnye-blyuda/zharenaja-riba-v-kljare-34925
-vypechka-deserty/pirog-so-skumbriej-40472 osnovnye-blyuda/ribnie-kotleti-s-podlivoj-42509 osnovnye-blyuda/losos-s-kartofelem-zapechennij-v-duhovke-44266
-osnovnye-blyuda/ferganskij-plov-s-achik-chuchukom-42704 osnovnye-blyuda/lagman-po-horezmski-43305 supy/lagman-po-uzbekski-37246 zakuski/samsa-s-baraninoj-40591 vypechka-deserty/sloenaja-samsa-s-govjadinoj-36596
-supy/nahut-shurpa-s-baraninoy-33425 supy/shurpa-s-govjadinoj-25466 supy/baraniy-sup-mastava-33421 osnovnye-blyuda/dolma-iz-vinogradnih-listev-20764 vypechka-deserty/prostaja-pahlava-30424
-vypechka-deserty/chak-chak-na-moloke-40829 napitki/kompot-iz-suhofruktov-s-cedroj-41593 supy/okroshka-na-kefire-s-kuricej-37562 vypechka-deserty/bliny-s-sodoy-na-kefire-43197
-vypechka-deserty/sharlotka-s-jablokami-bananami-i-koricej-39812""".split()
+
+for u in ("2026-12-27", "2026-12-30", "2026-12-31", "2027-01-14", "2027-03-08", "2027-03-21", "2027-05-09", "2027-09-01", "2027-10-01", "2027-10-21", "2027-02-10", "2027-02-17"):
+    s = BeautifulSoup(get(f"https://www.calend.ru/day/{u}/").content, "html.parser")
+    b = s.select_one("div.block.holidays")
+    print("@@DAY", u, json.dumps([(li.get("class"), li.get_text(" | ", strip=True)[:110]) for li in b.select("li")], ensure_ascii=False) if b else "нет блока")
+s = BeautifulSoup(get("https://www.calend.ru/day/2026-12-27/").content, "html.parser")
+a = s.find("a", string=re.compile("снежинок"))
+print("@@SNOW", [(x.name, x.get("class"), x.get_text(" ", strip=True)[:80]) for x in list(a.parents)[:6]] if a else None)
+for d in ("2026/12/27", "2026/12/30", "2027/02/10"):
+    s = BeautifulSoup(get(f"https://www.daysoftheyear.com/days/{d}/").content, "html.parser")
+    out = []
+    for c in s.select("h3"):
+        x = c.find("a")
+        if x:
+            box = c.find_parent("div") or c.parent
+            out.append((x.get_text(strip=True), x["href"], box.get_text(" ", strip=True)[:160]))
+    print("@@DOTY", d, json.dumps(out[:9], ensure_ascii=False))
+for u in ("https://www.daysoftheyear.com/days/national-short-film-day/",):
+    s = BeautifulSoup(get(u).content, "html.parser")
+    print("@@DOTYP", json.dumps([p.get_text(" ", strip=True)[:300] for p in s.select("p") if len(p.get_text()) > 60][:8], ensure_ascii=False))
+LIST = """osnovnye-blyuda/manti-po-uzbekski-17694 osnovnye-blyuda/manti-uzbekskie-21685 osnovnye-blyuda/chuchvara-47901 osnovnye-blyuda/chuchvara-139714 supy/sup-mashhurda-176335
+osnovnye-blyuda/mashhurda-kasha-iz-masha-28847 osnovnye-blyuda/kazan-kabob-33969 osnovnye-blyuda/uzbekskij-plov-s-baraninoj-47162 vypechka-deserty/uzbekskie-lepeshki-non-138967
+osnovnye-blyuda/dolma-aromatnaja-42854 zakuski/dolma-s-baraninoj-i-mjatoj-17247 vypechka-deserty/tort-napoleon-iz-pokupnogo-testa-s-zavarnim-kremom-41770 vypechka-deserty/tort-napoleon-klassicheskij-iz-gotovogo-testa-36071
+vypechka-deserty/hvorost-s-saharnoj-pudroj-33139 supy/tikvennij-sup-pjure-47508 vypechka-deserty/kutabi-s-zelenju-50481 osnovnye-blyuda/tykva-tushennaya-v-smetane-po-uzbekski-138968""".split()
 
 
 def show(path):
@@ -54,23 +67,3 @@ def show(path):
         print("@@R", path, "ОШИБКА", str(e)[:120])
 
 
-import gzip
-from concurrent.futures import ThreadPoolExecutor
-with ThreadPoolExecutor(4) as ex:
-    list(ex.map(show, LIST))
-urls = []
-def sm(i):
-    for _ in range(3):
-        try:
-            c = get(i).content
-            return re.findall(r"/recepty/([^<\s]+)", (gzip.decompress(c) if c[:2] == b"\x1f\x8b" else c).decode("utf-8", "ignore"))
-        except Exception:
-            time.sleep(2)
-    return []
-maps = re.findall(r"<loc>\s*([^<\s]+)", get("https://eda.rambler.ru/sitemap-index.xml").text)
-with ThreadPoolExecutor(4) as ex:
-    for x in ex.map(sm, [m for m in maps if "Recipe" in m]):
-        urls += x
-print("@@SM", len(urls))
-for w in "manti dimlam damlam domlam halim sumal chuchv machhurd mashhurd mashkich norin naryn nishald hvorost uzbeks kazan-kabob kutab chalop katyk pumpkin-soup tikvennij-sup mandarin imbirn kurica-zapechennaja utka-zapechennaja hinkal lepeshk glintvejn-bezal prjanich".split():
-    print("@@W", w, " ".join(dict.fromkeys(x for x in urls if w in x and "/" in x))[:900])
