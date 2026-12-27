@@ -4,7 +4,7 @@ name: source-probe
 on:
   workflow_dispatch:
   push:
-    branches: [reels-retention-places]
+    branches: [daily-rubrics]
     paths: ["tools/source_probe.py"]
 
 permissions:
