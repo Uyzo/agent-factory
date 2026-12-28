@@ -817,7 +817,7 @@
    "views": 60
   },
   "2026-12-29": {
-   "expired": 2,
+   "expired": 3,
    "members": 82
   }
  },
@@ -4445,7 +4445,6 @@
   "Вечер-2026-12-28": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 631,
-   "admin_photo_msg": 630,
    "cover": [
     "Главное за день"
    ],
@@ -4456,7 +4455,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAnZrMnm4ReXen537yhYCdkSLnTeCtgACZCNrGwVEkEkGeZtTZA0TmwEAAwIAA3kAAz0E",
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n🧳 <a href=\"https://t.me/uz_life_today/164\">Toshkent aeroportida tashlab ketilgan chamadonlar uchun gruzchi ishdan bo'shatildi</a>\n⚡️ <a href=\"https://t.me/uz_life_today/169\">Yangi Garri Potter eski Garri Potterni uchratdi</a>\n⚓️ <a href=\"https://t.me/uz_life_today/170\">Arximedning \"temir qo'li\" kemalarni ag'dardi</a>\n♟ <a href=\"https://t.me/uz_life_today/168\">O'zbekistonlik qiz 360 ochko fora bilan yulduzni yutdi</a>\n🪪 <a href=\"https://t.me/uz_life_today/171\">Pensionerlarga karta Face ID tekshiruvidan keyin beriladi</a>\n\n<i>Qaysi yangilik ko'proq hayron qildi — chamadonlarmi yoki 360 ochko foramı?</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n🧳 <a href=\"https://t.me/uz_life_today/164\">В аэропорту Ташкента уволили грузчика за брошенные чемоданы</a>\n⚡️ <a href=\"https://t.me/uz_life_today/169\">Новый Гарри Поттер встретил старого Гарри Поттера</a>\n⚓️ <a href=\"https://t.me/uz_life_today/170\">«Железная рука» Архимеда переворачивала корабли</a>\n♟ <a href=\"https://t.me/uz_life_today/168\">Узбекистанка обыграла звезду с форой в 360 очков</a>\n🪪 <a href=\"https://t.me/uz_life_today/171\">Пенсионерам карту выдадут после проверки по Face ID</a>\n\n<i>Что удивило больше — чемоданы или фора в 360 очков?</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
@@ -4705,11 +4704,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "проверка пробных Reels: Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Ree",
-   "ts": 1798244163
-  },
   {
    "agent": "publisher",
    "text": "опубликовал: 🎄 Выходные в Ташкенте: 7 кинопремьер и не только",
@@ -6204,6 +6198,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798487154
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798492548
   }
  ],
  "goals": {
