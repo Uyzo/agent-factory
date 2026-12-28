@@ -599,8 +599,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 528,
-   "usd": 3.139647
+   "calls": 529,
+   "usd": 3.140851
   }
  },
  "daily": {
@@ -4212,23 +4212,6 @@
    "title": "🎬 Сегодня Международный день кино",
    "topic": null
   },
-  "Вечер-2026-12-21": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 388,
-   "cover": [
-    "Главное за день"
-   ],
-   "created": 1797865260.343916,
-   "id": "Вечер-2026-12-21",
-   "image_prompt": "Cozy evening in Tashkent: warm golden lights turning on across the city at dusk, a softly lit modern boulevard with trees, a tram line and distant skyline with a deep blue-purple sky and the first stars, calm and friendly mood, illustrated news-channel style, no text, no letters",
-   "link": "#",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAYNrKT8tZZ4N35yhA1QiJjAf9O6zawACxilrG5yrSEkPpNHqZjAXmgEAAwIAA3kAAz0E",
-   "rubric": "Вечер",
-   "score": 9,
-   "status": "expired",
-   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/97\">✈️ Bayramlarga 13 ta qo'shimcha aviareys qo'shildi</a>\n<a href=\"https://t.me/uz_life_today/102\">🪨 60 tonnalik meteorit tushdi, lekin krater yo'q</a>\n<a href=\"https://t.me/uz_life_today/96\">🚋 Samarqand tramvaylariga kilometr uchun to'lanadi</a>\n<a href=\"https://t.me/uz_life_today/98\">📺 Galina Melnikova efirda 60 yil: uning hikoyasi</a>\n<a href=\"https://t.me/uz_life_today/101\">📱 «O'zing tuz» tarifi: operatorlar majbur bo'lishi mumkin</a>\n\n<i>Nima ko'proq hayratga soldi — kratersiz meteoritmi yoki «o'zing tuz» tarifmi? 😄</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/97\">✈️ На каникулы добавили 13 авиарейсов</a>\n<a href=\"https://t.me/uz_life_today/102\">🪨 Метеорит в 60 тонн упал, а кратера нет</a>\n<a href=\"https://t.me/uz_life_today/96\">🚋 Самаркандские трамваи: платить будут за километры</a>\n<a href=\"https://t.me/uz_life_today/98\">📺 60 лет в эфире: история Галины Мельниковой</a>\n<a href=\"https://t.me/uz_life_today/101\">📱 Тариф «собери сам»: операторов могут обязать его ввести</a>\n\n<i>Что удивило больше — метеорит без кратера или тариф «собери сам»? 😄</i>\n\n📲 @uz_life_today",
-   "title": "🌙 Главное за день"
-  },
   "Вечер-2026-12-22": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 417,
@@ -4338,6 +4321,24 @@
    "score": 9,
    "status": "expired",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/162\">❄️ «Milliy bog‘»da 10 kun davomida qishki xursandchilik</a>\n<a href=\"https://t.me/uz_life_today/163\">🌍 2050-yilga kelib top-15 shaharlar — faqat Osiyo va Afrikada</a>\n\nQaysi biri ko‘proq hayratga soldi — qishki bayram yoki 2050-yil prognozi? 😄\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/162\">❄️ В «Миллий бог» 10 дней зимнего веселья</a>\n<a href=\"https://t.me/uz_life_today/163\">🌍 К 2050 году топ-15 городов — только Азия и Африка</a>\n\nЧто удивило больше — зимнее веселье в парке или прогноз на 2050 год? 😄\n\n📲 @uz_life_today",
+   "title": "🌙 Главное за день"
+  },
+  "Вечер-2026-12-28": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 631,
+   "admin_photo_msg": 630,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1798470071.0305903,
+   "id": "Вечер-2026-12-28",
+   "image_prompt": "Evening view of Tashkent at dusk, blue hour sky transitioning to warm golden city lights, modern skyline with illuminated Tashkent TV tower and cozy streets with soft lanterns, gentle warm glow, calm peaceful atmosphere, digital illustration style, cinematic composition, no text, no letters, no signs, no writing anywhere in the image",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAnZrMnm4ReXen537yhYCdkSLnTeCtgACZCNrGwVEkEkGeZtTZA0TmwEAAwIAA3kAAz0E",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n🧳 <a href=\"https://t.me/uz_life_today/164\">Toshkent aeroportida tashlab ketilgan chamadonlar uchun gruzchi ishdan bo'shatildi</a>\n⚡️ <a href=\"https://t.me/uz_life_today/169\">Yangi Garri Potter eski Garri Potterni uchratdi</a>\n⚓️ <a href=\"https://t.me/uz_life_today/170\">Arximedning \"temir qo'li\" kemalarni ag'dardi</a>\n♟ <a href=\"https://t.me/uz_life_today/168\">O'zbekistonlik qiz 360 ochko fora bilan yulduzni yutdi</a>\n🪪 <a href=\"https://t.me/uz_life_today/171\">Pensionerlarga karta Face ID tekshiruvidan keyin beriladi</a>\n\n<i>Qaysi yangilik ko'proq hayron qildi — chamadonlarmi yoki 360 ochko foramı?</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n🧳 <a href=\"https://t.me/uz_life_today/164\">В аэропорту Ташкента уволили грузчика за брошенные чемоданы</a>\n⚡️ <a href=\"https://t.me/uz_life_today/169\">Новый Гарри Поттер встретил старого Гарри Поттера</a>\n⚓️ <a href=\"https://t.me/uz_life_today/170\">«Железная рука» Архимеда переворачивала корабли</a>\n♟ <a href=\"https://t.me/uz_life_today/168\">Узбекистанка обыграла звезду с форой в 360 очков</a>\n🪪 <a href=\"https://t.me/uz_life_today/171\">Пенсионерам карту выдадут после проверки по Face ID</a>\n\n<i>Что удивило больше — чемоданы или фора в 360 очков?</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
   "Выходные-2026-12-24": {
@@ -4585,16 +4586,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
-   "ts": 1798217145
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 8",
-   "ts": 1798218991
-  },
   {
    "agent": "scorer",
    "text": "оценил 8, отобрал с учётом микса тем: 2",
@@ -6084,6 +6075,16 @@
    "agent": "scorer",
    "text": "оценил 14, отобрал с учётом микса тем: 0",
    "ts": 1798468296
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1798470071
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1798470073
   }
  ],
  "goals": {
@@ -13701,7 +13702,7 @@
   }
  },
  "specials": {
-  "evening": "2026-12-27",
+  "evening": "2026-12-28",
   "holiday": "2026-12-28",
   "morning": "2026-12-28",
   "recipe": "2026-12-28",
