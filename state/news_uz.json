@@ -588,7 +588,7 @@
    "energy": 4,
    "holidays": 1,
    "law": 4,
-   "money": 7,
+   "money": 8,
    "people": 2,
    "places": 4,
    "sport": 6,
@@ -778,9 +778,9 @@
   "2026-12-28": {
    "drafts": 8,
    "expired": 2,
-   "ig_posts": 3,
+   "ig_posts": 4,
    "members": 83,
-   "published": 7,
+   "published": 8,
    "rejected": 1,
    "views": 42
   }
@@ -918,33 +918,6 @@
    "status": "expired",
    "text": "🇺🇿 <b>🥊 5 o'zbek bokschisi jahon reytingida birinchi o'rinda</b>\nWorld Boxing dekabr reytingini yangiladi: o'zbekistonlik bokschilar beshta vazn toifasida peshqadam bo'ldi. Zakirov, Erkinboyev va Hamidova ham oldingi o'rinlarda.\n\n🇷🇺 <b>🥊 5 боксёров Узбекистана возглавили мировой рейтинг</b>\nWorld Boxing обновила рейтинг по итогам декабря: узбекистанцы заняли первые места в пяти весовых категориях. Закиров, Эркинбоев и Хамидова тоже в верхах. Вот это удар!\n\n🔗 <a href=\"https://nuz.uz/2026/12/22/pyat-boksyorov-iz-uzbekistana-vozglavili-mirovoj-rejting-world-boxing/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🥊 5 боксёров Узбекистана возглавили мировой рейтинг",
-   "topic": "sport"
-  },
-  "0df7d151ab66": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 382,
-   "channel_msg_id": 106,
-   "cover": [
-    "JALOLOV YOKANI CHAQIRDI",
-    "ЖАЛОЛОВ ВЫЗВАЛ ЙОКУ"
-   ],
-   "created": 1797846378.9983842,
-   "id": "0df7d151ab66",
-   "ig_pick": {
-    "ok": false,
-    "ts": 1797857144,
-    "why": "лимит 6 роликов на сегодня"
-   },
-   "image_prompt": "Close-up of two boxing gloves, one in the colors of Uzbekistan's blue, white and green and one in French blue, white and red, raised face to face in a dramatic standoff inside a boxing ring. Bright spotlights from above, blurred cheering crowd in the background, dynamic and intense mood. Main subject placed in the upper two thirds of the frame, no text, no logos, no recognizable people.",
-   "link": "https://daryo.uz/ru/2026/12/21/baxodir-jalolov-vizval-na-boy-frantsuzskogo-olimpiyskogo-chempiona/",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAXhrKPVrZT9evHZt_FnEg38Kv1ATNQACuSdrG5yrSEmtc6FTOgUlLwEAAwIAA3kAAz0E",
-   "publish_at": 1797856784.448898,
-   "published": 1797857144.093205,
-   "ru_text": "Двукратный олимпийский чемпион Баходир Жалолов вызвал на ринг Тони Йоку, победителя Рио-2016. Вчера Йока проиграл Миллеру нокаутом в 4-м раунде. Быть бою?",
-   "score": 6,
-   "status": "published",
-   "text": "🇺🇿 <b>🥊 Jalolov Fransiyaning olimpiya chempionini jangga chorladi</b>\nIkki karra olimpiya chempioni Bahodir Jalolov Rio-2016 g'olibi Toni Yokani ringga chaqirdi. Yoka esa kecha Millerga 4-raundda nokautga uchragan edi. Jang bo'ladimi?\n\n🇷🇺 <b>🥊 Жалолов вызвал на бой олимпийского чемпиона из Франции</b>\nДвукратный олимпийский чемпион Баходир Жалолов вызвал на ринг Тони Йоку, победителя Рио-2016. Вчера Йока проиграл Миллеру нокаутом в 4-м раунде. Быть бою?\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/21/baxodir-jalolov-vizval-na-boy-frantsuzskogo-olimpiyskogo-chempiona/\">Daryo</a>\n📲 @uz_life_today",
-   "title": "🥊 Жалолов вызвал на бой олимпийского чемпиона из Франции",
    "topic": "sport"
   },
   "1018cfaf4410": {
@@ -3233,18 +3206,40 @@
    "topic": "tech"
   },
   "d0f4aceff04a": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 613,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 621,
+   "channel_msg_id": 171,
    "cover": [
     "KARTA FACE ID ORQALI",
     "КАРТА ПО FACE ID"
    ],
    "created": 1798439537.5714803,
    "id": "d0f4aceff04a",
+   "ig": {
+    "id": "18106483385386378",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhfN5nBCG-t/",
+    "made": {
+     "cuts": 6,
+     "music": "свой фоновый бит",
+     "said": "С двадцать пятого декабря пенсионеры получают банковскую карту только после проверки по лицу. Если Face ID не подходит, банк предложит другой способ",
+     "seconds": 11.12,
+     "shots": "4 ИИ-кадра",
+     "voice": "Edge, 10 с"
+    },
+    "ts": 1798451352.8560333,
+    "video_url": "https://uyzo.github.io/agent-factory/img/d1b147440040ed69.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798451148,
+    "why": "тема money"
+   },
    "image_prompt": "A retired Uzbek man in his sixties, wearing a modern casual jacket, sits at a bank counter in Tashkent and looks calmly at a small face-recognition scanner on the desk while a bank clerk assists beside him. Bright daytime interior with soft natural window light, winter season visible through the glass, shallow depth of field, main subject in the upper two-thirds of the frame, realistic editorial style, no text, no logos, no recognizable real people.",
    "link": "https://podrobno.uz/cat/obchestvo/v-uzbekistane-pensioneram-budut-vydavat-bankovskie-karty-posle-proverki-po-face-id/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAmVrMgJyfsBqJCzK3w9pYGfkNDJ5BQACQCBrGwVEkEnqCOg5_YaoUAEAAwIAA3kAAz0E",
    "publish_at": 1798450549.9529617,
+   "published": 1798451148.085305,
    "reel": {
     "hook": "Пенсионерам карту выдадут после Face ID",
     "shots": [
@@ -3257,7 +3252,7 @@
    },
    "ru_text": "Центробанк изменил правила: пенсионер при получении банковской карты проходит проверку по лицу. Это действует с 25 декабря. Если Face ID не подходит, банк выберет другой способ.",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🪪 Nafaqaxo‘rlarga karta Face ID orqali beriladi</b>\nMarkaziy bank qoidani o‘zgartirdi: nafaqaxo‘r bank kartasini olishda yuzi orqali tekshiruvdan o‘tadi. Qoida 25-dekabrdan kuchda. Face ID imkoni bo‘lmasa, bank boshqa usul qo‘llaydi.\n\n🇷🇺 <b>🪪 Пенсионерам карту выдадут после Face ID</b>\nЦентробанк изменил правила: пенсионер при получении банковской карты проходит проверку по лицу. Это действует с 25 декабря. Если Face ID не подходит, банк выберет другой способ.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-uzbekistane-pensioneram-budut-vydavat-bankovskie-karty-posle-proverki-po-face-id/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🪪 Пенсионерам карту выдадут после Face ID",
    "topic": "money"
@@ -3906,33 +3901,6 @@
    "title": "🏥 Из Германии в Ромитан: 200 кг помощи для врачей",
    "topic": "people"
   },
-  "f883722c212c": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 381,
-   "channel_msg_id": 105,
-   "cover": [
-    "AVTOBUS YANGI YILGA TAYYOR",
-    "АВТОБУСЫ УЖЕ В ГИРЛЯНДАХ"
-   ],
-   "created": 1797846378.2461238,
-   "id": "f883722c212c",
-   "ig_pick": {
-    "ok": false,
-    "ts": 1797854453,
-    "why": "лимит 6 роликов на сегодня"
-   },
-   "image_prompt": "Close-up of a cozy bus interior in Tashkent decorated for New Year, with glowing star-shaped garlands, tinsel on the handrails and colorful balloons, a small Santa figurine on the driver's dashboard. Foggy winter morning visible through the windows, warm festive light inside, projector sparkles on the seats. Main subject in the upper two thirds of the frame, no text, no logos, no recognizable people.",
-   "link": "https://www.gazeta.uz/ru/2026/12/21/festive-buses/",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAXdrKPVqYgEzhmm5ejhXjwFuZva2EAACuCdrG5yrSElk5hTBFtT3dQEAAwIAA3kAAz0E",
-   "publish_at": 1797854084.448898,
-   "published": 1797854453.0967386,
-   "ru_text": "Водители сами украсили автобусы гирляндами, шарами и проекторами. На маршруте №126 салон весь в блёстках, а на №62 горит 250 метров гирлянд. Доедем с улыбкой?",
-   "score": 7,
-   "status": "published",
-   "text": "🇺🇿 <b>🎄 Toshkent avtobuslari bayramona libosda</b>\nHaydovchilar avtobuslarni o'z hisobidan gulchambar, chiroq va proyektorlar bilan bezadi. 126-marshrutda salon to'liq yangi yil kayfiyatida. Chiptadan ham qimmatroq tabassum.\n\n🇷🇺 <b>🎄 Ташкентские автобусы нарядились к Новому году</b>\nВодители сами украсили автобусы гирляндами, шарами и проекторами. На маршруте №126 салон весь в блёстках, а на №62 горит 250 метров гирлянд. Доедем с улыбкой?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/21/festive-buses/\">Gazeta.uz</a>\n📲 @uz_life_today",
-   "title": "🎄 Ташкентские автобусы нарядились к Новому году",
-   "topic": "people"
-  },
   "f9e60e91d08b": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 570,
@@ -4445,16 +4413,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "scorer",
-   "text": "оценил 28, отобрал с учётом микса тем: 1",
-   "ts": 1798202823
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 1, пропустил пустых: 0",
-   "ts": 1798202831
-  },
   {
    "agent": "artist",
    "text": "нарисовал иллюстраций: 1",
@@ -5944,6 +5902,16 @@
    "agent": "writer",
    "text": "написал постов: 0, пропустил пустых: 1",
    "ts": 1798448492
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🪪 Пенсионерам карту выдадут после Face ID",
+   "ts": 1798451148
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 🪪 Пенсионерам карту выдадут после Face ID",
+   "ts": 1798451353
   }
  ],
  "goals": {
@@ -6322,7 +6290,7 @@
    "still": 0
   },
   "media": 60,
-  "posts": 59,
+  "posts": 60,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -8759,6 +8727,15 @@
    "title": "⚓️ «Железная рука» Архимеда переворачивала корабли",
    "topic": "curious",
    "ts": 1798448477.364102
+  },
+  {
+   "id": "d0f4aceff04a",
+   "msg_id": 171,
+   "rubric": null,
+   "score": 8,
+   "title": "🪪 Пенсионерам карту выдадут после Face ID",
+   "topic": "money",
+   "ts": 1798451148.0853078
   }
  ],
  "posts_stats": {
@@ -11578,7 +11555,6 @@
   "094ca6eef9f3": 1797946272.1220775,
   "09e9473af029": 1798110975.4512472,
   "0a2ed3a91ada": 1798431399.482518,
-  "0b29312ce931": 1797846362.3408296,
   "0b2a644fcb30": 1798011990.6034195,
   "0b3ecc173d4d": 1798439514.108598,
   "0b4483dba43d": 1798271244.239816,
@@ -11597,7 +11573,6 @@
   "0dd2af69533c": 1798035396.4822145,
   "0ddc1af1a759": 1798102881.7614405,
   "0df6adc4848c": 1798086665.97918,
-  "0df7d151ab66": 1797846362.3408296,
   "0e414ad45777": 1798123575.380921,
   "0e730e77e098": 1798263062.507959,
   "0e7454dda232": 1797921091.817677,
@@ -11635,7 +11610,6 @@
   "142f091ccc73": 1797949883.517739,
   "1443794384bf": 1798266666.0709856,
   "145e72f5495a": 1797917477.6595461,
-  "1493ce4e84b1": 1797846362.3408296,
   "14b30c4107bc": 1798194706.2817953,
   "14d085bf5c37": 1798191090.452849,
   "14d6a63d3f9f": 1798011990.6034195,
@@ -11661,12 +11635,10 @@
   "17a3eb3a8ad5": 1798435908.6548424,
   "17c3c5b77628": 1798110975.4512472,
   "17ca8c382804": 1798191090.452849,
-  "17d169a1f91b": 1797846362.3408296,
   "17d4bce8b510": 1798035396.4822145,
   "180ba5483d4a": 1798191090.452849,
   "1824350f0192": 1797942120.8227985,
   "185c9f361b3f": 1797929180.338722,
-  "18cdb8967053": 1797846362.3408296,
   "18d3ab67230e": 1797849970.4606564,
   "19096684c043": 1798194706.2817953,
   "19277f85c31e": 1798110975.4512472,
@@ -11725,7 +11697,6 @@
   "21f8a38b8284": 1798007688.4064531,
   "222e4e35914f": 1798199196.51679,
   "2250f0cf8159": 1798435908.6548424,
-  "2257cf4ebaea": 1797846362.3408296,
   "22674bdbceee": 1797938360.8200164,
   "2268840f1687": 1798218995.6615007,
   "2274e4cfe1f5": 1798011990.6034195,
@@ -11817,7 +11788,6 @@
   "3235026f550c": 1798274953.3687105,
   "3257106b2b57": 1797938360.8200164,
   "32873ca2501c": 1798110975.4512472,
-  "3299dd2f263f": 1797846362.3408296,
   "329d77e27933": 1797849970.4606564,
   "32b288ca21cb": 1798039000.1575494,
   "32faefac5fba": 1798179548.8502004,
@@ -11872,7 +11842,6 @@
   "3b358ac5fe52": 1798207309.7301204,
   "3b3ebb0d8ff7": 1798093886.3528256,
   "3b488e7fcc0e": 1797854477.6581342,
-  "3b59c51820e3": 1797846362.3408296,
   "3b8f4ee7c3e5": 1798279323.1919892,
   "3b9fb118c13c": 1797874262.9881606,
   "3bb7fff01779": 1798207309.7301204,
@@ -11899,7 +11868,6 @@
   "3f4fe8930a6e": 1798448489.6676283,
   "3f96b67771e3": 1798266666.0709856,
   "3fb0ca0b2f49": 1798119977.7126567,
-  "3fee347e9ca3": 1797846362.3408296,
   "4024134df763": 1797953490.5691142,
   "402998bf99ee": 1797929180.338722,
   "406892272f83": 1797929180.338722,
@@ -12010,7 +11978,6 @@
   "506d2e2555a0": 1798179548.8502004,
   "507ef0e7d7b7": 1797999399.2056837,
   "510ce1ebeb39": 1798128114.4030848,
-  "5127f5c4a493": 1797846362.3408296,
   "51d77f86d02e": 1798187479.6324592,
   "52329f6bd42a": 1797858967.4230754,
   "5248c18c3eb5": 1797925576.7127478,
@@ -12050,7 +12017,6 @@
   "56f2a0e6389e": 1798031779.9354417,
   "5786caa0e6ad": 1798199196.51679,
   "584aa0b6f7ec": 1798027295.1949189,
-  "58629c0e0d1b": 1797846362.3408296,
   "5869d97313c4": 1797854477.6581342,
   "5872cbbeaaf4": 1798191090.452849,
   "588dcef37120": 1797921091.817677,
@@ -12079,7 +12045,6 @@
   "5b899ae8b225": 1798279323.1919892,
   "5b9f73c9221a": 1798207309.7301204,
   "5bac5686a724": 1798123575.380921,
-  "5bbb56e1268b": 1797846362.3408296,
   "5bc3b352a849": 1798215358.888819,
   "5bf5cef8108d": 1798123575.380921,
   "5bfead790940": 1798039000.1575494,
@@ -12191,7 +12156,6 @@
   "6b9709587169": 1798164066.828549,
   "6c0c2b9304ad": 1798211766.6487837,
   "6c15c1256d33": 1798035396.4822145,
-  "6c6385156522": 1797846362.3408296,
   "6c63eb4b1e92": 1798271244.239816,
   "6ca7fdf5752f": 1797933684.3860748,
   "6cae0c000ab4": 1798011990.6034195,
@@ -12287,7 +12251,6 @@
   "795f09caafba": 1798179548.8502004,
   "7961e7442621": 1798194706.2817953,
   "7979bad3ded4": 1797913006.91921,
-  "797c9db69df1": 1797846362.3408296,
   "799fbe4df77d": 1798263062.507959,
   "79b5e45b60e8": 1798202822.9512894,
   "79bc8e05c382": 1797949883.517739,
@@ -12814,7 +12777,6 @@
   "cd3beac8fee6": 1798115474.6447146,
   "cd45b76b80b7": 1797999399.2056837,
   "cd7ad1004f35": 1798444002.2745833,
-  "cda6b94e28fe": 1797846362.3408296,
   "ce06f48fe2c9": 1798207309.7301204,
   "ce59dfa34f24": 1798035396.4822145,
   "ce70bc975c5f": 1798383692.8563852,
@@ -13050,7 +13012,6 @@
   "f833b54d4469": 1798358889.2211351,
   "f8711a8b79b3": 1797917477.6595461,
   "f872d5cc61c9": 1798191090.452849,
-  "f883722c212c": 1797846362.3408296,
   "f8eaa79fd582": 1798119977.7126567,
   "f91a3744dfda": 1798371116.5509562,
   "f91f6d63d8b0": 1798448489.6676283,
