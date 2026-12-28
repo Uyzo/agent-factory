@@ -817,6 +817,7 @@
    "views": 60
   },
   "2026-12-29": {
+   "expired": 2,
    "members": 82
   }
  },
@@ -1157,7 +1158,7 @@
    },
    "ru_text": "В бесплатной браузерной игре можно кататься по Ташкенту. Ролики набрали 6,9 млн просмотров, а штрафы настигают и в игре. Свой дом бы нашли?",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🎮 Tashkent Drive 3 kunda 306 ming o‘yinchi yig‘di</b>\nBrauzerdagi bepul o‘yinda Toshkent bo‘ylab mashina haydash mumkin. Videolar 6,9 mln marta ko‘rilgan, jarima esa o‘yinda ham topiladi. Siz uyingizni topa olarmidingiz?\n\n🇷🇺 <b>🎮 Tashkent Drive за 3 дня собрал 306 тысяч игроков</b>\nВ бесплатной браузерной игре можно кататься по Ташкенту. Ролики набрали 6,9 млн просмотров, а штрафы настигают и в игре. Свой дом бы нашли?\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/28/kak-nazyvaetsya-igra-virtualnyy-tashkent-za-tri-dnya-sobral-306-tysyach-igrokov-i-pochti-7-mln-prosmotrov-66823\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "🎮 Tashkent Drive за 3 дня собрал 306 тысяч игроков",
    "topic": "curious"
@@ -2925,7 +2926,7 @@
    },
    "ru_text": "Минкультуры думает приватизировать Ташкентский цирк и дворец «Дружба народов». Министр признал, что здания годами не ремонтировали. Плана пока нет, инвесторов только изучают.",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🎪 Sirk va «Xalqlar do'stligi» saroyiga egasi topilishi mumkin</b>\nMadaniyat vazirligi Toshkent sirki va «Xalqlar do'stligi» saroyini xususiylashtirishni ko'rib chiqmoqda. Vazir binolar yillar davomida ta'mirlanmaganini aytdi. Reja hozircha yo'q.\n\n🇷🇺 <b>🎪 У цирка и дворца «Дружба народов» может появиться хозяин</b>\nМинкультуры думает приватизировать Ташкентский цирк и дворец «Дружба народов». Министр признал, что здания годами не ремонтировали. Плана пока нет, инвесторов только изучают.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/dvorets-druzhba-narodov-i-tashkentskiy-tsirk-mogut-peredat-chastnym-vladeltsam/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🎪 У цирка и дворца «Дружба народов» может появиться хозяин",
    "topic": "places"
@@ -4706,11 +4707,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
-   "ts": 1798241447
-  },
-  {
-   "agent": "publisher",
    "text": "проверка пробных Reels: Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Ree",
    "ts": 1798244163
   },
@@ -6203,6 +6199,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798483553
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798487154
   }
  ],
  "goals": {
