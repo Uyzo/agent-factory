@@ -817,7 +817,7 @@
    "views": 60
   },
   "2026-12-29": {
-   "expired": 5,
+   "expired": 6,
    "members": 82
   }
  },
@@ -3750,7 +3750,7 @@
    },
    "ru_text": "Нодирбек набрал 9,5 очка из 13 на ЧМ в Стамбуле. Против Карлсена у него была почти проигранная партия, но он удержал ничью. Вот это нервы!",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>♟ Abdusattorov rapidda dunyo to'rtinchisi bo'ldi</b>\nNodirbek Abdusattorov Istanbuldagi jahon chempionatida 13 ta o'yindan 9,5 ochko oldi. Karlsen unga +10 ustunlik oldi, lekin Nodirbek durang qilib qoldi. Mana bu asab!\n\n🇷🇺 <b>♟ Абдусатторов — четвёртый на ЧМ по рапиду</b>\nНодирбек набрал 9,5 очка из 13 на ЧМ в Стамбуле. Против Карлсена у него была почти проигранная партия, но он удержал ничью. Вот это нервы!\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/28/nodirbek-abdusattorov/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "♟ Абдусатторов — четвёртый на ЧМ по рапиду",
    "topic": "sport"
@@ -4704,11 +4704,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): 🎄 Выходные в Ташкенте: 7 кинопремьер и не только",
-   "ts": 1798250600
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 3",
@@ -6203,6 +6198,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798495254
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798499750
   }
  ],
  "goals": {
