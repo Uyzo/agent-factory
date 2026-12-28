@@ -778,7 +778,9 @@
   "2026-12-28": {
    "drafts": 2,
    "expired": 1,
+   "ig_posts": 1,
    "members": 83,
+   "published": 1,
    "views": 4
   }
  },
@@ -1135,6 +1137,7 @@
    "image_prompt": "A calm modern Uzbek family doctor in a clean light-filled neighborhood polyclinic in Tashkent, smiling and speaking with an elderly woman in everyday clothes, a stethoscope and a neat clipboard on a wooden desk in the foreground, the main subject placed in the upper two thirds of the frame, soft natural daylight through large windows, winter season with a faint frost outside, realistic photographic style, no text, no letters, no logos, no identifiable real people.",
    "link": "https://daryo.uz/ru/2026/12/25/v-meditsinu-v-2027-godu-privlekut-6-mlrd-chastnix-investitsiy/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAlhrMdMmGZXFsyc8mjjALs-O_TlCsQACpR9rGwVEkEmNwntFowrIiQEAAwIAA3kAAz0E",
+   "publish_at": 1798434178.0215635,
    "reel": {
     "hook": "Онкообследования в махаллях вырастут с 2 до 6",
     "shots": [
@@ -1148,7 +1151,7 @@
    "ru_text": "В 2027 году в Фергане, Бухаре и Ургуте заработают многопрофильные больницы на $590 млн. А в махаллях онкообследований станет не 2, а 6.",
    "rubric": "Регионы",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🏥 Farg‘ona, Buxoro va O‘rgutda yangi katta shifoxonalar ochiladi</b>\n2027-yilda Farg‘ona, Buxoro va O‘rgutda umumiy qiymati $590 mln bo‘lgan ko‘p tarmoqli shifoxonalar ishga tushadi. Mahallada saraton tekshiruvlari 2 tadan 6 taga yetadi.\n\n🇷🇺 <b>🏥 В Фергане, Бухаре и Ургуте откроют новые большие больницы</b>\nВ 2027 году в Фергане, Бухаре и Ургуте заработают многопрофильные больницы на $590 млн. А в махаллях онкообследований станет не 2, а 6.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/25/v-meditsinu-v-2027-godu-privlekut-6-mlrd-chastnix-investitsiy/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🏥 В Фергане, Бухаре и Ургуте откроют новые большие больницы",
    "topic": null
@@ -2654,17 +2657,39 @@
    "topic": null
   },
   "a112c6094d5b": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 597,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 601,
+   "channel_msg_id": 164,
    "cover": [
     "CHAMADONNI OTGAN XODIM ISHDAN KETDI",
     "ГРУЗЧИКА УВОЛИЛИ ЗА ЧЕМОДАНЫ"
    ],
    "created": 1798423451.7266088,
    "id": "a112c6094d5b",
+   "ig": {
+    "id": "18134459338876477",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhejL-XowcD/",
+    "made": {
+     "cuts": 6,
+     "music": "свой фоновый бит",
+     "said": "В аэропорту Ташке́нта уволили грузчика, который грубо бросал чемоданы пассажиров на ленту. Если багаж потерян или повреждён, обращайтесь в Lost and Found",
+     "seconds": 12.03,
+     "shots": "4 ИИ-кадра",
+     "voice": "Edge, 11 с"
+    },
+    "ts": 1798428958.5468478,
+    "video_url": "https://uyzo.github.io/agent-factory/img/c91bd8139a20df64.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798428778,
+    "why": "транспорт по Ташкенту или стране"
+   },
    "image_prompt": "Close-up of a large dark-blue hard-shell suitcase on a baggage conveyor belt in a bright modern arrivals hall, with a blurred Tashkent airport interior behind it and a calm baggage handler in a plain work vest standing carefully at the edge of the frame. Soft daylight from tall windows, morning light, spring season, realistic editorial photography style. No text, no letters, no logos, no identifiable real people, no floating objects; the main suitcase sits in the upper two-thirds of the frame.",
    "link": "https://kun.uz/news/2026/12/25/toshkent-aeroportida-chamadonlarni-uloqtirgan-xodim-ishidan-ayrildi-66392",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAlVrMcOeFolZnKQ167Litx7XnUwfgwACex9rGwVEkElWiis6RFcFqwEAAwIAA3kAAz0E",
+   "published": 1798428778.0215611,
    "reel": {
     "hook": "Грузчик швырял чужие чемоданы, его уволили",
     "shots": [
@@ -2678,7 +2703,7 @@
    "ru_text": "Грузчик грубо швырял чемоданы пассажиров рейса Казань–Ташкент на ленту, видео попало в сеть. Его сняли с должности. Если багаж потерян или повреждён, идите в Lost and Found.",
    "rubric": "Авиация",
    "score": 7,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🧳 Toshkent aeroportida yuk tashuvchi ishdan haydaldi</b>\nYuk tashuvchi Qozon–Toshkent reysi yo'lovchilarining chamadonlarini bagaj tasmasiga qo'pol tashlagani videoga tushdi. U lavozimidan ozod etildi. Bagaj yo'qolsa yoki shikastlansa, Lost and Found bo'limiga boring.\n\n🇷🇺 <b>🧳 В аэропорту Ташкента уволили грузчика за брошенные чемоданы</b>\nГрузчик грубо швырял чемоданы пассажиров рейса Казань–Ташкент на ленту, видео попало в сеть. Его сняли с должности. Если багаж потерян или повреждён, идите в Lost and Found.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/25/toshkent-aeroportida-chamadonlarni-uloqtirgan-xodim-ishidan-ayrildi-66392\">Kun.uz (uz)</a>\n✈️ Больше об авиации — @Tashkent_SkyNews\n📲 @uz_life_today",
    "title": "🧳 В аэропорту Ташкента уволили грузчика за брошенные чемоданы",
    "topic": null
@@ -4092,6 +4117,7 @@
    "image_prompt": "A vintage film projector casting a bright beam across a dark wall in a cozy modern cinema hall, with a glowing silhouette of an old steam train on the screen above. Warm golden light, Tashkent cinema interior, the main projector and beam filling the upper two thirds of the frame, a few people in everyday clothes seen from behind in the lower part. No text, letters or logos.",
    "link": "https://www.calend.ru/holidays/0/0/2353/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAldrMdDzAy3qpCM8lBs1vrBE1BZ1JQAClh9rGwVEkEnJ55sY-5nu9AEAAwIAA3kAAz0E",
+   "publish_at": 1798431478.0215635,
    "reel": {
     "hook": "Сегодня Международный день кино",
     "shots": [
@@ -4105,7 +4131,7 @@
    "ru_text": "В 1895 году, по одной версии, зрители в Париже разбегались от поезда на экране, а сегодня — от рекламы в начале сеанса. Какой фильм смотрели последним?",
    "rubric": "Праздник дня",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🎬 Bugun Xalqaro kino kuni</b>\n1895 yilda Parijda tomoshabinlar, bir versiyaga ko'ra, ekrandagi poezddan qochib ketishgan. Bugun esa ular reklamadan qochishadi. Oxirgi ko'rgan filmingiz qaysi?\n\n🇷🇺 <b>🎬 Сегодня Международный день кино</b>\nВ 1895 году, по одной версии, зрители в Париже разбегались от поезда на экране, а сегодня — от рекламы в начале сеанса. Какой фильм смотрели последним?\n\n🔗 <a href=\"https://www.calend.ru/holidays/0/0/2353/\">Calend.ru</a>\n📲 @uz_life_today",
    "title": "🎬 Сегодня Международный день кино",
    "topic": null
@@ -4424,26 +4450,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 💸 Некоторым учителям доплатят до 100%",
-   "ts": 1798171308
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🕶 В Нидерландах запретили продавать умные очки Meta",
-   "ts": 1798171309
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 10:21: 💸 Некоторым учителям доплатят до 100%",
-   "ts": 1798172258
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 11:06: 🕶 В Нидерландах запретили продавать умные очки Meta",
-   "ts": 1798172259
-  },
   {
    "agent": "publisher",
    "text": "опубликовал: ⚡️ В Бухарской и Навоийской областях от угарного газа погибли 7 человек",
@@ -5923,6 +5929,26 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏥 В Фергане, Бухаре и Ургуте откроют новые большие больницы",
    "ts": 1798427431
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🧳 В аэропорту Ташкента уволили грузчика за брошенные чемоданы",
+   "ts": 1798428778
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 🧳 В аэропорту Ташкента уволили грузчика за брошенные чемоданы",
+   "ts": 1798428959
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 09:17: 🎬 Сегодня Международный день кино",
+   "ts": 1798428960
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 10:02: 🏥 В Фергане, Бухаре и Ургуте откроют новые большие больницы",
+   "ts": 1798428961
   }
  ],
  "goals": {
@@ -6291,7 +6317,7 @@
    "still": 0
   },
   "media": 57,
-  "posts": 56,
+  "posts": 57,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -8645,6 +8671,15 @@
    "title": "🌍 К 2050 году топ-15 городов — только Азия и Африка",
    "topic": "curious",
    "ts": 1798382161.8190074
+  },
+  {
+   "id": "a112c6094d5b",
+   "msg_id": 164,
+   "rubric": "Авиация",
+   "score": 7,
+   "title": "🧳 В аэропорту Ташкента уволили грузчика за брошенные чемоданы",
+   "topic": null,
+   "ts": 1798428778.0215635
   }
  ],
  "posts_stats": {
