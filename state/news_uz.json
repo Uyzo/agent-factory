@@ -805,7 +805,7 @@
   },
   "2026-12-28": {
    "drafts": 18,
-   "expired": 4,
+   "expired": 6,
    "ig_posts": 5,
    "left": 1,
    "members": 82,
@@ -1490,7 +1490,7 @@
    },
    "ru_text": "Таксисты, курьеры и грузоперевозчики могут вернуть НДС за топливо. Зарегистрируйте чек с АЗС в приложении Soliq, и деньги придут на кошелёк. Льгота действует до 1 мая 2027 года.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>⛽️ Benzin va gazdagi QQSni qaytarib olish mumkin</b>\nTaksichilar, kuryerlar va yuk tashuvchilar yoqilg'i uchun to'langan QQSni qaytarib olishi mumkin. AZSdagi chekni Soliq ilovasida ro'yxatdan o'tkazing, pul hamyonga tushadi. Imtiyoz 2027-yil 1-maygacha.\n\n🇷🇺 <b>⛽️ Таксисты смогут вернуть НДС с бензина и газа</b>\nТаксисты, курьеры и грузоперевозчики могут вернуть НДС за топливо. Зарегистрируйте чек с АЗС в приложении Soliq, и деньги придут на кошелёк. Льгота действует до 1 мая 2027 года.\n\n🔗 <a href=\"https://nuz.uz/2026/12/28/kak-vernut-nds-za-pokupku-benzina-i-propana-razyasnenie-nalogovogo-komiteta/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "⛽️ Таксисты смогут вернуть НДС с бензина и газа",
    "topic": "money"
@@ -2252,7 +2252,7 @@
    },
    "ru_text": "Утром 28 декабря в Ташкенте встали маршрутки 1М: сменился перевозчик. Новой компании нужны лицензии и GPS. Пока выручает автобус 63, но к нему надо прогуляться до Циолковского.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚌 Qorasuv-6 aholisi metrogacha marshrutkasiz qoldi</b>\n28-dekabr ertalab Toshkentda 1M marshrutkalari to'xtadi: tashuvchi almashdi. Yangi kompaniya litsenziya va GPS o'rnatishi kerak. Hozircha 63-avtobus qoldi, u ham sal piyoda yurishni talab qiladi.\n\n🇷🇺 <b>🚌 Жители Карасу-6 остались без маршруток до метро</b>\nУтром 28 декабря в Ташкенте встали маршрутки 1М: сменился перевозчик. Новой компании нужны лицензии и GPS. Пока выручает автобус 63, но к нему надо прогуляться до Циолковского.\n\n🔗 <a href=\"https://nuz.uz/2026/12/28/zhiteli-karasu-6-v-tashkente-ostalis-bez-marshrutok-do-metro/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🚌 Жители Карасу-6 остались без маршруток до метро",
    "topic": "transport"
@@ -4703,11 +4703,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
-   "ts": 1798233182
-  },
-  {
-   "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798234241
   },
@@ -6200,6 +6195,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ♟ Абдусатторов — четвёртый на ЧМ по рапиду",
    "ts": 1798477322
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798479049
   }
  ],
  "goals": {
