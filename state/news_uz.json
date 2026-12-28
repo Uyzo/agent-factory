@@ -589,12 +589,12 @@
    "holidays": 1,
    "law": 4,
    "money": 8,
-   "people": 2,
+   "people": 3,
    "places": 4,
    "sport": 6,
    "tech": 5,
    "transport": 4,
-   "travel": 5
+   "travel": 4
   }
  },
  "costs": {
@@ -780,7 +780,7 @@
    "expired": 2,
    "ig_posts": 4,
    "members": 83,
-   "published": 8,
+   "published": 9,
    "rejected": 1,
    "views": 47
   }
@@ -4016,18 +4016,25 @@
    "topic": "money"
   },
   "fe25de581b8f": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 602,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 624,
+   "channel_msg_id": 172,
    "cover": [
     "MELNIKOVAGA 90 YOSH",
     "МЕЛЬНИКОВОЙ 90 ЛЕТ"
    ],
    "created": 1798431422.4349532,
    "id": "fe25de581b8f",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798453853,
+    "why": "новость не про Узбекистан: возьму при доборе, если не хватит"
+   },
    "image_prompt": "Warm close-up of an old black-and-white television set glowing softly in a cozy Tashkent living room, with a few neighbors' silhouettes and folded kurpachi cushions in the blurred background. Late afternoon light through a window, a sense of community and nostalgia, no text, no letters, no logos, no recognizable real people.",
    "link": "https://nuz.uz/2026/12/28/nedelya-galiny-melnikovoj/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAlprMeK_wIj2erhqlwJWBPVhml-NjwAC0h9rGwVEkEnLw24BpF5CNwEAAwIAA3kAAz0E",
    "publish_at": 1798453249.9529617,
+   "published": 1798453852.8379078,
    "reel": {
     "hook": "Телевизор собирал соседей со всего переулка",
     "shots": [
@@ -4040,7 +4047,7 @@
    },
    "ru_text": "Диктор, которая 70 лет назад впервые вышла на телеэкран, отметила 90-летие. Читатели пишут: «Моё детство». А какой у вас был первый телевизор?",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>📺 Galina Melnikovaga 90 yosh: butun internet tabriklamoqda</b>\nYetmish yil oldin birinchi marta ekranga chiqqan taniqli diktor 90 yoshga to'ldi. O'quvchilar yozmoqda: «Mening bolaligim». Sizning birinchi televizoringiz qaysi edi?\n\n🇷🇺 <b>📺 Галине Мельниковой 90: вся сеть поздравляет</b>\nДиктор, которая 70 лет назад впервые вышла на телеэкран, отметила 90-летие. Читатели пишут: «Моё детство». А какой у вас был первый телевизор?\n\n🔗 <a href=\"https://nuz.uz/2026/12/28/nedelya-galiny-melnikovoj/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "📺 Галине Мельниковой 90: вся сеть поздравляет",
    "topic": "people"
@@ -4479,16 +4486,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 1",
-   "ts": 1798207319
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🏷 С 2027 года налоговой отчётности станет меньше",
-   "ts": 1798207320
-  },
   {
    "agent": "publisher",
    "text": "опубликовал: 🏷 С 2027 года налоговой отчётности станет меньше",
@@ -5978,6 +5975,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚌 Штраф за безбилетный проезд могут поднять до 220 тысяч",
    "ts": 1798453004
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 📺 Галине Мельниковой 90: вся сеть поздравляет",
+   "ts": 1798453853
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: новость не про Узбекистан: возьму при доборе, если не хватит — 📺 Галине Мельниковой 90: вся сеть поздравляет",
+   "ts": 1798453853
   }
  ],
  "goals": {
@@ -8806,6 +8813,15 @@
    "title": "🪪 Пенсионерам карту выдадут после Face ID",
    "topic": "money",
    "ts": 1798451148.0853078
+  },
+  {
+   "id": "fe25de581b8f",
+   "msg_id": 172,
+   "rubric": null,
+   "score": 6,
+   "title": "📺 Галине Мельниковой 90: вся сеть поздравляет",
+   "topic": "people",
+   "ts": 1798453852.8379104
   }
  ],
  "posts_stats": {
