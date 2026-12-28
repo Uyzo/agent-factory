@@ -805,7 +805,7 @@
   },
   "2026-12-28": {
    "drafts": 18,
-   "expired": 6,
+   "expired": 7,
    "ig_posts": 5,
    "left": 1,
    "members": 82,
@@ -2759,7 +2759,7 @@
    },
    "ru_text": "28 декабря 1895 года на первый платный киносеанс братьев Люмьер в Париже пришли всего 35 человек. А назавтра очередь пришлось сдерживать полиции. Вот это реклама без рекламы!",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🎬 Kino 130 yil oldin 35 kishi bilan boshlangan</b>\n1895-yil 28-dekabrda Parijda birinchi pullik kino seansiga atigi 35 kishi keldi. Ertasiga esa navbat politsiya kerak bo'ladigan darajaga yetdi. Mana sizga reklamasiz hit!\n\n🇷🇺 <b>🎬 Кино 130 лет назад началось с 35 зрителей</b>\n28 декабря 1895 года на первый платный киносеанс братьев Люмьер в Париже пришли всего 35 человек. А назавтра очередь пришлось сдерживать полиции. Вот это реклама без рекламы!\n\n🔗 <a href=\"https://uza.uz/ru/posts/kak-bratya-lyumer-izmenili-mir-i-sozdali-kinematograf_965070\">UzA</a>\n📲 @uz_life_today",
    "title": "🎬 Кино 130 лет назад началось с 35 зрителей",
    "topic": "culture"
@@ -4703,11 +4703,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
-   "ts": 1798234241
-  },
-  {
-   "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798241447
   },
@@ -6200,6 +6195,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798479049
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798483553
   }
  ],
  "goals": {
