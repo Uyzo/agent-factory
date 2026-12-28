@@ -2703,7 +2703,7 @@
      "reach": 36,
      "saved": 0,
      "shares": 0,
-     "views": 46
+     "views": 47
     },
     "ts": 1798428958.5468478,
     "video_url": "https://uyzo.github.io/agent-factory/img/c91bd8139a20df64.mp4"
@@ -3208,12 +3208,12 @@
      "voice": "Edge, 9 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2328,
+     "ig_reels_avg_watch_time": 2097,
      "likes": 0,
-     "reach": 13,
+     "reach": 17,
      "saved": 0,
      "shares": 0,
-     "views": 21
+     "views": 22
     },
     "ts": 1798466664.6535778,
     "video_url": "https://uyzo.github.io/agent-factory/img/a815c5e7d8c5661e.mp4"
@@ -3500,10 +3500,10 @@
     "stats": {
      "ig_reels_avg_watch_time": 5105,
      "likes": 1,
-     "reach": 109,
+     "reach": 110,
      "saved": 0,
      "shares": 0,
-     "views": 153
+     "views": 154
     },
     "ts": 1798451352.8560333,
     "video_url": "https://uyzo.github.io/agent-factory/img/d1b147440040ed69.mp4"
@@ -6554,7 +6554,7 @@
   "nudge_day": "2026-12-28"
  },
  "ig": {
-  "checked": 1798477264.1456711,
+  "checked": 1798481756.8280926,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -7864,10 +7864,14 @@
   [
    1798477263,
    82
+  ],
+  [
+   1798481756,
+   82
   ]
  ],
  "metrics": {
-  "last": 1798477262.036814
+  "last": 1798481755.2645311
  },
  "posts": [
   {
@@ -15069,6 +15073,10 @@
   ],
   [
    1798477264,
+   2379
+  ],
+  [
+   1798481756,
    2379
   ]
  ],
