@@ -817,7 +817,7 @@
    "views": 60
   },
   "2026-12-29": {
-   "expired": 3,
+   "expired": 5,
    "members": 82
   }
  },
@@ -1391,7 +1391,7 @@
    },
    "ru_text": "Светофоры с ИИ считают машины за 300 метров и дольше держат зелёный там, где пробка. Ещё и туман им нипочём. Регулировщик может выдохнуть?",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🚦 Yangi Toshkentda svetofor YHX xodimi o'rnini bosadi</b>\nSvetoforlar sun'iy intellekt yordamida 300 metrdan mashinalarni sanaydi va tirbandlik tomonga yashil chiroqni uzaytiradi. Navbatchi inspektorga dam beradigan vaqt keldimi?\n\n🇷🇺 <b>🚦 В Новом Ташкенте светофоры заменят регулировщика</b>\nСветофоры с ИИ считают машины за 300 метров и дольше держат зелёный там, где пробка. Ещё и туман им нипочём. Регулировщик может выдохнуть?\n\n🔗 <a href=\"https://kun.uz/news/2026/12/28/yangi-toshkentda-ozbekistonda-ilk-bor-qollanilayotgan-aqlli-texnologiyalardan-foydalaniladi-66846\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚦 В Новом Ташкенте светофоры заменят регулировщика",
    "topic": "places"
@@ -3273,7 +3273,7 @@
    },
    "ru_text": "20-летняя Мадина Мухторова из Джизака выиграла два золота на Параазиатских играх в Японии и побила рекорды. Теперь деревенские ребята ходят смотреть её медали.",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🥇 Bo‘yi past deyishgan, u esa ikki oltin oldi</b>\nJizzaxlik 20 yoshli Madina Muxtorova Yaponiyadagi Paraosiyo o‘yinlarida disk va yadro uloqtirishda ikkita oltin oldi va rekord o‘rnatdi. Endi qishloq bolalari medallarini tomosha qiladi.\n\n🇷🇺 <b>🥇 Ей говорили «коротышка», а она взяла два золота</b>\n20-летняя Мадина Мухторова из Джизака выиграла два золота на Параазиатских играх в Японии и побила рекорды. Теперь деревенские ребята ходят смотреть её медали.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/28/kopchilik-past-nazar-bilan-qarardi-boyini-ostirish-uchun-sportga-kirib-chempionga-aylangan-madina-hikoyasi-66854\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🥇 Ей говорили «коротышка», а она взяла два золота",
    "topic": "people"
@@ -4704,11 +4704,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🎄 Выходные в Ташкенте: 7 кинопремьер и не только",
-   "ts": 1798250442
-  },
   {
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v3): 🎄 Выходные в Ташкенте: 7 кинопремьер и не только",
@@ -6203,6 +6198,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798492548
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798495254
   }
  ],
  "goals": {
