@@ -591,7 +591,7 @@
    "money": 8,
    "people": 2,
    "places": 4,
-   "sport": 6,
+   "sport": 7,
    "tech": 5,
    "transport": 4,
    "travel": 5
@@ -780,7 +780,7 @@
    "expired": 1,
    "ig_posts": 3,
    "members": 83,
-   "published": 4,
+   "published": 5,
    "rejected": 1,
    "views": 32
   }
@@ -3032,18 +3032,25 @@
    "topic": "law"
   },
   "bbe8a518d50f": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 607,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 615,
+   "channel_msg_id": 168,
    "cover": [
     "IMOMQUZIYEVA ASAUBAYEVANI YENGDI",
     "ИМОМКУЗИЕВА ОБЫГРАЛА АСАУБАЕВУ"
    ],
    "created": 1798435931.4162102,
    "id": "bbe8a518d50f",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798440368,
+    "why": "обычная новость: оценка 7 < 8, возьму при доборе, если не хватит"
+   },
    "image_prompt": "Close-up of a young woman in modern casual clothes sitting at a wooden chess table, focused on a chess clock and pieces on the board, with a tall window behind her showing a bright Tashkent street in spring daylight. Upper two thirds of the frame holds the chessboard and her hands; soft natural light, shallow depth of field, realistic editorial style. No text, letters, logos, or identifiable real people.",
    "link": "https://podrobno.uz/cat/sport/uzbekistanka-obygrala-trekhkratnuyu-chempionku-mira-po-blitsu-bibisaru-asaubaevu-/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAl9rMfRcIEYLhBDfa7SiVmpCSyv2kgACBSBrGwVEkElvQ347lokJ_AEAAwIAA3kAAz0E",
    "publish_at": 1798440355.5413113,
+   "published": 1798440367.6053658,
    "reel": {
     "hook": "Узбекистанка обыграла звезду с форой 360",
     "shots": [
@@ -3056,7 +3063,7 @@
    },
    "ru_text": "Нилуфархон Имомкузиева победила трёхкратную чемпионку мира по блицу Бибисару Асаубаеву на чемпионате по рапиду в Стамбуле. Рейтинг 2084 против 2444, но время сыграло за неё.",
    "score": 7,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>♟ Imomquziyeva 360 reyting farqini yengdi</b>\nNilufarxon Imomquziyeva Istanbuldagi rapid bo'yicha jahon chempionatida uch karra blits chempioni Bibisara Asaubayevani mag'lub etdi. Reyting 2084 ga 2444 edi, lekin vaqt kimga ishlashini ko'rdik.\n\n🇷🇺 <b>♟ Узбекистанка обыграла звезду с форой в 360 очков</b>\nНилуфархон Имомкузиева победила трёхкратную чемпионку мира по блицу Бибисару Асаубаеву на чемпионате по рапиду в Стамбуле. Рейтинг 2084 против 2444, но время сыграло за неё.\n\n🔗 <a href=\"https://podrobno.uz/cat/sport/uzbekistanka-obygrala-trekhkratnuyu-chempionku-mira-po-blitsu-bibisaru-asaubaevu-/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "♟ Узбекистанка обыграла звезду с форой в 360 очков",
    "topic": "sport"
@@ -4512,16 +4519,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798183883
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🔒 Банки не смогут списать последние 680 тыс. сумов",
-   "ts": 1798183883
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: ♟ Кубок Синдарова будет охранять министр обороны",
@@ -6011,6 +6008,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ⚓️ «Железная рука» Архимеда переворачивала корабли",
    "ts": 1798439540
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ♟ Узбекистанка обыграла звезду с форой в 360 очков",
+   "ts": 1798440368
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: обычная новость: оценка 7 < 8, возьму при доборе, если не хватит — ♟ Узбекистанка обыграла звезду с форой в 360 очков",
+   "ts": 1798440368
   }
  ],
  "goals": {
@@ -8781,6 +8788,15 @@
    "title": "🍲 Оливье с говядиной",
    "topic": null,
    "ts": 1798437669.5514452
+  },
+  {
+   "id": "bbe8a518d50f",
+   "msg_id": 168,
+   "rubric": null,
+   "score": 7,
+   "title": "♟ Узбекистанка обыграла звезду с форой в 360 очков",
+   "topic": "sport",
+   "ts": 1798440367.6053667
   }
  ],
  "posts_stats": {
