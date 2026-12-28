@@ -778,7 +778,7 @@
   "2026-12-28": {
    "drafts": 15,
    "expired": 2,
-   "ig_posts": 4,
+   "ig_posts": 5,
    "left": 1,
    "members": 82,
    "published": 9,
@@ -3157,10 +3157,25 @@
    ],
    "created": 1798435931.4162102,
    "id": "bbe8a518d50f",
+   "ig": {
+    "id": "18625848772065541",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhfrG1RhSs3/",
+    "made": {
+     "cuts": 6,
+     "music": "свой фоновый бит",
+     "said": "Нилуфархон Имомкузиева выиграла у Асаубаевой на чемпионате мира по рапиду в Стамбуле. Соперница была сильнее по рейтингу, но проиграла по времени",
+     "seconds": 10.68,
+     "shots": "4 ИИ-кадра",
+     "voice": "Edge, 9 с"
+    },
+    "ts": 1798466664.6535778,
+    "video_url": "https://uyzo.github.io/agent-factory/img/a815c5e7d8c5661e.mp4"
+   },
    "ig_pick": {
-    "ok": false,
-    "ts": 1798440368,
-    "why": "обычная новость: оценка 7 < 8, возьму при доборе, если не хватит"
+    "ok": true,
+    "ts": 1798466454,
+    "why": "добор до 5 в день"
    },
    "image_prompt": "Close-up of a young woman in modern casual clothes sitting at a wooden chess table, focused on a chess clock and pieces on the board, with a tall window behind her showing a bright Tashkent street in spring daylight. Upper two thirds of the frame holds the chessboard and her hands; soft natural light, shallow depth of field, realistic editorial style. No text, letters, logos, or identifiable real people.",
    "link": "https://podrobno.uz/cat/sport/uzbekistanka-obygrala-trekhkratnuyu-chempionku-mira-po-blitsu-bibisaru-asaubaevu-/",
@@ -4581,16 +4596,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "➖ отписка · неизвестно (пришли до учёта)",
-   "ts": 1798213679
-  },
-  {
-   "agent": "analyst",
-   "text": "прислал итог дня",
-   "ts": 1798214506
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 11",
@@ -6080,6 +6085,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🎮 Tashkent Drive за 3 дня собрал 306 тысяч игроков",
    "ts": 1798464719
+  },
+  {
+   "agent": "publisher",
+   "text": "добираю в Instagram: ♟ Узбекистанка обыграла звезду с форой в 360 очков",
+   "ts": 1798466454
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): ♟ Узбекистанка обыграла звезду с форой в 360 очков",
+   "ts": 1798466665
   }
  ],
  "goals": {
@@ -6458,7 +6473,7 @@
    "still": 0
   },
   "media": 61,
-  "posts": 60,
+  "posts": 61,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
