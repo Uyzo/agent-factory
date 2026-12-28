@@ -778,9 +778,9 @@
   "2026-12-28": {
    "drafts": 3,
    "expired": 1,
-   "ig_posts": 1,
+   "ig_posts": 2,
    "members": 83,
-   "published": 1,
+   "published": 2,
    "views": 10
   }
  },
@@ -4095,18 +4095,40 @@
    "topic": "people"
   },
   "holiday-2026-12-28": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 599,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 603,
+   "channel_msg_id": 165,
    "cover": [
     "EKRANDAN POYEZD",
     "ПОЕЗД ИЗ ЭКРАНА"
    ],
    "created": 1798426867.2284443,
    "id": "holiday-2026-12-28",
+   "ig": {
+    "id": "18154001971496055",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhepyJdh2aU/",
+    "made": {
+     "cuts": 5,
+     "music": "свой фоновый бит",
+     "said": "Сегодня День кино. В тысяча восемьсот девяносто пятом году зрители в Париже, по одной версии, разбегались от поезда на экране",
+     "seconds": 9.63,
+     "shots": "4 ИИ-кадра",
+     "voice": "Edge, 8 с"
+    },
+    "ts": 1798432411.3149178,
+    "video_url": "https://uyzo.github.io/agent-factory/img/aeeac229ce3c893b.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798432256,
+    "why": "рубрика «Праздник дня»"
+   },
    "image_prompt": "A vintage film projector casting a bright beam across a dark wall in a cozy modern cinema hall, with a glowing silhouette of an old steam train on the screen above. Warm golden light, Tashkent cinema interior, the main projector and beam filling the upper two thirds of the frame, a few people in everyday clothes seen from behind in the lower part. No text, letters or logos.",
    "link": "https://www.calend.ru/holidays/0/0/2353/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAldrMdDzAy3qpCM8lBs1vrBE1BZ1JQAClh9rGwVEkEnJ55sY-5nu9AEAAwIAA3kAAz0E",
    "publish_at": 1798431478.0215635,
+   "published": 1798432255.8678231,
    "reel": {
     "hook": "Сегодня Международный день кино",
     "shots": [
@@ -4120,7 +4142,7 @@
    "ru_text": "В 1895 году, по одной версии, зрители в Париже разбегались от поезда на экране, а сегодня — от рекламы в начале сеанса. Какой фильм смотрели последним?",
    "rubric": "Праздник дня",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🎬 Bugun Xalqaro kino kuni</b>\n1895 yilda Parijda tomoshabinlar, bir versiyaga ko'ra, ekrandagi poezddan qochib ketishgan. Bugun esa ular reklamadan qochishadi. Oxirgi ko'rgan filmingiz qaysi?\n\n🇷🇺 <b>🎬 Сегодня Международный день кино</b>\nВ 1895 году, по одной версии, зрители в Париже разбегались от поезда на экране, а сегодня — от рекламы в начале сеанса. Какой фильм смотрели последним?\n\n🔗 <a href=\"https://www.calend.ru/holidays/0/0/2353/\">Calend.ru</a>\n📲 @uz_life_today",
    "title": "🎬 Сегодня Международный день кино",
    "topic": null
@@ -4439,16 +4461,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 1",
-   "ts": 1798175810
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🏖 На Ташкентском море сделают 4 км зоны отдыха",
-   "ts": 1798175811
-  },
   {
    "agent": "publisher",
    "text": "опубликовал: 💸 Некоторым учителям доплатят до 100%",
@@ -5938,6 +5950,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 📺 Галине Мельниковой 90: вся сеть поздравляет",
    "ts": 1798431424
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🎬 Сегодня Международный день кино",
+   "ts": 1798432256
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 🎬 Сегодня Международный день кино",
+   "ts": 1798432411
   }
  ],
  "goals": {
@@ -6306,7 +6328,7 @@
    "still": 0
   },
   "media": 58,
-  "posts": 57,
+  "posts": 58,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -8673,6 +8695,15 @@
    "title": "🧳 В аэропорту Ташкента уволили грузчика за брошенные чемоданы",
    "topic": null,
    "ts": 1798428778.0215635
+  },
+  {
+   "id": "holiday-2026-12-28",
+   "msg_id": 165,
+   "rubric": "Праздник дня",
+   "score": 8,
+   "title": "🎬 Сегодня Международный день кино",
+   "topic": null,
+   "ts": 1798432255.8678255
   }
  ],
  "posts_stats": {
