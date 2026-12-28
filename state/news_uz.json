@@ -781,6 +781,7 @@
    "ig_posts": 2,
    "members": 83,
    "published": 3,
+   "rejected": 1,
    "views": 29
   }
  },
@@ -1412,8 +1413,8 @@
    "topic": "culture"
   },
   "37b0b4e24ee9": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 608,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 609,
    "cover": [
     "TOSHMORE SOHILI YANGILANADI",
     "«ТАШМОРЕ» ОБНОВЯТ"
@@ -1436,7 +1437,7 @@
    "ru_text": "В Уртачирчикском районе начали чистить дно Туябугузского водохранилища. Вдоль дороги на Пскент обустроят 4 км берега: места для купания, дорожки, детские площадки и беседки.",
    "rubric": "Отдых",
    "score": 5,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>🏖 Toshmore sohilida dam olish zonasi quriladi</b>\nToshkent viloyatidagi Tuyabo‘g‘iz suv omborida tubini tozalash boshlandi. Yo‘l bo‘yida 4 km sohil: cho‘milish joylari, yo‘laklar, bolalar maydonchalari va besedkalar bo‘ladi.\n\n🇷🇺 <b>🏖 На «Ташморе» появятся зоны отдыха и пляжи</b>\nВ Уртачирчикском районе начали чистить дно Туябугузского водохранилища. Вдоль дороги на Пскент обустроят 4 км берега: места для купания, дорожки, детские площадки и беседки.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/28/tashmore-ochistyat-i-na-ego-beregu-sozdadut-zoni-otdixa/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🏖 На «Ташморе» появятся зоны отдыха и пляжи",
    "topic": null
@@ -3061,6 +3062,7 @@
    "image_prompt": "Close-up of a young woman in modern casual clothes sitting at a wooden chess table, focused on a chess clock and pieces on the board, with a tall window behind her showing a bright Tashkent street in spring daylight. Upper two thirds of the frame holds the chessboard and her hands; soft natural light, shallow depth of field, realistic editorial style. No text, letters, logos, or identifiable real people.",
    "link": "https://podrobno.uz/cat/sport/uzbekistanka-obygrala-trekhkratnuyu-chempionku-mira-po-blitsu-bibisaru-asaubaevu-/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAl9rMfRcIEYLhBDfa7SiVmpCSyv2kgACBSBrGwVEkElvQ347lokJ_AEAAwIAA3kAAz0E",
+   "publish_at": 1798440355.5413113,
    "reel": {
     "hook": "Узбекистанка обыграла звезду с форой 360",
     "shots": [
@@ -3073,7 +3075,7 @@
    },
    "ru_text": "Нилуфархон Имомкузиева победила трёхкратную чемпионку мира по блицу Бибисару Асаубаеву на чемпионате по рапиду в Стамбуле. Рейтинг 2084 против 2444, но время сыграло за неё.",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>♟ Imomquziyeva 360 reyting farqini yengdi</b>\nNilufarxon Imomquziyeva Istanbuldagi rapid bo'yicha jahon chempionatida uch karra blits chempioni Bibisara Asaubayevani mag'lub etdi. Reyting 2084 ga 2444 edi, lekin vaqt kimga ishlashini ko'rdik.\n\n🇷🇺 <b>♟ Узбекистанка обыграла звезду с форой в 360 очков</b>\nНилуфархон Имомкузиева победила трёхкратную чемпионку мира по блицу Бибисару Асаубаеву на чемпионате по рапиду в Стамбуле. Рейтинг 2084 против 2444, но время сыграло за неё.\n\n🔗 <a href=\"https://podrobno.uz/cat/sport/uzbekistanka-obygrala-trekhkratnuyu-chempionku-mira-po-blitsu-bibisaru-asaubaevu-/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "♟ Узбекистанка обыграла звезду с форой в 360 очков",
    "topic": "sport"
@@ -4311,6 +4313,7 @@
    "image_prompt": "Close-up of a finished Soviet-style Olivier salad with diced beef, potatoes, carrots, peas and eggs, served on two plates over romaine leaves, topped with green onion, on a home kitchen table, soft natural window light, festive but cozy, no text, no letters",
    "link": "https://eda.rambler.ru/recepty/salaty/novogodnij-sovetskij-olive-s-govjadinoj-41519",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAlxrMe0UK5FvCub5lTAtQYHHB1AtNgAC2x9rGwVEkEm6Drdhda1KzQEAAwIAA3kAAz0E",
+   "publish_at": 1798437655.5413113,
    "reel": {
     "hook": "Какой оливье к Новому году?",
     "shots": [
@@ -4323,7 +4326,7 @@
    },
    "rubric": "Рецепт",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🥗 Yangi yil «Olivye»si mol go'shti bilan</b>\nYangi yilgacha uch kun qoldi — olivye qanday bo'lishini hal qilish payti.\n2 kishiga, 25 daqiqa\n<b>Masalliqlar:</b> romano salati 60 g; kartoshka 120 g; sabzi 50 g; yashil no'xat 80 g; bodring 80 g; tuzlangan bodring 60 g; yashil piyoz 10 g; tovuq tuxumi 2 dona; mayonez 50 g; mol go'shti file 120 g.\n1. Kartoshka va sabzini 15 daqiqa, mol go'shtini ham 15 daqiqa pishiring.\n2. Tuxumni sovuq sho'r suvda qaynaguncha qizdirib, 10 daqiqa pishiring.\n3. Sabzavot, bodring va go'shtni 0,5x0,5 sm kubik qilib to'g'rang, piyozni uzun to'g'rang.\n4. Hammasini no'xat, tuxum va mayonez bilan aralashtiring, tuz va murch qo'shing.\n5. 2 ta likopchada romano barglariga soling, piyoz seping.\n\n🇷🇺 <b>🥗 Новогодний советский «Оливье» с говядиной</b>\nДо Нового года три дня — самое время решить, каким будет оливье.\nНа 2 порции, 25 мин\n<b>Продукты:</b> салат романо 60 г; картофель 120 г; морковь 50 г; зелёный горошек 80 г; огурцы 80 г; солёные огурцы 60 г; зелёный лук 10 г; куриное яйцо 2 штуки; майонез 50 г; говяжья вырезка 120 г.\n1. Отварите картофель с морковью 15 минут, говядину тоже 15 минут.\n2. Яйца залейте холодной солёной водой, после закипания варите 10 минут.\n3. Овощи, огурцы и мясо нарежьте кубиком 0,5х0,5 см, лук — перьями.\n4. Смешайте всё с горошком, яйцами и майонезом, посолите, поперчите.\n5. Выложите в 2 тарелки на листья романо, посыпьте луком.\n\n🔗 <a href=\"https://eda.rambler.ru/recepty/salaty/novogodnij-sovetskij-olive-s-govjadinoj-41519\">Рецепт: Еда.ру</a>\n\n📲 @uz_life_today",
    "title": "🍲 Оливье с говядиной"
   },
@@ -4496,21 +4499,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🚀 Марсоход Curiosity проработал на Марсе 5253 дня",
-   "ts": 1798179566
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 12:00: 🏖 На Ташкентском море сделают 4 км зоны отдыха",
-   "ts": 1798179702
-  },
-  {
-   "agent": "publisher",
-   "text": "отклонено: 🏖 На Ташморе построят пляжи и зоны отдыха",
-   "ts": 1798179703
-  },
   {
    "agent": "publisher",
    "text": "поставил в очередь на 12:45: 🚀 Марсоход Curiosity проработал на Марсе 5253 дня",
@@ -5995,6 +5983,21 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏖 На «Ташморе» появятся зоны отдыха и пляжи",
    "ts": 1798435934
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 11:00: 🍲 Оливье с говядиной",
+   "ts": 1798436326
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 11:45: ♟ Узбекистанка обыграла звезду с форой в 360 очков",
+   "ts": 1798436327
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🏖 На «Ташморе» появятся зоны отдыха и пляжи",
+   "ts": 1798436328
   }
  ],
  "goals": {
