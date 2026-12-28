@@ -599,8 +599,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 483,
-   "usd": 2.974516
+   "calls": 485,
+   "usd": 2.976252
   }
  },
  "daily": {
@@ -4099,6 +4099,36 @@
    "title": "🥇 Турабоев снова выиграл «Мастерс»",
    "topic": "sport"
   },
+  "holiday-2026-12-28": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 599,
+   "cover": [
+    "EKRANDAN POYEZD",
+    "ПОЕЗД ИЗ ЭКРАНА"
+   ],
+   "created": 1798426867.2284443,
+   "id": "holiday-2026-12-28",
+   "image_prompt": "A vintage film projector casting a bright beam across a dark wall in a cozy modern cinema hall, with a glowing silhouette of an old steam train on the screen above. Warm golden light, Tashkent cinema interior, the main projector and beam filling the upper two thirds of the frame, a few people in everyday clothes seen from behind in the lower part. No text, letters or logos.",
+   "link": "https://www.calend.ru/holidays/0/0/2353/",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAldrMdDzAy3qpCM8lBs1vrBE1BZ1JQAClh9rGwVEkEnJ55sY-5nu9AEAAwIAA3kAAz0E",
+   "reel": {
+    "hook": "Сегодня Международный день кино",
+    "shots": [
+     "A vintage film projector beam cutting through the dark in a small cinema hall in Tashkent.",
+     "Close-up of a old reel of film being threaded onto a modern cinema projector.",
+     "A young man in a casual jacket buying popcorn at a cinema counter, smiling at the ticket in his hand.",
+     "A crowded evening screening room with audience faces lit by a bright movie screen."
+    ],
+    "voice": "Сегодня День кино. В 1895 году зрители в Париже, по одной версии, разбегались от поезда на экране."
+   },
+   "ru_text": "В 1895 году, по одной версии, зрители в Париже разбегались от поезда на экране, а сегодня — от рекламы в начале сеанса. Какой фильм смотрели последним?",
+   "rubric": "Праздник дня",
+   "score": 8,
+   "status": "pending",
+   "text": "🇺🇿 <b>🎬 Bugun Xalqaro kino kuni</b>\n1895 yilda Parijda tomoshabinlar, bir versiyaga ko'ra, ekrandagi poezddan qochib ketishgan. Bugun esa ular reklamadan qochishadi. Oxirgi ko'rgan filmingiz qaysi?\n\n🇷🇺 <b>🎬 Сегодня Международный день кино</b>\nВ 1895 году, по одной версии, зрители в Париже разбегались от поезда на экране, а сегодня — от рекламы в начале сеанса. Какой фильм смотрели последним?\n\n🔗 <a href=\"https://www.calend.ru/holidays/0/0/2353/\">Calend.ru</a>\n📲 @uz_life_today",
+   "title": "🎬 Сегодня Международный день кино",
+   "topic": null
+  },
   "Вечер-2026-12-21": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 388,
@@ -4413,16 +4443,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: ☀️ Доброе утро, Узбекистан!",
-   "ts": 1798170709
-  },
-  {
-   "agent": "growth",
-   "text": "предложил переслать в чаты: ☀️ Доброе утро, Узбекистан!",
-   "ts": 1798170710
-  },
   {
    "agent": "publisher",
    "text": "в Instagram не беру: рубрика «Утро» — ☀️ Доброе утро, Узбекистан!",
@@ -5912,6 +5932,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ☀️ Доброе утро, Узбекистан!",
    "ts": 1798423456
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Праздник дня» готова",
+   "ts": 1798426867
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🎬 Сегодня Международный день кино",
+   "ts": 1798426868
   }
  ],
  "goals": {
@@ -12593,6 +12623,7 @@
  },
  "specials": {
   "evening": "2026-12-27",
+  "holiday": "2026-12-28",
   "morning": "2026-12-28",
   "weekend": "2026-12-24"
  },
