@@ -583,12 +583,12 @@
    "travel": 16
   },
   "week": {
-   "culture": 3,
+   "culture": 4,
    "curious": 10,
    "energy": 4,
    "holidays": 1,
    "law": 4,
-   "money": 8,
+   "money": 7,
    "people": 2,
    "places": 4,
    "sport": 6,
@@ -777,10 +777,10 @@
   },
   "2026-12-28": {
    "drafts": 8,
-   "expired": 1,
+   "expired": 2,
    "ig_posts": 3,
    "members": 83,
-   "published": 5,
+   "published": 6,
    "rejected": 1,
    "views": 32
   }
@@ -1053,6 +1053,7 @@
    "image_prompt": "Close-up composition in the upper two-thirds of the frame: a huge wooden crane arm with a heavy iron hook lifts the bow of an ancient Roman warship out of the sea beside the stone walls of Syracuse, Sicily, with water streaming off the hull and the ship tilting dangerously. Late afternoon golden sunlight over a Mediterranean harbor, painterly realistic style, dramatic but calm lighting, no text, no letters, no logos, no recognizable real people.",
    "link": "https://kun.uz/news/2026/12/28/kemalarni-agdara-olgan-temir-qol-va-qadimgi-dunyoning-yana-6-ta-garoyib-quroli-66752",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAmZrMgJz3D0QmtZVQu0ZB27ZfJaazwACQSBrGwVEkElRay0a3PNFLgEAAwIAA3kAAz0E",
+   "publish_at": 1798447849.9529617,
    "reel": {
     "hook": "Кран Архимеда поднимал корабли из воды",
     "shots": [
@@ -1065,7 +1066,7 @@
    },
    "ru_text": "В 213 году до н. э. Архимед построил у стен Сиракуз огромный кран с крюком. Он поднимал нос римского корабля из воды, и судно могло опрокинуться или развалиться.",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>⚓️ Arximedning «temir qo'li» Rim kemalarini ag'dargan</b>\nMiloddan avvalgi 213-yilda Sirakuzada Arximed qal'a devoridan ulkan ilgakli kran yasagan. U Rim kemasining old qismini suvdan ko'targan. Dengizda kema \"uchib\" ketsa, nima bo'ladi?\n\n🇷🇺 <b>⚓️ «Железная рука» Архимеда переворачивала корабли</b>\nВ 213 году до н. э. Архимед построил у стен Сиракуз огромный кран с крюком. Он поднимал нос римского корабля из воды, и судно могло опрокинуться или развалиться.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/28/kemalarni-agdara-olgan-temir-qol-va-qadimgi-dunyoning-yana-6-ta-garoyib-quroli-66752\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "⚓️ «Железная рука» Архимеда переворачивала корабли",
    "topic": "curious"
@@ -3289,6 +3290,7 @@
    "image_prompt": "A retired Uzbek man in his sixties, wearing a modern casual jacket, sits at a bank counter in Tashkent and looks calmly at a small face-recognition scanner on the desk while a bank clerk assists beside him. Bright daytime interior with soft natural window light, winter season visible through the glass, shallow depth of field, main subject in the upper two-thirds of the frame, realistic editorial style, no text, no logos, no recognizable real people.",
    "link": "https://podrobno.uz/cat/obchestvo/v-uzbekistane-pensioneram-budut-vydavat-bankovskie-karty-posle-proverki-po-face-id/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAmVrMgJyfsBqJCzK3w9pYGfkNDJ5BQACQCBrGwVEkEnqCOg5_YaoUAEAAwIAA3kAAz0E",
+   "publish_at": 1798450549.9529617,
    "reel": {
     "hook": "Пенсионерам карту выдадут после Face ID",
     "shots": [
@@ -3301,7 +3303,7 @@
    },
    "ru_text": "Центробанк изменил правила: пенсионер при получении банковской карты проходит проверку по лицу. Это действует с 25 декабря. Если Face ID не подходит, банк выберет другой способ.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🪪 Nafaqaxo‘rlarga karta Face ID orqali beriladi</b>\nMarkaziy bank qoidani o‘zgartirdi: nafaqaxo‘r bank kartasini olishda yuzi orqali tekshiruvdan o‘tadi. Qoida 25-dekabrdan kuchda. Face ID imkoni bo‘lmasa, bank boshqa usul qo‘llaydi.\n\n🇷🇺 <b>🪪 Пенсионерам карту выдадут после Face ID</b>\nЦентробанк изменил правила: пенсионер при получении банковской карты проходит проверку по лицу. Это действует с 25 декабря. Если Face ID не подходит, банк выберет другой способ.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-uzbekistane-pensioneram-budut-vydavat-bankovskie-karty-posle-proverki-po-face-id/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🪪 Пенсионерам карту выдадут после Face ID",
    "topic": "money"
@@ -3494,17 +3496,24 @@
    "topic": "sport"
   },
   "db08757a3f42": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 616,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 617,
+   "channel_msg_id": 169,
    "cover": [
     "GARRI POTTER GARRI POTTER BILAN",
     "ГАРРИ ВСТРЕТИЛ ГАРРИ"
    ],
    "created": 1798444011.5275316,
    "id": "db08757a3f42",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798445150,
+    "why": "новость не про Узбекистан: возьму при доборе, если не хватит"
+   },
    "image_prompt": "A young boy around twelve with tousled hair and a round-glasses-free casual look in a plain modern hoodie stands in a bright sunlit Tashkent courtyard in spring, looking up with an excited, slightly nervous expression. Warm natural daylight, shallow depth of field, soft blurred green trees and a pale blue wall in the background; the main subject sits in the upper two-thirds of the frame with open space below for text. No text, letters, logos, or recognizable real people.",
    "link": "https://daryo.uz/ru/2026/12/28/deniel-redkliff-vstretilsya-s-novim-garri-potterom/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAmhrMhPscnHo5QZ6s3zsUB3ccv0qvAACmCBrGwVEkEnyZlj2O70WZAEAAwIAA3kAAz0E",
+   "published": 1798445149.952959,
    "reel": {
     "hook": "Новый Гарри Поттер встретил старого",
     "shots": [
@@ -3517,7 +3526,7 @@
    },
    "ru_text": "12-летний Доминик Маклафлин, сыгравший Гарри в сериале HBO, встретился с Дэниелом Рэдклиффом. Волновался, но Дэниел оказался очень приятным. Вот это настоящая магия!",
    "score": 6,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>⚡️ Yangi Garri Potter Redkliff bilan uchrashdi</b>\n12 yoshli Dominik Maklaflin HBO serialida Garri Potter rolini o'ynaydi. U Deniel Redklif bilan uchrashganini aytdi: hayajonlangan, lekin Deniel juda samimiy chiqibdi. Sehr kerak emas ekan!\n\n🇷🇺 <b>⚡️ Новый Гарри Поттер встретил старого</b>\n12-летний Доминик Маклафлин, сыгравший Гарри в сериале HBO, встретился с Дэниелом Рэдклиффом. Волновался, но Дэниел оказался очень приятным. Вот это настоящая магия!\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/28/deniel-redkliff-vstretilsya-s-novim-garri-potterom/\">Daryo</a>\n📲 @uz_life_today",
    "title": "⚡️ Новый Гарри Поттер встретил старого",
    "topic": "culture"
@@ -4030,6 +4039,7 @@
    "image_prompt": "Warm close-up of an old black-and-white television set glowing softly in a cozy Tashkent living room, with a few neighbors' silhouettes and folded kurpachi cushions in the blurred background. Late afternoon light through a window, a sense of community and nostalgia, no text, no letters, no logos, no recognizable real people.",
    "link": "https://nuz.uz/2026/12/28/nedelya-galiny-melnikovoj/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAlprMeK_wIj2erhqlwJWBPVhml-NjwAC0h9rGwVEkEnLw24BpF5CNwEAAwIAA3kAAz0E",
+   "publish_at": 1798453249.9529617,
    "reel": {
     "hook": "Телевизор собирал соседей со всего переулка",
     "shots": [
@@ -4042,7 +4052,7 @@
    },
    "ru_text": "Диктор, которая 70 лет назад впервые вышла на телеэкран, отметила 90-летие. Читатели пишут: «Моё детство». А какой у вас был первый телевизор?",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>📺 Galina Melnikovaga 90 yosh: butun internet tabriklamoqda</b>\nYetmish yil oldin birinchi marta ekranga chiqqan taniqli diktor 90 yoshga to'ldi. O'quvchilar yozmoqda: «Mening bolaligim». Sizning birinchi televizoringiz qaysi edi?\n\n🇷🇺 <b>📺 Галине Мельниковой 90: вся сеть поздравляет</b>\nДиктор, которая 70 лет назад впервые вышла на телеэкран, отметила 90-летие. Читатели пишут: «Моё детство». А какой у вас был первый телевизор?\n\n🔗 <a href=\"https://nuz.uz/2026/12/28/nedelya-galiny-melnikovoj/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "📺 Галине Мельниковой 90: вся сеть поздравляет",
    "topic": "people"
@@ -4448,7 +4458,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAlZrMcOgRJaKfx_TxxldmZMZOBa2oQACfB9rGwVEkElHp4eg9xljNgEAAwIAA3kAAz0E",
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n🌡 Toshkentda hozir −5,6°C, kunduzi 1,6°C gacha, kechasi −6,9°C gacha.\n☁️ Bulutli, yog'in kutilmaydi. Issiq kiying: puxtali kurtka, sharf, qo'lqop!\n💛 Bugun sizga omad va issiq kayfiyat tilaymiz!\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n🌡 В Ташкенте сейчас −5,6°C, днём до +1,6°C, ночью до −6,9°C.\n☁️ Пасмурно, осадков не ожидается. Одевайтесь тепло: пуховик, шапка, перчатки!\n💛 Пусть сегодняшний день будет лёгким и тёплым!\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -4481,36 +4491,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "scorer",
-   "text": "оценил 53, отобрал с учётом микса тем: 4",
-   "ts": 1798187480
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 0",
-   "ts": 1798187495
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798187495
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 💡 К 2030 году нужно ещё 22 тысячи МВт мощностей",
-   "ts": 1798187496
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🏆 Семья Синдарова получила госордена",
-   "ts": 1798187497
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 27",
-   "ts": 1798191078
-  },
   {
    "agent": "scorer",
    "text": "оценил 27, отобрал с учётом микса тем: 2",
@@ -5980,6 +5960,36 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ⚡️ Новый Гарри Поттер встретил старого",
    "ts": 1798444013
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⚡️ Новый Гарри Поттер встретил старого",
+   "ts": 1798445150
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: новость не про Узбекистан: возьму при доборе, если не хватит — ⚡️ Новый Гарри Поттер встретил старого",
+   "ts": 1798445150
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 13:50: ⚓️ «Железная рука» Архимеда переворачивала корабли",
+   "ts": 1798445151
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 14:35: 🪪 Пенсионерам карту выдадут после Face ID",
+   "ts": 1798445153
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 15:20: 📺 Галине Мельниковой 90: вся сеть поздравляет",
+   "ts": 1798445154
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798445155
   }
  ],
  "goals": {
@@ -8763,6 +8773,15 @@
    "title": "♟ Узбекистанка обыграла звезду с форой в 360 очков",
    "topic": "sport",
    "ts": 1798440367.6053667
+  },
+  {
+   "id": "db08757a3f42",
+   "msg_id": 169,
+   "rubric": null,
+   "score": 6,
+   "title": "⚡️ Новый Гарри Поттер встретил старого",
+   "topic": "culture",
+   "ts": 1798445149.9529617
   }
  ],
  "posts_stats": {
