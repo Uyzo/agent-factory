@@ -1,5 +1,15 @@
 {
  "chat": {
+  "growth": [
+   {
+    "text": "Всем написал, где отказ проставил статус, остальных не могу найти в переписке",
+    "who": "me"
+   },
+   {
+    "text": "Понял, статусы партнёров вижу в данных. Отказы (skip) стоят у @Avtomastera_Tashkenta, @Fargonaliklar_fargona_bozor, @Samarqand_Uylari_SamarkandUyjoy и @ZnakoUz. Отмечены как «no» (не будут/отказ): @my_tash и @tashkent_segodnya. Написано, но без ответа (sent): @Fargona_trk, @Kvartiritashkenta, @edulanduz, @novostisamarkanda, @samcity_uz_official, @tashjobs, @tashkent_gogo, @tashkenttodayuz, @tashkentvokrug и @Tashkent_SkyNews. Ещё не писали (new): @Tashkent_Land, @ferganauzbekistan, @relocationuzbekistan, @samarqandyangiliklari, @snostashkent. Если какой-то канал из «sent» уже ответил, а я его не вижу, перешлите мне ответ, и я обновлю статус.",
+    "who": "agent"
+   }
+  ],
   "manager": [
    {
     "text": "А публикации в инстаграм иду рилсами?",
@@ -25,6 +35,6 @@
    "writer": 112
   }
  },
- "offset": 810745913,
+ "offset": 810745914,
  "seen": {}
 }
