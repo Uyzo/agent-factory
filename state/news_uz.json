@@ -778,9 +778,9 @@
   "2026-12-28": {
    "drafts": 5,
    "expired": 1,
-   "ig_posts": 2,
+   "ig_posts": 3,
    "members": 83,
-   "published": 3,
+   "published": 4,
    "rejected": 1,
    "views": 29
   }
@@ -4302,18 +4302,40 @@
    "title": "🎉 Выходные в Ташкенте"
   },
   "Рецепт-2026-12-28": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 605,
-   "admin_photo_msg": 604,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 611,
+   "admin_photo_msg": 610,
+   "channel_msg_id": 167,
    "cover": [
     "Оливье с говядиной"
    ],
    "created": 1798434067.3433256,
    "id": "Рецепт-2026-12-28",
+   "ig": {
+    "id": "17970102468238514",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/Dhe0MOuhRAF/",
+    "made": {
+     "cuts": 4,
+     "music": "свой фоновый бит",
+     "said": "До Нового года три дня! Готовим классический оливье с говядиной за двадцать пять минут",
+     "seconds": 7.66,
+     "shots": "4 ИИ-кадра",
+     "voice": "Edge, 6 с"
+    },
+    "ts": 1798437868.3012602,
+    "video_url": "https://uyzo.github.io/agent-factory/img/06aaaadb944a3c04.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798437670,
+    "why": "рубрика «Рецепт»"
+   },
    "image_prompt": "Close-up of a finished Soviet-style Olivier salad with diced beef, potatoes, carrots, peas and eggs, served on two plates over romaine leaves, topped with green onion, on a home kitchen table, soft natural window light, festive but cozy, no text, no letters",
    "link": "https://eda.rambler.ru/recepty/salaty/novogodnij-sovetskij-olive-s-govjadinoj-41519",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAlxrMe0UK5FvCub5lTAtQYHHB1AtNgAC2x9rGwVEkEm6Drdhda1KzQEAAwIAA3kAAz0E",
    "publish_at": 1798437655.5413113,
+   "published": 1798437669.5514407,
    "reel": {
     "hook": "Какой оливье к Новому году?",
     "shots": [
@@ -4326,7 +4348,7 @@
    },
    "rubric": "Рецепт",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🥗 Yangi yil «Olivye»si mol go'shti bilan</b>\nYangi yilgacha uch kun qoldi — olivye qanday bo'lishini hal qilish payti.\n2 kishiga, 25 daqiqa\n<b>Masalliqlar:</b> romano salati 60 g; kartoshka 120 g; sabzi 50 g; yashil no'xat 80 g; bodring 80 g; tuzlangan bodring 60 g; yashil piyoz 10 g; tovuq tuxumi 2 dona; mayonez 50 g; mol go'shti file 120 g.\n1. Kartoshka va sabzini 15 daqiqa, mol go'shtini ham 15 daqiqa pishiring.\n2. Tuxumni sovuq sho'r suvda qaynaguncha qizdirib, 10 daqiqa pishiring.\n3. Sabzavot, bodring va go'shtni 0,5x0,5 sm kubik qilib to'g'rang, piyozni uzun to'g'rang.\n4. Hammasini no'xat, tuxum va mayonez bilan aralashtiring, tuz va murch qo'shing.\n5. 2 ta likopchada romano barglariga soling, piyoz seping.\n\n🇷🇺 <b>🥗 Новогодний советский «Оливье» с говядиной</b>\nДо Нового года три дня — самое время решить, каким будет оливье.\nНа 2 порции, 25 мин\n<b>Продукты:</b> салат романо 60 г; картофель 120 г; морковь 50 г; зелёный горошек 80 г; огурцы 80 г; солёные огурцы 60 г; зелёный лук 10 г; куриное яйцо 2 штуки; майонез 50 г; говяжья вырезка 120 г.\n1. Отварите картофель с морковью 15 минут, говядину тоже 15 минут.\n2. Яйца залейте холодной солёной водой, после закипания варите 10 минут.\n3. Овощи, огурцы и мясо нарежьте кубиком 0,5х0,5 см, лук — перьями.\n4. Смешайте всё с горошком, яйцами и майонезом, посолите, поперчите.\n5. Выложите в 2 тарелки на листья романо, посыпьте луком.\n\n🔗 <a href=\"https://eda.rambler.ru/recepty/salaty/novogodnij-sovetskij-olive-s-govjadinoj-41519\">Рецепт: Еда.ру</a>\n\n📲 @uz_life_today",
    "title": "🍲 Оливье с говядиной"
   },
@@ -4499,21 +4521,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 12:45: 🚀 Марсоход Curiosity проработал на Марсе 5253 дня",
-   "ts": 1798179705
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка · добавлены админом",
-   "ts": 1798179706
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🏖 На Ташкентском море сделают 4 км зоны отдыха",
-   "ts": 1798182060
-  },
   {
    "agent": "publisher",
    "text": "ролик v3 не собрался, делаю простой: ffmpeg: ",
@@ -5998,6 +6005,21 @@
    "agent": "publisher",
    "text": "отклонено: 🏖 На «Ташморе» появятся зоны отдыха и пляжи",
    "ts": 1798436328
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🍲 Оливье с говядиной",
+   "ts": 1798437670
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 🍲 Оливье с говядиной",
+   "ts": 1798437868
+  },
+  {
+   "agent": "growth",
+   "text": "напомнил о задачах: не отправлено 15, молчат 4",
+   "ts": 1798437871
   }
  ],
  "goals": {
@@ -6339,7 +6361,7 @@
    "547": "Avtomastera_Tashkenta",
    "548": "edulanduz"
   },
-  "nudge_day": "2026-12-27"
+  "nudge_day": "2026-12-28"
  },
  "ig": {
   "checked": 1798435867.6826212,
@@ -6366,7 +6388,7 @@
    "still": 0
   },
   "media": 59,
-  "posts": 58,
+  "posts": 59,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -8755,6 +8777,15 @@
    "title": "🏥 В Фергане, Бухаре и Ургуте откроют новые большие больницы",
    "topic": null,
    "ts": 1798434955.5413113
+  },
+  {
+   "id": "Рецепт-2026-12-28",
+   "msg_id": 167,
+   "rubric": "Рецепт",
+   "score": 8,
+   "title": "🍲 Оливье с говядиной",
+   "topic": null,
+   "ts": 1798437669.5514452
   }
  ],
  "posts_stats": {
