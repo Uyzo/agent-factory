@@ -570,14 +570,14 @@
  "channel_id": "-1002557441427",
  "content_mix": {
   "perf": {
-   "culture": 11,
+   "culture": 12,
    "curious": 12,
    "energy": 13,
    "law": 14,
-   "money": 13,
+   "money": 12,
    "people": 18,
    "places": 19,
-   "sport": 9,
+   "sport": 10,
    "tech": 12,
    "transport": 15,
    "travel": 16
@@ -782,7 +782,7 @@
    "members": 83,
    "published": 8,
    "rejected": 1,
-   "views": 42
+   "views": 47
   }
  },
  "drafts": {
@@ -2540,12 +2540,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4620,
+     "ig_reels_avg_watch_time": 4713,
      "likes": 1,
-     "reach": 33,
+     "reach": 34,
      "saved": 0,
      "shares": 0,
-     "views": 42
+     "views": 44
     },
     "ts": 1798428958.5468478,
     "video_url": "https://uyzo.github.io/agent-factory/img/c91bd8139a20df64.mp4"
@@ -3019,12 +3019,12 @@
      "voice": "Edge, 6 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5804,
+     "ig_reels_avg_watch_time": 5507,
      "likes": 1,
-     "reach": 16,
+     "reach": 17,
      "saved": 0,
      "shares": 0,
-     "views": 29
+     "views": 30
     },
     "ts": 1798362103.7863357,
     "video_url": "https://uyzo.github.io/agent-factory/img/237e12b77c3a02ee.mp4"
@@ -3226,6 +3226,14 @@
      "seconds": 11.12,
      "shots": "4 ИИ-кадра",
      "voice": "Edge, 10 с"
+    },
+    "stats": {
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 2
     },
     "ts": 1798451352.8560333,
     "video_url": "https://uyzo.github.io/agent-factory/img/d1b147440040ed69.mp4"
@@ -4002,12 +4010,12 @@
      "voice": "Edge, 8 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3205,
+     "ig_reels_avg_watch_time": 3087,
      "likes": 0,
-     "reach": 15,
+     "reach": 17,
      "saved": 0,
      "shares": 0,
-     "views": 19
+     "views": 21
     },
     "ts": 1798432411.3149178,
     "video_url": "https://uyzo.github.io/agent-factory/img/aeeac229ce3c893b.mp4"
@@ -4213,7 +4221,7 @@
      "reach": 7,
      "saved": 0,
      "shares": 0,
-     "views": 14
+     "views": 15
     },
     "ts": 1798437868.3012602,
     "video_url": "https://uyzo.github.io/agent-factory/img/06aaaadb944a3c04.mp4"
@@ -6266,7 +6274,7 @@
   "nudge_day": "2026-12-28"
  },
  "ig": {
-  "checked": 1798448453.1988053,
+  "checked": 1798452057.157133,
   "followers": 90,
   "history": {
    "2026-12-15": 81,
@@ -6289,7 +6297,7 @@
    "log": {},
    "still": 0
   },
-  "media": 60,
+  "media": 61,
   "posts": 60,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
@@ -7548,10 +7556,14 @@
   [
    1798448452,
    83
+  ],
+  [
+   1798452056,
+   83
   ]
  ],
  "metrics": {
-  "last": 1798448451.723716
+  "last": 1798452055.7927377
  },
  "posts": [
   {
@@ -9115,7 +9127,7 @@
    "date": "2026-12-26T15:15:55",
    "text": "🇺🇿 🏆 Farg'onadagi dars Guinness rekordlar kitobiga kirdi O'zbekiston qishloq xo'jaligi bo'",
    "v24": 8,
-   "views": 9
+   "views": 10
   },
   "16": {
    "date": "2026-03-02T18:05:26",
@@ -9149,7 +9161,7 @@
   "164": {
    "date": "2026-12-28T03:32:57",
    "text": "🇺🇿 🧳 Toshkent aeroportida yuk tashuvchi ishdan haydaldi Yuk tashuvchi Qozon–Toshkent reysi",
-   "views": 9
+   "views": 10
   },
   "165": {
    "date": "2026-12-28T04:30:55",
@@ -9169,18 +9181,28 @@
   "168": {
    "date": "2026-12-28T06:46:07",
    "text": "🇺🇿 ♟ Imomquziyeva 360 reyting farqini yengdi Nilufarxon Imomquziyeva Istanbuldagi rapid bo",
-   "views": 7
+   "views": 8
   },
   "169": {
    "date": "2026-12-28T08:05:49",
    "text": "🇺🇿 ⚡️ Yangi Garri Potter Redkliff bilan uchrashdi 12 yoshli Dominik Maklaflin HBO serialid",
-   "views": 8
+   "views": 10
   },
   "17": {
    "date": "2026-03-10T11:08:47",
    "text": "🏰 MAGIC CITY — бесплатный «Диснейленд» в Ташкенте Если ещё не были — вот что нужно знать: ",
    "v24": null,
    "views": 51
+  },
+  "170": {
+   "date": "2026-12-28T09:01:17",
+   "text": "🇺🇿 ⚓️ Arximedning «temir qo'li» Rim kemalarini ag'dargan Miloddan avvalgi 213-yilda Siraku",
+   "views": 7
+  },
+  "171": {
+   "date": "2026-12-28T09:45:47",
+   "text": "🇺🇿 🪪 Nafaqaxo‘rlarga karta Face ID orqali beriladi Markaziy bank qoidani o‘zgartirdi: nafa",
+   "views": 5
   },
   "20": {
    "date": "2026-12-13T18:24:43",
@@ -14305,6 +14327,10 @@
   [
    1798448453,
    2345
+  ],
+  [
+   1798452057,
+   2362
   ]
  ],
  "views_last": {
@@ -14370,19 +14396,21 @@
   "156": 8,
   "157": 8,
   "158": 9,
-  "159": 9,
+  "159": 10,
   "16": 21,
   "160": 10,
   "161": 13,
   "162": 11,
   "163": 11,
-  "164": 9,
+  "164": 10,
   "165": 8,
   "166": 7,
   "167": 6,
-  "168": 7,
-  "169": 8,
+  "168": 8,
+  "169": 10,
   "17": 51,
+  "170": 7,
+  "171": 5,
   "20": 8,
   "21": 8,
   "22": 8,
