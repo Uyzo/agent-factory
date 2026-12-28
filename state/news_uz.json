@@ -588,7 +588,7 @@
    "energy": 4,
    "holidays": 1,
    "law": 4,
-   "money": 8,
+   "money": 7,
    "people": 3,
    "places": 4,
    "sport": 6,
@@ -599,8 +599,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 514,
-   "usd": 3.08769
+   "calls": 519,
+   "usd": 3.103182
   }
  },
  "daily": {
@@ -776,17 +776,17 @@
    "views": 28
   },
   "2026-12-28": {
-   "drafts": 10,
+   "drafts": 12,
    "expired": 2,
    "ig_posts": 4,
    "left": 1,
-   "members": 83,
+   "members": 82,
    "published": 9,
    "rejected": 1,
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
-   "views": 47
+   "views": 52
   }
  },
  "drafts": {
@@ -1379,6 +1379,35 @@
    "text": "🇺🇿 <b>⛽️ Qozog'iston benzin eksportini ikki barobar kamaytirdi</b>\nYanvar-oktyabrda Qozog'istondan O'zbekistonga avtobenzin 50,4% kam yetkazildi: 104,1 ming tonnadan 51,6 ming tonnagacha. Iyul-sentyabrda esa umuman yuborilmagan.\n\n🇷🇺 <b>⛽️ Казахстан вдвое сократил поставки бензина к нам</b>\nЗа январь-октябрь Казахстан отправил в Узбекистан на 50,4% меньше бензина: 51,6 тысячи тонн вместо 104,1 тысячи. С июля по сентябрь поставок не было вовсе.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/24/uzb-kaz-transit/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "⛽️ Казахстан вдвое сократил поставки бензина к нам",
    "topic": "energy"
+  },
+  "367164012c3f": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 626,
+   "cover": [
+    "QQS QAYTARILADI",
+    "ВОЗВРАТ НДС ЗА ТОПЛИВО"
+   ],
+   "created": 1798456641.0162477,
+   "id": "367164012c3f",
+   "image_prompt": "A yellow Tashkent taxi parked at a gas station at dusk, its driver in casual jacket resting a hand on the open fuel cap while a fuel pump glows beside him, a printed receipt visible in his other hand. Modern city street with blurred apartment blocks and warm streetlights in the background, autumn evening light, shallow depth of field. Main subject in the upper two-thirds of the frame, no text or logos.",
+   "link": "https://nuz.uz/2026/12/28/kak-vernut-nds-za-pokupku-benzina-i-propana-razyasnenie-nalogovogo-komiteta/",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAnJrMkVCehPZCcUbS6hzDGMhzaA8XwAC8yFrGwVEkEndy7NIwxtj1AEAAwIAA3kAAz0E",
+   "reel": {
+    "hook": "Таксисты вернут НДС с бензина до 1 мая 2027",
+    "shots": [
+     "A busy gas station forecourt in Tashkent at dusk, with fuel pumps and a few parked cars under bright canopy lights.",
+     "A close-up of a fiscal receipt from a gas station being held up near a smartphone showing a banking-style app screen without readable text.",
+     "A young male courier in a casual jacket leaning against his scooter at a city street, checking his phone while waiting.",
+     "A taxi driver in a modern shirt sitting behind the steering wheel of a yellow car, smiling as he glances at his phone."
+    ],
+    "voice": "Таксисты, курьеры и грузоперевозчики могут вернуть НДС за бензин и газ. Зарегистрируйте чек с АЗС в приложении Soliq, и деньги придут на кошелёк."
+   },
+   "ru_text": "Таксисты, курьеры и грузоперевозчики могут вернуть НДС за топливо. Зарегистрируйте чек с АЗС в приложении Soliq, и деньги придут на кошелёк. Льгота действует до 1 мая 2027 года.",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>⛽️ Benzin va gazdagi QQSni qaytarib olish mumkin</b>\nTaksichilar, kuryerlar va yuk tashuvchilar yoqilg'i uchun to'langan QQSni qaytarib olishi mumkin. AZSdagi chekni Soliq ilovasida ro'yxatdan o'tkazing, pul hamyonga tushadi. Imtiyoz 2027-yil 1-maygacha.\n\n🇷🇺 <b>⛽️ Таксисты смогут вернуть НДС с бензина и газа</b>\nТаксисты, курьеры и грузоперевозчики могут вернуть НДС за топливо. Зарегистрируйте чек с АЗС в приложении Soliq, и деньги придут на кошелёк. Льгота действует до 1 мая 2027 года.\n\n🔗 <a href=\"https://nuz.uz/2026/12/28/kak-vernut-nds-za-pokupku-benzina-i-propana-razyasnenie-nalogovogo-komiteta/\">Nuz.uz</a>\n📲 @uz_life_today",
+   "title": "⛽️ Таксисты смогут вернуть НДС с бензина и газа",
+   "topic": "money"
   },
   "37b0b4e24ee9": {
    "admin_chat": "-1005642528094:108",
@@ -2113,6 +2142,35 @@
    "title": "🌿 Заповедники Узбекистана покажут в VR",
    "topic": "places"
   },
+  "7a92588bd2cd": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 625,
+   "cover": [
+    "1M MARSHRUTKA TO'XTADI",
+    "МАРШРУТКИ 1М ВСТАЛИ"
+   ],
+   "created": 1798456638.250761,
+   "id": "7a92588bd2cd",
+   "image_prompt": "Early winter morning at a quiet bus stop on the outskirts of Tashkent, Uzbekistan, with a row of low apartment blocks behind it. In the foreground, a waiting commuter in modern everyday winter jacket stands beside an empty stop sign and a parked-out minibus lane, the main subject placed in the upper two-thirds of the frame. Soft overcast daylight, muted cool tones, realistic documentary photography style, no text, no logos, no readable signs.",
+   "link": "https://nuz.uz/2026/12/28/zhiteli-karasu-6-v-tashkente-ostalis-bez-marshrutok-do-metro/",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAnFrMkVAGCGrwhPE3m8ac6_BhzMvAQAC8iFrGwVEkEkWBv6J6DtU-wEAAwIAA3kAAz0E",
+   "reel": {
+    "hook": "Маршрутки 1М встали: без метро на Карасу-6",
+    "shots": [
+     "A quiet residential street in Karasu-6 district of Tashkent on a cold winter morning, with apartment blocks and bare trees.",
+     "An empty minibus stop bay on a Tashkent road, with no vehicles present and a pedestrian walking past in a modern winter coat.",
+     "A commuter in a casual down jacket checking a phone while standing at a roadside bus shelter in Tashkent.",
+     "A close-up of a city bus route stop pole on a wet winter street, with an approaching bus blurred in the background."
+    ],
+    "voice": "С 28 декабря маршрутки 1М в Ташкенте не ходят, новый перевозчик ещё получает лицензии и GPS. Пока можно ехать автобусом 63, но до него придётся идти до Циолковского."
+   },
+   "ru_text": "Утром 28 декабря в Ташкенте встали маршрутки 1М: сменился перевозчик. Новой компании нужны лицензии и GPS. Пока выручает автобус 63, но к нему надо прогуляться до Циолковского.",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🚌 Qorasuv-6 aholisi metrogacha marshrutkasiz qoldi</b>\n28-dekabr ertalab Toshkentda 1M marshrutkalari to'xtadi: tashuvchi almashdi. Yangi kompaniya litsenziya va GPS o'rnatishi kerak. Hozircha 63-avtobus qoldi, u ham sal piyoda yurishni talab qiladi.\n\n🇷🇺 <b>🚌 Жители Карасу-6 остались без маршруток до метро</b>\nУтром 28 декабря в Ташкенте встали маршрутки 1М: сменился перевозчик. Новой компании нужны лицензии и GPS. Пока выручает автобус 63, но к нему надо прогуляться до Циолковского.\n\n🔗 <a href=\"https://nuz.uz/2026/12/28/zhiteli-karasu-6-v-tashkente-ostalis-bez-marshrutok-do-metro/\">Nuz.uz</a>\n📲 @uz_life_today",
+   "title": "🚌 Жители Карасу-6 остались без маршруток до метро",
+   "topic": "transport"
+  },
   "7e98899f9d6b": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 526,
@@ -2573,12 +2631,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4713,
+     "ig_reels_avg_watch_time": 4844,
      "likes": 1,
-     "reach": 34,
+     "reach": 35,
      "saved": 0,
      "shares": 0,
-     "views": 44
+     "views": 45
     },
     "ts": 1798428958.5468478,
     "video_url": "https://uyzo.github.io/agent-factory/img/c91bd8139a20df64.mp4"
@@ -3263,12 +3321,12 @@
      "voice": "Edge, 10 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 0,
-     "likes": 0,
-     "reach": 0,
+     "ig_reels_avg_watch_time": 4679,
+     "likes": 1,
+     "reach": 101,
      "saved": 0,
      "shares": 0,
-     "views": 2
+     "views": 136
     },
     "ts": 1798451352.8560333,
     "video_url": "https://uyzo.github.io/agent-factory/img/d1b147440040ed69.mp4"
@@ -4052,12 +4110,12 @@
      "voice": "Edge, 8 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3087,
+     "ig_reels_avg_watch_time": 3070,
      "likes": 0,
-     "reach": 17,
+     "reach": 18,
      "saved": 0,
      "shares": 0,
-     "views": 21
+     "views": 22
     },
     "ts": 1798432411.3149178,
     "video_url": "https://uyzo.github.io/agent-factory/img/aeeac229ce3c893b.mp4"
@@ -4258,9 +4316,9 @@
      "voice": "Edge, 6 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6722,
+     "ig_reels_avg_watch_time": 6606,
      "likes": 0,
-     "reach": 7,
+     "reach": 8,
      "saved": 0,
      "shares": 0,
      "views": 15
@@ -4463,36 +4521,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): 🏷 С 2027 года налоговой отчётности станет меньше",
-   "ts": 1798207622
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 19:48: 🥋 В Ташкенте построят центр дзюдо, ледовый дворец и трассу",
-   "ts": 1798207623
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 20:33: 🤖 В Ташкенте заказы теперь возит робот",
-   "ts": 1798207624
-  },
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
-   "ts": 1798209944
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🥋 В Ташкенте построят центр дзюдо, ледовый дворец и трассу",
-   "ts": 1798210875
-  },
-  {
-   "agent": "publisher",
-   "text": "в Instagram не беру: обычная новость: оценка 6 < 8, возьму при доборе, если не хватит — 🥋 В Ташкенте построят центр дзюдо, ледовый дворец и трассу",
-   "ts": 1798210875
-  },
   {
    "agent": "writer",
    "text": "рубрика «Вечер» готова",
@@ -5962,6 +5990,36 @@
    "agent": "analyst",
    "text": "➖ отписка · неизвестно (пришли до учёта)",
    "ts": 1798455532
+  },
+  {
+   "agent": "collector",
+   "text": "прочитал источники: новых материалов 24",
+   "ts": 1798456603
+  },
+  {
+   "agent": "scorer",
+   "text": "оценил 24, отобрал с учётом микса тем: 4",
+   "ts": 1798456615
+  },
+  {
+   "agent": "writer",
+   "text": "написал постов: 2, пропустил пустых: 0",
+   "ts": 1798456638
+  },
+  {
+   "agent": "artist",
+   "text": "нарисовал иллюстраций: 2",
+   "ts": 1798456638
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🚌 Жители Карасу-6 остались без маршруток до метро",
+   "ts": 1798456641
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: ⛽️ Таксисты смогут вернуть НДС с бензина и газа",
+   "ts": 1798456642
   }
  ],
  "goals": {
@@ -5971,7 +6029,7 @@
   "need_per_day": 9.9,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 83,
+  "subscribers_now": 82,
   "subscribers_target": 1000,
   "views_per_post": 29
  },
@@ -6316,8 +6374,8 @@
   "nudge_day": "2026-12-28"
  },
  "ig": {
-  "checked": 1798452057.157133,
-  "followers": 90,
+  "checked": 1798456573.6989553,
+  "followers": 89,
   "history": {
    "2026-12-15": 81,
    "2026-12-16": 81,
@@ -6332,7 +6390,7 @@
    "2026-12-25": 89,
    "2026-12-26": 89,
    "2026-12-27": 90,
-   "2026-12-28": 90
+   "2026-12-28": 89
   },
   "live_test": {
    "live": 0,
@@ -6401,7 +6459,7 @@
    "url": "https://t.me/+-zMxTlKdrnkwNDYy"
   }
  },
- "last_collect": 1798452954.7017188,
+ "last_collect": 1798456592.066977,
  "members": [
   [
    1797185305.388206,
@@ -7602,10 +7660,14 @@
   [
    1798452056,
    83
+  ],
+  [
+   1798456572,
+   82
   ]
  ],
  "metrics": {
-  "last": 1798452055.7927377
+  "last": 1798456571.837475
  },
  "posts": [
   {
@@ -9227,7 +9289,7 @@
   "167": {
    "date": "2026-12-28T06:01:09",
    "text": "🇺🇿 🥗 Yangi yil «Olivye»si mol go'shti bilan Yangi yilgacha uch kun qoldi — olivye qanday b",
-   "views": 6
+   "views": 7
   },
   "168": {
    "date": "2026-12-28T06:46:07",
@@ -9248,12 +9310,17 @@
   "170": {
    "date": "2026-12-28T09:01:17",
    "text": "🇺🇿 ⚓️ Arximedning «temir qo'li» Rim kemalarini ag'dargan Miloddan avvalgi 213-yilda Siraku",
-   "views": 7
+   "views": 9
   },
   "171": {
    "date": "2026-12-28T09:45:47",
    "text": "🇺🇿 🪪 Nafaqaxo‘rlarga karta Face ID orqali beriladi Markaziy bank qoidani o‘zgartirdi: nafa",
-   "views": 5
+   "views": 7
+  },
+  "172": {
+   "date": "2026-12-28T10:30:52",
+   "text": "🇺🇿 📺 Galina Melnikovaga 90 yosh: butun internet tabriklamoqda Yetmish yil oldin birinchi m",
+   "views": 4
   },
   "20": {
    "date": "2026-12-13T18:24:43",
@@ -9717,206 +9784,206 @@
   }
  },
  "recent_stories": [
-  "fuel_crisis",
-  "tashkent_bus_extra",
-  "laws2027",
-  "business-inspections-kpi",
-  "product-recall-law",
-  "fergana-guinness-lesson",
-  "taxes-2027",
-  "tashmor-beaches",
-  "kindergarten-winter",
-  "energy-tariffs",
-  "weather_today",
-  "babur-street-house",
-  "china-canals",
-  "cold-snap-snow-weather",
-  "tashkent-drug-gang-arrest",
-  "fireworks-eye-safety",
-  "air-arabia-namangan-dammam",
-  "new_rules_2027",
-  "business_power_disconnect",
-  "clint-eastwood-death",
-  "tax_cut_entrepreneurs",
-  "sindarov-wedding",
-  "tashkent-teen-beating",
-  "recycling-fee-cancel",
-  "china_space_laser",
-  "gta6-ban-iraq",
-  "pension_biometric_cards",
-  "gasoline-online-tracking",
-  "changes_from_jan_1_2027",
-  "university_admission_no_exams",
-  "curiosity-mars",
-  "gas-shortage-jan",
-  "labor-migration-agreements-2026",
-  "rishtan_pottery_japan",
-  "bus_tracking",
-  "uz_boxers_world_rating",
-  "navoi-checkpoint",
-  "education_salary_advance",
-  "sindarov-chess-prizes",
-  "turan_region",
-  "samarkand_bypass_road",
-  "uz-nature-vr",
-  "school_categories",
-  "google-maps-transit-uz",
-  "student-tickets",
-  "social_benefits_cut",
-  "tax_cuts_districts",
-  "bus_193_tashkent_new_tashkent",
-  "china-heps-facility",
-  "tashkent_garbage_tariff",
   "scam-officials-messages",
-  "self-employed-social-tax",
-  "weather-tashkent",
-  "culture_cards",
-  "ev_util_fee",
-  "fx-points-dec27",
-  "ugom-chotqol-photo",
-  "gasoline-subsidy-veterans",
-  "turan_region_new_city",
-  "archaeology_2026",
-  "extra-intercity-buses",
-  "eastwood-death",
-  "school_unified_exam",
-  "bank-hack-compensation",
-  "bugatti_auction",
-  "bank_weekend_hours",
-  "speed_chess_sindorov",
-  "gas_decline",
-  "future_materials",
-  "robot_pianist_italy",
-  "taxi-vat-fuel",
-  "marketplace-price-discrimination",
-  "galina-melnikova-interview",
-  "winter_tourism",
-  "card-fraud-november",
-  "sindarov-earnings",
-  "bukhara-co-poisoning",
-  "starship_booster_intact_return",
-  "solar-payment-subsidy",
-  "young-researcher-flag",
-  "khusanov_value",
-  "cybercab",
-  "university-rating",
-  "tashkent_bus_fines",
-  "bloggers-registration",
-  "doctor-germany-bukhara-aid",
-  "delivery_robots_tashkent",
-  "aristotle_mosaic",
-  "nasa-x59",
+  "ev-incentives",
+  "tajik-doctor-success",
   "kadem-finalist",
-  "tech-regulation-law",
-  "visa-center-tashkent",
-  "gas-meter-battery-debt",
-  "tashkent-air-quality",
-  "dubai-orion-tower",
-  "airports3d",
-  "petrol_payments",
-  "bekabad_methane_queues",
-  "direct_flights",
-  "andijan-taxi-driver",
-  "ancient-organisms-uk",
-  "meta-glasses-netherlands-ban",
-  "new_alphabet_law",
-  "rail_tickets",
-  "marvel-multiverse-end",
-  "student_buses_dec18",
-  "matiz-son",
-  "fuel-shortage-weekly-digest",
-  "sport_complexes",
-  "supermoon",
-  "tashkent-sea-rest-zone",
-  "cb-floating-rate",
-  "natgeo-vegetarian-spider",
-  "weather_frost_dec",
-  "fare_fine",
-  "literary_festival_2027",
-  "labor-contract-liability",
-  "winter-holiday-students-travel",
-  "zomin_forest",
-  "pension_recalc_online",
-  "medics-teachers-monthly-bonus",
-  "student_buses",
-  "fuel_shortage_kz",
-  "blitz_upset_asaubayeva",
-  "clint_eastwood_death",
-  "france2_uzbekistan_tourism",
+  "marketplace-price-discrimination",
   "fx_rate_dec18",
-  "reserve_feeding",
-  "newyear-heating-brigades",
+  "uz_boxers_world_rating",
+  "aristotle_mosaic",
+  "fuel_shortage_kz",
+  "student-tickets",
+  "china-canals",
+  "matiz-son",
+  "gram-drone-usa",
+  "business_power_disconnect",
+  "pension_recalc_online",
+  "culture_cards",
+  "student_buses",
+  "robot_pianist_italy",
+  "speed_chess_sindorov",
+  "customs-export-5000",
+  "china-heps-facility",
+  "bank_weekend_hours",
+  "power_outages",
+  "ai92-fuel-shortage",
+  "gas-shortage",
+  "supermoon",
+  "uz-changes-from-jan-1",
+  "banks_weekend",
+  "fuel_crisis",
+  "rishtan_pottery_japan",
   "ancient-weapons",
-  "unified_exams",
+  "ny_buses_tashkent",
+  "self-employed-social-tax",
+  "changes_from_jan_1_2027",
+  "clint_eastwood_death",
+  "bloomberg-travel-2027",
+  "young-researcher-flag",
+  "personal-data-law",
+  "google-maps-transit-uz",
+  "tashkent_bus_fines",
+  "samarkand_bypass_road",
+  "marvel-multiverse-end",
+  "tashkent_garbage_tariff",
+  "fuel-cash-sales",
+  "tashkent-street-closures",
+  "tech-regulation-law",
+  "teacher_holiday_salary",
+  "sport_complexes",
+  "tashkent-teen-beating",
+  "gas-shortage-jan",
+  "melnikova-90",
   "yandex-go-dreams",
-  "pensioner-cards-faceid",
+  "gasoline-supply-problems",
+  "tashkent-air-quality",
+  "solar-payment-subsidy",
+  "school_unified_exam",
+  "archaeology_2026",
+  "crime-reports-online-tracking",
+  "dubai-orion-tower",
+  "tax_cuts_districts",
+  "notary-utility-debts",
+  "trafficking_turkey",
+  "france2_uzbekistan_tourism",
+  "sergeli-gas-outage",
+  "galina-melnikova-interview",
+  "nasa-x59",
+  "fergana-guinness-lesson",
+  "bank-hack-compensation",
+  "turkey-entry-warning",
+  "delivery_robots_tashkent",
+  "literary_festival_2027",
+  "petrol_payments",
+  "tashkent-drug-gang-arrest",
+  "pension_biometric_cards",
+  "school_categories",
+  "meta-glasses-netherlands-ban",
   "coal-compensation",
-  "weekly_digest",
-  "currency-rates-dec15",
-  "chirchik_high_rise",
+  "sindarov-wedding",
+  "business-inspections-kpi",
+  "curiosity-mars",
+  "zomin_forest",
+  "migrant_pension",
+  "bus_193_tashkent_new_tashkent",
+  "khusanov_value",
+  "turan_region",
+  "cb-floating-rate",
+  "voronezh_compensation",
+  "gold-jewelry-tax-1pct",
+  "fuel-shortage-weekly-digest",
+  "taxi-vat-fuel",
+  "doctor-germany-bukhara-aid",
+  "karasu6-marshrutka",
+  "kindergarten-winter",
+  "airports3d",
+  "dangerous_goods_fine",
+  "tashkent-air-pollution",
+  "energy-tariffs",
+  "license-2027-denial",
+  "tea-consumption-ranking",
+  "air-arabia-namangan-dammam",
+  "unified_exams",
+  "bugatti_auction",
+  "taxes-2027",
+  "uzb_football_japan_win",
+  "bukhara-co-poisoning",
   "winter_holiday_transport",
+  "tourism_15m",
+  "doctors-mortgage-compensation",
+  "ugom-chotqol-photo",
+  "tax_cut_entrepreneurs",
+  "fuel-export-ban",
+  "babur-street-house",
+  "gasoline-online-tracking",
+  "winter-holiday-students-travel",
+  "gasoline-subsidy-veterans",
+  "ai-traffic-lights",
+  "extra-intercity-buses",
+  "uzbekistan-ovozi-closure",
+  "weather_today",
+  "university_admission_no_exams",
+  "gas-poisoning-bukhara-navoi",
+  "university-rating",
+  "radcliffe-potter",
+  "labor-contract-liability",
+  "khusanov-city-newcastle",
+  "weather_frost_dec",
+  "rail_tickets",
+  "ancient-organisms-uk",
+  "reserve_feeding",
+  "china_space_laser",
+  "eastwood-death",
+  "laws2027",
+  "uz-nature-vr",
+  "university-winter-break",
+  "recycling-fee-cancel",
+  "fx-points-dec27",
   "charity-fraud-550",
+  "weather-cold-week",
+  "blitz_upset_asaubayeva",
+  "sindarov-earnings",
+  "bloggers-registration",
+  "new_rules_2027",
+  "cybercab",
+  "product_safety_law",
+  "weekly_digest",
+  "gas_decline",
+  "teacher-pay-100-percent",
+  "sindarov_award",
+  "ev_util_fee",
+  "clint-eastwood-death",
+  "navoi_black_ice",
+  "pensioner-cards-faceid",
+  "vat-refund-fuel-taxi",
+  "pension_app",
+  "turan_region_new_city",
+  "bus_tracking",
+  "wc2030-qualifiers",
+  "bekabad_methane_queues",
+  "cornell-student",
+  "gta6-ban-iraq",
+  "tashmor-beaches",
+  "weather-tashkent",
+  "tashkent-sea-rest-zone",
+  "natgeo-vegetarian-spider",
+  "direct_flights",
+  "newyear-heating-brigades",
+  "tashkent_air_quality",
+  "winter_tourism",
+  "andijan-taxi-driver",
+  "sport-year-2026",
+  "tashkent-tes-mazut",
+  "gas-meter-battery-debt",
+  "medics-teachers-monthly-bonus",
+  "social_benefits_cut",
+  "currency_rates_dec15",
+  "labor-migration-agreements-2026",
+  "navoi-checkpoint",
+  "cold-snap-snow-weather",
+  "product-recall-law",
+  "mobile-tariff-constructor",
+  "fake-call-center-seized",
+  "education_salary_advance",
   "baymak-border",
   "rebar-marking",
-  "dangerous_goods_fine",
-  "personal-data-law",
-  "ai-traffic-lights",
-  "tashkent-air-pollution",
-  "khusanov-city-newcastle",
-  "fuel-cash-sales",
-  "teacher_holiday_salary",
-  "pension_app",
-  "tashkent-weekend-dec26",
-  "weather-cold-week",
-  "mobile-tariff-constructor",
-  "bloomberg-travel-2027",
-  "ev-incentives",
-  "uzbekistan-ovozi-closure",
-  "tea-consumption-ranking",
-  "ny_buses_tashkent",
-  "andijan-fog-crash",
-  "fuel-export-ban",
-  "ai92-fuel-shortage",
-  "doctors-mortgage-compensation",
-  "notary-utility-debts",
-  "gas-shortage",
-  "gold-jewelry-tax-1pct",
-  "selfemployed-social-tax",
-  "navoi_black_ice",
-  "u20-world-cup-hosts",
-  "tajik-doctor-success",
-  "melnikova-90",
-  "sport-year-2026",
-  "license-2027-denial",
-  "gasoline-supply-problems",
-  "sindarov_award",
+  "starship_booster_intact_return",
   "fare-fine-fivefold",
-  "power_outages",
-  "product_safety_law",
-  "tashkent-street-closures",
+  "new_alphabet_law",
+  "tashkent-weekend-dec26",
+  "sindarov-chess-prizes",
+  "u20-world-cup-hosts",
+  "future_materials",
   "hemp-plantation-tashkent",
-  "wc2030-qualifiers",
-  "fake-call-center-seized",
-  "voronezh_compensation",
-  "banks_weekend",
-  "migrant_pension",
+  "currency-rates-dec15",
+  "selfemployed-social-tax",
+  "tashkent_bus_extra",
+  "chirchik_high_rise",
+  "student_buses_dec18",
   "paternity_leave_five_days",
-  "trafficking_turkey",
-  "currency_rates_dec15",
-  "tashkent_air_quality",
-  "crime-reports-online-tracking",
-  "teacher-pay-100-percent",
-  "khusanov-interview",
-  "university-winter-break",
-  "sergeli-gas-outage",
-  "tashkent-tes-mazut",
-  "gas-poisoning-bukhara-navoi",
-  "uz-changes-from-jan-1",
-  "turkey-entry-warning",
-  "radcliffe-potter",
-  "uzb_football_japan_win",
-  "tourism_15m",
-  "cornell-student"
+  "andijan-fog-crash",
+  "khusanov-interview"
  ],
  "recipes_shown": {
   "salaty/novogodnij-sovetskij-olive-s-govjadinoj-41519": "2026-12-28"
@@ -9926,6 +9993,18 @@
   "chats-1"
  ],
  "reserve": {
+  "0001901c2fce": {
+   "id": "0001901c2fce",
+   "link": "https://nuz.uz/2026/12/28/buharskij-npz-uvelichil-proizvodstvo-benzina-do-pyati-tysyach-tonn-v-sutki/",
+   "published": 1798454396,
+   "score": 6,
+   "source": "Nuz.uz",
+   "story_key": "bukhara-refinery-gasoline",
+   "summary": "На Бухарском нефтеперерабатывающем заводе суточный объём производства бензина увеличили с трёх до пяти тысяч тонн. Кроме того, для обеспечения населения топливом запустили дополнительные автозаправочные станции. Об этом сообщили в компании «Узбекнефтегаз». В дополнение к 152 действующим АЗС открыли 35 мобильных и три модульные заправочные станции. В ближайшее время планируется запустить ещё 17 заправок. На дополнительных […] Сообщение Бухарский НПЗ увеличил производство бензина до пяти тысяч тон",
+   "title": "Бухарский НПЗ увеличил производство бензина до пяти тысяч тонн в сутки",
+   "topic": "energy",
+   "ts": 1798456614.6973143
+  },
   "06ae0e32b6f1": {
    "id": "06ae0e32b6f1",
    "link": "https://podrobno.uz/cat/economic/importeram-topliva-uskorili-tamozhennyy-kontrol-na-granitse-uzbekistana-s-turkmenistanom-/",
@@ -9962,6 +10041,18 @@
    "topic": "law",
    "ts": 1798452975.9287853
   },
+  "1dc3405025d0": {
+   "id": "1dc3405025d0",
+   "link": "https://nuz.uz/2026/12/28/ot-nekachestvennogo-benzina-do-pokupki-zhilya-potrebitelyam-vernuli-desyatki-millionov-sumov/",
+   "published": 1798456283,
+   "score": 6,
+   "source": "Nuz.uz",
+   "story_key": "consumer-refunds-regions",
+   "summary": "В четырёх регионах Узбекистана потребителям помогли вернуть 115 млн сумов. Ещё 4,8 млн сумов зачли в счёт будущих платежей за газ. Об этом сообщили в Комитете по развитию конкуренции и защите прав потребителей. Бухарская область У жителя Бухарского района вышел из строя двигатель автомобиля после заправки бензином АИ-92. Топливо он приобрёл на АЗС № 15, […] Сообщение От некачественного бензина до покупки жилья: потребителям вернули десятки миллионов сумов появились сначала на Новости Узбекистана",
+   "title": "От некачественного бензина до покупки жилья: потребителям вернули десятки миллионов сумов",
+   "topic": "money",
+   "ts": 1798456614.6973143
+  },
   "2396a39afc26": {
    "id": "2396a39afc26",
    "link": "https://upl.uz/incidents/69358-news.html",
@@ -9997,6 +10088,18 @@
    "title": "США нанесли удар по Кубе",
    "topic": "other",
    "ts": 1798448489.6682768
+  },
+  "401f09f77663": {
+   "id": "401f09f77663",
+   "link": "https://www.spot.uz/ru/2026/12/28/petrol/",
+   "published": 1798452960,
+   "score": 7,
+   "source": "Spot.uz",
+   "story_key": "bukhara-refinery-gasoline",
+   "summary": "Также компания рассказала о запасах топлива и увеличении его суточного производства на Бухарском НПЗ.",
+   "title": "«Узбекнефтегаз» объяснил снижение поставок бензина на биржу",
+   "topic": "energy",
+   "ts": 1798456614.6973143
   },
   "43b4db37bf3d": {
    "id": "43b4db37bf3d",
@@ -10046,6 +10149,30 @@
    "topic": "society",
    "ts": 1798439514.109508
   },
+  "54ae4ef59501": {
+   "id": "54ae4ef59501",
+   "link": "https://podrobno.uz/cat/obchestvo/zhiteli-karasu-6-ostalis-bez-marshrutok-iz-za-smeny-perevozchika/",
+   "published": 1798455540,
+   "score": 9,
+   "source": "Podrobno.uz",
+   "story_key": "karasu6-marshrutka",
+   "summary": "",
+   "title": "Жители Карасу-6 остались без маршруток из-за смены перевозчика",
+   "topic": "transport",
+   "ts": 1798456614.6973143
+  },
+  "58825dd06cff": {
+   "id": "58825dd06cff",
+   "link": "https://kun.uz/ru/news/2026/12/28/shtraf-za-bezbiletnyy-proezd-v-avtobusakh-mogut-uvelichit-v-pyat-raz-66798",
+   "published": 1798454394,
+   "score": 8,
+   "source": "Kun.uz",
+   "story_key": "fare-evasion-fine",
+   "summary": "В Узбекистане штраф за безбилетный проезд в троллейбусах, трамваях, городских и пригородных автобусах могут увеличить с действующих 44 тысяч до 220 тысяч сумов. За повторное нарушение в течение года предлагается установить штраф в размере 440 тысяч сумов.",
+   "title": "Штраф за безбилетный проезд в автобусах могут увеличить в пять раз",
+   "topic": "law",
+   "ts": 1798456614.6973143
+  },
   "61165dd725eb": {
    "id": "61165dd725eb",
    "link": "https://uza.uz/ru/posts/bolee-16-trln-sumov-na-ipoteku-grazhdanam_964856",
@@ -10069,6 +10196,18 @@
    "title": "Узбекистанцев предупредили об опасности вербовки на войну под видом высокооплачиваемой работы. Видео",
    "topic": "society",
    "ts": 1798452975.9287853
+  },
+  "6ff1ef149884": {
+   "id": "6ff1ef149884",
+   "link": "https://kun.uz/ru/news/2026/12/28/rossiya-v-2026-godu-prinuditelno-vydvorila-bolee-82-tysyach-inostrantsev-66799",
+   "published": 1798454891,
+   "score": 6,
+   "source": "Kun.uz",
+   "story_key": "russia-deport-82k",
+   "summary": "В 2026 году судебные приставы принудительно выдворили из России более 82 тысяч иностранных граждан.",
+   "title": "Россия в 2026 году принудительно выдворила более 82 тысяч иностранцев",
+   "topic": "society",
+   "ts": 1798456614.6973143
   },
   "77422e3852bc": {
    "id": "77422e3852bc",
@@ -10202,6 +10341,18 @@
    "topic": "society",
    "ts": 1798444002.2755253
   },
+  "a921d856679f": {
+   "id": "a921d856679f",
+   "link": "https://uza.uz/ru/posts/v-lesooxotnichix-xozyaystvax-zhivotnym-pomogayut-perezhit-zimu_965015",
+   "published": 1798455698,
+   "score": 6,
+   "source": "UzA",
+   "story_key": "forest-animals-winter",
+   "summary": "Зима – непростое время для обитателей дикой природы. С наступлением холодов привычные источники пищи становятся менее доступными, а поиск корма требует от животных и птиц все больше сил. В этот период особенно важна помощь человека. Именно поэтому в государственных лесоохотничьих хозяйствах ведется системная работа по поддержке диких животных и созданию благоприятных условий для их зимовки.",
+   "title": "В лесоохотничьих хозяйствах животным помогают пережить зиму",
+   "topic": "curious",
+   "ts": 1798456614.6973143
+  },
   "ab48fe98cf27": {
    "id": "ab48fe98cf27",
    "link": "https://upl.uz/incidents/69362-news.html",
@@ -10225,6 +10376,30 @@
    "title": "Samarqandda 1-yanvardan içki işlar tizimi özgaradi",
    "topic": "law",
    "ts": 1798435908.6555328
+  },
+  "bc6d1b1d4740": {
+   "id": "bc6d1b1d4740",
+   "link": "https://nuz.uz/2026/12/28/poezdka-bez-bileta-mozhet-obojtis-uzbekistanczam-v-440-tysyach-sumov/",
+   "published": 1798454598,
+   "score": 8,
+   "source": "Nuz.uz",
+   "story_key": "fare-evasion-fine",
+   "summary": "В Узбекистане хотят ужесточить ответственность за безбилетный проезд в автобусах, троллейбусах и трамваях. За первое нарушение предлагают штрафовать на 220 тысяч сумов, за повторное — на 440 тысяч сумов. Соответствующий законопроект опубликовали на портале общественного обсуждения нормативно-правовых актов. Согласно документу, размер штрафа за безбилетный проезд составит 50% базовой расчётной величины (БРВ). За повторное нарушение в […] Сообщение Поездка без билета может обойтись узбекистанцам в",
+   "title": "Поездка без билета может обойтись узбекистанцам в 440 тысяч сумов",
+   "topic": "law",
+   "ts": 1798456614.6973143
+  },
+  "bc733fbfa368": {
+   "id": "bc733fbfa368",
+   "link": "https://podrobno.uz/cat/obchestvo/v-bukharskoy-oblasti-voditelyu-vyplatili-bolee-50-millionov-sumov-za-remont-avtomobilya-posle-zaprav/",
+   "published": 1798454400,
+   "score": 7,
+   "source": "Podrobno.uz",
+   "story_key": "bukhara-bad-petrol-compensation",
+   "summary": "",
+   "title": "В Бухарской области водителю выплатили более 50 миллионов сумов за ремонт автомобиля после заправки некачественным бензином",
+   "topic": "money",
+   "ts": 1798456614.6973143
   },
   "bdd33618abb5": {
    "id": "bdd33618abb5",
@@ -10338,24 +10513,6 @@
  "rubric_pool": {
   "Авиация": [
    {
-    "id": "8bc7f7c159db",
-    "link": "https://www.gazeta.uz/ru/2026/12/25/defense-uzbekistan/",
-    "score": 3,
-    "source": "Gazeta.uz",
-    "summary": "Узбекистан в 2026 году выделил более $1,2 млрд на оснащение армии — больше, чем за весь период с 1991 по 2016 год, сообщил президент Шавкат Мирзиёев. Он рассказал о создании подразделений беспилотной авиации, модернизации вооружений и раскритиковал устаревшие методы подготовки военных кадров.",
-    "title": "Узбекистан за год выделил на оснащение армии больше, чем за первые 25 лет независимости — президент",
-    "ts": 1798194706.282028
-   },
-   {
-    "id": "7319c7e820db",
-    "link": "https://kun.uz/ru/news/2026/12/25/v-novom-tashkente-budut-realizovany-sozidatelnye-raboty-na-200-milliardov-dollarov-66505",
-    "score": 5,
-    "source": "Kun.uz",
-    "summary": "В Новом Ташкенте, возводимом на площади 20 тысяч гектаров, планируется осуществить созидательные работы на 200 миллиардов долларов, включая новый аэропорт. Это почти равно объему всего валового внутреннего продукта Узбекистана в 2026 году (более 206 миллиардов долларов).",
-    "title": "В Новом Ташкенте будут реализованы созидательные работы на 200 миллиардов долларов",
-    "ts": 1798194706.282028
-   },
-   {
     "id": "2b3a6364cde9",
     "link": "https://kun.uz/news/2026/12/25/aqsh-2027-yilda-migrantlarni-deportatsiya-qilish-uchun-harbiy-aviatsiyadan-foydalanadi-66557",
     "score": 3,
@@ -10467,42 +10624,6 @@
   "Новое место": [],
   "Отдых": [],
   "Регионы": [
-   {
-    "id": "ad7646e516ed",
-    "link": "https://www.spot.uz/ru/2026/12/26/cars-ownership/",
-    "score": 4,
-    "source": "Spot.uz",
-    "summary": "За год показатель вырос на 6,6%. В разрезе регионов лидируют Ташкент, Ферганская и Самаркандская области.",
-    "title": "Число автомобилей у населения Узбекистана превысило 5 млн",
-    "ts": 1798286488.5100336
-   },
-   {
-    "id": "84e969f514e9",
-    "link": "https://upl.uz/incidents/69344-news.html",
-    "score": 6,
-    "source": "UPL",
-    "summary": "Пресечена деятельность преступной группы - сообщает пресс-служба СГБ. Сотрудниками СГБ, совместно с другими правоохранительными органами, была выявлена преступная группа, которая занималась незаконными финансовыми операциями с использованием криптоактивов и банковских карт. Установлено, что трое жителей Кувинского района 1997, 2002 и 2003 годов рождения, объединились в преступную группу и привлекали к незаконной деятельности других лиц, чтобы получить материальную выгоду. Таким образом были пров",
-    "title": "В Фергане раскрыли киберпреступную сеть с оборотом в 250 млн долларов",
-    "ts": 1798286488.5100336
-   },
-   {
-    "id": "dc39c762ba92",
-    "link": "https://daryo.uz/ru/2026/12/26/urok-selskogo-xozyaystva-provedyonniy-v-fergane-vnesyon-v-knigu-rekordov-ginnessa/",
-    "score": 7,
-    "source": "Daryo",
-    "summary": "Сертификат, подтверждающий официальное признание рекорда «Крупнейший урок сельского хозяйства», вручили министру сельского хозяйства Иброхиму Абдурахмонову. В уроке приняли участие 3600 фермеров и дехкан из областей долины.",
-    "title": "Урок сельского хозяйства, проведённый в Фергане, внесён в Книгу рекордов Гиннесса",
-    "ts": 1798290335.3243322
-   },
-   {
-    "id": "4ce7c404542a",
-    "link": "https://podrobno.uz/cat/proisshestviya/v-ferganskoy-oblasti-v-avtomobile-labo-obnaruzhili-pirotekhniku-na-41-million-sumov-video-/",
-    "score": 5,
-    "source": "Podrobno.uz",
-    "summary": "",
-    "title": "В Ферганской области в автомобиле Labo обнаружили пиротехнику на 41 миллион сумов. Видео",
-    "ts": 1798290335.3243322
-   },
    {
     "id": "3515cd91fd69",
     "link": "https://www.spot.uz/ru/2026/12/26/public-debt-payments/",
@@ -10736,6 +10857,42 @@
     "summary": "В Бухарской области прошли духовно-просветительские мероприятия, направленные на поддержку семей военнослужащих, погибших при исполнении служебного долга, проявление заботы и внимания к детям, оставшимся без попечения родителей.",
     "title": "Предновогодние поздравления",
     "ts": 1798452975.9282117
+   },
+   {
+    "id": "1dc3405025d0",
+    "link": "https://nuz.uz/2026/12/28/ot-nekachestvennogo-benzina-do-pokupki-zhilya-potrebitelyam-vernuli-desyatki-millionov-sumov/",
+    "score": 6,
+    "source": "Nuz.uz",
+    "summary": "В четырёх регионах Узбекистана потребителям помогли вернуть 115 млн сумов. Ещё 4,8 млн сумов зачли в счёт будущих платежей за газ. Об этом сообщили в Комитете по развитию конкуренции и защите прав потребителей. Бухарская область У жителя Бухарского района вышел из строя двигатель автомобиля после заправки бензином АИ-92. Топливо он приобрёл на АЗС № 15, […] Сообщение От некачественного бензина до покупки жилья: потребителям вернули десятки миллионов сумов появились сначала на Новости Узбекистана",
+    "title": "От некачественного бензина до покупки жилья: потребителям вернули десятки миллионов сумов",
+    "ts": 1798456614.6967523
+   },
+   {
+    "id": "bc733fbfa368",
+    "link": "https://podrobno.uz/cat/obchestvo/v-bukharskoy-oblasti-voditelyu-vyplatili-bolee-50-millionov-sumov-za-remont-avtomobilya-posle-zaprav/",
+    "score": 7,
+    "source": "Podrobno.uz",
+    "summary": "",
+    "title": "В Бухарской области водителю выплатили более 50 миллионов сумов за ремонт автомобиля после заправки некачественным бензином",
+    "ts": 1798456614.6967523
+   },
+   {
+    "id": "0001901c2fce",
+    "link": "https://nuz.uz/2026/12/28/buharskij-npz-uvelichil-proizvodstvo-benzina-do-pyati-tysyach-tonn-v-sutki/",
+    "score": 6,
+    "source": "Nuz.uz",
+    "summary": "На Бухарском нефтеперерабатывающем заводе суточный объём производства бензина увеличили с трёх до пяти тысяч тонн. Кроме того, для обеспечения населения топливом запустили дополнительные автозаправочные станции. Об этом сообщили в компании «Узбекнефтегаз». В дополнение к 152 действующим АЗС открыли 35 мобильных и три модульные заправочные станции. В ближайшее время планируется запустить ещё 17 заправок. На дополнительных […] Сообщение Бухарский НПЗ увеличил производство бензина до пяти тысяч тон",
+    "title": "Бухарский НПЗ увеличил производство бензина до пяти тысяч тонн в сутки",
+    "ts": 1798456614.6967523
+   },
+   {
+    "id": "401f09f77663",
+    "link": "https://www.spot.uz/ru/2026/12/28/petrol/",
+    "score": 7,
+    "source": "Spot.uz",
+    "summary": "Также компания рассказала о запасах топлива и увеличении его суточного производства на Бухарском НПЗ.",
+    "title": "«Узбекнефтегаз» объяснил снижение поставок бензина на биржу",
+    "ts": 1798456614.6967523
    }
   ],
   "Что изменится": [
@@ -10849,14 +11006,6 @@
   }
  },
  "runs": [
-  {
-   "candidates": 1,
-   "fetched": 30,
-   "images": 1,
-   "skipped": 0,
-   "ts": 1797858975.4536793,
-   "written": 1
-  },
   {
    "candidates": 1,
    "fetched": 16,
@@ -11648,10 +11797,19 @@
    "skipped": 0,
    "ts": 1798453002.3182478,
    "written": 2
+  },
+  {
+   "candidates": 4,
+   "fetched": 24,
+   "images": 2,
+   "skipped": 0,
+   "ts": 1798456638.2447333,
+   "written": 2
   }
  ],
  "seen": {
   "00013ef8eebf": 1798187479.6324592,
+  "0001901c2fce": 1798456614.6965885,
   "0025171f2420": 1798194706.2817953,
   "0029755462fd": 1798011990.6034195,
   "0038ee3cf314": 1798435908.6548424,
@@ -11697,6 +11855,7 @@
   "07589173bdb0": 1798271244.239816,
   "07687c0c6146": 1798191090.452849,
   "0781f9b8cc68": 1798187479.6324592,
+  "079f070ab6c5": 1798456614.6965885,
   "07c8333ed722": 1797921091.817677,
   "07cab2df2155": 1798035396.4822145,
   "07ded4c73b18": 1798183866.8400156,
@@ -11709,6 +11868,7 @@
   "09b5ff776af2": 1798452975.928002,
   "09e9473af029": 1798110975.4512472,
   "0a2ed3a91ada": 1798431399.482518,
+  "0adc8f8e7fc6": 1798456614.6965885,
   "0b2a644fcb30": 1798011990.6034195,
   "0b3ecc173d4d": 1798439514.108598,
   "0b4483dba43d": 1798271244.239816,
@@ -11718,6 +11878,7 @@
   "0c12cab7d8e6": 1798207309.7301204,
   "0c3ea7832253": 1797921091.817677,
   "0c931309589d": 1798290335.3241534,
+  "0cefcbfc557c": 1798456614.6965885,
   "0d1fe107b58c": 1798380123.263464,
   "0d5c8e4b2a56": 1797929180.338722,
   "0d5ffb0a644e": 1797870664.7185473,
@@ -11820,6 +11981,7 @@
   "1d8ad172e9f7": 1798090263.4541132,
   "1db5ca3c22a3": 1797953490.5691142,
   "1dbd2f14011d": 1798452975.928002,
+  "1dc3405025d0": 1798456614.6965885,
   "1dcff7d03255": 1798011990.6034195,
   "1e04cc4312ba": 1798020062.6720269,
   "1e60925150e4": 1797933684.3860748,
@@ -11917,6 +12079,7 @@
   "2e1f352cfe58": 1798183866.8400156,
   "2e45a526b98f": 1798202822.9512894,
   "2e5bb60bd173": 1797991271.4064665,
+  "2ec93395a034": 1798456614.6965885,
   "2eed3a7ca2e8": 1798093886.3528256,
   "2f1f772d8427": 1798023681.144127,
   "2f24d04adba9": 1798302676.6875782,
@@ -11972,6 +12135,7 @@
   "35db5d261e61": 1798194706.2817953,
   "35f05471a936": 1797925576.7127478,
   "365edbb30805": 1798086665.97918,
+  "367164012c3f": 1798456614.6965885,
   "3688c9d4628e": 1797870664.7185473,
   "369200463527": 1798035396.4822145,
   "36c4adc8d0f2": 1797858967.4230754,
@@ -11979,6 +12143,7 @@
   "371c81628d4f": 1798431399.482518,
   "3778bc3162d5": 1797874262.9881606,
   "37b0b4e24ee9": 1798435908.6548424,
+  "37b5073bebc4": 1798456614.6965885,
   "37c935f849dc": 1798119977.7126567,
   "37d032f10911": 1798020062.6720269,
   "37d6f2c24f31": 1798035396.4822145,
@@ -12023,6 +12188,7 @@
   "3f4fe8930a6e": 1798448489.6676283,
   "3f96b67771e3": 1798266666.0709856,
   "3fb0ca0b2f49": 1798119977.7126567,
+  "401f09f77663": 1798456614.6965885,
   "4024134df763": 1797953490.5691142,
   "402998bf99ee": 1797929180.338722,
   "406892272f83": 1797929180.338722,
@@ -12064,6 +12230,7 @@
   "4666142ef227": 1797933684.3860748,
   "468297fc6526": 1797929180.338722,
   "4682c077346c": 1798015819.2554662,
+  "46a6b4a16256": 1798456614.6965885,
   "46bb536fdaa5": 1798207309.7301204,
   "46ceff4144ab": 1798090263.4541132,
   "46d1f1dc76db": 1797933684.3860748,
@@ -12152,10 +12319,12 @@
   "53fae65f563f": 1798090263.4541132,
   "5439f1eb9750": 1798098557.7034214,
   "546d4aa979b8": 1798187479.6324592,
+  "54ae4ef59501": 1798456614.6965885,
   "54d1d0a54d96": 1798187479.6324592,
   "54e19908178c": 1798035396.4822145,
   "54e270f3652a": 1798115474.6447146,
   "54fcaf9e27a9": 1798202822.9512894,
+  "556fe22b9d48": 1798456614.6965885,
   "558337e134cf": 1798027295.1949189,
   "55aa56a65f1d": 1798011990.6034195,
   "55c58e1f9856": 1798207309.7301204,
@@ -12173,6 +12342,7 @@
   "584aa0b6f7ec": 1798027295.1949189,
   "5869d97313c4": 1797854477.6581342,
   "5872cbbeaaf4": 1798191090.452849,
+  "58825dd06cff": 1798456614.6965885,
   "588dcef37120": 1797921091.817677,
   "58b7d2d6f1ba": 1797938360.8200164,
   "58f7cf6c6b47": 1798047826.746372,
@@ -12212,6 +12382,7 @@
   "5cd10581895f": 1798179548.8502004,
   "5cf7e892d5ee": 1798175762.5939298,
   "5d1d913b9303": 1797949883.517739,
+  "5d2127f65919": 1798456614.6965885,
   "5d6b183fb4de": 1798392931.2236688,
   "5d70c6a62f93": 1797917477.6595461,
   "5d9208d6783c": 1797933684.3860748,
@@ -12333,9 +12504,11 @@
   "6e8b035fb1ba": 1798179548.8502004,
   "6e95034df3e9": 1798274953.3687105,
   "6f5a3059f482": 1798128114.4030848,
+  "6f74c2d163c8": 1798456614.6965885,
   "6f92425436b2": 1798098557.7034214,
   "6fda02c275da": 1797917477.6595461,
   "6fe877cc8dc5": 1798047826.746372,
+  "6ff1ef149884": 1798456614.6965885,
   "7032485dd9c8": 1798011990.6034195,
   "70369c7ffd9f": 1798187479.6324592,
   "705600834e33": 1798431399.482518,
@@ -12412,6 +12585,7 @@
   "7a2058a676a2": 1798179548.8502004,
   "7a3c429411ee": 1798128114.4030848,
   "7a7800353de2": 1798294569.0881357,
+  "7a92588bd2cd": 1798456614.6965885,
   "7aaa1cc90729": 1798015819.2554662,
   "7aadf7709961": 1798187479.6324592,
   "7ad053ca909a": 1797863460.950482,
@@ -12561,6 +12735,7 @@
   "92d0ad91e44d": 1798266666.0709856,
   "92e4512a8f12": 1798452975.928002,
   "930b5982e1ef": 1797863460.950482,
+  "936b1dd3cfb0": 1798456614.6965885,
   "93ab7925f121": 1798194706.2817953,
   "93b73ba21f7a": 1798375601.1834164,
   "93c042b6f214": 1798271244.239816,
@@ -12697,6 +12872,7 @@
   "a85b23289c02": 1798354903.8457496,
   "a8c353edaa3b": 1797946272.1220775,
   "a8cd70423880": 1798106674.9164891,
+  "a921d856679f": 1798456614.6965885,
   "a92b842e1360": 1798132586.0206978,
   "a938fb162f6a": 1798294569.0881357,
   "a94ae5d2d720": 1798007688.4064531,
@@ -12814,6 +12990,8 @@
   "bbc6a3218398": 1797854477.6581342,
   "bbe8a518d50f": 1798435908.6548424,
   "bc544ff36e9a": 1798211766.6487837,
+  "bc6d1b1d4740": 1798456614.6965885,
+  "bc733fbfa368": 1798456614.6965885,
   "bc82eddbbf4a": 1798202822.9512894,
   "bc9615ed1e9d": 1798106674.9164891,
   "bd1e81b5d69c": 1798128114.4030848,
@@ -12822,6 +13000,7 @@
   "bdbf9ef193f3": 1797867059.555206,
   "bdd33618abb5": 1798439514.108598,
   "be4b6480c411": 1798039000.1575494,
+  "be5ae375c879": 1798456614.6965885,
   "be95973abe82": 1798199196.51679,
   "bea5302f8e68": 1798020062.6720269,
   "bea8d8becf31": 1797870664.7185473,
@@ -13010,6 +13189,7 @@
   "d9b09b45a97a": 1798093886.3528256,
   "d9dec66ea6aa": 1797929180.338722,
   "da53a1680b24": 1797942120.8227985,
+  "da7d774acadc": 1798456614.6965885,
   "da9d461e1206": 1797946272.1220775,
   "dac62d6fe2a0": 1798350380.2678564,
   "daceae22e7ec": 1797949883.517739,
@@ -13017,6 +13197,7 @@
   "dae3a32c2a39": 1798431399.482518,
   "db08757a3f42": 1798444002.2745833,
   "db36851f71fe": 1798183866.8400156,
+  "db377e69be17": 1798456614.6965885,
   "db3ca972a91d": 1798102881.7614405,
   "dba653f75ebc": 1798093886.3528256,
   "dbf304732a46": 1798362991.7190757,
@@ -14468,6 +14649,10 @@
   [
    1798452057,
    2362
+  ],
+  [
+   1798456573,
+   2371
   ]
  ],
  "views_last": {
@@ -14542,12 +14727,13 @@
   "164": 10,
   "165": 8,
   "166": 7,
-  "167": 6,
+  "167": 7,
   "168": 8,
   "169": 10,
   "17": 51,
-  "170": 7,
-  "171": 5,
+  "170": 9,
+  "171": 7,
+  "172": 4,
   "20": 8,
   "21": 8,
   "22": 8,
