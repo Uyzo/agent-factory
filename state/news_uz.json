@@ -617,7 +617,7 @@
    "holidays": 1,
    "law": 3,
    "money": 7,
-   "people": 2,
+   "people": 3,
    "places": 4,
    "sport": 5,
    "tech": 5,
@@ -823,7 +823,7 @@
    "ig_posts": 5,
    "ig_tests": 1,
    "members": 82,
-   "published": 5,
+   "published": 6,
    "views": 25
   }
  },
@@ -2337,18 +2337,25 @@
    "topic": "culture"
   },
   "818593e8639e": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 651,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 657,
+   "channel_msg_id": 179,
    "cover": [
     "SYOMA UYGA TUSHDI",
     "СЁМА НАШЁЛ ДОМ"
    ],
    "created": 1798524931.0212212,
    "id": "818593e8639e",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798530349,
+    "why": "новость не про Узбекистан: возьму при доборе, если не хватит"
+   },
    "image_prompt": "A three-legged tabby cat with a clean, fluffy coat sits on a cozy wooden bench in a bright Tashkent apartment hallway, looking up with a calm expression toward a small decorated New Year's tree glowing in the warm light of the room behind it. Winter daylight from a window falls softly across the floor; the cat is in the lower-middle of the frame so the upper two-thirds leave space for the tree and window light. Photorealistic, warm, cozy mood, no text, no letters, no logos, no people's faces.",
    "link": "https://www.gazeta.uz/ru/2026/12/29/first-new-year-at-home/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAotrM1ADWNk6JQQQHgdtB-NwzcOedAACASVrGwVEmEkbAAE6CucSrfkBAAMCAAN5AAM9BA",
    "publish_at": 1798530173.0308688,
+   "published": 1798530348.6384919,
    "reel": {
     "hook": "Трёхлапый кот встретит Новый год дома",
     "shots": [
@@ -2361,7 +2368,7 @@
    },
    "ru_text": "Кот без передней лапы Сёма после приюта обрёл семью. Под ёлку ему положат куриную печень. На трёх лапах он и на крышу залезет, и подарок найдёт.",
    "score": 7,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🐱 Uch oyoqli Syoma birinchi Yangi yilni uyda kutadi</b>\nOldingi oyog'i yo'q mushuk Syoma yanvarda boshpanadan uyga tushdi. Yangi yil sovg'asi — tovuq jigari. Uch oyoqda ham sovg'a ovlashga ulgurarmikin?\n\n🇷🇺 <b>🐱 Трёхлапый Сёма встретит первый Новый год дома</b>\nКот без передней лапы Сёма после приюта обрёл семью. Под ёлку ему положат куриную печень. На трёх лапах он и на крышу залезет, и подарок найдёт.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/29/first-new-year-at-home/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🐱 Трёхлапый Сёма встретит первый Новый год дома",
    "topic": "people"
@@ -4874,16 +4881,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "прислал на одобрение: 📲 Заявление в полицию теперь можно отследить",
-   "ts": 1798282889
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ♟ Синдаров заработал больше 2 млн долларов",
-   "ts": 1798282890
-  },
-  {
-   "agent": "publisher",
    "text": "опубликовал: ♟ Синдаров заработал больше 2 млн долларов",
    "ts": 1798284526
   },
@@ -6371,6 +6368,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🦴 В Китае нашли кость денисовца возрастом 140 тысяч лет",
    "ts": 1798528629
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🐱 Трёхлапый Сёма встретит первый Новый год дома",
+   "ts": 1798530349
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: новость не про Узбекистан: возьму при доборе, если не хватит — 🐱 Трёхлапый Сёма встретит первый Новый год дома",
+   "ts": 1798530349
   }
  ],
  "goals": {
@@ -9356,6 +9363,15 @@
    "title": "🚇 В новогоднюю ночь метро ходит до 01:00",
    "topic": "transport",
    "ts": 1798527473.0308688
+  },
+  {
+   "id": "818593e8639e",
+   "msg_id": 179,
+   "rubric": null,
+   "score": 7,
+   "title": "🐱 Трёхлапый Сёма встретит первый Новый год дома",
+   "topic": "people",
+   "ts": 1798530348.6384978
   }
  ],
  "posts_stats": {
