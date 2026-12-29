@@ -613,7 +613,7 @@
   "week": {
    "culture": 4,
    "curious": 11,
-   "energy": 4,
+   "energy": 5,
    "holidays": 1,
    "law": 3,
    "money": 7,
@@ -823,7 +823,7 @@
    "ig_posts": 5,
    "ig_tests": 1,
    "members": 82,
-   "published": 6,
+   "published": 7,
    "views": 38
   }
  },
@@ -1792,18 +1792,25 @@
    "topic": "law"
   },
   "528989e10de2": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 655,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 660,
+   "channel_msg_id": 180,
    "cover": [
     "SVET 11:30 DAN 14:00 GACHA",
     "СВЕТ С 11:30 ДО 14:00"
    ],
    "created": 1798528627.7162976,
    "id": "528989e10de2",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798533059,
+    "why": "слово «отключ» (погода, отключения, происшествия)"
+   },
    "image_prompt": "A calm Tashkent apartment interior at dusk in late December, a desk lamp switched off and a single candle-free dim room, with a window showing a quiet neighborhood street of low houses and a power pole with dark wires in the distance. Medium close-up of a man in modern casual clothes sitting at a table with a phone in hand, looking toward the window, soft blue winter light and warm indoor tones, no text, no logos, no real people, composition leaving the lower third of the frame free.",
    "link": "https://nuz.uz/2026/12/29/v-tashkente-vozmozhny-otklyucheniya-sveta-v-28-mahallyah-spisok-adresov/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAo9rM150iZRyWx0GDXMXgYy-FTF27gACWiVrGwVEmEmg_aj4Jad2nAEAAwIAA3kAAz0E",
    "publish_at": 1798533048.6384978,
+   "published": 1798533059.4424043,
    "reel": {
     "hook": "Свет отключат в 28 махаллях Ташкента",
     "shots": [
@@ -1816,7 +1823,7 @@
    },
    "ru_text": "Сегодня, 29 декабря, с 11:30 до 14:00 в ряде районов Ташкента возможны перебои со светом. Причина — срочный ремонт линии от подстанции «Юксак».",
    "score": 9,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>💡 Toshkentda 28 mahallada svet o'chishi mumkin</b>\nBugun, 29-dekabr, soat 11:30 dan 14:00 gacha Toshkentning bir qancha hududlarida svet uzilishi mumkin. Sababi — \"Yuksak\" podstansiyasidan chiqqan liniyada shoshilinch ta'mirlash.\n\n🇷🇺 <b>💡 В Ташкенте свет могут отключить в 28 махаллях</b>\nСегодня, 29 декабря, с 11:30 до 14:00 в ряде районов Ташкента возможны перебои со светом. Причина — срочный ремонт линии от подстанции «Юксак».\n\n🔗 <a href=\"https://nuz.uz/2026/12/29/v-tashkente-vozmozhny-otklyucheniya-sveta-v-28-mahallyah-spisok-adresov/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "💡 В Ташкенте свет могут отключить в 28 махаллях",
    "topic": "energy"
@@ -4845,16 +4852,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "прислал на одобрение: 🏆 Урок в Фергане попал в Книгу рекордов Гиннесса",
-   "ts": 1798286541
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ⚽️ Открытие ЧМ-U20 может пройти в Узбекистане",
-   "ts": 1798286549
-  },
-  {
-   "agent": "publisher",
    "text": "опубликовал: 📲 Заявление в полицию теперь можно отследить",
    "ts": 1798287357
   },
@@ -6342,6 +6339,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ♟ 16-летняя шахматистка из Узбекистана обошла Асаубаеву",
    "ts": 1798532231
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 💡 В Ташкенте свет могут отключить в 28 махаллях",
+   "ts": 1798533059
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: слово «отключ» (погода, отключения, происшествия) — 💡 В Ташкенте свет могут отключить в 28 махаллях",
+   "ts": 1798533059
   }
  ],
  "goals": {
@@ -9340,6 +9347,15 @@
    "title": "🐱 Трёхлапый Сёма встретит первый Новый год дома",
    "topic": "people",
    "ts": 1798530348.6384978
+  },
+  {
+   "id": "528989e10de2",
+   "msg_id": 180,
+   "rubric": null,
+   "score": 9,
+   "title": "💡 В Ташкенте свет могут отключить в 28 махаллях",
+   "topic": "energy",
+   "ts": 1798533059.442407
   }
  ],
  "posts_stats": {
