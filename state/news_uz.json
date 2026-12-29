@@ -615,7 +615,7 @@
    "curious": 11,
    "energy": 5,
    "holidays": 1,
-   "law": 3,
+   "law": 4,
    "money": 8,
    "people": 3,
    "places": 3,
@@ -823,7 +823,7 @@
    "ig_posts": 6,
    "ig_tests": 1,
    "members": 82,
-   "published": 10,
+   "published": 11,
    "views": 60
   }
  },
@@ -1974,6 +1974,7 @@
    "image_prompt": "Interior of a modern Termez airport terminal in the morning, a smiling young man in casual clothes stands at the check-in counter holding a gift voucher envelope for two return flights, with a soft blue sky and a departure board glowing faintly in the background, shot in natural daylight with a warm winter tone. No text, letters, logos or recognizable real people; the main subject is in the upper two-thirds of the frame, leaving the lower third clear.",
    "link": "https://nuz.uz/2026/12/29/17-mln-passazhirov-za-god-aeroporty-uzbekistana-ustanovili-istoricheskij-rekord/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACApprM4xNZspuXKjOFjniCWXYOfei5gACyyZrGwVEmEnXCPQDtYunmQEAAwIAA3kAAz0E",
+   "publish_at": 1798551301.7378867,
    "reel": {
     "hook": "17 млн пассажиров: аэропорты побили рекорд",
     "shots": [
@@ -1986,7 +1987,7 @@
    },
    "ru_text": "Аэропорты страны побили рекорд: 17 млн пассажиров с начала 2026 года. Юбиляру Ойбеку Бахромову в Термезе подарили два билета туда-обратно, направление выбирает сам.",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>✈️ Aeroportlar 17 mln yo'lovchiga yetdi</b>\n2026-yilda O'zbekiston aeroportlari 17 mln yo'lovchiga xizmat ko'rsatdi. Jubiley yo'lovchi Oybek Baxromov Termizda ikki tomonlama ikkita aviachipta oldi. Yo'nalishni o'zi tanlaydi.\n\n🇷🇺 <b>✈️ Аэропорты обслужили 17 млн пассажиров</b>\nАэропорты страны побили рекорд: 17 млн пассажиров с начала 2026 года. Юбиляру Ойбеку Бахромову в Термезе подарили два билета туда-обратно, направление выбирает сам.\n\n🔗 <a href=\"https://nuz.uz/2026/12/29/17-mln-passazhirov-za-god-aeroporty-uzbekistana-ustanovili-istoricheskij-rekord/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "✈️ Аэропорты обслужили 17 млн пассажиров",
    "topic": "travel"
@@ -3922,17 +3923,24 @@
    "topic": "money"
   },
   "e5bf1da7d4dd": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 665,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 670,
+   "channel_msg_id": 184,
    "cover": [
     "ISHGA QABUL BUYRUG'I BEKOR",
     "ПРИКАЗЫ О ПРИЁМЕ ОТМЕНЯЮТ"
    ],
    "created": 1798540356.3621123,
    "id": "e5bf1da7d4dd",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798548602,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "A young Uzbek office worker in modern casual clothes sits at a desk in a bright Tashkent office, signing a single printed employment contract with a pen, the document in sharp focus in the upper two thirds of the frame. Soft morning daylight from a large window, city skyline of Tashkent softly blurred behind, calm professional mood, spring season, realistic photography style, no text, no letters, no logos, no identifiable real people.",
    "link": "https://nuz.uz/2026/12/29/v-uzbekistane-otmenyayut-prikazy-o-prieme-na-rabotu/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAplrM4xM-RrDqgABP7hpZCXKi5ok91AAAsomaxsFRJhJHDOuzvfKk2QBAAMCAAN5AAM9BA",
+   "published": 1798548601.7378838,
    "reel": {
     "hook": "Приказ о приёме больше не нужен",
     "shots": [
@@ -3945,7 +3953,7 @@
    },
    "ru_text": "Теперь при найме отдельный приказ не нужен, главным документом станет трудовой договор. Ещё отцам при рождении ребёнка дадут 5 дней отпуска.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>📄 Ishga qabul qilish buyrug'i bekor qilinadi</b>\nEndi ishga olishda alohida buyruq shart emas, asosiy hujjat — mehnat shartnomasi. Shuningdek, otalarga farzand tug'ilganda 5 kunlik ta'til beriladi.\n\n🇷🇺 <b>📄 Приказы о приёме на работу отменяют</b>\nТеперь при найме отдельный приказ не нужен, главным документом станет трудовой договор. Ещё отцам при рождении ребёнка дадут 5 дней отпуска.\n\n🔗 <a href=\"https://nuz.uz/2026/12/29/v-uzbekistane-otmenyayut-prikazy-o-prieme-na-rabotu/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "📄 Приказы о приёме на работу отменяют",
    "topic": "law"
@@ -4926,21 +4934,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "analyst",
-   "text": "прислал итог дня",
-   "ts": 1798300855
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 8",
-   "ts": 1798302675
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 8, отобрал с учётом микса тем: 2",
-   "ts": 1798302677
-  },
   {
    "agent": "writer",
    "text": "написал постов: 1, пропустил пустых: 1",
@@ -6425,6 +6418,21 @@
    "agent": "scorer",
    "text": "оценил 15, отобрал с учётом микса тем: 0",
    "ts": 1798548400
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 📄 Приказы о приёме на работу отменяют",
+   "ts": 1798548602
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 📄 Приказы о приёме на работу отменяют",
+   "ts": 1798548602
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 18:35: ✈️ Аэропорты обслужили 17 млн пассажиров",
+   "ts": 1798548603
   }
  ],
  "goals": {
@@ -9475,6 +9483,15 @@
    "title": "🔌 Ввоз электромобилей подешевеет на $4300",
    "topic": "money",
    "ts": 1798541158.7568152
+  },
+  {
+   "id": "e5bf1da7d4dd",
+   "msg_id": 184,
+   "rubric": null,
+   "score": 8,
+   "title": "📄 Приказы о приёме на работу отменяют",
+   "topic": "law",
+   "ts": 1798548601.7378867
   }
  ],
  "posts_stats": {
