@@ -846,7 +846,7 @@
   "2026-12-29": {
    "community_tips": 2,
    "drafts": 18,
-   "expired": 9,
+   "expired": 11,
    "ig_posts": 6,
    "ig_tests": 1,
    "members": 82,
@@ -1288,7 +1288,7 @@
    },
    "ru_text": "Telegram учится превращать речь в текст: есть латиница, кириллица и микс с русскими словами. Ошибается примерно в 7 словах из 100. Длинные голосовые теперь можно читать!",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🎙 Telegram o'zbekcha va ruscha aralash gapni tushunadi</b>\nTelegram nutqni matnga aylantirishni o'rganyapti: lotin, kirill va ruscha so'zlar aralash variant bor. Xato taxminan 100 ta so'zdan 7 tasida. \"Probka\"da turib ham yozdirsa bo'ladi!\n\n🇷🇺 <b>🎙 Telegram понимает узбекский вперемешку с русским</b>\nTelegram учится превращать речь в текст: есть латиница, кириллица и микс с русскими словами. Ошибается примерно в 7 словах из 100. Длинные голосовые теперь можно читать!\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/29/telegram-teper-ponimaet-uzbekskiy-daje-vperemeshku-s-russkim/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🎙 Telegram понимает узбекский вперемешку с русским",
    "topic": "tech"
@@ -2280,7 +2280,7 @@
    },
    "ru_text": "Махалля «Бахтли» в Арнасайском районе официально стала туристической деревней. Здесь зона отдыха на 700+ гостей и более 15 гостевых домов. Заглянем в гости?",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏕 Jizzaxda yangi turistik qishloq paydo bo'ldi</b>\nArnasoy tumanidagi \"Baxtli\" mahallasi rasman \"Turistik qishloq\" maqomini oldi. Bu yerda 700 dan ortiq mehmonga joy bor, 15 dan ortiq mehmon uyi ishlaydi. Dam olishga boramizmi?\n\n🇷🇺 <b>🏕 В Джизакской области появилась туристическая деревня</b>\nМахалля «Бахтли» в Арнасайском районе официально стала туристической деревней. Здесь зона отдыха на 700+ гостей и более 15 гостевых домов. Заглянем в гости?\n\n🔗 <a href=\"https://podrobno.uz/cat/podrobno/v-dzhizakskoy-oblasti-poyavilas-novaya-turisticheskaya-derevnya/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🏕 В Джизакской области появилась туристическая деревня",
    "topic": "travel"
@@ -5048,11 +5048,6 @@
  ],
  "events": [
   {
-   "agent": "scorer",
-   "text": "оценил 1, отобрал с учётом микса тем: 0",
-   "ts": 1798341393
-  },
-  {
    "agent": "writer",
    "text": "рубрика «Новое место»: ❄️ В «Миллий бог» 10 дней зимнего веселья",
    "ts": 1798341412
@@ -6546,6 +6541,11 @@
    "agent": "scorer",
    "text": "оценил 11, отобрал с учётом микса тем: 0",
    "ts": 1798566416
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798567278
   }
  ],
  "goals": {
