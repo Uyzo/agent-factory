@@ -1803,6 +1803,7 @@
    "image_prompt": "A calm Tashkent apartment interior at dusk in late December, a desk lamp switched off and a single candle-free dim room, with a window showing a quiet neighborhood street of low houses and a power pole with dark wires in the distance. Medium close-up of a man in modern casual clothes sitting at a table with a phone in hand, looking toward the window, soft blue winter light and warm indoor tones, no text, no logos, no real people, composition leaving the lower third of the frame free.",
    "link": "https://nuz.uz/2026/12/29/v-tashkente-vozmozhny-otklyucheniya-sveta-v-28-mahallyah-spisok-adresov/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAo9rM150iZRyWx0GDXMXgYy-FTF27gACWiVrGwVEmEmg_aj4Jad2nAEAAwIAA3kAAz0E",
+   "publish_at": 1798533048.6384978,
    "reel": {
     "hook": "Свет отключат в 28 махаллях Ташкента",
     "shots": [
@@ -1815,7 +1816,7 @@
    },
    "ru_text": "Сегодня, 29 декабря, с 11:30 до 14:00 в ряде районов Ташкента возможны перебои со светом. Причина — срочный ремонт линии от подстанции «Юксак».",
    "score": 9,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>💡 Toshkentda 28 mahallada svet o'chishi mumkin</b>\nBugun, 29-dekabr, soat 11:30 dan 14:00 gacha Toshkentning bir qancha hududlarida svet uzilishi mumkin. Sababi — \"Yuksak\" podstansiyasidan chiqqan liniyada shoshilinch ta'mirlash.\n\n🇷🇺 <b>💡 В Ташкенте свет могут отключить в 28 махаллях</b>\nСегодня, 29 декабря, с 11:30 до 14:00 в ряде районов Ташкента возможны перебои со светом. Причина — срочный ремонт линии от подстанции «Юксак».\n\n🔗 <a href=\"https://nuz.uz/2026/12/29/v-tashkente-vozmozhny-otklyucheniya-sveta-v-28-mahallyah-spisok-adresov/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "💡 В Ташкенте свет могут отключить в 28 махаллях",
    "topic": "energy"
@@ -2750,6 +2751,7 @@
    "image_prompt": "Close-up of an ancient wrist bone resting on a sandy excavation tray inside a dim limestone cave, soft warm light from a headlamp falling across the bone's textured surface, a few brushes and small labeled-free sample bags blurred in the background. Yunnan cave setting, cool damp air, muted earthy palette, daytime mood with a faint glow from the cave entrance, no text, no letters, no logos, no people's faces visible, bone placed in the upper two-thirds of the frame.",
    "link": "https://kun.uz/news/2026/12/29/xitoyda-140-ming-yil-avval-yashagan-sirli-insonning-suyagi-topildi-66900",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACApBrM151wCbEXjBLfi9hcPTU3x1P4AACWyVrGwVEmEm_C5VXQP_tgwEAAwIAA3kAAz0E",
+   "publish_at": 1798535748.6384978,
    "reel": {
     "hook": "Найдена кость денисовца возрастом 140 тысяч лет",
     "shots": [
@@ -2762,7 +2764,7 @@
    },
    "ru_text": "В пещере Яньфу в Юньнане впервые нашли кость запястья денисовца. Ей 134–167 тысяч лет. Учёные перебрали больше 60 тысяч обломков, вот это терпение!",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🦴 Xitoyda denisovliklarning 140 ming yillik suyagi topildi</b>\nYunnan ğoridan denisovliklarga tegişli bilak suyagi ilk bor topildi. Yoşi 134–167 ming yil. Olimlar 60 mingdan ortiq bölak ichidan izlagan, sabr degani şu-da!\n\n🇷🇺 <b>🦴 В Китае нашли кость денисовца возрастом 140 тысяч лет</b>\nВ пещере Яньфу в Юньнане впервые нашли кость запястья денисовца. Ей 134–167 тысяч лет. Учёные перебрали больше 60 тысяч обломков, вот это терпение!\n\n🔗 <a href=\"https://kun.uz/news/2026/12/29/xitoyda-140-ming-yil-avval-yashagan-sirli-insonning-suyagi-topildi-66900\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🦴 В Китае нашли кость денисовца возрастом 140 тысяч лет",
    "topic": "curious"
@@ -4785,16 +4787,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "опубликовал: ♟ Синдаров заработал больше 2 млн долларов",
-   "ts": 1798284526
-  },
-  {
-   "agent": "publisher",
-   "text": "в Instagram не беру: обычная новость: оценка 6 < 8, возьму при доборе, если не хватит — ♟ Синдаров заработал больше 2 млн долларов",
-   "ts": 1798284526
-  },
-  {
-   "agent": "publisher",
    "text": "поставил в очередь на 17:13: 📲 Заявление в полицию теперь можно отследить",
    "ts": 1798284527
   },
@@ -6282,6 +6274,16 @@
    "agent": "publisher",
    "text": "в Instagram не беру: новость не про Узбекистан: возьму при доборе, если не хватит — 🐱 Трёхлапый Сёма встретит первый Новый год дома",
    "ts": 1798530349
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 13:30: 💡 В Ташкенте свет могут отключить в 28 махаллях",
+   "ts": 1798531380
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 14:15: 🦴 В Китае нашли кость денисовца возрастом 140 тысяч лет",
+   "ts": 1798531381
   }
  ],
  "goals": {
