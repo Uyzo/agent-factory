@@ -819,7 +819,7 @@
   "2026-12-29": {
    "community_tips": 2,
    "drafts": 15,
-   "expired": 7,
+   "expired": 9,
    "ig_posts": 6,
    "ig_tests": 1,
    "members": 82,
@@ -2272,7 +2272,7 @@
    },
    "ru_text": "ЦБ подтвердил: в ряде банков фиксировали попытки взлома через платформу ARTEX. Запретов на платежи не вводили, а останавливать сервисы банки решают сами.",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🛡 Bank tizimlariga AI orqali kiberhujum urinishlari bo'lgan</b>\nMarkaziy bank bir qancha bankka ARTEX platformasi orqali kirishga urinishlar bo'lganini tasdiqladi. To'lovlarga cheklov qo'yilmagan, to'xtatish qarorini bankning o'zi qabul qiladi.\n\n🇷🇺 <b>🛡 На банки Узбекистана пытались напасть через ИИ-платформу</b>\nЦБ подтвердил: в ряде банков фиксировали попытки взлома через платформу ARTEX. Запретов на платежи не вводили, а останавливать сервисы банки решают сами.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/29/cyber-attacks/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🛡 На банки Узбекистана пытались напасть через ИИ-платформу",
    "topic": "tech"
@@ -3549,7 +3549,7 @@
    },
    "ru_text": "На чемпионате мира 16-летняя шахматистка из Узбекистана обошла Бибисару Асаубаеву. Возраст юный, а ходы взрослые, не так ли?",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>♟ 16 yoshli o'zbekistonlik shaxmatchi Asaubayevadan o'zib ketdi</b>\nJahon chempionatida 16 yoshli o'zbekistonlik shaxmatchi Bibisara Asaubayevani ortda qoldirdi. Yoshi kichik, yutug'i katta-ku, to'g'rimi?\n\n🇷🇺 <b>♟ 16-летняя шахматистка из Узбекистана обошла Асаубаеву</b>\nНа чемпионате мира 16-летняя шахматистка из Узбекистана обошла Бибисару Асаубаеву. Возраст юный, а ходы взрослые, не так ли?\n\n🔗 <a href=\"https://upl.uz/sport/69378-news.html\">UPL</a>\n📲 @uz_life_today",
    "title": "♟ 16-летняя шахматистка из Узбекистана обошла Асаубаеву",
    "topic": "sport"
@@ -4932,11 +4932,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798303737
-  },
   {
    "agent": "publisher",
    "text": "опубликовал: 🚗 Права в 2027 году выдавать не перестанут",
@@ -6431,6 +6426,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🎪 Ташкентский цирк и «Дружба народов» ищут хозяина",
    "ts": 1798552949
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798554659
   }
  ],
  "goals": {
