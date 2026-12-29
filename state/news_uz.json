@@ -627,8 +627,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 544,
-   "usd": 3.184082
+   "calls": 545,
+   "usd": 3.184375
   }
  },
  "daily": {
@@ -819,7 +819,10 @@
   "2026-12-29": {
    "drafts": 1,
    "expired": 6,
+   "ig_posts": 1,
+   "ig_tests": 1,
    "members": 82,
+   "published": 1,
    "views": 3
   }
  },
@@ -2689,7 +2692,7 @@
      "reach": 39,
      "saved": 0,
      "shares": 0,
-     "views": 49
+     "views": 52
     },
     "ts": 1798428958.5468478,
     "video_url": "https://uyzo.github.io/agent-factory/img/c91bd8139a20df64.mp4"
@@ -3489,7 +3492,7 @@
      "reach": 112,
      "saved": 0,
      "shares": 0,
-     "views": 158
+     "views": 160
     },
     "ts": 1798451352.8560333,
     "video_url": "https://uyzo.github.io/agent-factory/img/d1b147440040ed69.mp4"
@@ -3927,6 +3930,7 @@
    "image_prompt": "A young Uzbek woman in modern everyday clothes sits at a kitchen table in a Tashkent apartment, calmly reviewing a paper bill and a phone with a finished payment, warm daylight from the window. The main subject is in the upper two-thirds of the frame, with a soft blurred city view outside in late winter. No text, letters, logos, or identifiable real people.",
    "link": "https://nuz.uz/2026/12/28/posobiya-na-detej-novye-pravila-rassrochki-i-ipotechnye-lgoty-chto-izmenitsya-s-1-yanvarya-v-uzbekistane/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAnxrMxTedS5m0NP2d1iqFXlBdQo1qQACYCRrGwVEmEkD0IuU5Ls7dwEAAwIAA3kAAz0E",
+   "publish_at": 1798516134.3455493,
    "reel": {
     "hook": "Рассрочка не дольше 12 месяцев с 1 января",
     "shots": [
@@ -3940,7 +3944,7 @@
    "ru_text": "С 1 января 2027 года рассрочку можно будет взять максимум на 12 месяцев. Долг разрешат гасить раньше срока без штрафов и комиссий. Следить за рынком будет Центробанк.",
    "rubric": "Что изменится",
    "score": 9,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>📅 1-yanvardan rassrochka 12 oy bilan cheklanadi</b>\n2027-yil 1-yanvardan rassrochka muddati ko'pi bilan 12 oy bo'ladi. Qarzni muddatidan oldin jarimasiz va komissiyasiz yopish mumkin. Nazorat Markaziy bankda.\n\n🇷🇺 <b>📅 С 1 января рассрочка — не больше 12 месяцев</b>\nС 1 января 2027 года рассрочку можно будет взять максимум на 12 месяцев. Долг разрешат гасить раньше срока без штрафов и комиссий. Следить за рынком будет Центробанк.\n\n🔗 <a href=\"https://nuz.uz/2026/12/28/posobiya-na-detej-novye-pravila-rassrochki-i-ipotechnye-lgoty-chto-izmenitsya-s-1-yanvarya-v-uzbekistane/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "📅 С 1 января рассрочка — не больше 12 месяцев",
    "topic": null
@@ -4344,17 +4348,33 @@
    "topic": null
   },
   "holiday-2026-12-29": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 638,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 639,
+   "channel_msg_id": 173,
    "cover": [
     "BUGUN VIOLONCHEL KUNI",
     "СЕГОДНЯ ДЕНЬ ВИОЛОНЧЕЛИ"
    ],
    "created": 1798513273.9523003,
    "id": "holiday-2026-12-29",
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798513434,
+    "why": "рубрика «Праздник дня»"
+   },
+   "ig_test": {
+    "ts": 1798513434.345704,
+    "variants": [
+     "cover",
+     "male",
+     "short",
+     "fact"
+    ]
+   },
    "image_prompt": "A cello standing upright in the upper two-thirds of the frame, close-up with warm golden light from a window in a modern Tashkent apartment. Soft evening light, winter season, calm mood, no text, no logos, no people's faces visible.",
    "link": "https://www.calend.ru/holidays/0/0/3494/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAn5rMyJ6rC61drx-LglKxAsfpQGmAANmJGsbBUSYSW-1IZkEJJwaAQADAgADeQADPQQ",
+   "published": 1798513434.3455467,
    "reel": {
     "hook": "Сегодня День виолончели",
     "shots": [
@@ -4368,7 +4388,7 @@
    "ru_text": "Неофициальный праздник: дата от Пабло Казальса, который вывел виолончель в солисты. Вы за бархатные басы или звонкую скрипку?",
    "rubric": "Праздник дня",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🎻 Bugun Xalqaro violonchel kuni, u 16-asrdan beri bor</b>\nRasmiy bo'lmagan bayram, sana Pablo Kazals tug'ilgan kuni. U violonchelni yakkaxon asbobga aylantirgan. Siz bas ovozmi yoki skripkami?\n\n🇷🇺 <b>🎻 Сегодня День виолончели: инструменту с 16 века</b>\nНеофициальный праздник: дата от Пабло Казальса, который вывел виолончель в солисты. Вы за бархатные басы или звонкую скрипку?\n\n🔗 <a href=\"https://www.calend.ru/holidays/0/0/3494/\">Calend.ru</a>\n📲 @uz_life_today",
    "title": "🎻 Сегодня День виолончели: инструменту с 16 века",
    "topic": null
@@ -4746,36 +4766,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "scorer",
-   "text": "оценил 3, отобрал с учётом микса тем: 0",
-   "ts": 1798258580
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 14",
-   "ts": 1798263055
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 14, отобрал с учётом микса тем: 3",
-   "ts": 1798263063
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 0",
-   "ts": 1798263079
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798263079
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🎭 5,3 млн молодых узбекистанцев пойдут в театры бесплатно",
-   "ts": 1798263080
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🏺 В Греции нашли деревянный инструмент возрастом 430 тыс. лет",
@@ -6245,6 +6235,36 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🎻 Сегодня День виолончели: инструменту с 16 века",
    "ts": 1798513275
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🎻 Сегодня День виолончели: инструменту с 16 века",
+   "ts": 1798513434
+  },
+  {
+   "agent": "publisher",
+   "text": "ролик дня для теста: 4 пробных варианта — 🎻 Сегодня День виолончели: инструменту с 16 века",
+   "ts": 1798513434
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 08:48: 📅 С 1 января рассрочка — не больше 12 месяцев",
+   "ts": 1798513436
+  },
+  {
+   "agent": "publisher",
+   "text": "проверка пробных Reels: Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Ree",
+   "ts": 1798513439
+  },
+  {
+   "agent": "collector",
+   "text": "прочитал источники: новых материалов 1",
+   "ts": 1798513474
+  },
+  {
+   "agent": "scorer",
+   "text": "оценил 1, отобрал с учётом микса тем: 0",
+   "ts": 1798513476
   }
  ],
  "goals": {
@@ -6599,7 +6619,7 @@
   "nudge_day": "2026-12-28"
  },
  "ig": {
-  "checked": 1798509664.8000278,
+  "checked": 1798513438.4888403,
   "followers": 89,
   "history": {
    "2026-12-15": 81,
@@ -6630,12 +6650,38 @@
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
    "manual": "Instagram: Application does not have permission for this action (код 10)"
   },
+  "trial_queue": [
+   {
+    "draft": "holiday-2026-12-29",
+    "due": 1798513434.3456933,
+    "test": true,
+    "variant": "cover"
+   },
+   {
+    "draft": "holiday-2026-12-29",
+    "due": 1798518834.3456933,
+    "test": true,
+    "variant": "male"
+   },
+   {
+    "draft": "holiday-2026-12-29",
+    "due": 1798524234.3456933,
+    "test": true,
+    "variant": "short"
+   },
+   {
+    "draft": "holiday-2026-12-29",
+    "due": 1798529634.3456933,
+    "test": true,
+    "variant": "fact"
+   }
+  ],
   "trial_status": {
-   "checked": 1798423273.2853737,
+   "checked": 1798513439.0334194,
    "error": "Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Reels, error_user_msg Аккаунт Instagram не соответствует требованию к числу подписчиков для создания пробных видео Reels.)",
-   "followers": 90,
+   "followers": 89,
    "ok": false,
-   "retry_at": 1798509673.285375
+   "retry_at": 1798599839.0334241
   },
   "username": "uz_life_today"
  },
@@ -6685,7 +6731,7 @@
    "url": "https://t.me/+-zMxTlKdrnkwNDYy"
   }
  },
- "last_collect": 1798509680.6151242,
+ "last_collect": 1798513461.127637,
  "members": [
   [
    1797185305.388206,
@@ -7942,10 +7988,14 @@
   [
    1798509663,
    82
+  ],
+  [
+   1798513437,
+   82
   ]
  ],
  "metrics": {
-  "last": 1798509663.156383
+  "last": 1798513436.7265725
  },
  "posts": [
   {
@@ -9139,6 +9189,15 @@
    "title": "📺 Галине Мельниковой 90: вся сеть поздравляет",
    "topic": "people",
    "ts": 1798453852.8379104
+  },
+  {
+   "id": "holiday-2026-12-29",
+   "msg_id": 173,
+   "rubric": "Праздник дня",
+   "score": 8,
+   "title": "🎻 Сегодня День виолончели: инструменту с 16 века",
+   "topic": null,
+   "ts": 1798513434.3455493
   }
  ],
  "posts_stats": {
@@ -9600,6 +9659,11 @@
    "date": "2026-12-28T10:30:52",
    "text": "🇺🇿 📺 Galina Melnikovaga 90 yosh: butun internet tabriklamoqda Yetmish yil oldin birinchi m",
    "views": 7
+  },
+  "173": {
+   "date": "2026-12-29T03:03:54",
+   "text": "🇺🇿 🎻 Bugun Xalqaro violonchel kuni, u 16-asrdan beri bor Rasmiy bo'lmagan bayram, sana Pab",
+   "views": 1
   },
   "20": {
    "date": "2026-12-13T18:24:43",
@@ -10063,206 +10127,206 @@
   }
  },
  "recent_stories": [
-  "winter-holiday-students-travel",
-  "airports3d",
-  "matiz-son",
-  "andijan-fog-crash",
-  "sindarov-wedding",
-  "khusanov-interview",
+  "new_rules_2027",
   "school_unified_exam",
-  "new_alphabet_law",
-  "fare-fine-fivefold",
-  "trafficking_turkey",
-  "pension_app",
-  "andijan-taxi-driver",
-  "meta-glasses-netherlands-ban",
-  "gasoline-supply-problems",
-  "gta6-ban-iraq",
-  "tashkent-drug-gang-arrest",
-  "teacher_holiday_salary",
-  "ev_util_fee",
-  "medics-teachers-monthly-bonus",
-  "dubai-orion-tower",
-  "baymak-border",
-  "crime-reports-online-tracking",
-  "gold-jewelry-tax-1pct",
-  "bus_193_tashkent_new_tashkent",
-  "turan_region_new_city",
-  "fake-call-center-seized",
-  "curiosity-mars",
-  "power_outages",
-  "palace-circus-private",
-  "product-recall-law",
-  "tashkent_bus_extra",
-  "mobile-tariff-constructor",
-  "yandex-go-dreams",
-  "google-maps-transit-uz",
-  "speed_chess_sindorov",
-  "tourism_15m",
-  "madina-paralympics",
-  "pensioner-cards-faceid",
-  "energy-tariffs",
-  "china-canals",
-  "marvel-multiverse-end",
-  "business-inspections-kpi",
-  "coal-compensation",
-  "tax_cuts_districts",
-  "gas-poisoning-bukhara-navoi",
-  "babur-street-house",
-  "rebar-marking",
-  "gas-meter-battery-debt",
-  "khusanov-city-newcastle",
-  "migrant_pension",
-  "chirchik_high_rise",
-  "tax_cut_entrepreneurs",
-  "notary-utility-debts",
-  "samarkand_bypass_road",
-  "solar-payment-subsidy",
-  "license-2027-denial",
-  "banks_weekend",
-  "ancient-weapons",
-  "aristotle_mosaic",
-  "wc2030-qualifiers",
-  "tashkent_garbage_tariff",
-  "gasoline-subsidy-veterans",
-  "bugatti_auction",
-  "weather-tashkent",
-  "bukhara-co-poisoning",
-  "cybercab",
-  "robot_pianist_italy",
-  "rishtan_pottery_japan",
-  "ev-incentives",
-  "winter_holiday_transport",
-  "tea-consumption-ranking",
-  "khusanov_value",
-  "taxes-2027",
-  "voronezh_compensation",
-  "young-researcher-flag",
-  "uz-changes-from-jan-1",
-  "uzbekistan-ovozi-closure",
-  "charity-fraud-550",
-  "tashkent_air_quality",
-  "tashkent-air-quality",
-  "extra-intercity-buses",
+  "u20-world-cup-hosts",
   "tashkent-tes-mazut",
-  "labor-contract-liability",
-  "unified_exams",
-  "pension_recalc_online",
-  "ai92-fuel-shortage",
-  "self-employed-social-tax",
-  "radcliffe-potter",
-  "fuel_crisis",
-  "fuel-shortage-weekly-digest",
-  "currency_rates_dec15",
-  "product_safety_law",
-  "petrol_payments",
-  "culture_cards",
-  "nasa-x59",
-  "fuel_shortage_kz",
-  "taxi-vat-fuel",
-  "weather-cold-week",
-  "literary_festival_2027",
+  "bus_tracking",
+  "turan_region",
+  "extra-intercity-buses",
+  "blitz_upset_asaubayeva",
+  "baymak-border",
+  "khusanov_value",
+  "bank_weekend_hours",
+  "pension_app",
+  "weather-tashkent",
+  "delivery_robots_tashkent",
   "sport-year-2026",
-  "france2_uzbekistan_tourism",
-  "starship_booster_intact_return",
-  "weather_today",
-  "rail_tickets",
-  "dangerous_goods_fine",
-  "yangi-tashkent-smart-poles",
-  "university-rating",
-  "cb-floating-rate",
-  "paternity_leave_five_days",
-  "fuel-export-ban",
-  "sergeli-gas-outage",
-  "gasoline-online-tracking",
+  "school_categories",
+  "voronezh_compensation",
+  "fx_rate_dec18",
+  "labor-migration-agreements-2026",
+  "bekabad_methane_queues",
+  "babur-street-house",
+  "turan_region_new_city",
+  "charity-fraud-550",
   "sindarov-earnings",
-  "fergana-guinness-lesson",
-  "changes_from_jan_1_2027",
-  "china_space_laser",
+  "fare-fine-fivefold",
   "university_admission_no_exams",
+  "doctors-mortgage-compensation",
+  "tashkent_bus_extra",
+  "weather-cold-week",
+  "personal-data-law",
+  "gas-poisoning-bukhara-navoi",
+  "chirchik_high_rise",
+  "kadem-finalist",
+  "fx-points-dec27",
+  "fuel_crisis",
+  "fuel-export-ban",
+  "tashkent-drug-gang-arrest",
+  "bank-hack-compensation",
+  "gas-shortage-jan",
+  "clint-eastwood-death",
+  "bukhara-co-poisoning",
+  "selfemployed-social-tax",
+  "license-2027-denial",
+  "tashkent-air-quality",
+  "tashkent-air-pollution",
+  "china-canals",
+  "tashkent_bus_fines",
+  "literary_festival_2027",
+  "navoi-checkpoint",
+  "speed_chess_sindorov",
+  "khusanov-interview",
+  "self-employed-social-tax",
+  "sergeli-gas-outage",
+  "gas-meter-battery-debt",
+  "karasu6-marshrutka",
+  "student-tickets",
+  "eastwood-death",
+  "hemp-plantation-tashkent",
+  "ai-traffic-lights",
+  "taxes-2027",
+  "clint_eastwood_death",
+  "ugom-chotqol-photo",
+  "archaeology_2026",
+  "ny_buses_tashkent",
+  "gta6-ban-iraq",
+  "vat-refund-fuel-taxi",
+  "tourism_15m",
+  "galina-melnikova-interview",
+  "uzbekistan-ovozi-closure",
+  "labor-contract-liability",
+  "cb-floating-rate",
+  "aristotle_mosaic",
+  "winter_tourism",
+  "tea-consumption-ranking",
+  "paternity_leave_five_days",
+  "fuel-cash-sales",
+  "gold-jewelry-tax-1pct",
+  "winter_holiday_transport",
+  "petrol_payments",
+  "reserve_feeding",
+  "winter-holiday-students-travel",
+  "uzb_football_japan_win",
+  "fuel_shortage_kz",
+  "solar-payment-subsidy",
+  "power_outages",
+  "medics-teachers-monthly-bonus",
+  "starship_booster_intact_return",
+  "china-heps-facility",
+  "tashkent_air_quality",
+  "yangi-tashkent-smart-poles",
+  "gas-shortage",
+  "khusanov-city-newcastle",
+  "fuel-shortage-weekly-digest",
+  "cybercab",
+  "ev_util_fee",
+  "tashmor-beaches",
+  "taxi-vat-fuel",
+  "natgeo-vegetarian-spider",
+  "mobile-tariff-constructor",
+  "new_alphabet_law",
+  "nasa-x59",
+  "weather_today",
+  "changes_from_jan_1_2027",
+  "currency-rates-dec15",
+  "robot_pianist_italy",
+  "young-researcher-flag",
+  "airports3d",
+  "crime-reports-online-tracking",
+  "gas_decline",
+  "teacher_holiday_salary",
+  "education_salary_advance",
+  "scam-officials-messages",
   "tashkent-street-closures",
+  "gasoline-subsidy-veterans",
+  "cornell-student",
+  "weather_frost_dec",
+  "cold-snap-snow-weather",
+  "tech-regulation-law",
+  "coal-compensation",
+  "bloomberg-travel-2027",
+  "teacher-pay-100-percent",
+  "tajik-doctor-success",
+  "bus_193_tashkent_new_tashkent",
+  "france2_uzbekistan_tourism",
+  "culture_cards",
+  "pensioner-cards-faceid",
+  "pension_recalc_online",
+  "customs-export-5000",
+  "future_materials",
+  "notary-utility-debts",
+  "direct_flights",
+  "banks_weekend",
+  "uz_boxers_world_rating",
+  "air-arabia-namangan-dammam",
+  "melnikova-90",
+  "currency_rates_dec15",
+  "andijan-fog-crash",
+  "turkey-entry-warning",
+  "uz-changes-from-jan-1",
+  "university-rating",
+  "ai92-fuel-shortage",
+  "sport_complexes",
+  "weekly_digest",
+  "google-maps-transit-uz",
+  "tashkent-drive-game",
+  "zomin_forest",
+  "abdusattorov_rapid_wc",
+  "rebar-marking",
+  "bugatti_auction",
+  "andijan-taxi-driver",
+  "tax_cuts_districts",
+  "sindarov_award",
+  "social_benefits_cut",
+  "pension_biometric_cards",
+  "tashkent_garbage_tariff",
+  "doctor-germany-bukhara-aid",
+  "meta-glasses-netherlands-ban",
+  "marvel-multiverse-end",
   "tashkent-weekend-dec26",
   "tashkent-teen-beating",
-  "abdusattorov_rapid_wc",
-  "clint_eastwood_death",
-  "weather_frost_dec",
-  "air-arabia-namangan-dammam",
-  "school_categories",
-  "bus_tracking",
-  "tashkent-air-pollution",
-  "tashkent_bus_fines",
-  "blitz_upset_asaubayeva",
+  "curiosity-mars",
   "student_buses_dec18",
-  "clint-eastwood-death",
-  "gram-drone-usa",
-  "melnikova-90",
-  "university-winter-break",
-  "education_salary_advance",
-  "u20-world-cup-hosts",
-  "customs-export-5000",
-  "cornell-student",
-  "doctor-germany-bukhara-aid",
-  "scam-officials-messages",
-  "doctors-mortgage-compensation",
-  "karasu6-marshrutka",
-  "sindarov_award",
-  "ancient-organisms-uk",
-  "eastwood-death",
-  "currency-rates-dec15",
-  "bekabad_methane_queues",
-  "ai-traffic-lights",
-  "galina-melnikova-interview",
-  "laws2027",
-  "gas-shortage",
-  "tajik-doctor-success",
-  "direct_flights",
-  "new_rules_2027",
-  "cold-snap-snow-weather",
-  "bank_weekend_hours",
-  "tech-regulation-law",
-  "bank-hack-compensation",
-  "turkey-entry-warning",
-  "fx_rate_dec18",
-  "bloomberg-travel-2027",
-  "hemp-plantation-tashkent",
-  "sport_complexes",
-  "gas_decline",
-  "student-tickets",
-  "sindarov-chess-prizes",
-  "recycling-fee-cancel",
-  "fuel-cash-sales",
-  "uz-nature-vr",
-  "personal-data-law",
-  "navoi-checkpoint",
-  "pension_biometric_cards",
-  "social_benefits_cut",
-  "selfemployed-social-tax",
-  "weekly_digest",
+  "dangerous_goods_fine",
   "kindergarten-winter",
-  "tashkent-drive-game",
-  "teacher-pay-100-percent",
-  "delivery_robots_tashkent",
-  "uzb_football_japan_win",
+  "sindarov-chess-prizes",
+  "matiz-son",
+  "madina-paralympics",
   "tashkent-sea-rest-zone",
-  "labor-migration-agreements-2026",
-  "uz_boxers_world_rating",
-  "ny_buses_tashkent",
-  "gas-shortage-jan",
-  "zomin_forest",
-  "winter_tourism",
-  "vat-refund-fuel-taxi",
-  "kadem-finalist",
+  "rishtan_pottery_japan",
+  "recycling-fee-cancel",
+  "business-inspections-kpi",
+  "trafficking_turkey",
+  "gram-drone-usa",
+  "gasoline-supply-problems",
+  "energy-tariffs",
+  "samarkand_bypass_road",
+  "uz-nature-vr",
+  "sindarov-wedding",
+  "product_safety_law",
+  "laws2027",
+  "product-recall-law",
+  "ancient-organisms-uk",
+  "migrant_pension",
+  "tax_cut_entrepreneurs",
+  "ev-incentives",
+  "unified_exams",
   "navoi_black_ice",
-  "reserve_feeding",
-  "natgeo-vegetarian-spider",
-  "future_materials",
-  "tashmor-beaches",
   "marketplace-price-discrimination",
-  "fx-points-dec27",
-  "turan_region",
-  "archaeology_2026",
-  "china-heps-facility",
-  "ugom-chotqol-photo"
+  "ancient-weapons",
+  "fergana-guinness-lesson",
+  "radcliffe-potter",
+  "china_space_laser",
+  "palace-circus-private",
+  "university-winter-break",
+  "yandex-go-dreams",
+  "gasoline-online-tracking",
+  "fake-call-center-seized",
+  "rail_tickets",
+  "wc2030-qualifiers",
+  "dubai-orion-tower"
  ],
  "recipes_shown": {
   "salaty/novogodnij-sovetskij-olive-s-govjadinoj-41519": "2026-12-28"
@@ -10272,30 +10336,6 @@
   "chats-1"
  ],
  "reserve": {
-  "07a7290936fb": {
-   "id": "07a7290936fb",
-   "link": "https://www.gazeta.uz/ru/2026/12/28/gas-distribution/",
-   "published": 1798466700,
-   "score": 6,
-   "source": "Gazeta.uz",
-   "story_key": "samarkand-gas-losses",
-   "summary": "В 2024 году около 11% газа, поступившего в распределительные сети Самаркандской области, не дошло до потребителей либо не было должным образом учтено и реализовано, следует из документа АБИИ. На модернизацию сетей региона с привлечением частного оператора планируется направить $146,6 млн.",
-   "title": "Потери газа в Самаркандской области в 2024 году составили около 194 млн кубометров",
-   "topic": "energy",
-   "ts": 1798468295.9733658
-  },
-  "1402a11e3f16": {
-   "id": "1402a11e3f16",
-   "link": "https://www.gazeta.uz/ru/2026/12/28/maternity-hospital-uzbekistan/",
-   "published": 1798470120,
-   "score": 6,
-   "source": "Gazeta.uz",
-   "story_key": "mirziyoyev-anecdote",
-   "summary": "Президент Узбекистана Шавкат Мирзиёев рассказал, как, будучи хокимом Джизакской области, три дня ждал приёма премьер-министра, чтобы получить средства на строительство роддома. В итоге ему посоветовали обратиться в благотворительный фонд. «Это стало для меня уроком», — заявил президент.",
-   "title": "Шавкат Мирзиёев рассказал, как три дня ждал приёма премьер-министра, будучи хокимом",
-   "topic": "people",
-   "ts": 1798472791.2289834
-  },
   "1c6044809263": {
    "id": "1c6044809263",
    "link": "https://kun.uz/news/2026/12/28/jizzaxdagi-barcha-maktablarda-kasb-sinflari-ochiladi-66863",
@@ -10332,18 +10372,6 @@
    "topic": "law",
    "ts": 1798477310.9203131
   },
-  "935f0c87f501": {
-   "id": "935f0c87f501",
-   "link": "https://podrobno.uz/cat/obchestvo/bolee-6-tysyach-okhrannykh-orderov-vydali-zhenshchinam-v-tashkente-s-nachala-goda/",
-   "published": 1798466640,
-   "score": 6,
-   "source": "Podrobno.uz",
-   "story_key": "protection-orders-women",
-   "summary": "",
-   "title": "Более 6 тысяч охранных ордеров выдали женщинам в Ташкенте с начала года",
-   "topic": "law",
-   "ts": 1798468295.9733658
-  },
   "a2802c91e207": {
    "id": "a2802c91e207",
    "link": "https://upl.uz/economy/69368-news.html",
@@ -10354,42 +10382,6 @@
    "summary": "Узбекистанцы начали меньше работать за рубежом. Об этом сообщает ИА \"Дунё\". По информации агентства, на 1 декабря в 40 странах работают 1,2 млн граждан Узбекистана. Это на 23% меньше, чем годом ранее. При этом, объем денежных переводом вырос с 17,3 млрд до 18,6 млрд долларов. За 11 месяцев из зарубежных стран вернули 8,6 тысяч человек....",
    "title": "Узбекистанцы начали меньше работать за рубежом",
    "topic": "money",
-   "ts": 1798472791.2289834
-  },
-  "af50d0ed6e70": {
-   "id": "af50d0ed6e70",
-   "link": "https://kun.uz/news/2026/12/28/sifatsiz-benzin-sababli-avtomobili-ishdan-chiqqan-haydovchiga-506-mln-som-undirib-berildi-66842",
-   "published": 1798467335,
-   "score": 6,
-   "source": "Kun.uz (uz)",
-   "story_key": "bad-benzin-compensation",
-   "summary": "Raqobat qömitasi zarar “Buxoro neft bazasi” MÇJ hisobidan undirib berilganini maʼlum qildi. “Özbekneftgaz” esa sifatsiz benzin sotgan şoxobça rahbari lavozimidan ozod etilgani, biroq jarima neft bazasi tomonidan tölanmaganini bildirdi.",
-   "title": "Sifatsiz benzin sababli avtomobili işdan çiqqan haydovçiga 50,6 mln söm undirib berildi",
-   "topic": "energy",
-   "ts": 1798468295.9733658
-  },
-  "ba787ebc545b": {
-   "id": "ba787ebc545b",
-   "link": "https://www.spot.uz/ru/2026/12/28/foreign-universities/",
-   "published": 1798467360,
-   "score": 6,
-   "source": "Spot.uz",
-   "story_key": "foreign-uni-branches",
-   "summary": "Еще до 10 млрд сумов можно будет вернуть за учебное и лабораторное оборудование.",
-   "title": "Зарубежным вузам компенсируют до 20 млрд сумов на строительство филиалов в Узбекистане",
-   "topic": "education",
-   "ts": 1798468295.9733658
-  },
-  "c3041aaf75ed": {
-   "id": "c3041aaf75ed",
-   "link": "https://kun.uz/news/2026/12/28/quyonlar-uchun-oshayotgan-jarima-va-yangi-quduqlardan-gaz-mahalliy-dayjest-66847",
-   "published": 1798469387,
-   "score": 6,
-   "source": "Kun.uz (uz)",
-   "story_key": "daily-digest-fines-gas",
-   "summary": "Avtobusda çiptasiz yurganlik uçun jarima 5 baravar oşirilişi mumkin. Buxoroda yangi quduqlardan gaz olindi. Samarqandda ommaviy tadbirlarni ötkaziş böyiça maxsus batalon taşkil etiladi. Migratsiya agentligi xorijdagi «oson iş» takliflaridan ogohlantirdi. Sifatsiz benzin tufayli avtomobili buzilgan haydovçiga zarar undirib berildimi yoki yöqmi? Kunning muhim yangiliklari bilan taniştiramiz.",
-   "title": "«Quyonlar» uçun oşayotgan jarima va yangi quduqlardan gaz - mahalliy dayjest",
-   "topic": "law",
    "ts": 1798472791.2289834
   }
  },
@@ -10863,14 +10855,6 @@
   }
  },
  "runs": [
-  {
-   "candidates": 2,
-   "fetched": 13,
-   "images": 2,
-   "skipped": 0,
-   "ts": 1797913024.4732804,
-   "written": 2
-  },
   {
    "candidates": 5,
    "fetched": 28,
@@ -11662,6 +11646,14 @@
    "skipped": 0,
    "ts": 1798509704.4216843,
    "written": 1
+  },
+  {
+   "candidates": 0,
+   "fetched": 1,
+   "images": 0,
+   "skipped": 0,
+   "ts": 1798513485.6572568,
+   "written": 0
   }
  ],
  "seen": {
@@ -11761,6 +11753,7 @@
   "10e1d3862afc": 1798171291.515581,
   "10e30275ce90": 1798110975.4512472,
   "112acdbb68cc": 1798439514.108598,
+  "11790e4eaa31": 1798513475.6329827,
   "119aee8d3f2f": 1798187479.6324592,
   "120e7f4f396a": 1798202822.9512894,
   "121ce27eff79": 1797917477.6595461,
@@ -14560,6 +14553,10 @@
   [
    1798509664,
    2382
+  ],
+  [
+   1798513438,
+   2383
   ]
  ],
  "views_last": {
@@ -14641,6 +14638,7 @@
   "170": 10,
   "171": 8,
   "172": 7,
+  "173": 1,
   "20": 8,
   "21": 8,
   "22": 8,
