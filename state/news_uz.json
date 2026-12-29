@@ -616,7 +616,7 @@
    "energy": 5,
    "holidays": 1,
    "law": 3,
-   "money": 7,
+   "money": 8,
    "people": 3,
    "places": 3,
    "sport": 5,
@@ -820,10 +820,10 @@
    "community_tips": 2,
    "drafts": 10,
    "expired": 7,
-   "ig_posts": 5,
+   "ig_posts": 6,
    "ig_tests": 1,
    "members": 82,
-   "published": 8,
+   "published": 9,
    "views": 38
   }
  },
@@ -2049,25 +2049,6 @@
    "title": "💳 С 10 января на карте оставят минимум 680 тыс. сумов",
    "topic": "money"
   },
-  "6ca7fdf5752f": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 402,
-   "cover": [
-    "SOLIQLAR 6% GA OSHADI",
-    "НАЛОГИ ВЫРАСТУТ НА 6%"
-   ],
-   "created": 1797933704.2251942,
-   "id": "6ca7fdf5752f",
-   "image_prompt": "Close-up of a hand holding a small model apartment house next to a calculator and a tax form without any text, with a green upward arrow shape rising behind them. Set on a wooden desk by a window with the Tashkent skyline in soft winter daylight. Main objects in the upper two thirds of the frame, empty space at the bottom.",
-   "link": "https://www.gazeta.uz/ru/2026/12/22/taxes-2027/",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAZJrKkqJy0xmw_0UcXXaEhr7C8DPKQACWiNrG5uDUEm_m3PP805BxwEAAwIAA3kAAz0E",
-   "ru_text": "В 2027 году налог на имущество физлиц и на несельхозземлю вырастет на 6%, а акцизы с 1 апреля подорожают примерно на 5%. Основные ставки останутся прежними.",
-   "score": 8,
-   "status": "expired",
-   "text": "🇺🇿 <b>🏷 2027-yilda mulk va yer solig'i 6% oshadi</b>\nQonunga ko'ra, 2027-yilda jismoniy shaxslarning mulk solig'i va noqishloq yer solig'i 6% ga oshadi. Aksizlar 1-apreldan taxminan 5% qimmatlashadi. Asosiy stavkalar o'zgarmaydi.\n\n🇷🇺 <b>🏷 Налоги на имущество и землю вырастут на 6%</b>\nВ 2027 году налог на имущество физлиц и на несельхозземлю вырастет на 6%, а акцизы с 1 апреля подорожают примерно на 5%. Основные ставки останутся прежними.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/22/taxes-2027/\">Gazeta.uz</a>\n📲 @uz_life_today",
-   "title": "🏷 Налоги на имущество и землю вырастут на 6%",
-   "topic": "money"
-  },
   "6e8b035fb1ba": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 521,
@@ -2429,17 +2410,39 @@
    "topic": null
   },
   "946025f7e4c6": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 663,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 664,
+   "channel_msg_id": 182,
    "cover": [
     "HAMKORBANK ILOVASI ISHLAMAYAPTI",
     "HAMKORBANK: СБОЙ ПРИЛОЖЕНИЯ"
    ],
    "created": 1798535842.7541192,
    "id": "946025f7e4c6",
+   "ig": {
+    "id": "18119736958855537",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/Dhh0Xvth1Fq/",
+    "made": {
+     "cuts": 6,
+     "music": "свой фоновый бит",
+     "said": "Сбои в приложениях Hamkorbank и Tez. Деньги на картах доступны, но снять или перевести можно только в офисах банка",
+     "seconds": 11.72,
+     "shots": "4 ИИ-кадра",
+     "voice": "Google, 10 с"
+    },
+    "ts": 1798538630.244172,
+    "video_url": "https://uyzo.github.io/agent-factory/img/96c5c376d27233ca.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798538401,
+    "why": "тема money"
+   },
    "image_prompt": "A young Uzbek office worker in casual modern clothes stands at a bank counter in a bright Tashkent branch, holding a bank card and looking at a silent smartphone with a blank dark screen, shown in close-up in the upper two-thirds of the frame. Soft daylight from large windows, winter season with a faint frosty city street visible outside, clean realistic style, no text, no logos, no recognizable real people.",
    "link": "https://kun.uz/news/2026/12/29/hamkorbank-mobil-ilovasida-ikki-kundan-buyon-uzilish-kuzatilmoqda-66963",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACApdrM3qjTeIX8QlblqdItiTMN25mWgACJSZrGwVEmEnSxiRrKpsvsgEAAwIAA3kAAz0E",
+   "published": 1798538401.1123445,
    "reel": {
     "hook": "Приложение Hamkorbank не работает два дня",
     "shots": [
@@ -2452,7 +2455,7 @@
    },
    "ru_text": "В приложениях Hamkorbank и Tez сбои, клиенты не могут воспользоваться деньгами на картах. Банк говорит о технических работах, операции можно сделать в офисах.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>📵 Hamkorbank ilovasi 2 kundan beri ishlamayapti</b>\nHamkorbank va Tez ilovalarida uzilish bor, mijozlar karta pulidan foydalana olmayapti. Bank texnik ishlar ketayotganini aytdi, pul o‘tkazish uchun ofislarga borish mumkin.\n\n🇷🇺 <b>📵 Приложение Hamkorbank не работает 2 дня</b>\nВ приложениях Hamkorbank и Tez сбои, клиенты не могут воспользоваться деньгами на картах. Банк говорит о технических работах, операции можно сделать в офисах.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/29/hamkorbank-mobil-ilovasida-ikki-kundan-buyon-uzilish-kuzatilmoqda-66963\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "📵 Приложение Hamkorbank не работает 2 дня",
    "topic": "money"
@@ -2659,6 +2662,7 @@
    "image_prompt": "A sleek silver electric car parked on a clean, modern street in Tashkent, Uzbekistan, shown in a close three-quarter view with the car occupying the upper two-thirds of the frame. Soft golden-hour light from the side, a cool winter atmosphere, and a charging cable plugged into the car's port, with the lower part of the frame kept clear and uncluttered. No text, letters, logos, or recognizable people.",
    "link": "https://kun.uz/ru/news/2026/12/29/naskolko-podesheveyut-elektromobili-vliyanie-vvodimykh-lgot-na-avtorynok-66935",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACApZrM3qiDSzlK0cEArBlipP_8USWAQACJCZrGwVEmElxVGs_KVXXmQEAAwIAA3kAAz0E",
+   "publish_at": 1798541101.1123471,
    "reel": {
     "hook": "Электромобили подешевеют на $4300",
     "shots": [
@@ -2671,7 +2675,7 @@
    },
    "ru_text": "До 2029 года отменят утилизационный сбор для электро- и гибридных авто до $20 тысяч. Сейчас он 52,8 млн сумов, и больше всего бьёт по дешёвым машинам.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🔌 Elektromobil importi $4300 arzonlashadi</b>\n2029-yilgacha $20 ming gacha elektromobil va gibridlar uchun utilizatsiya yig'imi bekor qilinadi. Hozir u 52,8 mln so'm, arzon mashinalarga eng ko'p ta'sir qiladi.\n\n🇷🇺 <b>🔌 Ввоз электромобилей подешевеет на $4300</b>\nДо 2029 года отменят утилизационный сбор для электро- и гибридных авто до $20 тысяч. Сейчас он 52,8 млн сумов, и больше всего бьёт по дешёвым машинам.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/29/naskolko-podesheveyut-elektromobili-vliyanie-vvodimykh-lgot-na-avtorynok-66935\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "🔌 Ввоз электромобилей подешевеет на $4300",
    "topic": "money"
@@ -3331,25 +3335,6 @@
    "text": "🇺🇿 <b>🥇 Bo‘yi past deyishgan, u esa ikki oltin oldi</b>\nJizzaxlik 20 yoshli Madina Muxtorova Yaponiyadagi Paraosiyo o‘yinlarida disk va yadro uloqtirishda ikkita oltin oldi va rekord o‘rnatdi. Endi qishloq bolalari medallarini tomosha qiladi.\n\n🇷🇺 <b>🥇 Ей говорили «коротышка», а она взяла два золота</b>\n20-летняя Мадина Мухторова из Джизака выиграла два золота на Параазиатских играх в Японии и побила рекорды. Теперь деревенские ребята ходят смотреть её медали.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/28/kopchilik-past-nazar-bilan-qarardi-boyini-ostirish-uchun-sportga-kirib-chempionga-aylangan-madina-hikoyasi-66854\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🥇 Ей говорили «коротышка», а она взяла два золота",
    "topic": "people"
-  },
-  "c302f7c54e12": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 403,
-   "cover": [
-    "20 YILDAN KEYIN OCHILADIMI?",
-    "ГРАНИЦА ЗАКРЫТА 20 ЛЕТ"
-   ],
-   "created": 1797933705.2177784,
-   "id": "c302f7c54e12",
-   "image_prompt": "A close-up of an old, closed border checkpoint barrier gate on a dusty steppe road between Uzbekistan and Kazakhstan, with a line of cargo trucks waiting in the distance. A freshly marked new road stretches toward the gate in the upper part of the frame. Bright late-afternoon light, dry autumn steppe, no text, no letters, no logos, no recognizable people.",
-   "link": "https://podrobno.uz/cat/obchestvo/na-granitse-kazakhstana-i-uzbekistana-predlozhili-otkryt-punkt-propuska-zakrytyy-pochti-20-let/",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAZNrKkqKIf0HMGTAer5GTJBuvt_0twACWyNrG5uDUEmVd55hBBzHpgEAAwIAA3kAAz0E",
-   "ru_text": "Пункт пропуска «Карабай Конысбаев – Халкабад» не работает почти 20 лет. Чтобы его открыть, нужно построить 15,7 и 11,4 км дороги. Очередям на границе пора худеть?",
-   "score": 6,
-   "status": "expired",
-   "text": "🇺🇿 <b>🚛 20 yil yopiq chegara posti qayta ochilishi mumkin</b>\nQozog'iston va O'zbekiston chegarasidagi \"Qorabay Qo'nisboyev – Halqabod\" posti 20 yilga yaqin ishlamayapti. Uni ochish uchun 15,7 va 11,4 km yo'l quriladi. Navbatlar qisqarar?\n\n🇷🇺 <b>🚛 Границу с Казахстаном хотят открыть спустя 20 лет</b>\nПункт пропуска «Карабай Конысбаев – Халкабад» не работает почти 20 лет. Чтобы его открыть, нужно построить 15,7 и 11,4 км дороги. Очередям на границе пора худеть?\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/na-granitse-kazakhstana-i-uzbekistana-predlozhili-otkryt-punkt-propuska-zakrytyy-pochti-20-let/\">Podrobno.uz</a>\n📲 @uz_life_today",
-   "title": "🚛 Границу с Казахстаном хотят открыть спустя 20 лет",
-   "topic": "travel"
   },
   "c449715a2013": {
    "admin_chat": "-1005642528094:106",
@@ -4868,21 +4853,6 @@
  ],
  "events": [
   {
-   "agent": "scorer",
-   "text": "оценил 13, отобрал с учётом микса тем: 0",
-   "ts": 1798290335
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🔥 В праздники за теплом в домах следят 105 бригад",
-   "ts": 1798292746
-  },
-  {
-   "agent": "publisher",
-   "text": "в Instagram не беру: обычная новость: последние 2 места держу под приоритетные темы — 🔥 В праздники за теплом в домах следят 105 бригад",
-   "ts": 1798292746
-  },
-  {
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798293659
@@ -6366,6 +6336,21 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 📵 Приложение Hamkorbank не работает 2 дня",
    "ts": 1798535844
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 📵 Приложение Hamkorbank не работает 2 дня",
+   "ts": 1798538401
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 📵 Приложение Hamkorbank не работает 2 дня",
+   "ts": 1798538630
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 15:45: 🔌 Ввоз электромобилей подешевеет на $4300",
+   "ts": 1798538632
   }
  ],
  "goals": {
@@ -6745,7 +6730,7 @@
    "still": 0
   },
   "media": 67,
-  "posts": 65,
+  "posts": 66,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -9386,6 +9371,15 @@
    "title": "🦴 В Китае нашли кость денисовца возрастом 140 тысяч лет",
    "topic": "curious",
    "ts": 1798535787.008215
+  },
+  {
+   "id": "946025f7e4c6",
+   "msg_id": 182,
+   "rubric": null,
+   "score": 8,
+   "title": "📵 Приложение Hamkorbank не работает 2 дня",
+   "topic": "money",
+   "ts": 1798538401.1123471
   }
  ],
  "posts_stats": {
@@ -12231,7 +12225,6 @@
   "05a7788f010c": 1798477310.919684,
   "05e3ed00c4aa": 1798211766.6487837,
   "06318f6f8e70": 1798102881.7614405,
-  "066388b25824": 1797933684.3860748,
   "067a0a618413": 1798520993.2187843,
   "069a65fa9203": 1798039000.1575494,
   "06ac0f412444": 1798035396.4822145,
@@ -12248,7 +12241,6 @@
   "07a7290936fb": 1798468295.9727194,
   "07cab2df2155": 1798035396.4822145,
   "07ded4c73b18": 1798183866.8400156,
-  "080588ace8f7": 1797933684.3860748,
   "083efc258e01": 1798003885.837356,
   "08427cd19f7b": 1797958005.777218,
   "0869d264da10": 1798461095.186416,
@@ -12364,7 +12356,6 @@
   "1dcff7d03255": 1798011990.6034195,
   "1e04cc4312ba": 1798020062.6720269,
   "1e27d9538743": 1798535806.5080824,
-  "1e60925150e4": 1797933684.3860748,
   "1e6c5873744c": 1798086665.97918,
   "1ec1d280c19b": 1798179548.8502004,
   "1ec95e994800": 1798392931.2236688,
@@ -12509,7 +12500,6 @@
   "3515cd91fd69": 1798290335.3241534,
   "3523fa684a85": 1798102881.7614405,
   "356d0fd1e229": 1797958005.777218,
-  "3592268b7803": 1797933684.3860748,
   "35aee6f4adef": 1798461095.186416,
   "35c46de6ddfc": 1798187479.6324592,
   "35c9c93ae04e": 1798128114.4030848,
@@ -12528,7 +12518,6 @@
   "37d032f10911": 1798020062.6720269,
   "37d6f2c24f31": 1798035396.4822145,
   "37e57918b0bf": 1798179548.8502004,
-  "37eba44590b8": 1797933684.3860748,
   "380c3400088a": 1798093886.3528256,
   "38546566bbdb": 1798191090.452849,
   "39c23dc1c482": 1798187479.6324592,
@@ -12589,7 +12578,6 @@
   "41f7d7d1ce8c": 1798093886.3528256,
   "42643801e6e0": 1798194706.2817953,
   "429759057c5f": 1798035396.4822145,
-  "42a24396cbc6": 1797933684.3860748,
   "42b058409056": 1798468295.9727194,
   "42c6199c82ff": 1798098557.7034214,
   "43030bcee4a5": 1798023681.144127,
@@ -12615,13 +12603,11 @@
   "45ca17a3e6de": 1798302676.6875782,
   "46487ca0f036": 1798187479.6324592,
   "4657cc41ce73": 1798086665.97918,
-  "4666142ef227": 1797933684.3860748,
   "4682c077346c": 1798015819.2554662,
   "46a6b4a16256": 1798456614.6965885,
   "46bb536fdaa5": 1798207309.7301204,
   "46cccd396b0c": 1798520993.2187843,
   "46ceff4144ab": 1798090263.4541132,
-  "46d1f1dc76db": 1797933684.3860748,
   "46d7ef400f07": 1798164066.828549,
   "46dc05b41e1b": 1797946272.1220775,
   "4720df6d5688": 1797938360.8200164,
@@ -12647,7 +12633,6 @@
   "4a8f04f2cc86": 1798043498.3088496,
   "4ab110ad4444": 1798528594.8096192,
   "4abffbe26b84": 1798439514.108598,
-  "4aea9d8119f4": 1797933684.3860748,
   "4baad43d0c46": 1798263062.507959,
   "4bb15e160e1e": 1798528594.8096192,
   "4bc229fd57b4": 1798431399.482518,
@@ -12655,7 +12640,6 @@
   "4bf0fe6fa124": 1798524899.8808978,
   "4c1aadaba89c": 1798115474.6447146,
   "4c54cb283a57": 1798444002.2745833,
-  "4c6e1fc8825d": 1797933684.3860748,
   "4c83fd1f72bc": 1798179548.8502004,
   "4ca412328ddc": 1798279323.1919892,
   "4cda2d0b2844": 1798294569.0881357,
@@ -12771,7 +12755,6 @@
   "5d1d913b9303": 1797949883.517739,
   "5d2127f65919": 1798456614.6965885,
   "5d6b183fb4de": 1798392931.2236688,
-  "5d9208d6783c": 1797933684.3860748,
   "5da85753a540": 1798110975.4512472,
   "5dec10f25a98": 1798183866.8400156,
   "5dffedecc67d": 1798263062.507959,
@@ -12864,14 +12847,12 @@
   "6b62996e0239": 1798086665.97918,
   "6b67e96b2220": 1798023681.144127,
   "6b6892bef6fa": 1798468295.9727194,
-  "6b86644a5dc4": 1797933684.3860748,
   "6b9709587169": 1798164066.828549,
   "6bb1129fc7f7": 1798524899.8808978,
   "6c0c2b9304ad": 1798211766.6487837,
   "6c15c1256d33": 1798035396.4822145,
   "6c63eb4b1e92": 1798271244.239816,
   "6c6cce69f696": 1798524899.8808978,
-  "6ca7fdf5752f": 1797933684.3860748,
   "6cae0c000ab4": 1798011990.6034195,
   "6cb787a3002f": 1798183866.8400156,
   "6cd7ef94a5da": 1798164066.828549,
@@ -12909,11 +12890,9 @@
   "71f78e128546": 1798211766.6487837,
   "7208a45cb117": 1798011990.6034195,
   "721b790e7311": 1798090263.4541132,
-  "72257a069709": 1797933684.3860748,
   "728cbb8f3acc": 1798086665.97918,
   "72a4bbf0a036": 1798294569.0881357,
   "72b828b64faf": 1798003885.837356,
-  "72c07386e77b": 1797933684.3860748,
   "7314523452d1": 1798035396.4822145,
   "7319c7e820db": 1798194706.2817953,
   "73246a7d85f3": 1798266666.0709856,
@@ -13030,7 +13009,6 @@
   "84a4e8f10fdc": 1798090263.4541132,
   "84e969f514e9": 1798286488.5098538,
   "84f72d1a3a14": 1798468295.9727194,
-  "851532699446": 1797933684.3860748,
   "852cb4d3cf96": 1798035396.4822145,
   "8539f4c1316f": 1798215358.888819,
   "8591a6ef4844": 1798031779.9354417,
@@ -13073,7 +13051,6 @@
   "8ae4593d0414": 1798215358.888819,
   "8b07bdc58c01": 1798027295.1949189,
   "8b16fe2531db": 1798520993.2187843,
-  "8b6b0c0110ea": 1797933684.3860748,
   "8b73a18a55b6": 1798294569.0881357,
   "8b96ec53628d": 1798183866.8400156,
   "8bacffe797f9": 1798468295.9727194,
@@ -13112,7 +13089,6 @@
   "91ffbad41b5b": 1798110975.4512472,
   "92224ccc2f76": 1797938360.8200164,
   "922c0e269b82": 1798093886.3528256,
-  "923f762f438a": 1797933684.3860748,
   "925957141ddf": 1798266666.0709856,
   "928605162662": 1798199196.51679,
   "92d0ad91e44d": 1798266666.0709856,
@@ -13134,7 +13110,6 @@
   "9544325231cb": 1798448489.6676283,
   "954c305ed382": 1798128114.4030848,
   "956bc216710e": 1798439514.108598,
-  "957c70a2f595": 1797933684.3860748,
   "95add9105da1": 1798187479.6324592,
   "95caa68130bf": 1798102881.7614405,
   "962976b63ada": 1798043498.3088496,
@@ -13218,7 +13193,6 @@
   "a33413bd14d4": 1798435908.6548424,
   "a33b1f1d66d8": 1798175762.5939298,
   "a33d956bc2a9": 1798371116.5509562,
-  "a36ae018982f": 1797933684.3860748,
   "a39d1a612373": 1798271244.239816,
   "a3aa5626fca2": 1797999399.2056837,
   "a3ba2b147258": 1798098557.7034214,
@@ -13232,7 +13206,6 @@
   "a4f1b9183c39": 1798535806.5080824,
   "a591e77df69c": 1798218995.6615007,
   "a59c31babff0": 1798027295.1949189,
-  "a5a06c785087": 1797933684.3860748,
   "a63493e3d803": 1798031779.9354417,
   "a67511d3bbb8": 1798179548.8502004,
   "a698062131c6": 1798007688.4064531,
@@ -13241,7 +13214,6 @@
   "a6ce8d078851": 1798444002.2745833,
   "a6f46c273972": 1798020062.6720269,
   "a6f7726a19f3": 1798448489.6676283,
-  "a73d54d2426f": 1797933684.3860748,
   "a763386e4938": 1798093886.3528256,
   "a77cefe65d5b": 1798171291.515581,
   "a79460b40b43": 1798187479.6324592,
@@ -13301,13 +13273,11 @@
   "b29fc643e72d": 1798202822.9512894,
   "b2aacad3e7eb": 1798031779.9354417,
   "b2ef992e2892": 1798119977.7126567,
-  "b2fde531b564": 1797933684.3860748,
   "b31ed6b4b8a3": 1798015819.2554662,
   "b320033a11f2": 1798207309.7301204,
   "b353a58d1c4c": 1798093886.3528256,
   "b375f260bf8b": 1798171291.515581,
   "b381a276e0e0": 1798183866.8400156,
-  "b3841a665bb5": 1797933684.3860748,
   "b38c3f0a5fee": 1798202822.9512894,
   "b3a96ebbdc7a": 1798090263.4541132,
   "b3bf147b3e28": 1798020062.6720269,
@@ -13401,7 +13371,6 @@
   "c29082defb17": 1798303704.0305626,
   "c2e47889cc11": 1798211766.6487837,
   "c2ede0549208": 1798093886.3528256,
-  "c302f7c54e12": 1797933684.3860748,
   "c3041aaf75ed": 1798472791.2283695,
   "c30747e1cec0": 1798366665.5692997,
   "c33dd7dfc679": 1798199196.51679,
@@ -13431,7 +13400,6 @@
   "c6c932442ea6": 1798086665.97918,
   "c7425803556f": 1798392931.2236688,
   "c7641f468dbd": 1798003885.837356,
-  "c773b875fd5c": 1797933684.3860748,
   "c781cf4509e5": 1798031779.9354417,
   "c79412ac0796": 1798086665.97918,
   "c808c998af95": 1798183866.8400156,
@@ -13565,7 +13533,6 @@
   "dba653f75ebc": 1798093886.3528256,
   "dbf304732a46": 1798362991.7190757,
   "dbf7849de112": 1798110975.4512472,
-  "dc0309d39ea0": 1797933684.3860748,
   "dc192fd7e6e5": 1798435908.6548424,
   "dc39c762ba92": 1798290335.3241534,
   "dc41c9259e82": 1798520993.2187843,
