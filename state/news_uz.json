@@ -627,8 +627,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 542,
-   "usd": 3.182272
+   "calls": 544,
+   "usd": 3.184082
   }
  },
  "daily": {
@@ -4343,6 +4343,36 @@
    "title": "🎬 Сегодня Международный день кино",
    "topic": null
   },
+  "holiday-2026-12-29": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 638,
+   "cover": [
+    "BUGUN VIOLONCHEL KUNI",
+    "СЕГОДНЯ ДЕНЬ ВИОЛОНЧЕЛИ"
+   ],
+   "created": 1798513273.9523003,
+   "id": "holiday-2026-12-29",
+   "image_prompt": "A cello standing upright in the upper two-thirds of the frame, close-up with warm golden light from a window in a modern Tashkent apartment. Soft evening light, winter season, calm mood, no text, no logos, no people's faces visible.",
+   "link": "https://www.calend.ru/holidays/0/0/3494/",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAn5rMyJ6rC61drx-LglKxAsfpQGmAANmJGsbBUSYSW-1IZkEJJwaAQADAgADeQADPQQ",
+   "reel": {
+    "hook": "Сегодня День виолончели",
+    "shots": [
+     "A cello leaning against a wall in a bright modern living room in Tashkent during the evening.",
+     "Close-up of a cello's wooden body and strings with warm window light falling across it.",
+     "A young man in casual clothes sitting and playing the cello in a quiet apartment.",
+     "A bow resting on the strings of a cello next to an open music score on a wooden table."
+    ],
+    "voice": "Сегодня День виолончели, неофициальный праздник в честь Пабло Казальса. Он сделал виолончель солистом."
+   },
+   "ru_text": "Неофициальный праздник: дата от Пабло Казальса, который вывел виолончель в солисты. Вы за бархатные басы или звонкую скрипку?",
+   "rubric": "Праздник дня",
+   "score": 8,
+   "status": "pending",
+   "text": "🇺🇿 <b>🎻 Bugun Xalqaro violonchel kuni, u 16-asrdan beri bor</b>\nRasmiy bo'lmagan bayram, sana Pablo Kazals tug'ilgan kuni. U violonchelni yakkaxon asbobga aylantirgan. Siz bas ovozmi yoki skripkami?\n\n🇷🇺 <b>🎻 Сегодня День виолончели: инструменту с 16 века</b>\nНеофициальный праздник: дата от Пабло Казальса, который вывел виолончель в солисты. Вы за бархатные басы или звонкую скрипку?\n\n🔗 <a href=\"https://www.calend.ru/holidays/0/0/3494/\">Calend.ru</a>\n📲 @uz_life_today",
+   "title": "🎻 Сегодня День виолончели: инструменту с 16 века",
+   "topic": null
+  },
   "Вечер-2026-12-22": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 417,
@@ -4716,16 +4746,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 0",
-   "ts": 1798254975
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 3",
-   "ts": 1798258577
-  },
   {
    "agent": "scorer",
    "text": "оценил 3, отобрал с учётом микса тем: 0",
@@ -6215,6 +6235,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ☀️ Доброе утро, Узбекистан!",
    "ts": 1798509792
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Праздник дня» готова",
+   "ts": 1798513274
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🎻 Сегодня День виолончели: инструменту с 16 века",
+   "ts": 1798513275
   }
  ],
  "goals": {
@@ -13231,7 +13261,7 @@
  },
  "specials": {
   "evening": "2026-12-28",
-  "holiday": "2026-12-28",
+  "holiday": "2026-12-29",
   "morning": "2026-12-29",
   "recipe": "2026-12-28",
   "weekend": "2026-12-24"
