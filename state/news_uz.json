@@ -616,7 +616,7 @@
    "energy": 5,
    "holidays": 1,
    "law": 3,
-   "money": 8,
+   "money": 9,
    "people": 3,
    "places": 3,
    "sport": 5,
@@ -823,7 +823,7 @@
    "ig_posts": 6,
    "ig_tests": 1,
    "members": 82,
-   "published": 9,
+   "published": 10,
    "views": 41
   }
  },
@@ -2688,18 +2688,25 @@
    "topic": "holidays"
   },
   "9a0b927b0789": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 662,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 667,
+   "channel_msg_id": 183,
    "cover": [
     "ELEKTROMOBIL $4300 ARZON",
     "ЭЛЕКТРОКАРЫ ДЕШЕВЕЮТ НА $4300"
    ],
    "created": 1798535841.4438586,
    "id": "9a0b927b0789",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798541159,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "A sleek silver electric car parked on a clean, modern street in Tashkent, Uzbekistan, shown in a close three-quarter view with the car occupying the upper two-thirds of the frame. Soft golden-hour light from the side, a cool winter atmosphere, and a charging cable plugged into the car's port, with the lower part of the frame kept clear and uncluttered. No text, letters, logos, or recognizable people.",
    "link": "https://kun.uz/ru/news/2026/12/29/naskolko-podesheveyut-elektromobili-vliyanie-vvodimykh-lgot-na-avtorynok-66935",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACApZrM3qiDSzlK0cEArBlipP_8USWAQACJCZrGwVEmElxVGs_KVXXmQEAAwIAA3kAAz0E",
    "publish_at": 1798541101.1123471,
+   "published": 1798541158.7568119,
    "reel": {
     "hook": "Электромобили подешевеют на $4300",
     "shots": [
@@ -2712,7 +2719,7 @@
    },
    "ru_text": "До 2029 года отменят утилизационный сбор для электро- и гибридных авто до $20 тысяч. Сейчас он 52,8 млн сумов, и больше всего бьёт по дешёвым машинам.",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🔌 Elektromobil importi $4300 arzonlashadi</b>\n2029-yilgacha $20 ming gacha elektromobil va gibridlar uchun utilizatsiya yig'imi bekor qilinadi. Hozir u 52,8 mln so'm, arzon mashinalarga eng ko'p ta'sir qiladi.\n\n🇷🇺 <b>🔌 Ввоз электромобилей подешевеет на $4300</b>\nДо 2029 года отменят утилизационный сбор для электро- и гибридных авто до $20 тысяч. Сейчас он 52,8 млн сумов, и больше всего бьёт по дешёвым машинам.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/29/naskolko-podesheveyut-elektromobili-vliyanie-vvodimykh-lgot-na-avtorynok-66935\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "🔌 Ввоз электромобилей подешевеет на $4300",
    "topic": "money"
@@ -4920,16 +4927,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "прислал на одобрение: 🎓 После 40 отказов он поступил в Cornell",
-   "ts": 1798294590
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: ⚽️ Открытие ЧМ-U20 может пройти в Узбекистане",
-   "ts": 1798295486
-  },
-  {
-   "agent": "publisher",
    "text": "в Instagram не беру: обычная новость: оценка 6 < 8, возьму при доборе, если не хватит — ⚽️ Открытие ЧМ-U20 может пройти в Узбекистане",
    "ts": 1798295486
   },
@@ -6417,6 +6414,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ✈️ Аэропорты обслужили 17 млн пассажиров",
    "ts": 1798540366
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🔌 Ввоз электромобилей подешевеет на $4300",
+   "ts": 1798541159
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🔌 Ввоз электромобилей подешевеет на $4300",
+   "ts": 1798541159
   }
  ],
  "goals": {
@@ -9450,6 +9457,15 @@
    "title": "📵 Приложение Hamkorbank не работает 2 дня",
    "topic": "money",
    "ts": 1798538401.1123471
+  },
+  {
+   "id": "9a0b927b0789",
+   "msg_id": 183,
+   "rubric": null,
+   "score": 8,
+   "title": "🔌 Ввоз электромобилей подешевеет на $4300",
+   "topic": "money",
+   "ts": 1798541158.7568152
   }
  ],
  "posts_stats": {
