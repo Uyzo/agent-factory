@@ -627,8 +627,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 548,
-   "usd": 3.200307
+   "calls": 552,
+   "usd": 3.214512
   }
  },
  "daily": {
@@ -818,13 +818,13 @@
   },
   "2026-12-29": {
    "community_tips": 1,
-   "drafts": 1,
+   "drafts": 2,
    "expired": 6,
-   "ig_posts": 2,
+   "ig_posts": 3,
    "ig_tests": 1,
    "members": 82,
-   "published": 2,
-   "views": 15
+   "published": 3,
+   "views": 17
   }
  },
  "drafts": {
@@ -3151,12 +3151,12 @@
      "voice": "Edge, 9 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3651,
+     "ig_reels_avg_watch_time": 4434,
      "likes": 0,
-     "reach": 20,
+     "reach": 22,
      "saved": 0,
      "shares": 0,
-     "views": 32
+     "views": 33
     },
     "ts": 1798466664.6535778,
     "video_url": "https://uyzo.github.io/agent-factory/img/a815c5e7d8c5661e.mp4"
@@ -3846,6 +3846,14 @@
      "shots": "4 ИИ-кадра",
      "voice": "Edge, 8 с"
     },
+    "stats": {
+     "ig_reels_avg_watch_time": 5417,
+     "likes": 1,
+     "reach": 7,
+     "saved": 0,
+     "shares": 0,
+     "views": 17
+    },
     "ts": 1798517266.881475,
     "video_url": "https://uyzo.github.io/agent-factory/img/70fd7d42f7ddd6eb.mp4"
    },
@@ -4214,6 +4222,35 @@
    "title": "📺 Галине Мельниковой 90: вся сеть поздравляет",
    "topic": "people"
   },
+  "ff62c10040f9": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 648,
+   "cover": [
+    "YOVVOYI TABIAT KAMERADA",
+    "ДИКАЯ ПРИРОДА В ОБЪЕКТИВЕ"
+   ],
+   "created": 1798521014.281026,
+   "id": "ff62c10040f9",
+   "image_prompt": "A remote camera trap hidden among rocks in a Uzbek mountain landscape at golden hour, with a snow leopard's pawprint in the dust near the lens; the main subject, a camera trap mounted on a stone, sits large in the upper two-thirds of the frame. Early autumn light, soft shadows, realistic wildlife photography style, Tashkent region foothills of the Western Tien Shan in the background. No text, no letters, no logos, no people.",
+   "link": "https://kun.uz/news/2026/12/29/fotoqopqonlar-orqali-ozbekistonning-yovvoyi-tabiatiga-sayohat-66897",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAohrM0C3oOqjTECYxDT511D7KHYC1wACrSRrGwVEmEmbKM5qL3q_vwEAAwIAA3kAAz0E",
+   "reel": {
+    "hook": "Фотоловушки сняли редких зверей Узбекистана",
+    "shots": [
+     "A hidden camera trap strapped to a tree trunk at the edge of a desert in Kyzylkum at dusk, with sand dunes behind it.",
+     "A close-up of fresh paw prints in dry mud beside a rocky mountain trail in the Western Tien Shan foothills at sunrise.",
+     "A wide view of a reed thicket along the Amu Darya delta with migrating birds lifting off the water in early morning light.",
+     "A researcher in modern casual clothes checking memory cards from a camera trap on a stone ledge in the Surkhandarya mountains."
+    ],
+    "voice": "Фотоловушки незаметно снимают песчаного кота, каракала, markhora и снежного барса. Зверям не нужно позировать."
+   },
+   "ru_text": "Фотоловушки помогают незаметно снимать песчаного кота, каракала, markhora и снежного барса. Зверям не нужно позировать: камера сама ждёт нужного кадра.",
+   "score": 7,
+   "status": "pending",
+   "text": "🇺🇿 <b>📸 Fotoqopqonlar O‘zbekiston yovvoyi tabiatini ochib berdi</b>\nFotoqopqonlar qum mushugi, qoraquloq, morxo‘r va qor qoplonini odamga ko‘rinmay kuzatishga yordam beryapti. Tabiat o‘zi kamera oldida poz bermaydi, kameraning o‘zi kutadi!\n\n🇷🇺 <b>📸 Фотоловушки показали дикую природу Узбекистана</b>\nФотоловушки помогают незаметно снимать песчаного кота, каракала, markhora и снежного барса. Зверям не нужно позировать: камера сама ждёт нужного кадра.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/29/fotoqopqonlar-orqali-ozbekistonning-yovvoyi-tabiatiga-sayohat-66897\">Kun.uz (uz)</a>\n📲 @uz_life_today",
+   "title": "📸 Фотоловушки показали дикую природу Узбекистана",
+   "topic": "curious"
+  },
   "holiday-2026-12-28": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 603,
@@ -4489,12 +4526,12 @@
      "voice": "Edge, 6 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6606,
+     "ig_reels_avg_watch_time": 6468,
      "likes": 0,
-     "reach": 9,
+     "reach": 10,
      "saved": 0,
      "shares": 0,
-     "views": 15
+     "views": 17
     },
     "ts": 1798437868.3012602,
     "video_url": "https://uyzo.github.io/agent-factory/img/06aaaadb944a3c04.mp4"
@@ -4526,17 +4563,47 @@
    "title": "🍲 Оливье с говядиной"
   },
   "Рецепт-2026-12-29": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 645,
-   "admin_photo_msg": 644,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 647,
+   "admin_photo_msg": 646,
+   "channel_msg_id": 176,
    "cover": [
     "Селёдка под шубой"
    ],
    "created": 1798520475.6919081,
    "id": "Рецепт-2026-12-29",
+   "ig": {
+    "id": "18240118411324559",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhhSpc8yceV/",
+    "made": {
+     "cuts": 5,
+     "music": "свой фоновый бит",
+     "said": "До Нового года два дня, а значит пора делать шубу. Простой рецепт на шесть порций, всего сорок пять минут",
+     "seconds": 9.08,
+     "shots": "4 ИИ-кадра",
+     "voice": "Edge, 8 с"
+    },
+    "stats": {
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "ts": 1798520951.7338977,
+    "video_url": "https://uyzo.github.io/agent-factory/img/af069d9d33f65482.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798520774,
+    "why": "рубрика «Рецепт»"
+   },
    "image_prompt": "Close-up of a finished layered herring under a fur coat salad in a glass bowl on a home kitchen table, visible beet, potato, egg and herring layers, natural window light, cozy festive New Year atmosphere, no text, no letters",
    "link": "https://eda.rambler.ru/recepty/salaty/prostaja-seledka-pod-shuboj-18320",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAoRrMz6c3NrepBViYDxDq8GRibKn7QACpCRrGwVEmEldF17Ubb15bQEAAwIAA3kAAz0E",
+   "published": 1798520774.2583897,
    "reel": {
     "hook": "Шуба за 45 минут",
     "shots": [
@@ -4549,7 +4616,7 @@
    },
    "rubric": "Рецепт",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🐟 Oddiy seledka pod shuba</b>\nYangi yilgacha ikki kun qoldi, shubasiz dasturxon dasturxon emas!\n6 kishiga, 45 min\n<b>Masalliqlar:</b> tovuq tuxumi — 2 dona, kartoshka — 2 dona, seld — 1 dona, lavlagi — 1 dona, mayonez — ta'bga ko'ra.\n1. Tuxum, kartoshka va lavlagini qaynatib, sovuting. Hammasini alohida-alohida taftdan o'tkazing. Seldni mayda to'g'rang.\n2. Salatnikka qavatlab joylang: kartoshka, mayonez, seld, tuxum, mayonez, lavlagi, mayonez.\n3. Ustidan tuxum sepib yoki mayonez quyib bezang.\n\n🇷🇺 <b>🐟 Простая селёдка под шубой</b>\nДо Нового года два дня, а без шубы стол не стол!\nНа 6 порций, 45 мин\n<b>Продукты:</b> куриное яйцо — 2 штуки, картофель — 2 штуки, сельдь — 1 штука, свекла — 1 штука, майонез — по вкусу.\n1. Яйца, картофель и свеклу отварите и остудите. Всё натрите на терке по отдельности. Селедку мелко нарежьте.\n2. Выкладывайте в салатник слоями: картофель, майонез, селедка, яйцо, майонез, свекла, майонез.\n3. Сверху посыпьте тертым яйцом или полейте майонезом.\n\n🔗 <a href=\"https://eda.rambler.ru/recepty/salaty/prostaja-seledka-pod-shuboj-18320\">Рецепт: Еда.ру</a>\n\n📲 @uz_life_today",
    "title": "🍲 Селёдка под шубой"
   },
@@ -4722,41 +4789,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v3): 🏺 В Греции нашли деревянный инструмент возрастом 430 тыс. лет",
-   "ts": 1798268927
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 12:49: 🎭 5,3 млн молодых узбекистанцев пойдут в театры бесплатно",
-   "ts": 1798268928
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 13:34: 🚄 К Новому году добавили рейсы «Афросиаба»",
-   "ts": 1798268929
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 34",
-   "ts": 1798271229
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 34, отобрал с учётом микса тем: 4",
-   "ts": 1798271244
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 0",
-   "ts": 1798271264
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798271264
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 💱 26 и 27 декабря обмен валюты в 23 банках",
@@ -6221,6 +6253,41 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🍲 Селёдка под шубой",
    "ts": 1798520477
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🍲 Селёдка под шубой",
+   "ts": 1798520774
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 🍲 Селёдка под шубой",
+   "ts": 1798520952
+  },
+  {
+   "agent": "collector",
+   "text": "прочитал источники: новых материалов 18",
+   "ts": 1798520985
+  },
+  {
+   "agent": "scorer",
+   "text": "оценил 18, отобрал с учётом микса тем: 2",
+   "ts": 1798520993
+  },
+  {
+   "agent": "writer",
+   "text": "написал постов: 1, пропустил пустых: 1",
+   "ts": 1798521014
+  },
+  {
+   "agent": "artist",
+   "text": "нарисовал иллюстраций: 1",
+   "ts": 1798521014
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 📸 Фотоловушки показали дикую природу Узбекистана",
+   "ts": 1798521015
   }
  ],
  "goals": {
@@ -6575,8 +6642,8 @@
   "nudge_day": "2026-12-28"
  },
  "ig": {
-  "checked": 1798517075.9205287,
-  "followers": 89,
+  "checked": 1798520956.2088468,
+  "followers": 90,
   "history": {
    "2026-12-15": 81,
    "2026-12-16": 81,
@@ -6592,15 +6659,15 @@
    "2026-12-26": 89,
    "2026-12-27": 90,
    "2026-12-28": 89,
-   "2026-12-29": 89
+   "2026-12-29": 90
   },
   "live_test": {
    "live": 0,
    "log": {},
    "still": 0
   },
-  "media": 63,
-  "posts": 62,
+  "media": 65,
+  "posts": 63,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -6687,7 +6754,7 @@
    "url": "https://t.me/+-zMxTlKdrnkwNDYy"
   }
  },
- "last_collect": 1798517267.6986225,
+ "last_collect": 1798520973.664303,
  "members": [
   [
    1797185305.388206,
@@ -7952,10 +8019,14 @@
   [
    1798517075,
    82
+  ],
+  [
+   1798520955,
+   82
   ]
  ],
  "metrics": {
-  "last": 1798517074.852582
+  "last": 1798520954.369979
  },
  "posts": [
   {
@@ -9167,6 +9238,15 @@
    "title": "📅 С 1 января рассрочка — не больше 12 месяцев",
    "topic": null,
    "ts": 1798517093.4326835
+  },
+  {
+   "id": "Рецепт-2026-12-29",
+   "msg_id": 176,
+   "rubric": "Рецепт",
+   "score": 8,
+   "title": "🍲 Селёдка под шубой",
+   "topic": null,
+   "ts": 1798520774.2583926
   }
  ],
  "posts_stats": {
@@ -9587,6 +9667,7 @@
   "165": {
    "date": "2026-12-28T04:30:55",
    "text": "🇺🇿 🎬 Bugun Xalqaro kino kuni 1895 yilda Parijda tomoshabinlar, bir versiyaga ko'ra, ekrand",
+   "v24": 8,
    "views": 8
   },
   "166": {
@@ -9597,7 +9678,7 @@
   "167": {
    "date": "2026-12-28T06:01:09",
    "text": "🇺🇿 🥗 Yangi yil «Olivye»si mol go'shti bilan Yangi yilgacha uch kun qoldi — olivye qanday b",
-   "views": 8
+   "views": 9
   },
   "168": {
    "date": "2026-12-28T06:46:07",
@@ -9638,6 +9719,16 @@
   "174": {
    "date": "2026-12-29T04:00:51",
    "text": "🇺🇿 📅 1-yanvardan rassrochka 12 oy bilan cheklanadi 2027-yil 1-yanvardan rassrochka muddati",
+   "views": 2
+  },
+  "175": {
+   "date": "2026-12-29T04:04:53",
+   "text": "🇺🇿 📅 1-yanvardan rassrochka 12 oy bilan cheklanadi 2027-yil 1-yanvardan rassrochka muddati",
+   "views": 2
+  },
+  "176": {
+   "date": "2026-12-29T05:06:14",
+   "text": "🇺🇿 🐟 Oddiy seledka pod shuba Yangi yilgacha ikki kun qoldi, shubasiz dasturxon dasturxon e",
    "views": 1
   },
   "20": {
@@ -10102,206 +10193,206 @@
   }
  },
  "recent_stories": [
-  "gta6-ban-iraq",
-  "pension_biometric_cards",
-  "madina-paralympics",
-  "sindarov_award",
-  "sergeli-kia-crash",
-  "bukhara-co-poisoning",
   "energy-tariffs",
-  "winter_holiday_transport",
-  "mobile-tariff-constructor",
-  "recycling-fee-cancel",
-  "starship_booster_intact_return",
-  "sport_complexes",
-  "meta-glasses-netherlands-ban",
-  "trafficking_turkey",
-  "karasu6-marshrutka",
-  "labor-contract-liability",
-  "voronezh_compensation",
-  "ancient-weapons",
-  "pensioner-cards-faceid",
-  "bank_weekend_hours",
-  "speed_chess_sindorov",
-  "tashkent-drug-gang-arrest",
-  "sport-year-2026",
-  "weather_frost_dec",
-  "tourism_15m",
-  "social_benefits_cut",
-  "currency-rates-dec15",
-  "cybercab",
-  "tashkent-teen-beating",
-  "china_space_laser",
-  "babur-street-house",
-  "ugom-chotqol-photo",
-  "uzb_football_japan_win",
-  "khusanov-city-newcastle",
-  "samarkand_bypass_road",
-  "tax_cut_entrepreneurs",
-  "sindarov-earnings",
-  "andijan-fog-crash",
-  "fuel-cash-sales",
-  "chirchik_high_rise",
-  "gas-meter-battery-debt",
-  "business-inspections-kpi",
-  "abdusattorov_rapid_wc",
-  "matiz-son",
-  "robot_pianist_italy",
-  "wc2030-qualifiers",
-  "u20-world-cup-hosts",
-  "sindarov-chess-prizes",
-  "rebar-marking",
-  "gasoline-online-tracking",
-  "ev_util_fee",
-  "ev-incentives",
+  "gasoline-supply-problems",
+  "product-recall-law",
+  "uzbekistan-ovozi-closure",
+  "scam-officials-messages",
+  "young-researcher-flag",
+  "dubai-orion-tower",
   "education_salary_advance",
+  "yangi-tashkent-smart-poles",
+  "pension_app",
+  "khusanov_value",
+  "meta-glasses-netherlands-ban",
+  "curiosity-mars",
+  "tashkent_air_quality",
   "tashkent-drive-game",
-  "gas-shortage-jan",
-  "fuel-shortage-weekly-digest",
-  "cb-floating-rate",
-  "teacher-pay-100-percent",
-  "tashkent_garbage_tariff",
-  "medics-teachers-monthly-bonus",
-  "teacher_holiday_salary",
-  "dangerous_goods_fine",
-  "fergana-guinness-lesson",
-  "vat-refund-fuel-taxi",
-  "radcliffe-potter",
-  "delivery_robots_tashkent",
-  "weather-tashkent",
-  "kadem-finalist",
-  "future_materials",
-  "china-canals",
-  "tashmor-beaches",
-  "banks_weekend",
-  "crime-reports-online-tracking",
-  "tashkent_bus_extra",
-  "extra-intercity-buses",
-  "university_admission_no_exams",
-  "uz-nature-vr",
-  "google-maps-transit-uz",
-  "marvel-multiverse-end",
-  "student_buses_dec18",
+  "sindarov-chess-prizes",
+  "sindarov-earnings",
+  "sport-year-2026",
+  "madina-paralympics",
+  "school_categories",
   "kindergarten-winter",
-  "unified_exams",
-  "marketplace-price-discrimination",
-  "rail_tickets",
-  "tea-consumption-ranking",
-  "paternity_leave_five_days",
-  "galina-melnikova-interview",
-  "clint-eastwood-death",
-  "literary_festival_2027",
-  "turan_region",
-  "solar-payment-subsidy",
-  "bloomberg-travel-2027",
-  "charity-fraud-550",
-  "new_rules_2027",
+  "navoi-checkpoint",
+  "student_buses_dec18",
+  "tashkent_garbage_tariff",
+  "pensioner-cards-faceid",
+  "fuel_crisis",
+  "ai-traffic-lights",
+  "ev-incentives",
+  "vat-refund-fuel-taxi",
+  "palace-circus-private",
+  "gas-shortage-jan",
   "customs-export-5000",
   "rishtan_pottery_japan",
-  "taxes-2027",
-  "scam-officials-messages",
-  "france2_uzbekistan_tourism",
-  "personal-data-law",
-  "product_safety_law",
-  "weather_today",
-  "tashkent-weekend-dec26",
-  "turkey-entry-warning",
   "weekly_digest",
-  "notary-utility-debts",
-  "andijan-taxi-driver",
-  "new_alphabet_law",
-  "bekabad_methane_queues",
-  "license-2027-denial",
-  "winter-holiday-students-travel",
-  "baymak-border",
   "gas-shortage",
-  "melnikova-90",
-  "young-researcher-flag",
-  "weather-cold-week",
-  "uz-changes-from-jan-1",
-  "tashkent-air-pollution",
-  "uzbekistan-ovozi-closure",
-  "gasoline-supply-problems",
-  "airports3d",
-  "currency_rates_dec15",
-  "tashkent_bus_fines",
-  "natgeo-vegetarian-spider",
-  "student-tickets",
-  "changes_from_jan_1_2027",
-  "culture_cards",
-  "fx_rate_dec18",
-  "gas-poisoning-bukhara-navoi",
-  "migrant_pension",
-  "fuel-export-ban",
-  "cold-snap-snow-weather",
-  "curiosity-mars",
-  "tajik-doctor-success",
-  "bugatti_auction",
-  "petrol_payments",
+  "paternity_leave_five_days",
   "tashkent-air-quality",
-  "cornell-student",
-  "aristotle_mosaic",
-  "direct_flights",
-  "nasa-x59",
-  "laws2027",
-  "university-winter-break",
+  "university_admission_no_exams",
+  "bank_weekend_hours",
+  "pension_biometric_cards",
+  "kadem-finalist",
+  "gta6-ban-iraq",
+  "business-inspections-kpi",
+  "banks_weekend",
   "navoi_black_ice",
-  "fuel_crisis",
-  "palace-circus-private",
-  "ny_buses_tashkent",
-  "product-recall-law",
-  "gram-drone-usa",
-  "self-employed-social-tax",
-  "eastwood-death",
-  "khusanov_value",
-  "navoi-checkpoint",
-  "zomin_forest",
-  "yandex-go-dreams",
-  "china-heps-facility",
-  "fake-call-center-seized",
-  "power_outages",
-  "dubai-orion-tower",
-  "labor-migration-agreements-2026",
-  "selfemployed-social-tax",
-  "turan_region_new_city",
+  "university-winter-break",
+  "literary_festival_2027",
   "bus_193_tashkent_new_tashkent",
-  "school_unified_exam",
-  "ai-traffic-lights",
-  "ai92-fuel-shortage",
+  "unified_exams",
   "bank-hack-compensation",
-  "gold-jewelry-tax-1pct",
-  "doctor-germany-bukhara-aid",
-  "fuel_shortage_kz",
-  "hemp-plantation-tashkent",
-  "bus_tracking",
-  "sindarov-wedding",
-  "khusanov-interview",
+  "tashkent_bus_fines",
+  "petrol_payments",
+  "khusanov-city-newcastle",
+  "nasa-x59",
+  "tea-consumption-ranking",
   "taxi-vat-fuel",
-  "fx-points-dec27",
+  "fuel_shortage_kz",
+  "power_outages",
+  "product_safety_law",
+  "fuel-shortage-weekly-digest",
+  "eastwood-death",
+  "license-2027-denial",
+  "google-maps-transit-uz",
+  "natgeo-vegetarian-spider",
+  "gasoline-online-tracking",
+  "france2_uzbekistan_tourism",
+  "crime-reports-online-tracking",
   "winter_tourism",
-  "air-arabia-namangan-dammam",
-  "pension_app",
-  "school_categories",
-  "tashkent-sea-rest-zone",
-  "gas_decline",
-  "tashkent-street-closures",
-  "archaeology_2026",
-  "pension_recalc_online",
-  "university-rating",
-  "tax_cuts_districts",
-  "doctors-mortgage-compensation",
+  "fx-points-dec27",
+  "cold-snap-snow-weather",
+  "fare-fine-fivefold",
+  "ev_util_fee",
+  "samarkand_bypass_road",
+  "sergeli-kia-crash",
+  "teacher_holiday_salary",
+  "fuel-export-ban",
   "tech-regulation-law",
-  "tashkent-tes-mazut",
-  "ancient-organisms-uk",
-  "reserve_feeding",
+  "zomin_forest",
+  "culture_cards",
+  "gram-drone-usa",
+  "archaeology_2026",
+  "sport_complexes",
+  "tashkent-sea-rest-zone",
+  "ugom-chotqol-photo",
+  "extra-intercity-buses",
+  "tourism_15m",
+  "matiz-son",
+  "student-tickets",
+  "solar-payment-subsidy",
+  "fuel-cash-sales",
+  "bekabad_methane_queues",
+  "new_alphabet_law",
+  "turan_region",
+  "turan_region_new_city",
+  "cornell-student",
+  "china-heps-facility",
+  "aristotle_mosaic",
+  "gas-meter-battery-debt",
+  "fx_rate_dec18",
+  "medics-teachers-monthly-bonus",
+  "cb-floating-rate",
+  "changes_from_jan_1_2027",
+  "migrant_pension",
+  "abdusattorov_rapid_wc",
+  "bus_tracking",
+  "yandex-go-dreams",
+  "tashmor-beaches",
+  "doctors-mortgage-compensation",
+  "laws2027",
+  "bloomberg-travel-2027",
+  "galina-melnikova-interview",
+  "gold-jewelry-tax-1pct",
   "clint_eastwood_death",
+  "starship_booster_intact_return",
+  "andijan-fog-crash",
+  "weather_today",
+  "currency_rates_dec15",
+  "sindarov_award",
   "uz_boxers_world_rating",
+  "new_rules_2027",
+  "fake-call-center-seized",
+  "weather-tashkent",
+  "bugatti_auction",
+  "future_materials",
+  "reserve_feeding",
+  "tashkent-street-closures",
+  "trafficking_turkey",
+  "labor-migration-agreements-2026",
+  "gas-poisoning-bukhara-navoi",
+  "tax_cuts_districts",
+  "gas_decline",
+  "metro-holiday-schedule",
+  "charity-fraud-550",
+  "rail_tickets",
+  "china_space_laser",
+  "blitz_upset_asaubayeva",
+  "social_benefits_cut",
+  "airports3d",
+  "china-canals",
+  "mobile-tariff-constructor",
+  "notary-utility-debts",
+  "uz-nature-vr",
+  "currency-rates-dec15",
+  "tashkent-teen-beating",
+  "labor-contract-liability",
+  "fergana-guinness-lesson",
+  "teacher-pay-100-percent",
+  "tashkent-tes-mazut",
+  "turkey-entry-warning",
+  "chirchik_high_rise",
+  "air-arabia-namangan-dammam",
+  "voronezh_compensation",
+  "tax_cut_entrepreneurs",
+  "personal-data-law",
+  "clint-eastwood-death",
+  "tashkent-air-pollution",
+  "winter-holiday-students-travel",
+  "ancient-organisms-uk",
+  "marvel-multiverse-end",
+  "taxes-2027",
+  "ny_buses_tashkent",
+  "recycling-fee-cancel",
+  "ancient-weapons",
+  "karasu6-marshrutka",
+  "marketplace-price-discrimination",
+  "andijan-taxi-driver",
+  "weather-cold-week",
+  "khusanov-interview",
+  "delivery_robots_tashkent",
+  "wc2030-qualifiers",
+  "tashkent_bus_extra",
+  "uzb_football_japan_win",
+  "babur-street-house",
+  "rebar-marking",
+  "sindarov-wedding",
+  "bukhara-co-poisoning",
+  "cybercab",
+  "selfemployed-social-tax",
+  "winter_holiday_transport",
+  "baymak-border",
+  "doctor-germany-bukhara-aid",
+  "hemp-plantation-tashkent",
   "sergeli-gas-outage",
   "coal-compensation",
-  "tashkent_air_quality",
-  "blitz_upset_asaubayeva",
-  "yangi-tashkent-smart-poles",
-  "fare-fine-fivefold"
+  "self-employed-social-tax",
+  "direct_flights",
+  "speed_chess_sindorov",
+  "school_unified_exam",
+  "tashkent-weekend-dec26",
+  "radcliffe-potter",
+  "uzbekistan-wildlife-camera-traps",
+  "university-rating",
+  "weather_frost_dec",
+  "u20-world-cup-hosts",
+  "uz-changes-from-jan-1",
+  "tajik-doctor-success",
+  "robot_pianist_italy",
+  "tashkent-drug-gang-arrest",
+  "pension_recalc_online",
+  "melnikova-90"
  ],
  "recipes_shown": {
   "salaty/novogodnij-sovetskij-olive-s-govjadinoj-41519": "2026-12-28",
@@ -10312,17 +10403,41 @@
   "chats-1"
  ],
  "reserve": {
-  "1c6044809263": {
-   "id": "1c6044809263",
-   "link": "https://kun.uz/news/2026/12/28/jizzaxdagi-barcha-maktablarda-kasb-sinflari-ochiladi-66863",
-   "published": 1798474566,
+  "3a37fa2f8938": {
+   "id": "3a37fa2f8938",
+   "link": "https://kun.uz/news/2026/12/29/toshkentda-qizil-chiroqda-ortga-yurgan-kia-k5-tortta-mashinani-urib-yubordi-66911",
+   "published": 1798519234,
    "score": 6,
    "source": "Kun.uz (uz)",
-   "story_key": "jizzakh_vocational_classes",
-   "summary": "Forişdagi texnikumda Jizzax politexnika instituti bilan hamkorlikda atom elektr stansiyasi uçun mutaxassislar tayyorlaş yölga qöyiladi.",
-   "title": "Jizzaxdagi barça maktablarda kasb sinflari oçiladi",
-   "topic": "education",
-   "ts": 1798477310.9203131
+   "story_key": "sergeli-kia-crash",
+   "summary": "Toşkent şahrining Sergeli tumanida svetoforning qizil çiroğida töxtagan Kia K5 avtomobili nomaʼlum sababga köra keskin ortga harakatlanib, törtta transport vositasi bilan töqnaşdi. Hodisa oqibatida bir yölovçiga birinçi tibbiy yordam körsatildi.",
+   "title": "Toşkentda qizil çiroqda ortga yurgan Kia K5 törtta maşinani urib yubordi",
+   "topic": "incidents",
+   "ts": 1798520993.2193317
+  },
+  "3e556f11b72b": {
+   "id": "3e556f11b72b",
+   "link": "https://nuz.uz/2026/12/29/do-chasa-nochi-kak-budet-rabotat-metro-tashkenta-v-novogodnie-prazdniki/",
+   "published": 1798520608,
+   "score": 8,
+   "source": "Nuz.uz",
+   "story_key": "metro-holiday-schedule",
+   "summary": "В новогоднюю ночь ташкентский метрополитен продлит работу до 01:00. Кроме того, до 16 января поезда будут курсировать по субботнему графику. Об этом сообщили в пресс-службе АО «Ташкент метрополитени». Как будет работать метро в новогоднюю ночь? 31 декабря станции метро откроются в 05:00. Движение поездов продолжится до 01:00 1 января 2027 года. При увеличении пассажиропотока на […] Сообщение До часа ночи: как будет работать метро Ташкента в новогодние праздники появились сначала на Новости Узбек",
+   "title": "До часа ночи: как будет работать метро Ташкента в новогодние праздники",
+   "topic": "transport",
+   "ts": 1798520993.2193317
+  },
+  "51890d836405": {
+   "id": "51890d836405",
+   "link": "https://daryo.uz/ru/2026/12/29/na-rinkax-tashkenta-sozdali-rezerv-iz-3-100-tonn-prodovolstviya/",
+   "published": 1798520089,
+   "score": 7,
+   "source": "Daryo",
+   "story_key": "tashkent-food-reserve",
+   "summary": "Чтобы предотвратить резкий рост цен на сельхозпродукцию в зимне-весенний сезон сформирован запас из 4 видов продовольственных товаров, который планируется выпустить в продажу в случае снижения предложения и роста цен на рынках.",
+   "title": "На рынках Ташкента создали резерв из 3 100 тонн продовольствия",
+   "topic": "money",
+   "ts": 1798520993.2193317
   },
   "6e8ec624fa9f": {
    "id": "6e8ec624fa9f",
@@ -10348,6 +10463,18 @@
    "topic": "incidents",
    "ts": 1798517278.388294
   },
+  "799beac47502": {
+   "id": "799beac47502",
+   "link": "https://podrobno.uz/cat/obchestvo/v-tashkente-zapustili-novyy-avtobusnyy-marshrut-ot-yuzhnogo-vokzala-do-food-city/",
+   "published": 1798518600,
+   "score": 8,
+   "source": "Podrobno.uz",
+   "story_key": "bus-route-south-station-food-city",
+   "summary": "",
+   "title": "В Ташкенте запустили новый автобусный маршрут от Южного вокзала до Food City",
+   "topic": "transport",
+   "ts": 1798520993.2193317
+  },
   "7a3390f078d7": {
    "id": "7a3390f078d7",
    "link": "https://nuz.uz/2026/12/29/kto-ezdit-bez-bileta-v-tashkente-portret-narushitelya-i-statistika-za-2026-god/",
@@ -10360,6 +10487,18 @@
    "topic": "transport",
    "ts": 1798509692.4853756
   },
+  "c02a76ec3d10": {
+   "id": "c02a76ec3d10",
+   "link": "https://kun.uz/news/2026/12/29/ozbekistonda-baklajka-topshirib-chiqindi-haqini-tolash-taklif-etildi-66886",
+   "published": 1798518052,
+   "score": 6,
+   "source": "Kun.uz (uz)",
+   "story_key": "bottle-can-deposit",
+   "summary": "Özbekistonda içimliklarning foydalanilgan plastik, şişa va alyuminiy qadoqlarini maxsus avtomatlar - fandomatlar orqali pul evaziga qabul qiliş tizimini joriy etiş taklif qilinmoqda. Fuqarolar olingan mablağlarni bank kartasiga ötkazişi, çiqindi xizmati uçun tölovlarga yoki xayriyaga yönaltirişi mumkin böladi.",
+   "title": "Özbekistonda baklajka topşirib çiqindi haqini tölaş taklif etildi",
+   "topic": "money",
+   "ts": 1798520993.2193317
+  },
   "d04a0dc33a76": {
    "id": "d04a0dc33a76",
    "link": "https://www.gazeta.uz/ru/2026/12/29/crime-prediction/",
@@ -10371,6 +10510,18 @@
    "title": "УВД Самаркандской области преобразуется в ГУВД, в его работу планируется внедрить ИИ",
    "topic": "law",
    "ts": 1798517278.388294
+  },
+  "dc41c9259e82": {
+   "id": "dc41c9259e82",
+   "link": "https://nuz.uz/2026/12/29/v-uzbekistane-predlozhili-razreshit-oplachivat-vyvoz-musora-za-schyot-sdachi-butylok-i-banok/",
+   "published": 1798520498,
+   "score": 6,
+   "source": "Nuz.uz",
+   "story_key": "bottle-can-deposit",
+   "summary": "Узбекистанцы смогут получать деньги за сдачу использованных бутылок и алюминиевых банок. Вознаграждение предлагают перечислять на банковскую карту или направлять на погашение задолженности за вывоз мусора. Соответствующий проект постановления Кабинета министров вынесли на общественное обсуждение. Как можно будет получить деньги? Для приёма использованной тары предлагают установить специальные автоматы — фандоматы. Размер вознаграждения будет зависеть от вида, […] Сообщение В Узбекистане предложи",
+   "title": "В Узбекистане предложили разрешить оплачивать вывоз мусора за счёт сдачи бутылок и банок",
+   "topic": "money",
+   "ts": 1798520993.2193317
   }
  },
  "rubric_pool": {
@@ -10464,6 +10615,15 @@
     "summary": "Президент Кубы Мигель Диас-Канель 28 декабря назвал американские авиаудары по острову необоснованными и отверг заявления Вашингтона о наличии у Гаваны наступательного вооружения, угрожающего США. Он заявил, что кубинские вооруженные силы приведены в полную боевую готовность и страна ответит на любую агрессию.",
     "title": "Куба пригрозила США ответными ударами в случае новой агрессии",
     "ts": 1798464697.6555388
+   },
+   {
+    "id": "ba76dd52c824",
+    "link": "https://kun.uz/news/2026/12/29/andijon-va-namangan-aeroportlarini-tuman-qopladi-66890",
+    "score": 4,
+    "source": "Kun.uz (uz)",
+    "summary": "Özbekistonning barça aeroportlarida bugun yoğingarçiliksiz ob-havo kutilmoqda. Biroq ayrim hududlarda tuman va ğubor tufayli körinuvçanlik pasayişi mumkin. Andijon va Namangan xalqaro aeroportlarida şunday ob-havo şaroiti kuzatilmoqda.",
+    "title": "Andijon va Namangan aeroportlarini tuman qopladi",
+    "ts": 1798520993.2189348
    }
   ],
   "Новое место": [],
@@ -10479,24 +10639,6 @@
    }
   ],
   "Регионы": [
-   {
-    "id": "7b7b8bf98abe",
-    "link": "https://uza.uz/ru/posts/v-afganistane-otkryli-medrese-imeni-imama-buxari_964857",
-    "score": 3,
-    "source": "UzA",
-    "summary": "В Мазари-Шарифе состоялось открытие медресе имени Имама Бухари, возведенного по инициативе и при непосредственной поддержке Президента Республики Узбекистан Шавката Мирзиёева.",
-    "title": "В Афганистане открыли медресе имени Имама Бухари",
-    "ts": 1798444002.2748246
-   },
-   {
-    "id": "ab48fe98cf27",
-    "link": "https://upl.uz/incidents/69362-news.html",
-    "score": 6,
-    "source": "UPL",
-    "summary": "Приняты меры в отношении родителей несовершеннолетних девочек - сообщает корреспондент UPL. В социальных сетях распространился видеоролик, на котором несколько несовершеннолетних девочек находились в подвале ночного клуба. Девочки веселились и смеялись над тем, что в этот момент в клубе проводят рейды сотрудники правоохранительных органов. На основании этого видеоролика была проведена дополнительная проверка. По результатам проверки выяснилось, что действительно в подвале ночного клуба находилис",
-    "title": "В Хорезме несовершеннолетние девочки прятались в подвале ночного клуба во время рейда",
-    "ts": 1798444002.2748246
-   },
    {
     "id": "98cad6cb6f2e",
     "link": "https://www.gazeta.uz/ru/2026/12/28/syrdarya/",
@@ -10748,6 +10890,24 @@
     "summary": "УВД Самаркандской области реорганизуется в Главное управление внутренних дел. Появится спецбатальон для обеспечения общественного порядка на массовых мероприятиях. Преступления и агрессивное поведение планируется прогнозировать и определять с помощью ИИ.",
     "title": "УВД Самаркандской области преобразуется в ГУВД, в его работу планируется внедрить ИИ",
     "ts": 1798517278.3880405
+   },
+   {
+    "id": "60951b78ec6f",
+    "link": "https://kun.uz/ru/news/2026/12/29/soobshcheniya-ob-uvolnenii-khokima-andizhanskoy-oblasti-nazvany-bezosnovatelnymi-66895",
+    "score": 4,
+    "source": "Kun.uz",
+    "summary": "Пресс-служба хокимията области напомнила, что действующим законодательством предусмотрена ответственность за распространение ложной информации.",
+    "title": "Сообщения об увольнении хокима Андижанской области названы безосновательными",
+    "ts": 1798520993.2189348
+   },
+   {
+    "id": "ba76dd52c824",
+    "link": "https://kun.uz/news/2026/12/29/andijon-va-namangan-aeroportlarini-tuman-qopladi-66890",
+    "score": 4,
+    "source": "Kun.uz (uz)",
+    "summary": "Özbekistonning barça aeroportlarida bugun yoğingarçiliksiz ob-havo kutilmoqda. Biroq ayrim hududlarda tuman va ğubor tufayli körinuvçanlik pasayişi mumkin. Andijon va Namangan xalqaro aeroportlarida şunday ob-havo şaroiti kuzatilmoqda.",
+    "title": "Andijon va Namangan aeroportlarini tuman qopladi",
+    "ts": 1798520993.2189348
    }
   ],
   "Что изменится": [
@@ -10843,14 +11003,6 @@
   }
  },
  "runs": [
-  {
-   "candidates": 1,
-   "fetched": 22,
-   "images": 1,
-   "skipped": 0,
-   "ts": 1797921105.0977857,
-   "written": 1
-  },
   {
    "candidates": 3,
    "fetched": 34,
@@ -11642,6 +11794,14 @@
    "skipped": 1,
    "ts": 1798517288.03596,
    "written": 0
+  },
+  {
+   "candidates": 2,
+   "fetched": 18,
+   "images": 1,
+   "skipped": 1,
+   "ts": 1798521014.2753403,
+   "written": 1
   }
  ],
  "seen": {
@@ -11683,6 +11843,7 @@
   "05e3ed00c4aa": 1798211766.6487837,
   "06318f6f8e70": 1798102881.7614405,
   "066388b25824": 1797933684.3860748,
+  "067a0a618413": 1798520993.2187843,
   "069a65fa9203": 1798039000.1575494,
   "06ac0f412444": 1798035396.4822145,
   "06ae0e32b6f1": 1798452975.928002,
@@ -11992,9 +12153,11 @@
   "39fd47c00640": 1797991271.4064665,
   "3a19ab8a0124": 1798110975.4512472,
   "3a2d7d35c4a5": 1798290335.3241534,
+  "3a37fa2f8938": 1798520993.2187843,
   "3a7d07040300": 1798194706.2817953,
   "3ac45e3a705c": 1798461095.186416,
   "3ac8648b0ceb": 1798375601.1834164,
+  "3af6a855f15b": 1798520993.2187843,
   "3b2324e977fd": 1798464697.6553266,
   "3b358ac5fe52": 1798207309.7301204,
   "3b3ebb0d8ff7": 1798093886.3528256,
@@ -12016,6 +12179,7 @@
   "3d75ff874247": 1798003885.837356,
   "3df147ca1820": 1798187479.6324592,
   "3e46d197705b": 1798191090.452849,
+  "3e556f11b72b": 1798520993.2187843,
   "3e7d56cf8a6b": 1798452975.928002,
   "3eb8c217bc3f": 1798102881.7614405,
   "3ec9b5890a30": 1798119977.7126567,
@@ -12072,6 +12236,7 @@
   "4682c077346c": 1798015819.2554662,
   "46a6b4a16256": 1798456614.6965885,
   "46bb536fdaa5": 1798207309.7301204,
+  "46cccd396b0c": 1798520993.2187843,
   "46ceff4144ab": 1798090263.4541132,
   "46d1f1dc76db": 1797933684.3860748,
   "46d7ef400f07": 1798164066.828549,
@@ -12133,11 +12298,13 @@
   "4f6df64fee11": 1798183866.8400156,
   "4f74f26836f6": 1798215358.888819,
   "4fd60e94d226": 1798098557.7034214,
+  "50126376fc78": 1798520993.2187843,
   "5015ce08876a": 1798250612.129223,
   "506d2e2555a0": 1798179548.8502004,
   "507ef0e7d7b7": 1797999399.2056837,
   "50e3a431dc56": 1798464697.6553266,
   "510ce1ebeb39": 1798128114.4030848,
+  "51890d836405": 1798520993.2187843,
   "51d77f86d02e": 1798187479.6324592,
   "5248c18c3eb5": 1797925576.7127478,
   "5258f7136794": 1798439514.108598,
@@ -12240,6 +12407,7 @@
   "6017192e6bef": 1798439514.108598,
   "6079b62fe34c": 1798354903.8457496,
   "60811ebe79b3": 1798303704.0305626,
+  "60951b78ec6f": 1798520993.2187843,
   "60df53bf8e17": 1797925576.7127478,
   "610e44edb2ee": 1797938360.8200164,
   "61165dd725eb": 1798444002.2745833,
@@ -12414,6 +12582,7 @@
   "795ba15bea74": 1798102881.7614405,
   "795f09caafba": 1798179548.8502004,
   "7961e7442621": 1798194706.2817953,
+  "799beac47502": 1798520993.2187843,
   "799fbe4df77d": 1798263062.507959,
   "79b5e45b60e8": 1798202822.9512894,
   "79bc8e05c382": 1797949883.517739,
@@ -12521,6 +12690,7 @@
   "8aac6f3b51c0": 1798179548.8502004,
   "8ae4593d0414": 1798215358.888819,
   "8b07bdc58c01": 1798027295.1949189,
+  "8b16fe2531db": 1798520993.2187843,
   "8b6b0c0110ea": 1797933684.3860748,
   "8b73a18a55b6": 1798294569.0881357,
   "8b96ec53628d": 1798183866.8400156,
@@ -12580,6 +12750,7 @@
   "94a1a8854013": 1798086665.97918,
   "94f15fc277cd": 1798183866.8400156,
   "94f5777804c6": 1798380123.263464,
+  "953e108d1105": 1798520993.2187843,
   "9544325231cb": 1798448489.6676283,
   "954c305ed382": 1798128114.4030848,
   "956bc216710e": 1798439514.108598,
@@ -12647,6 +12818,7 @@
   "9f0d2bbab68d": 1798098557.7034214,
   "9f208f0bdd78": 1798110975.4512472,
   "9f2b3d2ccfcb": 1798271244.239816,
+  "9f56c8a751de": 1798520993.2187843,
   "9fec12e1fb66": 1798191090.452849,
   "9ff028b5b16b": 1797958005.777218,
   "a0186a6f636b": 1798093886.3528256,
@@ -12809,6 +12981,7 @@
   "ba15a3155afb": 1798271244.239816,
   "ba32e4376cbf": 1798211766.6487837,
   "ba688c10ace8": 1798039000.1575494,
+  "ba76dd52c824": 1798520993.2187843,
   "ba787ebc545b": 1798468295.9727194,
   "ba7b6382f4c7": 1798380123.263464,
   "baece58fe684": 1798043498.3088496,
@@ -12845,6 +13018,7 @@
   "bf8eecef92e3": 1798199196.51679,
   "bfb0e9278356": 1797921091.817677,
   "bfd1f8a93248": 1797921091.817677,
+  "c02a76ec3d10": 1798520993.2187843,
   "c02e9e271809": 1798439514.108598,
   "c03f826971aa": 1798431399.482518,
   "c040cae2f3fd": 1798461095.186416,
@@ -13034,6 +13208,7 @@
   "dc0309d39ea0": 1797933684.3860748,
   "dc192fd7e6e5": 1798435908.6548424,
   "dc39c762ba92": 1798290335.3241534,
+  "dc41c9259e82": 1798520993.2187843,
   "dc9310b70bb9": 1798123575.380921,
   "dca16d048aca": 1798298351.5864818,
   "dca2ac0c234c": 1798194706.2817953,
@@ -13102,6 +13277,7 @@
   "e8bd344cdc27": 1798354903.8457496,
   "e8bdce8dc3a4": 1798194706.2817953,
   "e8e308c06100": 1797925576.7127478,
+  "e8ea0fd33f2d": 1798520993.2187843,
   "e9059e859827": 1798452975.928002,
   "e9572f7104bf": 1798194706.2817953,
   "e9977daba724": 1797938360.8200164,
@@ -13187,6 +13363,7 @@
   "f91f6d63d8b0": 1798448489.6676283,
   "f93ae0adf5e1": 1798350380.2678564,
   "f9670e94ec0d": 1798110975.4512472,
+  "f9ccc54e9363": 1798520993.2187843,
   "f9e60e91d08b": 1798274953.3687105,
   "fa0016b1d701": 1798207309.7301204,
   "fa02d240e9ee": 1798011990.6034195,
@@ -13218,6 +13395,7 @@
   "fec59d7d61f5": 1798187479.6324592,
   "fedff15e51d0": 1798020062.6720269,
   "ff0f56f31567": 1798464697.6553266,
+  "ff62c10040f9": 1798520993.2187843,
   "ff6c854361f8": 1798279323.1919892,
   "ff7020d452bc": 1798003885.837356,
   "ff7de2c41371": 1798031779.9354417,
@@ -14543,6 +14721,10 @@
   [
    1798517076,
    2396
+  ],
+  [
+   1798520956,
+   2401
   ]
  ],
  "views_last": {
@@ -14617,7 +14799,7 @@
   "164": 11,
   "165": 8,
   "166": 8,
-  "167": 8,
+  "167": 9,
   "168": 10,
   "169": 12,
   "17": 51,
@@ -14625,7 +14807,9 @@
   "171": 10,
   "172": 9,
   "173": 5,
-  "174": 1,
+  "174": 2,
+  "175": 2,
+  "176": 1,
   "20": 8,
   "21": 8,
   "22": 8,
