@@ -622,7 +622,7 @@
    "sport": 5,
    "tech": 4,
    "transport": 4,
-   "travel": 3
+   "travel": 4
   }
  },
  "costs": {
@@ -823,7 +823,7 @@
    "ig_posts": 6,
    "ig_tests": 1,
    "members": 82,
-   "published": 11,
+   "published": 12,
    "views": 60
   }
  },
@@ -942,25 +942,6 @@
    "text": "🇺🇿 <b>⛽️ Taksi va kuryerlarga benzin QQSi qaytariladi</b>\nRasmiy ishlayotgan taksichi va kuryerlarga benzin va propan uchun to'langan 12 foizlik QQS qaytariladi. Pul Soliq ilovasidagi elektron hamyonga tushadi.\n\n🇷🇺 <b>⛽️ Таксистам и курьерам вернут 12% за бензин</b>\nОфициальным таксистам и курьерам вернут 12% НДС, уплаченный за бензин и пропан. Деньги придут на электронный кошелёк в приложении «Солиқ».\n\n🔗 <a href=\"https://kun.uz/news/2026/12/23/taksichilar-va-kurerlarga-benzin-va-propan-xarajatining-12-foizi-qaytarib-beriladi-66076\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "⛽️ Таксистам и курьерам вернут 12% за бензин",
    "topic": "money"
-  },
-  "094ca6eef9f3": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 414,
-   "cover": [
-    "5 TA BOKSCHI BIRINCHI",
-    "5 БОКСЁРОВ НА ПЕРВОМ МЕСТЕ"
-   ],
-   "created": 1797946293.102945,
-   "id": "094ca6eef9f3",
-   "image_prompt": "A close-up of a boxing glove raised triumphantly on a podium with a golden number one, surrounded by five gold medals glowing softly. Set in a modern boxing arena with a subtle Uzbek ornament pattern on the backdrop. Warm spotlight lighting, main subject in the upper two thirds of the frame, empty space at the bottom, no text or letters.",
-   "link": "https://nuz.uz/2026/12/22/pyat-boksyorov-iz-uzbekistana-vozglavili-mirovoj-rejting-world-boxing/",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAZ5rKnu1bQsKDkb0zvLbW58Tfd51kQAC4SRrG5uDUEm3GdJCvCwkFQEAAwIAA3kAAz0E",
-   "ru_text": "World Boxing обновила рейтинг по итогам декабря: узбекистанцы заняли первые места в пяти весовых категориях. Закиров, Эркинбоев и Хамидова тоже в верхах. Вот это удар!",
-   "score": 6,
-   "status": "expired",
-   "text": "🇺🇿 <b>🥊 5 o'zbek bokschisi jahon reytingida birinchi o'rinda</b>\nWorld Boxing dekabr reytingini yangiladi: o'zbekistonlik bokschilar beshta vazn toifasida peshqadam bo'ldi. Zakirov, Erkinboyev va Hamidova ham oldingi o'rinlarda.\n\n🇷🇺 <b>🥊 5 боксёров Узбекистана возглавили мировой рейтинг</b>\nWorld Boxing обновила рейтинг по итогам декабря: узбекистанцы заняли первые места в пяти весовых категориях. Закиров, Эркинбоев и Хамидова тоже в верхах. Вот это удар!\n\n🔗 <a href=\"https://nuz.uz/2026/12/22/pyat-boksyorov-iz-uzbekistana-vozglavili-mirovoj-rejting-world-boxing/\">Nuz.uz</a>\n📲 @uz_life_today",
-   "title": "🥊 5 боксёров Узбекистана возглавили мировой рейтинг",
-   "topic": "sport"
   },
   "1443794384bf": {
    "admin_chat": "-1005642528094:106",
@@ -1963,18 +1944,25 @@
    "topic": "culture"
   },
   "62bf219e3aed": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 666,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 671,
+   "channel_msg_id": 185,
    "cover": [
     "17 MLN YO'LOVCHI REKORD",
     "17 МЛН ПАССАЖИРОВ — РЕКОРД"
    ],
    "created": 1798540364.3473096,
    "id": "62bf219e3aed",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798551957,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "Interior of a modern Termez airport terminal in the morning, a smiling young man in casual clothes stands at the check-in counter holding a gift voucher envelope for two return flights, with a soft blue sky and a departure board glowing faintly in the background, shot in natural daylight with a warm winter tone. No text, letters, logos or recognizable real people; the main subject is in the upper two-thirds of the frame, leaving the lower third clear.",
    "link": "https://nuz.uz/2026/12/29/17-mln-passazhirov-za-god-aeroporty-uzbekistana-ustanovili-istoricheskij-rekord/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACApprM4xNZspuXKjOFjniCWXYOfei5gACyyZrGwVEmEnXCPQDtYunmQEAAwIAA3kAAz0E",
    "publish_at": 1798551301.7378867,
+   "published": 1798551956.8997884,
    "reel": {
     "hook": "17 млн пассажиров: аэропорты побили рекорд",
     "shots": [
@@ -1987,7 +1975,7 @@
    },
    "ru_text": "Аэропорты страны побили рекорд: 17 млн пассажиров с начала 2026 года. Юбиляру Ойбеку Бахромову в Термезе подарили два билета туда-обратно, направление выбирает сам.",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>✈️ Aeroportlar 17 mln yo'lovchiga yetdi</b>\n2026-yilda O'zbekiston aeroportlari 17 mln yo'lovchiga xizmat ko'rsatdi. Jubiley yo'lovchi Oybek Baxromov Termizda ikki tomonlama ikkita aviachipta oldi. Yo'nalishni o'zi tanlaydi.\n\n🇷🇺 <b>✈️ Аэропорты обслужили 17 млн пассажиров</b>\nАэропорты страны побили рекорд: 17 млн пассажиров с начала 2026 года. Юбиляру Ойбеку Бахромову в Термезе подарили два билета туда-обратно, направление выбирает сам.\n\n🔗 <a href=\"https://nuz.uz/2026/12/29/17-mln-passazhirov-za-god-aeroporty-uzbekistana-ustanovili-istoricheskij-rekord/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "✈️ Аэропорты обслужили 17 млн пассажиров",
    "topic": "travel"
@@ -3855,25 +3843,6 @@
    "title": "🔥 В праздники за теплом в домах следят 105 бригад",
    "topic": "energy"
   },
-  "e19531b86eb3": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 413,
-   "cover": [
-    "RISHTON YAPONIYA GAZETALARIDA",
-    "РИШТАН В ЯПОНСКИХ ГАЗЕТАХ"
-   ],
-   "created": 1797946292.2915049,
-   "id": "e19531b86eb3",
-   "image_prompt": "Close-up of a hand-painted blue and turquoise Rishtan ceramic plate and a clay teapot on a wooden table, with a Japanese newspaper folded beside them. Warm workshop in Fergana, Uzbekistan, soft golden daylight through a window. Main objects in the upper two thirds of the frame, no text or letters, no logos, no recognizable people.",
-   "link": "https://uza.uz/ru/posts/rishtanskaya-shkola-goncharnogo-iskusstva-privlekaet-vnimanie-yaponskix-smi_962771",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAZ1rKnu0ZYNvOSQt4wEKC-QD6E_boQAC4CRrG5uDUEmUiUYGlaDAQwEAAwIAA3kAAz0E",
-   "ru_text": "Около десятка японских изданий написали о гончарах из Риштана в Ферганской области. Их посуда на EXPO-2025 в Осаке сильно заинтересовала иностранных гостей.",
-   "score": 7,
-   "status": "expired",
-   "text": "🇺🇿 <b>🏺 Rishton kulollari Yaponiya gazetalarida</b>\nYaponiyaning o'nga yaqin gazetasi Farg'ona viloyatidagi Rishton kulolchiligi haqida yozdi. Osakadagi EXPO-2025'da ko'rgazmaga qo'yilgan sopollar chet ellik mehmonlarga juda yoqqan.\n\n🇷🇺 <b>🏺 Риштанские гончары попали в японские газеты</b>\nОколо десятка японских изданий написали о гончарах из Риштана в Ферганской области. Их посуда на EXPO-2025 в Осаке сильно заинтересовала иностранных гостей.\n\n🔗 <a href=\"https://uza.uz/ru/posts/rishtanskaya-shkola-goncharnogo-iskusstva-privlekaet-vnimanie-yaponskix-smi_962771\">UzA</a>\n📲 @uz_life_today",
-   "title": "🏺 Риштанские гончары попали в японские газеты",
-   "topic": "culture"
-  },
   "e3e1e3037949": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 485,
@@ -4934,16 +4903,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "написал постов: 1, пропустил пустых: 1",
-   "ts": 1798302686
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 1",
-   "ts": 1798302686
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🚗 Права в 2027 году выдавать не перестанут",
@@ -6433,6 +6392,16 @@
    "agent": "publisher",
    "text": "поставил в очередь на 18:35: ✈️ Аэропорты обслужили 17 млн пассажиров",
    "ts": 1798548603
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ✈️ Аэропорты обслужили 17 млн пассажиров",
+   "ts": 1798551957
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — ✈️ Аэропорты обслужили 17 млн пассажиров",
+   "ts": 1798551957
   }
  ],
  "goals": {
@@ -9492,6 +9461,15 @@
    "title": "📄 Приказы о приёме на работу отменяют",
    "topic": "law",
    "ts": 1798548601.7378867
+  },
+  {
+   "id": "62bf219e3aed",
+   "msg_id": 185,
+   "rubric": null,
+   "score": 6,
+   "title": "✈️ Аэропорты обслужили 17 млн пассажиров",
+   "topic": "travel",
+   "ts": 1798551956.8997905
   }
  ],
  "posts_stats": {
@@ -12551,7 +12529,6 @@
   "0029755462fd": 1798011990.6034195,
   "0038ee3cf314": 1798435908.6548424,
   "004209fd0985": 1798350380.2678564,
-  "00485ec93f97": 1797946272.1220775,
   "0084f83c9965": 1798509692.4850786,
   "00877b9e7f06": 1798027295.1949189,
   "008806ce26e9": 1798535806.5080824,
@@ -12605,7 +12582,6 @@
   "08427cd19f7b": 1797958005.777218,
   "0869d264da10": 1798461095.186416,
   "089a8cc8dbfc": 1798435908.6548424,
-  "094ca6eef9f3": 1797946272.1220775,
   "09b5ff776af2": 1798452975.928002,
   "09e9473af029": 1798110975.4512472,
   "0a2ed3a91ada": 1798431399.482518,
@@ -12662,7 +12638,6 @@
   "14b30c4107bc": 1798194706.2817953,
   "14d085bf5c37": 1798191090.452849,
   "14d6a63d3f9f": 1798011990.6034195,
-  "14fe66629bb2": 1797946272.1220775,
   "15066bb77d3e": 1798115474.6447146,
   "15072fc5c677": 1798477310.919684,
   "1541c88784bb": 1798271244.239816,
@@ -12759,7 +12734,6 @@
   "25b3d4013f75": 1798472791.2283695,
   "26039aedd1bb": 1798119977.7126567,
   "2618b8b92bc4": 1797953490.5691142,
-  "263cf63fd6fa": 1797946272.1220775,
   "2686c75c5ce5": 1798524899.8808978,
   "268f28a1c68e": 1798535806.5080824,
   "26ab0afdfe89": 1798123575.380921,
@@ -12839,7 +12813,6 @@
   "32faefac5fba": 1798179548.8502004,
   "32ff14562824": 1798535806.5080824,
   "3343b23da090": 1798528594.8096192,
-  "3377caec50d7": 1797946272.1220775,
   "3381115d6206": 1798452975.928002,
   "3382260a0b9a": 1798023681.144127,
   "3383aadb68fa": 1798302676.6875782,
@@ -12905,7 +12878,6 @@
   "3cd3eda15a38": 1798035396.4822145,
   "3cdf65a47d02": 1798524899.8808978,
   "3d186ae4fd4b": 1798461095.186416,
-  "3d4de0467fe8": 1797946272.1220775,
   "3d68df9fc9ee": 1798444002.2745833,
   "3d75ff874247": 1798003885.837356,
   "3df147ca1820": 1798187479.6324592,
@@ -12966,7 +12938,6 @@
   "46cccd396b0c": 1798520993.2187843,
   "46ceff4144ab": 1798090263.4541132,
   "46d7ef400f07": 1798164066.828549,
-  "46dc05b41e1b": 1797946272.1220775,
   "473e61227e53": 1798375601.1834164,
   "479af85abbc8": 1797991271.4064665,
   "47b2e45cb876": 1798524899.8808978,
@@ -13170,7 +13141,6 @@
   "65caf0297428": 1798011990.6034195,
   "663c2e8a3764": 1798171291.515581,
   "665f51fb6570": 1798464697.6553266,
-  "6671b547fd0e": 1797946272.1220775,
   "667fdccb13ca": 1798444002.2745833,
   "66a99b3f1dd6": 1798035396.4822145,
   "66da62cc3662": 1798031779.9354417,
@@ -13240,7 +13210,6 @@
   "7032485dd9c8": 1798011990.6034195,
   "70369c7ffd9f": 1798187479.6324592,
   "705600834e33": 1798431399.482518,
-  "707bc17b68d3": 1797946272.1220775,
   "70a495541942": 1798187479.6324592,
   "70c8697f7048": 1798215358.888819,
   "70d0051ec9f0": 1798207309.7301204,
@@ -13277,7 +13246,6 @@
   "766bffae90dc": 1798282870.0892742,
   "766c9c9f38c5": 1798179548.8502004,
   "766f4b95ab32": 1798517278.3878546,
-  "76ba326d0872": 1797946272.1220775,
   "76d22ff8b0af": 1798102881.7614405,
   "7736667153e2": 1798461095.186416,
   "77422e3852bc": 1798435908.6548424,
@@ -13329,7 +13297,6 @@
   "7cf2d6803391": 1798532198.3001869,
   "7d310379d231": 1798532198.3001869,
   "7d4645208648": 1798128114.4030848,
-  "7d84583b073a": 1797946272.1220775,
   "7da4f409eb4e": 1798098557.7034214,
   "7e07e28c2e5d": 1798119977.7126567,
   "7e98899f9d6b": 1798191090.452849,
@@ -13416,15 +13383,12 @@
   "8c137cce08c3": 1798110975.4512472,
   "8c144b1fa81e": 1798098557.7034214,
   "8c30e079da21": 1798093886.3528256,
-  "8c3501b4c6a8": 1797946272.1220775,
   "8c50c96a4d8d": 1798358889.2211351,
   "8ca3f1a6d262": 1798448489.6676283,
-  "8d5dd938b213": 1797946272.1220775,
   "8dffbef41b63": 1798271244.239816,
   "8e533d3d56eb": 1798183866.8400156,
   "8ec271895d41": 1797953490.5691142,
   "8f01b2fab658": 1798444002.2745833,
-  "8f08cdc42f69": 1797946272.1220775,
   "8f26fa383e06": 1798098557.7034214,
   "8f6bd3bb0ee3": 1798448489.6676283,
   "8f96522055a2": 1798461095.186416,
@@ -13501,14 +13465,12 @@
   "997f8b05d27c": 1797949883.517739,
   "99a5faf55d94": 1798110975.4512472,
   "99c2a344ee36": 1798548399.6664398,
-  "99de4899c84e": 1797946272.1220775,
   "99fc32a3ad4f": 1798167659.1345127,
   "9a047a3c7f84": 1798524899.8808978,
   "9a0b927b0789": 1798535806.5080824,
   "9a5f4d330871": 1798194706.2817953,
   "9a88fc0ff612": 1798199196.51679,
   "9ad11e7f2648": 1798435908.6548424,
-  "9ada558c7484": 1797946272.1220775,
   "9adb0715f0e4": 1798207309.7301204,
   "9b3371c921c6": 1798020062.6720269,
   "9b63663fef6d": 1798077657.777261,
@@ -13579,7 +13541,6 @@
   "a824d4d1712e": 1798282870.0892742,
   "a84821352596": 1798179548.8502004,
   "a85b23289c02": 1798354903.8457496,
-  "a8c353edaa3b": 1797946272.1220775,
   "a8cd70423880": 1798106674.9164891,
   "a921d856679f": 1798456614.6965885,
   "a92b842e1360": 1798132586.0206978,
@@ -13784,13 +13745,11 @@
   "cb13bd50e105": 1798031779.9354417,
   "cb4fcfaac182": 1798039000.1575494,
   "cb7820ca4508": 1798532198.3001869,
-  "cb7c72ece97a": 1797946272.1220775,
   "cbef237126ba": 1798271244.239816,
   "cc022ee56606": 1798115474.6447146,
   "cc40a60ae033": 1798110975.4512472,
   "cc42d9b7f179": 1798132586.0206978,
   "cc829584b9d8": 1798191090.452849,
-  "cca44c728933": 1797946272.1220775,
   "ccb2669a3a61": 1798183866.8400156,
   "ccf7fe7d6b00": 1798020062.6720269,
   "cd10aecd3950": 1798218995.6615007,
@@ -13843,7 +13802,6 @@
   "d4b9c46ecb46": 1798039000.1575494,
   "d4c3fc5deff9": 1798286488.5098538,
   "d4ca80804afe": 1798207309.7301204,
-  "d4e0b94f6ca4": 1797946272.1220775,
   "d4e0d76c9ef7": 1798086665.97918,
   "d4f34a80c6e3": 1798194706.2817953,
   "d4f521027647": 1798175762.5939298,
@@ -13877,7 +13835,6 @@
   "d9b230bb95da": 1798477310.919684,
   "d9c830e18cfb": 1798548399.6664398,
   "da7d774acadc": 1798456614.6965885,
-  "da9d461e1206": 1797946272.1220775,
   "dac62d6fe2a0": 1798350380.2678564,
   "daceae22e7ec": 1797949883.517739,
   "dad2fa64b45d": 1798119977.7126567,
@@ -13923,7 +13880,6 @@
   "e11c6612702c": 1798183866.8400156,
   "e13b3b1686e1": 1798011990.6034195,
   "e15caf35d301": 1798524899.8808978,
-  "e19531b86eb3": 1797946272.1220775,
   "e197cc17558e": 1797949883.517739,
   "e1a0307254fc": 1798191090.452849,
   "e1b2a122df68": 1798007688.4064531,
@@ -13959,7 +13915,6 @@
   "e7dabe391729": 1798020062.6720269,
   "e7ed78d4e9b8": 1798544790.7466404,
   "e828d0fd779f": 1798106674.9164891,
-  "e828e5754e8c": 1797946272.1220775,
   "e84eba589686": 1798452975.928002,
   "e860723a27fd": 1798039000.1575494,
   "e87c146b727c": 1798532198.3001869,
@@ -13971,7 +13926,6 @@
   "e9059e859827": 1798452975.928002,
   "e94bcd9ff424": 1798524899.8808978,
   "e9572f7104bf": 1798194706.2817953,
-  "ea41ded35c17": 1797946272.1220775,
   "ea64474f1a74": 1798263062.507959,
   "eaadebc1fc7a": 1798435908.6548424,
   "ead2b32b45a4": 1798090263.4541132,
@@ -14030,8 +13984,6 @@
   "f506cf091d55": 1798528594.8096192,
   "f5632b6008f9": 1798544790.7466404,
   "f56daa9b9868": 1798452975.928002,
-  "f572b2584a62": 1797946272.1220775,
-  "f599a3e245b7": 1797946272.1220775,
   "f5bb18c81ea4": 1798098557.7034214,
   "f5c37d39db31": 1798461095.186416,
   "f5f79565c16b": 1798035396.4822145,
@@ -14045,7 +13997,6 @@
   "f702ee81a02e": 1798540323.7196639,
   "f73238a53c04": 1798115474.6447146,
   "f74ce92f85fe": 1798362991.7190757,
-  "f774012211cd": 1797946272.1220775,
   "f77969769ab5": 1798027295.1949189,
   "f81a14ccc294": 1798003885.837356,
   "f833b54d4469": 1798358889.2211351,
