@@ -621,7 +621,7 @@
    "places": 4,
    "sport": 5,
    "tech": 5,
-   "transport": 4,
+   "transport": 5,
    "travel": 3
   }
  },
@@ -817,13 +817,13 @@
    "views": 60
   },
   "2026-12-29": {
-   "community_tips": 1,
+   "community_tips": 2,
    "drafts": 4,
    "expired": 6,
-   "ig_posts": 4,
+   "ig_posts": 5,
    "ig_tests": 1,
    "members": 82,
-   "published": 4,
+   "published": 5,
    "views": 19
   }
  },
@@ -1685,17 +1685,39 @@
    "topic": null
   },
   "4bf0fe6fa124": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 652,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 654,
+   "channel_msg_id": 178,
    "cover": [
     "METRO SOAT 01:00 GACHA",
     "МЕТРО ДО 01:00 В НОВЫЙ ГОД"
    ],
    "created": 1798524931.7740088,
    "id": "4bf0fe6fa124",
+   "ig": {
+    "id": "18185800147435326",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhhfgAeMjAr/",
+    "made": {
+     "cuts": 5,
+     "music": "свой фоновый бит",
+     "said": "тридцать первого декабря метро ходит с пяти до одного. С двадцать восьмого декабря по шестнадцатое января поезда идут по субботнему графику",
+     "seconds": 10.04,
+     "shots": "4 ИИ-кадра",
+     "voice": "Edge, 9 с"
+    },
+    "ts": 1798527677.778293,
+    "video_url": "https://uyzo.github.io/agent-factory/img/e692e21bc94be4b7.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798527473,
+    "why": "транспорт по Ташкенту или стране"
+   },
    "image_prompt": "A calm early-evening scene in Tashkent during New Year's Eve: a close-up of a modern metro platform with a clean train arriving, its doors open, warm golden light from the station ceiling, a few relaxed passengers in contemporary casual winter clothes in soft focus in the background. Winter season, cool blue dusk tones outside, photorealistic editorial style, subtle festive touch with a small string of warm lights. No text, no letters, no logos, no recognizable real people, main subject placed in the upper two thirds of the frame.",
    "link": "https://daryo.uz/ru/2026/12/29/v-novogodnyuyu-noch-tashkentskoe-metro-budet-rabotat-do-1-00/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAoxrM1AEAAGhXB7u79vh_9hU3l5ywSIAAgIlaxsFRJhJoUWkAd7i7IMBAAMCAAN5AAM9BA",
+   "published": 1798527473.0308654,
    "reel": {
     "hook": "Метро в новогоднюю ночь работает до 01:00",
     "shots": [
@@ -1708,7 +1730,7 @@
    },
    "ru_text": "31 декабря ташкентское метро работает с 05:00 до 01:00. С 28 декабря по 16 января поезда ходят по субботнему графику. Салат успеете доесть?",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🚇 Yangi yil kechasi metro soat 01:00 gacha ishlaydi</b>\n31 dekabrda Toshkent metrosi 05:00 dan 01:00 gacha qatnaydi. 28 dekabrdan 16 yanvargacha poyezdlar shanba jadvali bo'yicha yuradi. Taksi kutgandan metro tezroq-ku!\n\n🇷🇺 <b>🚇 В новогоднюю ночь метро ходит до 01:00</b>\n31 декабря ташкентское метро работает с 05:00 до 01:00. С 28 декабря по 16 января поезда ходят по субботнему графику. Салат успеете доесть?\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/29/v-novogodnyuyu-noch-tashkentskoe-metro-budet-rabotat-do-1-00/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🚇 В новогоднюю ночь метро ходит до 01:00",
    "topic": "transport"
@@ -2289,6 +2311,7 @@
    "image_prompt": "A three-legged tabby cat with a clean, fluffy coat sits on a cozy wooden bench in a bright Tashkent apartment hallway, looking up with a calm expression toward a small decorated New Year's tree glowing in the warm light of the room behind it. Winter daylight from a window falls softly across the floor; the cat is in the lower-middle of the frame so the upper two-thirds leave space for the tree and window light. Photorealistic, warm, cozy mood, no text, no letters, no logos, no people's faces.",
    "link": "https://www.gazeta.uz/ru/2026/12/29/first-new-year-at-home/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAotrM1ADWNk6JQQQHgdtB-NwzcOedAACASVrGwVEmEkbAAE6CucSrfkBAAMCAAN5AAM9BA",
+   "publish_at": 1798530173.0308688,
    "reel": {
     "hook": "Трёхлапый кот встретит Новый год дома",
     "shots": [
@@ -2301,7 +2324,7 @@
    },
    "ru_text": "Кот без передней лапы Сёма после приюта обрёл семью. Под ёлку ему положат куриную печень. На трёх лапах он и на крышу залезет, и подарок найдёт.",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🐱 Uch oyoqli Syoma birinchi Yangi yilni uyda kutadi</b>\nOldingi oyog'i yo'q mushuk Syoma yanvarda boshpanadan uyga tushdi. Yangi yil sovg'asi — tovuq jigari. Uch oyoqda ham sovg'a ovlashga ulgurarmikin?\n\n🇷🇺 <b>🐱 Трёхлапый Сёма встретит первый Новый год дома</b>\nКот без передней лапы Сёма после приюта обрёл семью. Под ёлку ему положат куриную печень. На трёх лапах он и на крышу залезет, и подарок найдёт.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/29/first-new-year-at-home/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🐱 Трёхлапый Сёма встретит первый Новый год дома",
    "topic": "people"
@@ -4784,26 +4807,6 @@
  ],
  "events": [
   {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 0",
-   "ts": 1798274972
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798274972
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🔥 В праздники за теплом в домах следят 105 бригад",
-   "ts": 1798274972
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🗑 В Ташкенте вывоз мусора подорожает до 11 200 сумов",
-   "ts": 1798274973
-  },
-  {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 14",
    "ts": 1798279316
@@ -6282,6 +6285,26 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚇 В новогоднюю ночь метро ходит до 01:00",
    "ts": 1798524932
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚇 В новогоднюю ночь метро ходит до 01:00",
+   "ts": 1798527473
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: 🚇 В новогоднюю ночь метро ходит до 01:00",
+   "ts": 1798527473
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 🚇 В новогоднюю ночь метро ходит до 01:00",
+   "ts": 1798527678
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 12:42: 🐱 Трёхлапый Сёма встретит первый Новый год дома",
+   "ts": 1798527679
   }
  ],
  "goals": {
@@ -6661,7 +6684,7 @@
    "still": 0
   },
   "media": 66,
-  "posts": 64,
+  "posts": 65,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -9254,6 +9277,15 @@
    "title": "📸 Фотоловушки показали дикую природу Узбекистана",
    "topic": "curious",
    "ts": 1798524654.1620657
+  },
+  {
+   "id": "4bf0fe6fa124",
+   "msg_id": 178,
+   "rubric": null,
+   "score": 8,
+   "title": "🚇 В новогоднюю ночь метро ходит до 01:00",
+   "topic": "transport",
+   "ts": 1798527473.0308688
   }
  ],
  "posts_stats": {
