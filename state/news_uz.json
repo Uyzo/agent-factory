@@ -854,7 +854,7 @@
    "views": 90
   },
   "2026-12-30": {
-   "expired": 4,
+   "expired": 5,
    "members": 82,
    "views": 1
   }
@@ -3532,7 +3532,7 @@
    },
    "ru_text": "Перед Новым годом в Кашкадарье 8 сиротам и ребятам без попечения родителей вручили ключи от жилья. Студентка Одина теперь с двушкой: вот это подарок под ёлку!",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🔑 8 nafar yetim yigit-qiz yangi uy egasi bo'ldi</b>\nQashqadaryoda 8 nafar yetim va ota-onasiz qolgan yoshlarga yangi yil arafasida uy kalitlari topshirildi. Talaba Odina endi o'z ikki xonali kvartirasida: yangi yil sovg'asi zo'r chiqdi-da!\n\n🇷🇺 <b>🔑 8 сирот в Кашкадарье получили ключи от новых домов</b>\nПеред Новым годом в Кашкадарье 8 сиротам и ребятам без попечения родителей вручили ключи от жилья. Студентка Одина теперь с двушкой: вот это подарок под ёлку!\n\n🔗 <a href=\"https://uza.uz/ru/posts/odina-odilzhonova-u-menya-est-svoy-dom_965659\">UzA</a>\n📲 @uz_life_today",
    "title": "🔑 8 сирот в Кашкадарье получили ключи от новых домов",
    "topic": "people"
@@ -5052,11 +5052,6 @@
  ],
  "events": [
   {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ❄️ В «Миллий бог» 10 дней зимнего веселья",
-   "ts": 1798341413
-  },
-  {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 2",
    "ts": 1798345884
@@ -6550,6 +6545,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798579877
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798584358
   }
  ],
  "goals": {
