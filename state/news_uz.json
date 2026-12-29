@@ -817,12 +817,13 @@
    "views": 60
   },
   "2026-12-29": {
+   "community_tips": 1,
    "drafts": 1,
    "expired": 6,
-   "ig_posts": 1,
+   "ig_posts": 2,
    "ig_tests": 1,
    "members": 82,
-   "published": 1,
+   "published": 2,
    "views": 3
   }
  },
@@ -3919,18 +3920,40 @@
    "topic": "money"
   },
   "eb8c1ad0070c": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 636,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 641,
+   "channel_msg_id": 174,
    "cover": [
     "RASSROCHKA — 12 OYGACHA",
     "РАССРОЧКА — МАКСИМУМ 12 МЕС."
    ],
    "created": 1798509790.4129453,
    "id": "eb8c1ad0070c",
+   "ig": {
+    "id": "18102492521247482",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhhLKKjA6bk/",
+    "made": {
+     "cuts": 5,
+     "music": "свой фоновый бит",
+     "said": "С первого января рассрочку ограничат двенадцать месяцами. Досрочно погасить долг можно будет без штрафов и комиссий",
+     "seconds": 9.41,
+     "shots": "4 ИИ-кадра",
+     "voice": "Edge, 8 с"
+    },
+    "ts": 1798517022.9439414,
+    "video_url": "https://uyzo.github.io/agent-factory/img/8db4c426aa5f8409.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798516852,
+    "why": "рубрика «Что изменится»"
+   },
    "image_prompt": "A young Uzbek woman in modern everyday clothes sits at a kitchen table in a Tashkent apartment, calmly reviewing a paper bill and a phone with a finished payment, warm daylight from the window. The main subject is in the upper two-thirds of the frame, with a soft blurred city view outside in late winter. No text, letters, logos, or identifiable real people.",
    "link": "https://nuz.uz/2026/12/28/posobiya-na-detej-novye-pravila-rassrochki-i-ipotechnye-lgoty-chto-izmenitsya-s-1-yanvarya-v-uzbekistane/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAnxrMxTedS5m0NP2d1iqFXlBdQo1qQACYCRrGwVEmEkD0IuU5Ls7dwEAAwIAA3kAAz0E",
    "publish_at": 1798516134.3455493,
+   "published": 1798516851.3696682,
    "reel": {
     "hook": "Рассрочка не дольше 12 месяцев с 1 января",
     "shots": [
@@ -3944,7 +3967,7 @@
    "ru_text": "С 1 января 2027 года рассрочку можно будет взять максимум на 12 месяцев. Долг разрешат гасить раньше срока без штрафов и комиссий. Следить за рынком будет Центробанк.",
    "rubric": "Что изменится",
    "score": 9,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>📅 1-yanvardan rassrochka 12 oy bilan cheklanadi</b>\n2027-yil 1-yanvardan rassrochka muddati ko'pi bilan 12 oy bo'ladi. Qarzni muddatidan oldin jarimasiz va komissiyasiz yopish mumkin. Nazorat Markaziy bankda.\n\n🇷🇺 <b>📅 С 1 января рассрочка — не больше 12 месяцев</b>\nС 1 января 2027 года рассрочку можно будет взять максимум на 12 месяцев. Долг разрешат гасить раньше срока без штрафов и комиссий. Следить за рынком будет Центробанк.\n\n🔗 <a href=\"https://nuz.uz/2026/12/28/posobiya-na-detej-novye-pravila-rassrochki-i-ipotechnye-lgoty-chto-izmenitsya-s-1-yanvarya-v-uzbekistane/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "📅 С 1 января рассрочка — не больше 12 месяцев",
    "topic": null
@@ -4766,21 +4789,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🏺 В Греции нашли деревянный инструмент возрастом 430 тыс. лет",
-   "ts": 1798263080
-  },
-  {
-   "agent": "growth",
-   "text": "напомнил о задачах: не отправлено 15, молчат 4",
-   "ts": 1798264873
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 16",
-   "ts": 1798266658
-  },
   {
    "agent": "scorer",
    "text": "оценил 16, отобрал с учётом микса тем: 1",
@@ -6265,6 +6273,21 @@
    "agent": "scorer",
    "text": "оценил 1, отобрал с учётом микса тем: 0",
    "ts": 1798513476
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 📅 С 1 января рассрочка — не больше 12 месяцев",
+   "ts": 1798516851
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: 📅 С 1 января рассрочка — не больше 12 месяцев",
+   "ts": 1798516852
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 📅 С 1 января рассрочка — не больше 12 месяцев",
+   "ts": 1798517023
   }
  ],
  "goals": {
@@ -6644,7 +6667,7 @@
    "still": 0
   },
   "media": 62,
-  "posts": 61,
+  "posts": 62,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -9198,6 +9221,15 @@
    "title": "🎻 Сегодня День виолончели: инструменту с 16 века",
    "topic": null,
    "ts": 1798513434.3455493
+  },
+  {
+   "id": "eb8c1ad0070c",
+   "msg_id": 174,
+   "rubric": "Что изменится",
+   "score": 9,
+   "title": "📅 С 1 января рассрочка — не больше 12 месяцев",
+   "topic": null,
+   "ts": 1798516851.3696713
   }
  ],
  "posts_stats": {
