@@ -819,7 +819,7 @@
   "2026-12-29": {
    "community_tips": 2,
    "drafts": 6,
-   "expired": 6,
+   "expired": 7,
    "ig_posts": 5,
    "ig_tests": 1,
    "members": 82,
@@ -4752,7 +4752,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAn1rMxTfHPx8MdEBgWhOuew8GTp_QQACYSRrGwVEmEkHacCnHDcZ1wEAAwIAA3kAAz0E",
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n🌡 Toshkentda hozir -4.1°C, kunduzi 6.9°C gacha, tunda -4.6°C gacha. ☁️ Bulutli, yog'in kutilmaydi. Maslahat: issiq kiyining!\n\nBugun o'zingizga mehr bering, yaxshi kun tilaymiz! 💛\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n🌡 Ташкент сейчас -4.1°C, днём до 6.9°C, ночью до -4.6°C. ☁️ Пасмурно, осадков не ожидается. Совет: одевайтесь тепло!\n\nПусть сегодня будет хороший день и тёплое настроение! 💛\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -4785,11 +4785,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 17:13: 📲 Заявление в полицию теперь можно отследить",
-   "ts": 1798284527
-  },
   {
    "agent": "publisher",
    "text": "поставил в очередь на 17:58: 🗑 В Ташкенте вывоз мусора подорожает до 11 200 сумов",
@@ -6284,6 +6279,11 @@
    "agent": "publisher",
    "text": "поставил в очередь на 14:15: 🦴 В Китае нашли кость денисовца возрастом 140 тысяч лет",
    "ts": 1798531381
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798531433
   }
  ],
  "goals": {
