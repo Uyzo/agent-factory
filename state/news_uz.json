@@ -854,7 +854,7 @@
    "views": 90
   },
   "2026-12-30": {
-   "expired": 2,
+   "expired": 4,
    "members": 82,
    "views": 1
   }
@@ -1611,7 +1611,7 @@
    },
    "ru_text": "Веб-сериал, который посмотрели более 70 млн раз, стал полнометражным фильмом. У героев сутки, чтобы найти пропавший ключ. Успеют ли друзья?",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🎬 «Maktab» 24-dekabrdan kinoteatrlarda</b>\n70 milliondan ortiq ko'rilgan veb-serial to'liq metrajli film bo'ldi. Sanjar bir sutkada yo'qolgan kalitni topishi kerak. Maktabdoshlar ulguradimi?\n\n🇷🇺 <b>🎬 «Maktab» в кино с 24 декабря</b>\nВеб-сериал, который посмотрели более 70 млн раз, стал полнометражным фильмом. У героев сутки, чтобы найти пропавший ключ. Успеют ли друзья?\n\n🔗 <a href=\"https://kun.uz/news/2026/12/29/maktab-kinoteatrlarga-chiqmoqda-70-mln-tomosha-yiggan-veb-serial-qahramonlari-endi-toliq-metrajli-filmda-66995\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🎬 «Maktab» в кино с 24 декабря",
    "topic": "culture"
@@ -2993,7 +2993,7 @@
    },
    "ru_text": "В Ташкенте стартовала реставрация дворца Романова. После неё здесь откроют филиал Музея искусств и покажут около 300 экспонатов. Дворцу пора в музей, не на подиум!",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏛 Romanovlar saroyi ta'mirlanmoqda: ichida muzey ochiladi</b>\nToshkentda Romanovlar saroyini tiklash boshlandi. Ishlar tugagach, bu yerda Davlat san'at muzeyi filiali ochiladi va 300 ga yaqin eksponat qo'yiladi.\n\n🇷🇺 <b>🏛 Дворец Романова реставрируют: внутри будет музей</b>\nВ Ташкенте стартовала реставрация дворца Романова. После неё здесь откроют филиал Музея искусств и покажут около 300 экспонатов. Дворцу пора в музей, не на подиум!\n\n🔗 <a href=\"https://podrobno.uz/cat/calche/v-tashkente-nachali-restavratsiyu-dvortsa-velikogo-knyazya-romanova-/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🏛 Дворец Романова реставрируют: внутри будет музей",
    "topic": "places"
@@ -4315,12 +4315,12 @@
      "voice": "Edge, 13 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6212,
+     "ig_reels_avg_watch_time": 6202,
      "likes": 0,
-     "reach": 119,
+     "reach": 120,
      "saved": 0,
      "shares": 0,
-     "views": 151
+     "views": 152
     },
     "ts": 1798023574.5524998,
     "video_url": "https://uyzo.github.io/agent-factory/img/82e2fa65b13a277d.mp4"
@@ -5051,11 +5051,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 1",
-   "ts": 1798341412
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: ❄️ В «Миллий бог» 10 дней зимнего веселья",
@@ -6550,6 +6545,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798578953
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798579877
   }
  ],
  "goals": {
@@ -6904,7 +6904,7 @@
   "nudge_day": "2026-12-29"
  },
  "ig": {
-  "checked": 1798575358.9349637,
+  "checked": 1798579858.0712094,
   "followers": 91,
   "history": {
    "2026-12-15": 81,
@@ -8313,10 +8313,14 @@
   [
    1798575358,
    82
+  ],
+  [
+   1798579857,
+   82
   ]
  ],
  "metrics": {
-  "last": 1798575357.2186255
+  "last": 1798579856.3507771
  },
  "posts": [
   {
@@ -15690,6 +15694,10 @@
   ],
   [
    1798575359,
+   2501
+  ],
+  [
+   1798579858,
    2501
   ]
  ],
