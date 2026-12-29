@@ -852,6 +852,10 @@
    "members": 82,
    "published": 12,
    "views": 90
+  },
+  "2026-12-30": {
+   "members": 82,
+   "views": 1
   }
  },
  "drafts": {
@@ -1754,12 +1758,12 @@
      "voice": "Edge, 9 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4059,
+     "ig_reels_avg_watch_time": 4142,
      "likes": 0,
-     "reach": 13,
+     "reach": 14,
      "saved": 0,
      "shares": 0,
-     "views": 20
+     "views": 23
     },
     "ts": 1798527677.778293,
     "video_url": "https://uyzo.github.io/agent-factory/img/e692e21bc94be4b7.mp4"
@@ -4472,12 +4476,12 @@
      "voice": "Edge, 8 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3984,
+     "ig_reels_avg_watch_time": 3949,
      "likes": 0,
-     "reach": 77,
+     "reach": 79,
      "saved": 0,
      "shares": 0,
-     "views": 95
+     "views": 96
     },
     "ts": 1798524841.548488,
     "video_url": "https://uyzo.github.io/agent-factory/img/ce6e5235cb6e2d79.mp4"
@@ -4843,9 +4847,9 @@
      "voice": "Edge, 8 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4784,
+     "ig_reels_avg_watch_time": 4572,
      "likes": 0,
-     "reach": 17,
+     "reach": 18,
      "saved": 0,
      "shares": 0,
      "views": 32
@@ -6900,7 +6904,7 @@
   "nudge_day": "2026-12-29"
  },
  "ig": {
-  "checked": 1798566362.673971,
+  "checked": 1798570879.0741656,
   "followers": 91,
   "history": {
    "2026-12-15": 81,
@@ -6917,7 +6921,8 @@
    "2026-12-26": 89,
    "2026-12-27": 90,
    "2026-12-28": 89,
-   "2026-12-29": 91
+   "2026-12-29": 91,
+   "2026-12-30": 91
   },
   "live_test": {
    "live": 0,
@@ -8300,10 +8305,14 @@
   [
    1798566361,
    82
+  ],
+  [
+   1798570878,
+   82
   ]
  ],
  "metrics": {
-  "last": 1798566360.7407598
+  "last": 1798570877.3158152
  },
  "posts": [
   {
@@ -10139,7 +10148,7 @@
   "185": {
    "date": "2026-12-29T13:45:56",
    "text": "🇺🇿 ✈️ Aeroportlar 17 mln yo'lovchiga yetdi 2026-yilda O'zbekiston aeroportlari 17 mln yo'l",
-   "views": 4
+   "views": 5
   },
   "20": {
    "date": "2026-12-13T18:24:43",
@@ -15670,6 +15679,10 @@
   [
    1798566362,
    2500
+  ],
+  [
+   1798570879,
+   2501
   ]
  ],
  "views_last": {
@@ -15763,7 +15776,7 @@
   "182": 9,
   "183": 7,
   "184": 6,
-  "185": 4,
+  "185": 5,
   "20": 8,
   "21": 8,
   "22": 8,
