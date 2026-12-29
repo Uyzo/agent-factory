@@ -627,8 +627,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 587,
-   "usd": 3.3424
+   "calls": 588,
+   "usd": 3.342899
   }
  },
  "daily": {
@@ -4629,6 +4629,24 @@
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n🧳 <a href=\"https://t.me/uz_life_today/164\">Toshkent aeroportida tashlab ketilgan chamadonlar uchun gruzchi ishdan bo'shatildi</a>\n⚡️ <a href=\"https://t.me/uz_life_today/169\">Yangi Garri Potter eski Garri Potterni uchratdi</a>\n⚓️ <a href=\"https://t.me/uz_life_today/170\">Arximedning \"temir qo'li\" kemalarni ag'dardi</a>\n♟ <a href=\"https://t.me/uz_life_today/168\">O'zbekistonlik qiz 360 ochko fora bilan yulduzni yutdi</a>\n🪪 <a href=\"https://t.me/uz_life_today/171\">Pensionerlarga karta Face ID tekshiruvidan keyin beriladi</a>\n\n<i>Qaysi yangilik ko'proq hayron qildi — chamadonlarmi yoki 360 ochko foramı?</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n🧳 <a href=\"https://t.me/uz_life_today/164\">В аэропорту Ташкента уволили грузчика за брошенные чемоданы</a>\n⚡️ <a href=\"https://t.me/uz_life_today/169\">Новый Гарри Поттер встретил старого Гарри Поттера</a>\n⚓️ <a href=\"https://t.me/uz_life_today/170\">«Железная рука» Архимеда переворачивала корабли</a>\n♟ <a href=\"https://t.me/uz_life_today/168\">Узбекистанка обыграла звезду с форой в 360 очков</a>\n🪪 <a href=\"https://t.me/uz_life_today/171\">Пенсионерам карту выдадут после проверки по Face ID</a>\n\n<i>Что удивило больше — чемоданы или фора в 360 очков?</i>\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
+  "Вечер-2026-12-29": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 674,
+   "admin_photo_msg": 673,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1798556464.9320064,
+   "id": "Вечер-2026-12-29",
+   "image_prompt": "Evening Tashkent cityscape at dusk, warm golden and blue lights, Soviet-era and modern buildings, a glowing metro entrance sign, subtle New Year decorations with string lights, calm festive mood, cinematic wide angle, no text, no letters, no logos",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAqFrM8sxh1VjmulmA4IitAbNDPEh-AACNidrGyddmEkbG1pPrx2jFAEAAwIAA3kAAz0E",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "<b>🇺🇿 🌙 Kun yangiliklari</b>\n\n🚇 <a href=\"https://t.me/uz_life_today/178\">Yangi yil kechasida metro soat 01:00 gacha ishlaydi</a>\n💡 <a href=\"https://t.me/uz_life_today/180\">Toshkentda 28 ta mahallada elektr o‘chishi mumkin</a>\n📵 <a href=\"https://t.me/uz_life_today/182\">Hamkorbank ilovasi 2 kun ishlamayapti</a>\n📸 <a href=\"https://t.me/uz_life_today/177\">Fotoka‘mera‘lar O‘zbekiston yovvoyi tabiatini ko‘rsatdi</a>\n🐱 <a href=\"https://t.me/uz_life_today/179\">Uch oyoqli Syoma birinchi Yangi yilni uyda kutadi</a>\n\nQaysi yangilik ko‘proq esingizda qoldi: metro yoki uch oyoqli Syoma?\n\n<b>🇷🇺 🌙 Главное за день</b>\n\n🚇 <a href=\"https://t.me/uz_life_today/178\">В новогоднюю ночь метро ходит до 01:00</a>\n💡 <a href=\"https://t.me/uz_life_today/180\">В Ташкенте свет могут отключить в 28 махаллях</a>\n📵 <a href=\"https://t.me/uz_life_today/182\">Приложение Hamkorbank не работает 2 дня</a>\n📸 <a href=\"https://t.me/uz_life_today/177\">Фотоловушки показали дикую природу Узбекистана</a>\n🐱 <a href=\"https://t.me/uz_life_today/179\">Трёхлапый Сёма встретит первый Новый год дома</a>\n\nЧто удивило больше: метро до ночи или трёхлапый Сёма, который уже готов к празднику?\n\n📲 @uz_life_today",
+   "title": "🌙 Главное за день"
+  },
   "Выходные-2026-12-24": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 491,
@@ -4932,16 +4950,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🚗 Права в 2027 году выдавать не перестанут",
-   "ts": 1798303850
-  },
-  {
-   "agent": "publisher",
-   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🚗 Права в 2027 году выдавать не перестанут",
-   "ts": 1798303850
-  },
   {
    "agent": "publisher",
    "text": "поставил в очередь на 22:35: 🎬 Marvel закроет мультивселенную к 2028 году",
@@ -6431,6 +6439,16 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798554659
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1798556465
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1798556466
   }
  ],
  "goals": {
@@ -14168,7 +14186,7 @@
   }
  },
  "specials": {
-  "evening": "2026-12-28",
+  "evening": "2026-12-29",
   "holiday": "2026-12-29",
   "morning": "2026-12-29",
   "recipe": "2026-12-29",
