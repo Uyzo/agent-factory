@@ -854,7 +854,7 @@
    "views": 90
   },
   "2026-12-30": {
-   "expired": 1,
+   "expired": 2,
    "members": 82,
    "views": 1
   }
@@ -4734,7 +4734,6 @@
   "Вечер-2026-12-29": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 674,
-   "admin_photo_msg": 673,
    "cover": [
     "Главное за день"
    ],
@@ -4745,7 +4744,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAqFrM8sxh1VjmulmA4IitAbNDPEh-AACNidrGyddmEkbG1pPrx2jFAEAAwIAA3kAAz0E",
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "<b>🇺🇿 🌙 Kun yangiliklari</b>\n\n🚇 <a href=\"https://t.me/uz_life_today/178\">Yangi yil kechasida metro soat 01:00 gacha ishlaydi</a>\n💡 <a href=\"https://t.me/uz_life_today/180\">Toshkentda 28 ta mahallada elektr o‘chishi mumkin</a>\n📵 <a href=\"https://t.me/uz_life_today/182\">Hamkorbank ilovasi 2 kun ishlamayapti</a>\n📸 <a href=\"https://t.me/uz_life_today/177\">Fotoka‘mera‘lar O‘zbekiston yovvoyi tabiatini ko‘rsatdi</a>\n🐱 <a href=\"https://t.me/uz_life_today/179\">Uch oyoqli Syoma birinchi Yangi yilni uyda kutadi</a>\n\nQaysi yangilik ko‘proq esingizda qoldi: metro yoki uch oyoqli Syoma?\n\n<b>🇷🇺 🌙 Главное за день</b>\n\n🚇 <a href=\"https://t.me/uz_life_today/178\">В новогоднюю ночь метро ходит до 01:00</a>\n💡 <a href=\"https://t.me/uz_life_today/180\">В Ташкенте свет могут отключить в 28 махаллях</a>\n📵 <a href=\"https://t.me/uz_life_today/182\">Приложение Hamkorbank не работает 2 дня</a>\n📸 <a href=\"https://t.me/uz_life_today/177\">Фотоловушки показали дикую природу Узбекистана</a>\n🐱 <a href=\"https://t.me/uz_life_today/179\">Трёхлапый Сёма встретит первый Новый год дома</a>\n\nЧто удивило больше: метро до ночи или трёхлапый Сёма, который уже готов к празднику?\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
@@ -5052,11 +5051,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "написал постов: 1, пропустил пустых: 0",
-   "ts": 1798341412
-  },
   {
    "agent": "artist",
    "text": "нарисовал иллюстраций: 1",
@@ -6551,6 +6545,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798575378
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798578953
   }
  ],
  "goals": {
