@@ -854,6 +854,7 @@
    "views": 90
   },
   "2026-12-30": {
+   "expired": 1,
    "members": 82,
    "views": 1
   }
@@ -1496,7 +1497,7 @@
    },
    "ru_text": "Минкультуры ведёт переговоры с инвесторами о передаче обоих зданий частному сектору. Сроков пока нет. Научится ли цирк жить на свои деньги?",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🎪 Toshkent sirki va «Xalqlar do'stligi» egasini kutmoqda</b>\nMadaniyat vazirligi ikkala obyektni xususiy sektorga berish bo'yicha investorlar bilan gaplashmoqda. Muddatlar noma'lum. Sirk o'z hisobidan yashashni o'rganarmikan?\n\n🇷🇺 <b>🎪 Ташкентский цирк и «Дружба народов» ищут хозяина</b>\nМинкультуры ведёт переговоры с инвесторами о передаче обоих зданий частному сектору. Сроков пока нет. Научится ли цирк жить на свои деньги?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/29/circus/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🎪 Ташкентский цирк и «Дружба народов» ищут хозяина",
    "topic": "culture"
@@ -4097,12 +4098,12 @@
      "voice": "Edge, 8 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3929,
+     "ig_reels_avg_watch_time": 3878,
      "likes": 1,
-     "reach": 31,
+     "reach": 32,
      "saved": 0,
      "shares": 0,
-     "views": 40
+     "views": 42
     },
     "ts": 1798517266.881475,
     "video_url": "https://uyzo.github.io/agent-factory/img/70fd7d42f7ddd6eb.mp4"
@@ -4788,12 +4789,12 @@
      "voice": "Edge, 6 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6468,
-     "likes": 0,
-     "reach": 10,
+     "ig_reels_avg_watch_time": 6208,
+     "likes": 1,
+     "reach": 11,
      "saved": 0,
      "shares": 0,
-     "views": 17
+     "views": 18
     },
     "ts": 1798437868.3012602,
     "video_url": "https://uyzo.github.io/agent-factory/img/06aaaadb944a3c04.mp4"
@@ -5051,11 +5052,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "рубрика «Новое место»: ❄️ В «Миллий бог» 10 дней зимнего веселья",
-   "ts": 1798341412
-  },
   {
    "agent": "writer",
    "text": "написал постов: 1, пропустил пустых: 0",
@@ -6550,6 +6546,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798567278
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798575378
   }
  ],
  "goals": {
@@ -6904,7 +6905,7 @@
   "nudge_day": "2026-12-29"
  },
  "ig": {
-  "checked": 1798570879.0741656,
+  "checked": 1798575358.9349637,
   "followers": 91,
   "history": {
    "2026-12-15": 81,
@@ -8309,10 +8310,14 @@
   [
    1798570878,
    82
+  ],
+  [
+   1798575358,
+   82
   ]
  ],
  "metrics": {
-  "last": 1798570877.3158152
+  "last": 1798575357.2186255
  },
  "posts": [
   {
@@ -15682,6 +15687,10 @@
   ],
   [
    1798570879,
+   2501
+  ],
+  [
+   1798575359,
    2501
   ]
  ],
