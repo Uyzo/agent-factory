@@ -1812,6 +1812,7 @@
    "image_prompt": "A young Uzbek man in modern casual clothes stands in a bright, empty new apartment living room in Tashkent region, holding a set of shiny silver keys in the foreground, close-up in the upper two-thirds of the frame. Soft winter daylight comes through a large window showing a snowy residential street outside, warm and hopeful mood, realistic photography style. No text, no letters, no logos, no recognizable real people, no floating objects.",
    "link": "https://uza.uz/ru/posts/molodezh-vstretit-novyy-god-v-novyx-domax_965972",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAsFrNNaaPy8amfr94GtXJSOJI7uj4QAC8yRrGyddoElVMUPJ0tqUsgEAAwIAA3kAAz0E",
+   "publish_at": 1798625757.9080775,
    "reel": {
     "hook": "40 молодых людей получили ключи от квартир",
     "shots": [
@@ -1824,7 +1825,7 @@
    },
    "ru_text": "В области 40 молодым людям из числа нуждающихся в соцзащите вручили ключи от новых квартир. На жильё в этом году выделили 20,1 млрд сумов. Подарок так подарок!",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🏠 40 nafar yosh yangi yilni yangi uyda kutib oladi</b>\nViloyatda 40 nafar yetim va ijtimoiy himoyaga muhtoj yoshga yangi kvartira kalitlari topshirildi. Bu yil uy-joyga 20,1 milliard so‘m ajratilgan. Yaxshi sovg‘a-a?\n\n🇷🇺 <b>🏠 40 молодых людей встретят Новый год в новых домах</b>\nВ области 40 молодым людям из числа нуждающихся в соцзащите вручили ключи от новых квартир. На жильё в этом году выделили 20,1 млрд сумов. Подарок так подарок!\n\n🔗 <a href=\"https://uza.uz/ru/posts/molodezh-vstretit-novyy-god-v-novyx-domax_965972\">UzA</a>\n📲 @uz_life_today",
    "title": "🏠 40 молодых людей встретят Новый год в новых домах",
    "topic": "people"
@@ -3974,6 +3975,7 @@
    "image_prompt": "A calm close-up of a hospital corridor in Tashkent with a soft-focus modern clinic interior, a patient's hand resting on a clean white bench beside a window showing a bright winter morning light over the city. Composition keeps the main subject in the upper two-thirds of the frame, with empty space below; natural daylight, muted blue and white tones, contemporary casual clothing, no text, no logos, no identifiable people.",
    "link": "https://nuz.uz/2026/12/30/kto-smozhet-poluchit-besplatnuyu-vysokotehnologichnuyu-medpomoshh-s-1-yanvarya-v-uzbekistane/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAsBrNNaZWSMbnyVnZCfS6Gu9rwVdrAAC8iRrGyddoEkiWXYXiOHYxAEAAwIAA3kAAz0E",
+   "publish_at": 1798628457.9080775,
    "reel": {
     "hook": "Бесплатная медпомощь: новые правила с 2027",
     "shots": [
@@ -3986,7 +3988,7 @@
    },
    "ru_text": "С 1 января 2027 года бесплатная высокотехнологичная медпомощь в Узбекистане положена тем, кто подходит по налоговым или социальным критериям. Для части граждан налоговое условие не нужно.",
    "score": 9,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🏥 2027-yil 1-yanvardan yangi tartib: bepul yuqori texnologik davolash</b>\n1-yanvardan O'zbekistonda yuqori texnologik tibbiy yordam bepul bo'lishi uchun soliq yoki ijtimoiy mezonlarga mos kelish kerak. Ayrim toifalarga soliq sharti qo'llanmaydi.\n\n🇷🇺 <b>🏥 С 1 января 2027 новые правила бесплатной медпомощи</b>\nС 1 января 2027 года бесплатная высокотехнологичная медпомощь в Узбекистане положена тем, кто подходит по налоговым или социальным критериям. Для части граждан налоговое условие не нужно.\n\n🔗 <a href=\"https://nuz.uz/2026/12/30/kto-smozhet-poluchit-besplatnuyu-vysokotehnologichnuyu-medpomoshh-s-1-yanvarya-v-uzbekistane/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🏥 С 1 января 2027 новые правила бесплатной медпомощи",
    "topic": "health"
@@ -5204,16 +5206,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🍲 Оливье с говядиной",
-   "ts": 1798434069
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🏥 В Фергане, Бухаре и Ургуте откроют новые большие больницы",
-   "ts": 1798434956
-  },
   {
    "agent": "publisher",
    "text": "в Instagram не беру: обычная новость: оценка 7 < 8, возьму при доборе, если не хватит — 🏥 В Фергане, Бухаре и Ургуте откроют новые большие больницы",
@@ -6703,6 +6695,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏠 40 молодых людей встретят Новый год в новых домах",
    "ts": 1798624922
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 15:15: 🏠 40 молодых людей встретят Новый год в новых домах",
+   "ts": 1798625036
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 16:00: 🏥 С 1 января 2027 новые правила бесплатной медпомощи",
+   "ts": 1798625036
   }
  ],
  "goals": {
