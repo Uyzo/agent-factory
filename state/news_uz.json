@@ -638,9 +638,9 @@
    "travel": 14
   },
   "week": {
-   "culture": 5,
+   "culture": 6,
    "curious": 10,
-   "energy": 5,
+   "energy": 4,
    "health": 2,
    "holidays": 1,
    "law": 3,
@@ -860,7 +860,7 @@
    "expired": 8,
    "ig_posts": 6,
    "members": 82,
-   "published": 11,
+   "published": 12,
    "views": 28
   }
  },
@@ -1675,25 +1675,6 @@
    "title": "🎬 «Maktab» в кино с 24 декабря",
    "topic": "culture"
   },
-  "3cc12db4051e": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 458,
-   "cover": [
-    "YETTI PICHOQDAN OMON QOLDI",
-    "ВЫЖИЛ ПОСЛЕ 7 РАНЕНИЙ"
-   ],
-   "created": 1798035414.4915752,
-   "id": "3cc12db4051e",
-   "image_prompt": "Close-up of a yellow taxi parked on a dark Andijan street at night, with a lone driver's silhouette seen through the window and a glowing hospital sign in the distance. Moody, calm composition with the car in the upper two thirds of the frame, warm streetlight against cold blue shadows, late summer evening. No text, no logos, no recognizable people.",
-   "link": "https://kun.uz/ru/news/2026/12/23/vyzhil-posle-semi-nozhevykh-raneniy-istoriya-voditelya-yandex-taksi-iz-andizhana-66136",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAcprK9fXnGWStxVqLhmH2hiYAAH7XkUAAogkaxvCr2BJT7ksxQqm3bMBAAMCAAN5AAM9BA",
-   "ru_text": "26-летнего водителя Yandex в Андижане ударил ножом подросток-пассажир и угнал машину. Врачи спасли таксиста, а суд дал нападавшему 10 лет.",
-   "score": 7,
-   "status": "expired",
-   "text": "🇺🇿 <b>🚕 Yetti pichoq jarohatidan so‘ng tirik qoldi</b>\nAndijonlik 26 yoshli Yandex taksi haydovchisiga yo‘lovchi bo‘lib o‘tirgan o‘smir pichoq urib, mashinasini olib qochgan. Sud hujumchiga 10 yil qamoq berdi.\n\n🇷🇺 <b>🚕 Таксист из Андижана выжил после 7 ударов ножом</b>\n26-летнего водителя Yandex в Андижане ударил ножом подросток-пассажир и угнал машину. Врачи спасли таксиста, а суд дал нападавшему 10 лет.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/23/vyzhil-posle-semi-nozhevykh-raneniy-istoriya-voditelya-yandex-taksi-iz-andizhana-66136\">Kun.uz</a>\n📲 @uz_life_today",
-   "title": "🚕 Таксист из Андижана выжил после 7 ударов ножом",
-   "topic": "people"
-  },
   "41a73d16f4ad": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 518,
@@ -1737,18 +1718,25 @@
    "topic": "places"
   },
   "442b2e9e5e9e": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 709,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 716,
+   "channel_msg_id": 197,
    "cover": [
     "8 PREMYERA VA MARAFON",
     "8 ПРЕМЬЕР И МАРАФОН"
    ],
    "created": 1798629455.814212,
    "id": "442b2e9e5e9e",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798641056,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "A cheerful early-morning New Year scene in Tashkent, Uzbekistan: a group of diverse young runners in modern sportswear and sneakers jogging along a wide tree-lined park avenue on a bright cold January morning, one runner in front in sharp focus, frosty trees and soft winter sunlight. Wide composition with the main runners in the upper two-thirds of the frame, leaving the lower third calm and uncluttered. No text, no letters, no logos, no recognizable real people or politicians.",
    "link": "https://www.afisha.uz/ru/gorod/2026/12/30/december31-january3",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAsVrNOhQDOUlozAodPIpXvVSdKPAnAACMiprGyddqEnY7S8KOc6tuwEAAwIAA3kAAz0E",
    "publish_at": 1798640401.0393527,
+   "published": 1798641055.7614992,
    "reel": {
     "hook": "Марафон в Ташкенте утром 1 января",
     "shots": [
@@ -1761,7 +1749,7 @@
    },
    "ru_text": "С 31 декабря по 3 января в Ташкенте идут концерты в парках, выставки, детские шоу, а 1 января утром — марафон. Кто побежит после оливье?",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🎬 Toshkentda 8 ta premyera va 1-yanvar marafoni</b>\n31-dekabrdan 3-yanvargacha Toshkentda bog'larda konsertlar, ko'rgazmalar, bolalar shoulari bor, 1-yanvar ertalab esa marafon. Olivyedan keyin yugurasizmi?\n\n🇷🇺 <b>🎬 8 кинопремьер и марафон 1 января в Ташкенте</b>\nС 31 декабря по 3 января в Ташкенте идут концерты в парках, выставки, детские шоу, а 1 января утром — марафон. Кто побежит после оливье?\n\n🔗 <a href=\"https://www.afisha.uz/ru/gorod/2026/12/30/december31-january3\">Afisha.uz</a>\n📲 @uz_life_today",
    "title": "🎬 8 кинопремьер и марафон 1 января в Ташкенте",
    "topic": "culture"
@@ -2334,25 +2322,6 @@
    "text": "🇺🇿 <b>🇫🇷 Fransiya telekanali Samarqand va oshni dunyoga ko'rsatdi</b>\nFrance-2 O'zbekiston haqida reportaj efirga berdi: Registon, ipak va qog'oz ustalari, osh. Turistlar oqimi 10 yilda 4 barobar oshib, yiliga 10 mln dan oshdi.\n\n🇷🇺 <b>🇫🇷 Французы показали Самарканд и плов на весь экран</b>\nКанал France-2 снял репортаж об Узбекистане: Регистан, шёлк, самаркандская бумага и плов. Турпоток за 10 лет вырос в 4 раза и превысил 10 млн в год.\n\n🔗 <a href=\"https://uza.uz/ru/posts/francuzskiy-telekanal-predstavil-reportazh-o-turisticheskom-potenciale-uzbekistana_964356\">UzA</a>\n📲 @uz_life_today",
    "title": "🇫🇷 Французы показали Самарканд и плов на весь экран",
    "topic": "travel"
-  },
-  "753905674b33": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 457,
-   "cover": [
-    "IS GAZIDAN 7 KISHI VAFOT ETDI",
-    "7 ЧЕЛОВЕК ПОГИБЛИ ОТ УГАРНОГО ГАЗА"
-   ],
-   "created": 1798035413.3039749,
-   "id": "753905674b33",
-   "image_prompt": "A close-up of a cold, unlit small homemade metal heating stove standing in the corner of a modest Uzbek house room, with a faint pale haze near it and a single white candle beside it as a symbol of mourning. Quiet, somber mood, winter morning light coming through a frosted window, muted blue-gray tones. Main object in the upper two thirds of the frame, empty space at the bottom, no text, no letters, no logos, no people.",
-   "link": "https://kun.uz/news/2026/12/23/buxoroda-bir-oilaning-4-azosi-navoiyda-esa-bir-oilaning-3-azosi-is-gazidan-vafot-etdi-66159",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAclrK9fWDFmi0af-_-5e2CXfhtJCsQAChyRrG8KvYEkJ0MgO4BAziAEAAwIAA3kAAz0E",
-   "ru_text": "В Гиждуванском районе Бухарской области погибли 4 члена одной семьи, а в Кармане в Навои — мать и две дочери. В Гиждуване в доме нашли самодельную систему отопления.",
-   "score": 8,
-   "status": "expired",
-   "text": "🇺🇿 <b>⚡️ Is gazidan 7 kishi vafot etdi</b>\nBuxoroning Gʻijduvon tumanida bir oilaning 4 nafar aʼzosi, Navoiyning Karmana tumanida esa ona va ikki qizi is gazidan zaharlanib vafot etdi. Gʻijduvonda uyda qoʻlbola isitish tizimi topilgan.\n\n🇷🇺 <b>⚡️ 7 человек погибли от угарного газа</b>\nВ Гиждуванском районе Бухарской области погибли 4 члена одной семьи, а в Кармане в Навои — мать и две дочери. В Гиждуване в доме нашли самодельную систему отопления.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/23/buxoroda-bir-oilaning-4-azosi-navoiyda-esa-bir-oilaning-3-azosi-is-gazidan-vafot-etdi-66159\">Kun.uz (uz)</a>\n📲 @uz_life_today",
-   "title": "⚡️ 7 человек погибли от угарного газа",
-   "topic": "incidents"
   },
   "766bffae90dc": {
    "admin_chat": "-1005642528094:106",
@@ -5322,16 +5291,6 @@
  "events": [
   {
    "agent": "growth",
-   "text": "@Fargona_trk: ✉️ Написали — ждём ответа",
-   "ts": 1798445331
-  },
-  {
-   "agent": "growth",
-   "text": "@Fargonaliklar_fargona_bozor: 🚫 Не подходит",
-   "ts": 1798445332
-  },
-  {
-   "agent": "growth",
    "text": "@ZnakoUz: 🚫 Не подходит",
    "ts": 1798445333
   },
@@ -6819,6 +6778,16 @@
    "agent": "publisher",
    "text": "поставил в очередь на 07:00: 🚦 В Ташкенте заработал второй светофор с ИИ",
    "ts": 1798638243
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🎬 8 кинопремьер и марафон 1 января в Ташкенте",
+   "ts": 1798641056
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🎬 8 кинопремьер и марафон 1 января в Ташкенте",
+   "ts": 1798641056
   }
  ],
  "goals": {
@@ -10049,6 +10018,15 @@
    "title": "😷 В новогоднюю ночь воздух в Ташкенте будет вредным",
    "topic": "health",
    "ts": 1798637701.0393527
+  },
+  {
+   "id": "442b2e9e5e9e",
+   "msg_id": 197,
+   "rubric": null,
+   "score": 8,
+   "title": "🎬 8 кинопремьер и марафон 1 января в Ташкенте",
+   "topic": "culture",
+   "ts": 1798641055.7615018
   }
  ],
  "posts_stats": {
@@ -13291,7 +13269,6 @@
   "0638519ee171": 1798548399.6664398,
   "067a0a618413": 1798520993.2187843,
   "069a65fa9203": 1798039000.1575494,
-  "06ac0f412444": 1798035396.4822145,
   "06ae0e32b6f1": 1798452975.928002,
   "06b369f28e05": 1798605088.8045785,
   "06db97178b69": 1798345885.8179097,
@@ -13300,7 +13277,6 @@
   "070fb2a0b94f": 1798624900.2467813,
   "0713f3e7641f": 1798388194.3389184,
   "073f1eaeeb81": 1798202822.9512894,
-  "074282b94ac6": 1798035396.4822145,
   "07589173bdb0": 1798271244.239816,
   "07687c0c6146": 1798191090.452849,
   "0777b7f9a81e": 1798608710.0981116,
@@ -13309,7 +13285,6 @@
   "079f070ab6c5": 1798456614.6965885,
   "07a7290936fb": 1798468295.9727194,
   "07c7f254e8cc": 1798605088.8045785,
-  "07cab2df2155": 1798035396.4822145,
   "07ded4c73b18": 1798183866.8400156,
   "0869d264da10": 1798461095.186416,
   "089a8cc8dbfc": 1798435908.6548424,
@@ -13333,7 +13308,6 @@
   "0cefcbfc557c": 1798456614.6965885,
   "0d1fe107b58c": 1798380123.263464,
   "0d7abd757ff7": 1798199196.51679,
-  "0dd2af69533c": 1798035396.4822145,
   "0ddc1af1a759": 1798102881.7614405,
   "0df6adc4848c": 1798086665.97918,
   "0e39da8288b8": 1798566415.9492958,
@@ -13396,7 +13370,6 @@
   "17a3eb3a8ad5": 1798435908.6548424,
   "17c3c5b77628": 1798110975.4512472,
   "17ca8c382804": 1798191090.452849,
-  "17d4bce8b510": 1798035396.4822145,
   "180ba5483d4a": 1798191090.452849,
   "18bb7e408f0d": 1798532198.3001869,
   "19096684c043": 1798194706.2817953,
@@ -13444,7 +13417,6 @@
   "2052c1e9676a": 1798540323.7196639,
   "2057de4b0d0b": 1798119977.7126567,
   "209693cc012a": 1798271244.239816,
-  "20983f9ddc40": 1798035396.4822145,
   "20a0171cb28b": 1798616797.181966,
   "20ba0dbf6c69": 1798608710.0981116,
   "20d7af5b656f": 1798637752.0528145,
@@ -13585,7 +13557,6 @@
   "35db5d261e61": 1798194706.2817953,
   "365edbb30805": 1798086665.97918,
   "367164012c3f": 1798456614.6965885,
-  "369200463527": 1798035396.4822145,
   "36e103f12c95": 1798207309.7301204,
   "371a73e78c3e": 1798612516.4657052,
   "371c81628d4f": 1798431399.482518,
@@ -13595,7 +13566,6 @@
   "37b0b4e24ee9": 1798435908.6548424,
   "37b5073bebc4": 1798456614.6965885,
   "37c935f849dc": 1798119977.7126567,
-  "37d6f2c24f31": 1798035396.4822145,
   "37e3a2be026a": 1798637752.0528145,
   "37e57918b0bf": 1798179548.8502004,
   "380c3400088a": 1798093886.3528256,
@@ -13626,8 +13596,6 @@
   "3c4f1377524b": 1798371116.5509562,
   "3c5888de0c8c": 1798194706.2817953,
   "3c8355be219c": 1798183866.8400156,
-  "3cc12db4051e": 1798035396.4822145,
-  "3cd3eda15a38": 1798035396.4822145,
   "3cdf65a47d02": 1798524899.8808978,
   "3d186ae4fd4b": 1798461095.186416,
   "3d68df9fc9ee": 1798444002.2745833,
@@ -13658,7 +13626,6 @@
   "41f7d7d1ce8c": 1798093886.3528256,
   "42643801e6e0": 1798194706.2817953,
   "428f6e78ed9d": 1798612516.4657052,
-  "429759057c5f": 1798035396.4822145,
   "42b058409056": 1798468295.9727194,
   "42c6199c82ff": 1798098557.7034214,
   "430b0e3fb834": 1798616797.181966,
@@ -13677,7 +13644,6 @@
   "44a8aa817ec4": 1798187479.6324592,
   "44ac9a15a51b": 1798612516.4657052,
   "44cd61c8db9f": 1798535806.5080824,
-  "44dec3e9afb7": 1798035396.4822145,
   "44e597e4b0d8": 1798119977.7126567,
   "44fa96b40f18": 1798047826.746372,
   "4500d12517bd": 1798637752.0528145,
@@ -13789,7 +13755,6 @@
   "546d4aa979b8": 1798187479.6324592,
   "54ae4ef59501": 1798456614.6965885,
   "54d1d0a54d96": 1798187479.6324592,
-  "54e19908178c": 1798035396.4822145,
   "54e270f3652a": 1798115474.6447146,
   "54ef25ece657": 1798620633.2778206,
   "54fcaf9e27a9": 1798202822.9512894,
@@ -13911,7 +13876,6 @@
   "663c2e8a3764": 1798171291.515581,
   "665f51fb6570": 1798464697.6553266,
   "667fdccb13ca": 1798444002.2745833,
-  "66a99b3f1dd6": 1798035396.4822145,
   "67053604b9f8": 1798090263.4541132,
   "6744545e30aa": 1798624900.2467813,
   "675109540f8d": 1798444002.2745833,
@@ -13945,7 +13909,6 @@
   "6b9709587169": 1798164066.828549,
   "6bb1129fc7f7": 1798524899.8808978,
   "6c0c2b9304ad": 1798211766.6487837,
-  "6c15c1256d33": 1798035396.4822145,
   "6c63eb4b1e92": 1798271244.239816,
   "6c6cce69f696": 1798524899.8808978,
   "6cb787a3002f": 1798183866.8400156,
@@ -13985,7 +13948,6 @@
   "721b790e7311": 1798090263.4541132,
   "728cbb8f3acc": 1798086665.97918,
   "72a4bbf0a036": 1798294569.0881357,
-  "7314523452d1": 1798035396.4822145,
   "7319c7e820db": 1798194706.2817953,
   "73246a7d85f3": 1798266666.0709856,
   "7370cb84bb50": 1798211766.6487837,
@@ -14001,7 +13963,6 @@
   "74fd850be446": 1798211766.6487837,
   "7510ed133949": 1798552924.6303034,
   "753836738f0f": 1798110975.4512472,
-  "753905674b33": 1798035396.4822145,
   "755e3dd15097": 1798110975.4512472,
   "756b4df83534": 1798175762.5939298,
   "7640e8f17378": 1798302676.6875782,
@@ -14071,7 +14032,6 @@
   "7e07e28c2e5d": 1798119977.7126567,
   "7e98899f9d6b": 1798191090.452849,
   "7ee3cd4bb9fc": 1798102881.7614405,
-  "7f025c2f75b3": 1798035396.4822145,
   "7f6b49b8436c": 1798448489.6676283,
   "7fa1f514d7cb": 1798218995.6615007,
   "7faf970f522f": 1798362991.7190757,
@@ -14101,7 +14061,6 @@
   "84e2e5c42d2b": 1798624900.2467813,
   "84e969f514e9": 1798286488.5098538,
   "84f72d1a3a14": 1798468295.9727194,
-  "852cb4d3cf96": 1798035396.4822145,
   "8539f4c1316f": 1798215358.888819,
   "859e2e99b82c": 1798110975.4512472,
   "85a7a67af131": 1798383692.8563852,
@@ -14344,7 +14303,6 @@
   "acf1049e8d6a": 1798199196.51679,
   "ad337c8aa419": 1798544790.7466404,
   "ad47c4c5cffd": 1798444002.2745833,
-  "ad687fa14ecc": 1798035396.4822145,
   "ad7646e516ed": 1798286488.5098538,
   "ad8125b25fa0": 1798544790.7466404,
   "adb4304e5619": 1798086665.97918,
@@ -14469,7 +14427,6 @@
   "c1cb82d1320e": 1798561907.8537617,
   "c1fdf2c149c9": 1798608710.0981116,
   "c282792bb521": 1798279323.1919892,
-  "c28d08af9113": 1798035396.4822145,
   "c29082defb17": 1798303704.0305626,
   "c2e47889cc11": 1798211766.6487837,
   "c2ede0549208": 1798093886.3528256,
@@ -14479,7 +14436,6 @@
   "c355ac56e317": 1798119977.7126567,
   "c37f0b33cfb9": 1798098557.7034214,
   "c3a0c3025146": 1798620633.2778206,
-  "c3c7509210de": 1798035396.4822145,
   "c3e86a65b402": 1798128114.4030848,
   "c49cdbf163f8": 1798183866.8400156,
   "c4a633b04d66": 1798119977.7126567,
@@ -14540,7 +14496,6 @@
   "ce3fba7c94db": 1798624900.2467813,
   "ce40c2cafdc8": 1798552924.6303034,
   "ce481750be5b": 1798608710.0981116,
-  "ce59dfa34f24": 1798035396.4822145,
   "ce70bc975c5f": 1798383692.8563852,
   "ce87aee11b61": 1798605088.8045785,
   "ceabfc69582e": 1798298351.5864818,
@@ -14552,7 +14507,6 @@
   "cfde38daadeb": 1798612516.4657052,
   "cfe05635c24f": 1798629412.7695389,
   "d0375a263400": 1798271244.239816,
-  "d03b9c51c476": 1798035396.4822145,
   "d04a0dc33a76": 1798517278.3878546,
   "d055defcad41": 1798524899.8808978,
   "d06e236f3352": 1798119977.7126567,
@@ -14776,7 +14730,6 @@
   "f56daa9b9868": 1798452975.928002,
   "f5bb18c81ea4": 1798098557.7034214,
   "f5c37d39db31": 1798461095.186416,
-  "f5f79565c16b": 1798035396.4822145,
   "f604173826e3": 1798187479.6324592,
   "f619e2fbb8fb": 1798093886.3528256,
   "f626c1bdab6e": 1798119977.7126567,
