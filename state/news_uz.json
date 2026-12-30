@@ -857,9 +857,9 @@
    "community_tips": 2,
    "drafts": 9,
    "expired": 6,
-   "ig_posts": 5,
+   "ig_posts": 6,
    "members": 82,
-   "published": 7,
+   "published": 8,
    "views": 20
   }
  },
@@ -1072,18 +1072,40 @@
    "topic": "curious"
   },
   "20a0171cb28b": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 698,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 703,
+   "channel_msg_id": 193,
    "cover": [
     "4 KUN YAKSHANBA JADVALI",
     "4 ДНЯ ПО ВОСКРЕСНОМУ ГРАФИКУ"
    ],
    "created": 1798616830.1498766,
    "id": "20a0171cb28b",
+   "ig": {
+    "id": "18146607355626707",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhkVzQHBSOX/",
+    "made": {
+     "cuts": 5,
+     "music": "свой фоновый бит",
+     "said": "С тридцать первого декабря по третье января транспорт ходит по воскресному расписанию. Планируйте поездки заранее",
+     "seconds": 9.05,
+     "shots": "4 ИИ-кадра",
+     "voice": "Edge, 8 с"
+    },
+    "ts": 1798623267.7905421,
+    "video_url": "https://uyzo.github.io/agent-factory/img/6e3c2f58b19082d1.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798623058,
+    "why": "транспорт по Ташкенту или стране"
+   },
    "image_prompt": "A modern city bus parked at a winter bus stop in Tashkent, Uzbekistan, shown in close-up in the upper two-thirds of the frame, with its front windows lit warmly against the late-December dusk. A few people in everyday winter coats wait calmly under the stop shelter, with a faint New Year garland of lights visible on a nearby building and light snow on the pavement. Soft cool-blue and warm yellow lighting, eye-level composition, realistic style, no text, no letters, no logos, no readable signs, no identifiable real people.",
    "link": "https://kun.uz/news/2026/12/30/toshkentda-jamoat-transporti-4-kun-ketma-ket-yakshanba-jadvali-boyicha-qatnaydi-67082",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACArprNLb--5znF3hHKmAesvpUL-eOQAACzSNrGyddoEn7Au1yY_fC0gEAAwIAA3kAAz0E",
    "publish_at": 1798622878.530023,
+   "published": 1798623057.908075,
    "reel": {
     "hook": "Ташкент 4 дня: транспорт по воскресенью",
     "shots": [
@@ -1096,7 +1118,7 @@
    },
    "ru_text": "С 31 декабря по 3 января транспорт в столице ездит по воскресному расписанию. Планируйте поездки заранее: автобус в праздники не торопится.",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🚌 Toshkentda 4 kun transport yakshanba jadvalida</b>\n31-dekabrdan 3-yanvargacha poytaxtda jamoat transporti yakshanba jadvali bo'yicha qatnaydi. Yo'lga chiqishdan oldin rejani tuzib oling, avtobus bayramda ham shoshmaydi.\n\n🇷🇺 <b>🚌 В Ташкенте 4 дня транспорт ходит по-воскресному</b>\nС 31 декабря по 3 января транспорт в столице ездит по воскресному расписанию. Планируйте поездки заранее: автобус в праздники не торопится.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/30/toshkentda-jamoat-transporti-4-kun-ketma-ket-yakshanba-jadvali-boyicha-qatnaydi-67082\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚌 В Ташкенте 4 дня транспорт ходит по-воскресному",
    "topic": "transport"
@@ -5128,16 +5150,6 @@
  ],
  "events": [
   {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 12",
-   "ts": 1798431393
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 12, отобрал с учётом микса тем: 1",
-   "ts": 1798431399
-  },
-  {
    "agent": "writer",
    "text": "написал постов: 1, пропустил пустых: 0",
    "ts": 1798431422
@@ -6626,6 +6638,16 @@
    "agent": "writer",
    "text": "написал постов: 0, пропустил пустых: 2",
    "ts": 1798620645
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚌 В Ташкенте 4 дня транспорт ходит по-воскресному",
+   "ts": 1798623058
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 🚌 В Ташкенте 4 дня транспорт ходит по-воскресному",
+   "ts": 1798623268
   }
  ],
  "goals": {
@@ -7006,7 +7028,7 @@
    "still": 0
   },
   "media": 72,
-  "posts": 71,
+  "posts": 72,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -9801,6 +9823,15 @@
    "title": "🎬 Финал «Джуманджи» на узбекском с 31 декабря",
    "topic": "culture",
    "ts": 1798620398.8669481
+  },
+  {
+   "id": "20a0171cb28b",
+   "msg_id": 193,
+   "rubric": null,
+   "score": 8,
+   "title": "🚌 В Ташкенте 4 дня транспорт ходит по-воскресному",
+   "topic": "transport",
+   "ts": 1798623057.9080775
   }
  ],
  "posts_stats": {
