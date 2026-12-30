@@ -649,7 +649,7 @@
    "sport": 5,
    "tech": 4,
    "transport": 4,
-   "travel": 4
+   "travel": 5
   }
  },
  "costs": {
@@ -857,8 +857,9 @@
    "community_tips": 1,
    "drafts": 5,
    "expired": 5,
+   "ig_posts": 1,
    "members": 82,
-   "published": 2,
+   "published": 3,
    "views": 3
   }
  },
@@ -1332,17 +1333,39 @@
    "topic": "places"
   },
   "2ecda233a761": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 689,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 691,
+   "channel_msg_id": 188,
    "cover": [
     "21 TA YANGI TURISTIK KO'CHA",
     "21 НОВАЯ ТУРИСТИЧЕСКАЯ УЛИЦА"
    ],
    "created": 1798608740.1689947,
    "id": "2ecda233a761",
+   "ig": {
+    "id": "18122198678017820",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/Dhj7pVcT73D/",
+    "made": {
+     "cuts": 6,
+     "music": "свой фоновый бит",
+     "said": "В Ташке́нте откроют двадцать один туристическую улицу и посадят четырнадцать миллионов саженцев. Доля зелёных зон вырастет с тридцати до тридцати пяти процентов",
+     "seconds": 11.26,
+     "shots": "4 ИИ-кадра",
+     "voice": "Edge, 10 с"
+    },
+    "ts": 1798609552.2051537,
+    "video_url": "https://uyzo.github.io/agent-factory/img/698350e421420b4b.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798609379,
+    "why": "тема travel"
+   },
    "image_prompt": "Golden-hour summer street in Tashkent, Uzbekistan, a wide tree-lined pedestrian promenade with fresh young saplings and dappled shade, a smiling local family in casual modern clothes and a foreign tourist with a backpack walking side by side in the foreground, the main subject large and in the upper two thirds of the frame, soft warm natural light, clean modern city background with low-rise buildings, no text, no letters, no logos, no real identifiable people.",
    "link": "https://podrobno.uz/cat/podrobno/v-tashkente-planiruyut-otkryt-21-novuyu-turisticheskuyu-ulitsu-/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACArFrNJdtQtshF0CaM5TlkHClyjV4BQACfiNrGyddoElI09UIh7qMBQEAAwIAA3kAAz0E",
+   "published": 1798609378.5300207,
    "reel": {
     "hook": "21 туристическая улица и 380 км тени",
     "shots": [
@@ -1355,7 +1378,7 @@
    },
    "ru_text": "За три года столица ждёт 15 млн туристов, 8 млн из них из-за рубежа. Ещё проложат 380 км тенистых дорожек и посадят 14 млн саженцев. Тень гарантирована!",
    "score": 7,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🚶 Toshkentda 21 ta yangi turistik ko'cha ochiladi</b>\nYaqin uch yilda poytaxt 15 million turist kutmoqda, shundan 8 milliontasi chet eldan. Bundan tashqari 380 km soyali yo'lak qurilib, 14 million ko'chat ekiladi. Soya bor, endi sayrga!\n\n🇷🇺 <b>🚶 В Ташкенте откроют 21 туристическую улицу</b>\nЗа три года столица ждёт 15 млн туристов, 8 млн из них из-за рубежа. Ещё проложат 380 км тенистых дорожек и посадят 14 млн саженцев. Тень гарантирована!\n\n🔗 <a href=\"https://podrobno.uz/cat/podrobno/v-tashkente-planiruyut-otkryt-21-novuyu-turisticheskuyu-ulitsu-/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🚶 В Ташкенте откроют 21 туристическую улицу",
    "topic": "travel"
@@ -3376,6 +3399,7 @@
    "image_prompt": "Restored historic palace facade in Tashkent, Uzbekistan, shown in close-up at the upper two-thirds of the frame: elegant cream-colored stone building with tall arched windows and carved details, scaffolding partly visible at one corner signaling ongoing restoration. Soft late-afternoon spring sunlight, warm golden tones, clean sky, a few ordinary modern pedestrians in casual clothes passing by in the blurred background. No text, letters, logos, or recognizable real people.",
    "link": "https://nuz.uz/2026/12/30/v-tashkente-nachalas-restavracziya-dvorcza-velikogo-knyazya-romanova-v-zdanii-sozdadut-muzej/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACArJrNJdzKyLq7FMlYBZpJb1Kj5qF9QACgCNrGyddoElUHZH8gY1B8wEAAwIAA3kAAz0E",
+   "publish_at": 1798612078.530023,
    "reel": {
     "hook": "Дворец Романова в Ташкенте станет музеем",
     "shots": [
@@ -3388,7 +3412,7 @@
    },
    "ru_text": "В Ташкенте начали реставрировать дворец великого князя Николая Романова. Здесь откроют музей: вернут первоначальный облик залов и покажут картины и вещи из коллекции князя.",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🏛 Toshkentda Romanov saroyi muzeyga aylanadi</b>\nToshkentda knyaz Nikolay Romanov saroyini tiklash boshlandi. Ichida muzey ochiladi: saroyning avvalgi ko'rinishi qaytadi, knyaz kolleksiyasidagi san'at asarlari ham qo'yiladi.\n\n🇷🇺 <b>🏛 Дворец Романова в Ташкенте станет музеем</b>\nВ Ташкенте начали реставрировать дворец великого князя Николая Романова. Здесь откроют музей: вернут первоначальный облик залов и покажут картины и вещи из коллекции князя.\n\n🔗 <a href=\"https://nuz.uz/2026/12/30/v-tashkente-nachalas-restavracziya-dvorcza-velikogo-knyazya-romanova-v-zdanii-sozdadut-muzej/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🏛 Дворец Романова в Ташкенте станет музеем",
    "topic": "places"
@@ -4156,6 +4180,7 @@
    "image_prompt": "Close-up of a modern kitchen in an Uzbek apartment in Tashkent, a gas stove burner with a clean metal knob in sharp focus in the upper two-thirds of the frame, a light switch on the wall nearby and a window letting in soft daylight. Calm, realistic, documentary style, neutral warm tones, winter morning; no text, no letters, no logos, no people's faces.",
    "link": "https://kun.uz/news/2026/12/30/elektr-yoki-gaz-ochganda-qaerga-qongiroq-qilish-kerak-67037",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAq5rNIku7kwCwg3dkOcHQJE2B_lzIQACaCNrGyddoEkyyEAf7dyZ3QEAAwIAA3kAAz0E",
+   "publish_at": 1798617478.530023,
    "reel": {
     "hook": "Запах газа? Не включайте свет и звоните 104",
     "shots": [
@@ -4168,7 +4193,7 @@
    },
    "ru_text": "Почувствовали газ — не включайте и не выключайте свет, не зажигайте огонь. Выйдите в безопасное место и позвоните на 104. По оплате и поставкам газа — 1104.",
    "score": 9,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>⚡️ Gaz hidi kelsa — darhol 104 ga qo'ng'iroq qiling</b>\nGaz hidi sezilsa, yorug'likni yoqmang va o'chirmang, olovdan foydalanmang. Xavfsiz joyga chiqib, 104 ga qo'ng'iroq qiling. Gaz to'lovlari bo'yicha — 1104.\n\n🇷🇺 <b>⚡️ Запах газа? Срочно звоните 104</b>\nПочувствовали газ — не включайте и не выключайте свет, не зажигайте огонь. Выйдите в безопасное место и позвоните на 104. По оплате и поставкам газа — 1104.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/30/elektr-yoki-gaz-ochganda-qaerga-qongiroq-qilish-kerak-67037\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "⚡️ Запах газа? Срочно звоните 104",
    "topic": "energy"
@@ -4819,6 +4844,7 @@
    "image_prompt": "Close-up of a finished honey layer cake with sour cream frosting, covered in golden crumbs, one slice cut to show thin layers, on a wooden table in a cozy home kitchen, soft natural window light, no text, no letters",
    "link": "https://eda.rambler.ru/recepty/vypechka-deserty/medovik-so-smetannim-kremom-40529",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAq9rNJAku9LFn9fvFLQ2N_nz9AmGjgACbiNrGyddoEly1cFpnf_angEAAwIAA3kAAz0E",
+   "publish_at": 1798614778.530023,
    "reel": {
     "hook": "Медовик к новогоднему столу",
     "shots": [
@@ -4831,7 +4857,7 @@
    },
    "rubric": "Рецепт",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🍯 «Asalli tort» smetanali krem bilan</b>\nErtaga yangi yil dasturxoni, asalli tortga esa bir kecha turib qolgani yaxshi, shuning uchun bugun tayyorlaymiz.\n8 kishiga, 2 soat\n<b>Masalliqlar:</b> bug‘doy uni — 350 g; qamish shakari — 200 g; sariyog‘ — 100 g; tovuq tuxumi — 2 dona; asal — 1 osh qoshiq; smetana — 500 g; soda — 1 choy qoshiq; shakar — 150 g.\n1. Sariyog‘, shakar va asalni suv hammomida isiting, so‘ng soda, tuxum va un qo‘shib xamir qoring. Xamirni 30 daqiqa sovutgichga qo‘ying.\n2. Xamirni 9 bo‘lakka bo‘ling, yupqa yoying, vilka bilan teshing va 200 gradusda 5 daqiqa pishiring.\n3. Smetanani shakar bilan shakar eriguncha ko‘piring.\n4. Qatlamlarni krem bilan yig‘ing, ustini va yonlarini suring, qirqindilardan qilingan uvoq sepin.\n5. Tortni sovutgichda bir-ikki soat qoldiring.\n\n🇷🇺 <b>🍯 «Медовик» со сметанным кремом</b>\nЗавтра новогодний стол, а медовику как раз полезно постоять ночь, так что готовим сегодня.\nНа 8 порций, 2 ч\n<b>Продукты:</b> пшеничная мука — 350 г; тростниковый сахар — 200 г; сливочное масло — 100 г; куриное яйцо — 2 штуки; мёд — 1 столовая ложка; сметана — 500 г; сода — 1 чайная ложка; сахар — 150 г.\n1. Масло, сахар и мёд прогрейте на водяной бане, добавьте соду, яйца и муку, замесите тесто. Уберите его в холодильник на полчаса.\n2. Разделите тесто на 9 кусочков, тонко раскатайте, наколите вилкой и выпекайте коржи при 200 градусов по 5 минут.\n3. Сметану взбейте с сахаром, пока сахар не растворится.\n4. Соберите торт с кремом, обмажьте верх и бока, обсыпьте крошкой из обрезков.\n5. Уберите торт в холодильник на пару часов.\n\n🔗 <a href=\"https://eda.rambler.ru/recepty/vypechka-deserty/medovik-so-smetannim-kremom-40529\">Рецепт: Еда.ру</a>\n\n📲 @uz_life_today",
    "title": "🍲 Медовик со сметанным кремом"
   },
@@ -4998,31 +5024,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 4",
-   "ts": 1798383690
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 4, отобрал с учётом микса тем: 0",
-   "ts": 1798383693
-  },
-  {
-   "agent": "writer",
-   "text": "рубрика «Вечер» готова",
-   "ts": 1798383707
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🌙 Главное за день",
-   "ts": 1798383708
-  },
-  {
-   "agent": "analyst",
-   "text": "прислал итог дня",
-   "ts": 1798387261
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 4",
@@ -6497,6 +6498,31 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏛 Дворец Романова в Ташкенте станет музеем",
    "ts": 1798608755
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚶 В Ташкенте откроют 21 туристическую улицу",
+   "ts": 1798609379
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 🚶 В Ташкенте откроют 21 туристическую улицу",
+   "ts": 1798609552
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 11:27: 🏛 Дворец Романова в Ташкенте станет музеем",
+   "ts": 1798609554
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 12:12: 🍲 Медовик со сметанным кремом",
+   "ts": 1798609554
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 12:57: ⚡️ Запах газа? Срочно звоните 104",
+   "ts": 1798609555
   }
  ],
  "goals": {
@@ -6877,7 +6903,7 @@
    "still": 0
   },
   "media": 68,
-  "posts": 66,
+  "posts": 67,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -9615,6 +9641,15 @@
    "title": "💡 В Сурхандарье на праздники не будут отключать свет",
    "topic": null,
    "ts": 1798605071.080641
+  },
+  {
+   "id": "2ecda233a761",
+   "msg_id": 188,
+   "rubric": null,
+   "score": 7,
+   "title": "🚶 В Ташкенте откроют 21 туристическую улицу",
+   "topic": "travel",
+   "ts": 1798609378.530023
   }
  ],
  "posts_stats": {
