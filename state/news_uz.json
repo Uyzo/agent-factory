@@ -857,9 +857,9 @@
    "community_tips": 1,
    "drafts": 7,
    "expired": 5,
-   "ig_posts": 2,
+   "ig_posts": 3,
    "members": 82,
-   "published": 4,
+   "published": 5,
    "views": 7
   }
  },
@@ -4825,18 +4825,40 @@
    "title": "🍲 Селёдка под шубой"
   },
   "Рецепт-2026-12-30": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 688,
-   "admin_photo_msg": 687,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 697,
+   "admin_photo_msg": 696,
+   "channel_msg_id": 190,
    "cover": [
     "Медовик со сметанным кремом"
    ],
    "created": 1798606884.0773335,
    "id": "Рецепт-2026-12-30",
+   "ig": {
+    "id": "18424304011095124",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhkGXLrhU-P/",
+    "made": {
+     "cuts": 4,
+     "music": "свой фоновый бит",
+     "said": "Завтра новогодний стол, а медовику нужна ночь. Готовим его сегодня!",
+     "seconds": 7.01,
+     "shots": "4 ИИ-кадра",
+     "voice": "Edge, 6 с"
+    },
+    "ts": 1798615169.4764009,
+    "video_url": "https://uyzo.github.io/agent-factory/img/cc8c201179715fca.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798614969,
+    "why": "рубрика «Рецепт»"
+   },
    "image_prompt": "Close-up of a finished honey layer cake with sour cream frosting, covered in golden crumbs, one slice cut to show thin layers, on a wooden table in a cozy home kitchen, soft natural window light, no text, no letters",
    "link": "https://eda.rambler.ru/recepty/vypechka-deserty/medovik-so-smetannim-kremom-40529",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAq9rNJAku9LFn9fvFLQ2N_nz9AmGjgACbiNrGyddoEly1cFpnf_angEAAwIAA3kAAz0E",
    "publish_at": 1798614778.530023,
+   "published": 1798614968.7287555,
    "reel": {
     "hook": "Медовик к новогоднему столу",
     "shots": [
@@ -4849,7 +4871,7 @@
    },
    "rubric": "Рецепт",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🍯 «Asalli tort» smetanali krem bilan</b>\nErtaga yangi yil dasturxoni, asalli tortga esa bir kecha turib qolgani yaxshi, shuning uchun bugun tayyorlaymiz.\n8 kishiga, 2 soat\n<b>Masalliqlar:</b> bug‘doy uni — 350 g; qamish shakari — 200 g; sariyog‘ — 100 g; tovuq tuxumi — 2 dona; asal — 1 osh qoshiq; smetana — 500 g; soda — 1 choy qoshiq; shakar — 150 g.\n1. Sariyog‘, shakar va asalni suv hammomida isiting, so‘ng soda, tuxum va un qo‘shib xamir qoring. Xamirni 30 daqiqa sovutgichga qo‘ying.\n2. Xamirni 9 bo‘lakka bo‘ling, yupqa yoying, vilka bilan teshing va 200 gradusda 5 daqiqa pishiring.\n3. Smetanani shakar bilan shakar eriguncha ko‘piring.\n4. Qatlamlarni krem bilan yig‘ing, ustini va yonlarini suring, qirqindilardan qilingan uvoq sepin.\n5. Tortni sovutgichda bir-ikki soat qoldiring.\n\n🇷🇺 <b>🍯 «Медовик» со сметанным кремом</b>\nЗавтра новогодний стол, а медовику как раз полезно постоять ночь, так что готовим сегодня.\nНа 8 порций, 2 ч\n<b>Продукты:</b> пшеничная мука — 350 г; тростниковый сахар — 200 г; сливочное масло — 100 г; куриное яйцо — 2 штуки; мёд — 1 столовая ложка; сметана — 500 г; сода — 1 чайная ложка; сахар — 150 г.\n1. Масло, сахар и мёд прогрейте на водяной бане, добавьте соду, яйца и муку, замесите тесто. Уберите его в холодильник на полчаса.\n2. Разделите тесто на 9 кусочков, тонко раскатайте, наколите вилкой и выпекайте коржи при 200 градусов по 5 минут.\n3. Сметану взбейте с сахаром, пока сахар не растворится.\n4. Соберите торт с кремом, обмажьте верх и бока, обсыпьте крошкой из обрезков.\n5. Уберите торт в холодильник на пару часов.\n\n🔗 <a href=\"https://eda.rambler.ru/recepty/vypechka-deserty/medovik-so-smetannim-kremom-40529\">Рецепт: Еда.ру</a>\n\n📲 @uz_life_today",
    "title": "🍲 Медовик со сметанным кремом"
   },
@@ -5016,16 +5038,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 0",
-   "ts": 1798423305
-  },
-  {
-   "agent": "writer",
-   "text": "рубрика «Авиация»: 🧳 В аэропорту Ташкента уволили грузчика за брошенные чемоданы",
-   "ts": 1798423315
-  },
   {
    "agent": "writer",
    "text": "написал постов: 1, пропустил пустых: 0",
@@ -6515,6 +6527,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 💵 Доллар за неделю подорожал на 244 сума",
    "ts": 1798612543
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🍲 Медовик со сметанным кремом",
+   "ts": 1798614969
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 🍲 Медовик со сметанным кремом",
+   "ts": 1798615169
   }
  ],
  "goals": {
@@ -6895,7 +6917,7 @@
    "still": 0
   },
   "media": 69,
-  "posts": 68,
+  "posts": 69,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -9655,6 +9677,15 @@
    "title": "🏛 Дворец Романова в Ташкенте станет музеем",
    "topic": "places",
    "ts": 1798612288.398762
+  },
+  {
+   "id": "Рецепт-2026-12-30",
+   "msg_id": 190,
+   "rubric": "Рецепт",
+   "score": 8,
+   "title": "🍲 Медовик со сметанным кремом",
+   "topic": null,
+   "ts": 1798614968.7287588
   }
  ],
  "posts_stats": {
