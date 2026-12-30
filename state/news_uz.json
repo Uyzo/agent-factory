@@ -895,7 +895,7 @@
    "views": 53
   },
   "2026-12-31": {
-   "expired": 1,
+   "expired": 2,
    "members": 81
   }
  },
@@ -4960,7 +4960,6 @@
   "Вечер-2026-12-30": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 719,
-   "admin_photo_msg": 718,
    "cover": [
     "Главное за день"
    ],
@@ -4971,7 +4970,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAs5rNRy3tGu4kcN5XV3bEprTRnl1pAACKCtrGyddqEkKRt4Z-B3cxwEAAwIAA3kAAz0E",
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n✈️ <a href=\"https://t.me/uz_life_today/186\">Farg'ona — Sox reyslari 2027-yil 2-chorakda qaytariladi</a>\n💡 <a href=\"https://t.me/uz_life_today/187\">Surxondaryoda bayram kunlari elektr o'chirilmaydi</a>\n⚡️ <a href=\"https://t.me/uz_life_today/191\">Gaz hidimi keldimi? Darhol 104 ga qo'ng'iroq qiling</a>\n🚌 <a href=\"https://t.me/uz_life_today/193\">Toshkentda 4 kun transport yakshanba jadvali bo'yicha yuradi</a>\n😷 <a href=\"https://t.me/uz_life_today/196\">Yangi yil kechasida Toshkentda havo zararli bo'ladi</a>\n\nQaysi yangilik sizni ko'proq hayron qoldirdi? 🤔\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n✈️ <a href=\"https://t.me/uz_life_today/186\">Рейсы Фергана — Сох вернут во 2 квартале 2027</a>\n💡 <a href=\"https://t.me/uz_life_today/187\">В Сурхандарье на праздники свет отключать не будут</a>\n⚡️ <a href=\"https://t.me/uz_life_today/191\">Запах газа? Срочно звоните по номеру 104</a>\n🚌 <a href=\"https://t.me/uz_life_today/193\">В Ташкенте 4 дня транспорт ходит по-воскресному</a>\n😷 <a href=\"https://t.me/uz_life_today/196\">В новогоднюю ночь воздух в Ташкенте будет вредным</a>\n\nКакая новость удивила вас больше всего? 🤔\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
@@ -5357,11 +5356,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 24",
-   "ts": 1798456603
-  },
   {
    "agent": "scorer",
    "text": "оценил 24, отобрал с учётом микса тем: 4",
@@ -6856,6 +6850,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798664465
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798665358
   }
  ],
  "goals": {
