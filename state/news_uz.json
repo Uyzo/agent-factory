@@ -944,6 +944,7 @@
    "image_prompt": "A modern Tashkent street at dusk in early evening, a smiling young taxi driver in casual everyday clothes leaning against a white sedan at a gas station, a fuel pump in the foreground with a small receipt in his hand, city lights and apartment blocks softly blurred behind, warm natural lighting, photorealistic editorial style, no text, no logos, no recognizable real people, main subject in the upper two-thirds of the frame.",
    "link": "https://kun.uz/news/2026/12/30/taksichilar-benzin-va-propan-xaridida-tolangan-soliqni-qanday-qaytarib-oladi-66938",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAsprNQjbV_NQbN2azmwmEoDwSS8l7wAC0SprGyddqEkymIznLGhOcAEAAwIAA3kAAz0E",
+   "publish_at": 1798651201.0393527,
    "reel": {
     "hook": "Таксистам вернут до 707 тыс. сумов в месяц",
     "shots": [
@@ -956,7 +957,7 @@
    },
    "ru_text": "Официальным таксистам, курьерам и грузоперевозчикам возвращают НДС 12% с бензина и пропана. Чек нужно внести в приложение Soliq, акция действует до 1 мая 2027 года.",
    "score": 9,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>💸 Taksichilarga benzin uchun oyiga 707 ming so'mgacha qaytadi</b>\nRasmiy ishlaydigan taksichi, kuryer va yuk tashuvchilarga benzin va propandagi 12% QQS qaytariladi. Chekni Soliq ilovasiga kiritish kifoya, 1-maygacha amal qiladi.\n\n🇷🇺 <b>💸 Таксистам вернут до 707 тыс. сумов в месяц за бензин</b>\nОфициальным таксистам, курьерам и грузоперевозчикам возвращают НДС 12% с бензина и пропана. Чек нужно внести в приложение Soliq, акция действует до 1 мая 2027 года.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/30/taksichilar-benzin-va-propan-xaridida-tolangan-soliqni-qanday-qaytarib-oladi-66938\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "💸 Таксистам вернут до 707 тыс. сумов в месяц за бензин",
    "topic": "money"
@@ -1777,6 +1778,7 @@
    "image_prompt": "Wide-angle eye-level shot of a modern Tashkent intersection at dusk in early autumn, with a tall traffic light pole in sharp focus in the upper two thirds of the frame, its glowing signal showing green while a steady stream of cars with soft headlight trails flows through the crossing. Behind it, glass-fronted shopping mall facades and palm-lined boulevard, warm streetlight and cool blue twilight contrast, ordinary daily city life, people in casual modern clothes waiting on the sidewalk. No text, no letters, no logos, no identifiable real people.",
    "link": "https://podrobno.uz/cat/obchestvo/v-tashkente-zarabotal-vtoroy-svetofor-s-iskusstvennym-intellektom-video-/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAstrNQjb0GZ3hwP5umhER849kihgBwAC0iprGyddqEn0V97Z__ZbOgEAAwIAA3kAAz0E",
+   "publish_at": 1798682400.0393527,
    "reel": {
     "hook": "Светофор с ИИ: 85 тысяч машин в сутки",
     "shots": [
@@ -1789,7 +1791,7 @@
    },
    "ru_text": "На перекрёстке Янгишахар и Чинобод светофором рулит искусственный интеллект. Машин в сутки стало больше 85 тысяч вместо 77 тысяч. Светофор теперь думает за всех.",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🚦 Toshkentda ikkinchi aqlli svetofor ishga tushdi</b>\nYangishahar va Chinobod ko'chalari chorrahasida svetoforni sun'iy intellekt boshqaryapti. Sutkada 77 mingdan 85 mingdan ortiq mashina o'tmoqda. Svetofor ham ishlaydi, ham o'ylaydi!\n\n🇷🇺 <b>🚦 В Ташкенте заработал второй светофор с ИИ</b>\nНа перекрёстке Янгишахар и Чинобод светофором рулит искусственный интеллект. Машин в сутки стало больше 85 тысяч вместо 77 тысяч. Светофор теперь думает за всех.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-tashkente-zarabotal-vtoroy-svetofor-s-iskusstvennym-intellektom-video-/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🚦 В Ташкенте заработал второй светофор с ИИ",
    "topic": "tech"
@@ -5319,16 +5321,6 @@
  ],
  "events": [
   {
-   "agent": "publisher",
-   "text": "поставил в очередь на 15:20: 📺 Галине Мельниковой 90: вся сеть поздравляет",
-   "ts": 1798445154
-  },
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
-   "ts": 1798445155
-  },
-  {
    "agent": "growth",
    "text": "@Fargona_trk: ✉️ Написали — ждём ответа",
    "ts": 1798445331
@@ -6817,6 +6809,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🚦 В Ташкенте заработал второй светофор с ИИ",
    "ts": 1798637788
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 22:20: 💸 Таксистам вернут до 707 тыс. сумов в месяц за бензин",
+   "ts": 1798638242
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 07:00: 🚦 В Ташкенте заработал второй светофор с ИИ",
+   "ts": 1798638243
   }
  ],
  "goals": {
