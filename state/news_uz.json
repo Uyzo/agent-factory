@@ -887,12 +887,12 @@
    "expired": 8,
    "ig_posts": 6,
    "left": 1,
-   "members": 82,
+   "members": 81,
    "published": 16,
    "src_left": {
     "неизвестно (пришли до учёта)": 1
    },
-   "views": 50
+   "views": 53
   }
  },
  "drafts": {
@@ -1163,12 +1163,12 @@
      "voice": "Edge, 8 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6146,
+     "ig_reels_avg_watch_time": 6073,
      "likes": 1,
-     "reach": 22,
+     "reach": 23,
      "saved": 0,
      "shares": 0,
-     "views": 41
+     "views": 43
     },
     "ts": 1798623267.7905421,
     "video_url": "https://uyzo.github.io/agent-factory/img/6e3c2f58b19082d1.mp4"
@@ -1896,7 +1896,7 @@
      "reach": 16,
      "saved": 0,
      "shares": 0,
-     "views": 26
+     "views": 27
     },
     "ts": 1798527677.778293,
     "video_url": "https://uyzo.github.io/agent-factory/img/e692e21bc94be4b7.mp4"
@@ -2730,12 +2730,12 @@
      "voice": "Google, 10 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2604,
+     "ig_reels_avg_watch_time": 2642,
      "likes": 1,
-     "reach": 19,
+     "reach": 20,
      "saved": 0,
      "shares": 0,
-     "views": 26
+     "views": 28
     },
     "ts": 1798538630.244172,
     "video_url": "https://uyzo.github.io/agent-factory/img/96c5c376d27233ca.mp4"
@@ -6861,9 +6861,9 @@
   "need_per_day": 10.2,
   "new_per_day": 10,
   "posts_per_day": 3,
-  "subscribers_now": 82,
+  "subscribers_now": 81,
   "subscribers_target": 1000,
-  "views_per_post": 29
+  "views_per_post": 28
  },
  "growth": {
   "contacts": {
@@ -7206,7 +7206,7 @@
   "nudge_day": "2026-12-30"
  },
  "ig": {
-  "checked": 1798650956.0390193,
+  "checked": 1798654557.0302439,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -8690,10 +8690,14 @@
   [
    1798650954,
    82
+  ],
+  [
+   1798654555,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798650954.1830916
+  "last": 1798654555.144306
  },
  "posts": [
   {
@@ -10731,12 +10735,12 @@
   "194": {
    "date": "2026-12-30T10:31:02",
    "text": "🇺🇿 🏠 40 nafar yosh yangi yilni yangi uyda kutib oladi Viloyatda 40 nafar yetim va ijtimoiy",
-   "views": 5
+   "views": 6
   },
   "195": {
    "date": "2026-12-30T11:16:27",
    "text": "🇺🇿 🏥 2027-yil 1-yanvardan yangi tartib: bepul yuqori texnologik davolash 1-yanvardan O'zbe",
-   "views": 5
+   "views": 6
   },
   "196": {
    "date": "2026-12-30T13:35:00",
@@ -10751,7 +10755,7 @@
   "198": {
    "date": "2026-12-30T15:15:54",
    "text": "🇺🇿 😄 Bir daqiqa kulgi Oila chatida onam so'radi: «Yangi yilga mandarin kim olib keladi?» H",
-   "views": 5
+   "views": 6
   },
   "199": {
    "date": "2026-12-30T16:01:20",
@@ -10768,6 +10772,11 @@
    "date": "2026-12-30T16:46:07",
    "text": "🇺🇿 💸 Avtobusda pul to'lamasangiz — jarima 220 ming Transport vazirligi biletsiz yurish jar",
    "views": 5
+  },
+  "201": {
+   "date": "2026-12-30T17:31:11",
+   "text": "🇺🇿 💸 Taksichilarga benzin uchun oyiga 707 ming so'mgacha qaytadi Rasmiy ishlaydigan taksic",
+   "views": 2
   },
   "21": {
    "date": "2026-12-13T18:48:34",
@@ -16582,6 +16591,10 @@
   [
    1798650955,
    2598
+  ],
+  [
+   1798654556,
+   2603
   ]
  ],
  "views_last": {
@@ -16684,14 +16697,15 @@
   "191": 5,
   "192": 7,
   "193": 8,
-  "194": 5,
-  "195": 5,
+  "194": 6,
+  "195": 6,
   "196": 7,
   "197": 5,
-  "198": 5,
+  "198": 6,
   "199": 6,
   "20": 8,
   "200": 5,
+  "201": 2,
   "21": 8,
   "22": 8,
   "23": 9,
