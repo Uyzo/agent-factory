@@ -857,6 +857,7 @@
    "drafts": 2,
    "expired": 5,
    "members": 82,
+   "published": 1,
    "views": 2
   }
  },
@@ -1455,17 +1456,24 @@
    "topic": "culture"
   },
   "346acf4d1ad3": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 679,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 683,
+   "channel_msg_id": 186,
    "cover": [
     "SOXGA REYSLAR QAYTADI",
     "РЕЙСЫ В СОХ ВЕРНУТ"
    ],
    "created": 1798596147.471932,
    "id": "346acf4d1ad3",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798601460,
+    "why": "узкая региональная новость"
+   },
    "image_prompt": "A small twin-engine turboprop airplane parked on a short mountain airstrip with steep green-brown hills rising on both sides, in the Fergana valley of Uzbekistan, early spring morning light with soft clouds. The aircraft occupies the upper two-thirds of the frame in sharp focus, a modern-dressed ground technician in a jacket checking the wing, no text, no logos, no real politicians, no floating objects.",
    "link": "https://www.gazeta.uz/ru/2026/12/29/flights/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAqdrNGY0Y1fyt4I7GHC2rD2S-Cn_KAACMiNrGyddoElf4-aEOgUXwQEAAwIAA3kAAz0E",
+   "published": 1798601460.390665,
    "reel": {
     "hook": "Рейсы в Сох вернут в 2027 году",
     "shots": [
@@ -1479,7 +1487,7 @@
    "ru_text": "Полёты в Сох на Ан-2 остановили: самолёты выработали ресурс, а запчастей нет. Минтранс хочет вернуть рейсы на L-410 во втором квартале 2027 года.",
    "rubric": "Авиация",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>✈️ Fargʻona–Soxga parvozlar 2027-yilda qaytishi mumkin</b>\nFargʻona va Sox oʻrtasidagi reyslar An-2 samolyotlari eskirgani va ehtiyot qismlar yoʻqligi sabab toʻxtagan. Transport vazirligi L-410 bilan parvozni 2027-yil 2-choragida tiklashni rejalashtirmoqda.\n\n🇷🇺 <b>✈️ Рейсы Фергана — Сох вернут во 2 квартале 2027</b>\nПолёты в Сох на Ан-2 остановили: самолёты выработали ресурс, а запчастей нет. Минтранс хочет вернуть рейсы на L-410 во втором квартале 2027 года.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/29/flights/\">Gazeta.uz</a>\n✈️ Больше об авиации — @Tashkent_SkyNews\n📲 @uz_life_today",
    "title": "✈️ Рейсы Фергана — Сох вернут во 2 квартале 2027",
    "topic": null
@@ -5038,16 +5046,6 @@
  ],
  "events": [
   {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v4): ❄️ В «Миллий бог» 10 дней зимнего веселья",
-   "ts": 1798362104
-  },
-  {
-   "agent": "analyst",
-   "text": "➖ отписка · добавлены админом",
-   "ts": 1798362188
-  },
-  {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 13",
    "ts": 1798362986
@@ -6536,6 +6534,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 💡 В Сурхандарье на праздники не будут отключать свет",
    "ts": 1798600595
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ✈️ Рейсы Фергана — Сох вернут во 2 квартале 2027",
+   "ts": 1798601460
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: узкая региональная новость — ✈️ Рейсы Фергана — Сох вернут во 2 квартале 2027",
+   "ts": 1798601460
   }
  ],
  "goals": {
@@ -9628,6 +9636,15 @@
    "title": "✈️ Аэропорты обслужили 17 млн пассажиров",
    "topic": "travel",
    "ts": 1798551956.8997905
+  },
+  {
+   "id": "346acf4d1ad3",
+   "msg_id": 186,
+   "rubric": "Авиация",
+   "score": 8,
+   "title": "✈️ Рейсы Фергана — Сох вернут во 2 квартале 2027",
+   "topic": null,
+   "ts": 1798601460.3906684
   }
  ],
  "posts_stats": {
