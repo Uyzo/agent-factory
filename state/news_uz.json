@@ -893,6 +893,9 @@
     "неизвестно (пришли до учёта)": 1
    },
    "views": 53
+  },
+  "2026-12-31": {
+   "members": 81
   }
  },
  "drafts": {
@@ -1163,12 +1166,12 @@
      "voice": "Edge, 8 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6073,
+     "ig_reels_avg_watch_time": 5777,
      "likes": 1,
-     "reach": 23,
+     "reach": 24,
      "saved": 0,
      "shares": 0,
-     "views": 43
+     "views": 45
     },
     "ts": 1798623267.7905421,
     "video_url": "https://uyzo.github.io/agent-factory/img/6e3c2f58b19082d1.mp4"
@@ -1419,12 +1422,12 @@
      "voice": "Edge, 10 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4311,
+     "ig_reels_avg_watch_time": 4217,
      "likes": 0,
-     "reach": 23,
+     "reach": 24,
      "saved": 0,
      "shares": 0,
-     "views": 33
+     "views": 34
     },
     "ts": 1798609552.2051537,
     "video_url": "https://uyzo.github.io/agent-factory/img/698350e421420b4b.mp4"
@@ -1891,7 +1894,7 @@
      "voice": "Edge, 9 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4000,
+     "ig_reels_avg_watch_time": 3864,
      "likes": 0,
      "reach": 16,
      "saved": 0,
@@ -5155,12 +5158,12 @@
      "voice": "Edge, 6 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2134,
+     "ig_reels_avg_watch_time": 2059,
      "likes": 0,
-     "reach": 8,
+     "reach": 9,
      "saved": 0,
      "shares": 0,
-     "views": 13
+     "views": 15
     },
     "ts": 1798615169.4764009,
     "video_url": "https://uyzo.github.io/agent-factory/img/cc8c201179715fca.mp4"
@@ -7206,7 +7209,7 @@
   "nudge_day": "2026-12-30"
  },
  "ig": {
-  "checked": 1798654557.0302439,
+  "checked": 1798658165.0186572,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7224,7 +7227,8 @@
    "2026-12-27": 90,
    "2026-12-28": 89,
    "2026-12-29": 91,
-   "2026-12-30": 92
+   "2026-12-30": 92,
+   "2026-12-31": 92
   },
   "live_test": {
    "live": 0,
@@ -8694,10 +8698,14 @@
   [
    1798654555,
    81
+  ],
+  [
+   1798658164,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798654555.144306
+  "last": 1798658163.195433
  },
  "posts": [
   {
@@ -16594,6 +16602,10 @@
   ],
   [
    1798654556,
+   2603
+  ],
+  [
+   1798658165,
    2603
   ]
  ],
