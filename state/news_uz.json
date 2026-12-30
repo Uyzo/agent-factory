@@ -895,7 +895,7 @@
    "views": 53
   },
   "2026-12-31": {
-   "expired": 2,
+   "expired": 3,
    "members": 81
   }
  },
@@ -3263,7 +3263,7 @@
    },
    "ru_text": "С 1 января 2027 года вырастут ставки налога на имущество и землю. Для жилья от 0,38%, для больших домов в городах до 0,68%, для бизнес-недвижимости 1,5%.",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏠 1-yanvardan uy-joy solig'i oshadi</b>\n2027-yil 1-yanvardan mol-mulk va yer solig'i stavkalari oshadi. Uy-joy va kvartiralar uchun stavka 0,38 foizdan, kattalari uchun 0,68 foizgacha, tadbirkorlik uchun 1,5 foiz.\n\n🇷🇺 <b>🏠 С 1 января вырастет налог на жильё</b>\nС 1 января 2027 года вырастут ставки налога на имущество и землю. Для жилья от 0,38%, для больших домов в городах до 0,68%, для бизнес-недвижимости 1,5%.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/30/1-yanvardan-uy-joy-va-er-soligi-stavkalari-oshiriladi-67146\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🏠 С 1 января вырастет налог на жильё",
    "topic": "money"
@@ -5357,11 +5357,6 @@
  ],
  "events": [
   {
-   "agent": "scorer",
-   "text": "оценил 24, отобрал с учётом микса тем: 4",
-   "ts": 1798456615
-  },
-  {
    "agent": "writer",
    "text": "написал постов: 2, пропустил пустых: 0",
    "ts": 1798456638
@@ -6855,6 +6850,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798665358
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798668958
   }
  ],
  "goals": {
