@@ -895,6 +895,7 @@
    "views": 53
   },
   "2026-12-31": {
+   "expired": 1,
    "members": 81
   }
  },
@@ -2135,7 +2136,7 @@
    },
    "ru_text": "Узунбулок в Галляаральском районе в апреле стал туристической махаллей. Зимой гостевые дома закрыты, свет отключают, а газа в трубах нет. Статус есть, тепла нет.",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🔌 Sayyohlik mahallasida qishda yorug'lik ham, gaz ham yo'q</b>\nGallaorol tumanidagi Uzunbuloq aprelda sayyohlik mahallasi bo'ldi. Qishda mehmon uylari yopiq, gaz quvuri bor-u gazi yo'q, yorug'lik o'chib turadi. Status bor, issiq yo'q.\n\n🇷🇺 <b>🔌 Туристическая махалля зимой: ни света, ни газа</b>\nУзунбулок в Галляаральском районе в апреле стал туристической махаллей. Зимой гостевые дома закрыты, свет отключают, а газа в трубах нет. Статус есть, тепла нет.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/30/vsya-semya-yutitsya-v-odnoy-komnate-reportaj-iz-turisticheskoy-maxalli-kotoraya-pusteet-zimoy/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🔌 Туристическая махалля зимой: ни света, ни газа",
    "topic": "people"
@@ -5357,11 +5358,6 @@
  ],
  "events": [
   {
-   "agent": "analyst",
-   "text": "➖ отписка · неизвестно (пришли до учёта)",
-   "ts": 1798455532
-  },
-  {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 24",
    "ts": 1798456603
@@ -6855,6 +6851,11 @@
    "agent": "analyst",
    "text": "➖ отписка · неизвестно (пришли до учёта)",
    "ts": 1798653417
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798664465
   }
  ],
  "goals": {
