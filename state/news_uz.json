@@ -860,7 +860,7 @@
    "expired": 8,
    "ig_posts": 6,
    "members": 82,
-   "published": 12,
+   "published": 13,
    "views": 32
   }
  },
@@ -4953,22 +4953,29 @@
    "title": "🎉 Выходные в Ташкенте"
   },
   "Минутка юмора-2026-12-30": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 710,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 720,
+   "channel_msg_id": 198,
    "cover": [
     "Bir daqiqa kulgi",
     "Минутка юмора"
    ],
    "created": 1798632097.4237537,
    "id": "Минутка юмора-2026-12-30",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798643754,
+    "why": "рубрика «Минутка юмора»"
+   },
    "image_prompt": "A cheerful family in a cozy Tashkent apartment on a cloudy winter afternoon, a proud father holding a huge bag of mandarins while his wife looks surprised, a small New Year tree with twinkling lights in the background, realistic photo style.",
    "link": "#",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAsZrNPKif3jxV82qksZVV2AFS1FbwwACYCprGyddqElB5R1eCnnTNwEAAwIAA3kAAz0E",
    "publish_at": 1798643101.0393527,
+   "published": 1798643754.2884066,
    "ru_text": "Мама в семейном чате: «Кто купит мандарины на Новый год?» Все молчат. Папа: «Я купил». Мама: «Молодец!» Папа: «Двадцать килограммов. Теперь и махалля на Новый год придёт».",
    "rubric": "Минутка юмора",
    "score": 7,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>😄 Bir daqiqa kulgi</b>\nOila chatida onam so'radi: «Yangi yilga mandarin kim olib keladi?» Hamma jim. Otam: «Men oldim». Onam: «Barakalla!» Otam: «Yigirma kilo. Endi mahalla ham Yangi yilga keladi».\n\n🇷🇺 <b>😄 Минутка юмора</b>\nМама в семейном чате: «Кто купит мандарины на Новый год?» Все молчат. Папа: «Я купил». Мама: «Молодец!» Папа: «Двадцать килограммов. Теперь и махалля на Новый год придёт».\n\n📲 @uz_life_today",
    "title": "😄 Минутка юмора: Семейный чат и мандарины"
   },
@@ -5310,16 +5317,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "growth",
-   "text": "@edulanduz: ✉️ Написали — ждём ответа",
-   "ts": 1798445457
-  },
-  {
-   "agent": "growth",
-   "text": "ответил владельцу в чате",
-   "ts": 1798445515
-  },
   {
    "agent": "growth",
    "text": "@tashjobs: 🙅 Отказ / молчат",
@@ -6809,6 +6806,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🌙 Главное за день",
    "ts": 1798642872
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 😄 Минутка юмора: Семейный чат и мандарины",
+   "ts": 1798643754
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: рубрика «Минутка юмора» — 😄 Минутка юмора: Семейный чат и мандарины",
+   "ts": 1798643754
   }
  ],
  "goals": {
@@ -10052,6 +10059,15 @@
    "title": "🎬 8 кинопремьер и марафон 1 января в Ташкенте",
    "topic": "culture",
    "ts": 1798641055.7615018
+  },
+  {
+   "id": "Минутка юмора-2026-12-30",
+   "msg_id": 198,
+   "rubric": "Минутка юмора",
+   "score": 7,
+   "title": "😄 Минутка юмора: Семейный чат и мандарины",
+   "topic": null,
+   "ts": 1798643754.28841
   }
  ],
  "posts_stats": {
