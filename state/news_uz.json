@@ -1083,6 +1083,7 @@
    "image_prompt": "A modern city bus parked at a winter bus stop in Tashkent, Uzbekistan, shown in close-up in the upper two-thirds of the frame, with its front windows lit warmly against the late-December dusk. A few people in everyday winter coats wait calmly under the stop shelter, with a faint New Year garland of lights visible on a nearby building and light snow on the pavement. Soft cool-blue and warm yellow lighting, eye-level composition, realistic style, no text, no letters, no logos, no readable signs, no identifiable real people.",
    "link": "https://kun.uz/news/2026/12/30/toshkentda-jamoat-transporti-4-kun-ketma-ket-yakshanba-jadvali-boyicha-qatnaydi-67082",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACArprNLb--5znF3hHKmAesvpUL-eOQAACzSNrGyddoEn7Au1yY_fC0gEAAwIAA3kAAz0E",
+   "publish_at": 1798622878.530023,
    "reel": {
     "hook": "Ташкент 4 дня: транспорт по воскресенью",
     "shots": [
@@ -1095,7 +1096,7 @@
    },
    "ru_text": "С 31 декабря по 3 января транспорт в столице ездит по воскресному расписанию. Планируйте поездки заранее: автобус в праздники не торопится.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🚌 Toshkentda 4 kun transport yakshanba jadvalida</b>\n31-dekabrdan 3-yanvargacha poytaxtda jamoat transporti yakshanba jadvali bo'yicha qatnaydi. Yo'lga chiqishdan oldin rejani tuzib oling, avtobus bayramda ham shoshmaydi.\n\n🇷🇺 <b>🚌 В Ташкенте 4 дня транспорт ходит по-воскресному</b>\nС 31 декабря по 3 января транспорт в столице ездит по воскресному расписанию. Планируйте поездки заранее: автобус в праздники не торопится.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/30/toshkentda-jamoat-transporti-4-kun-ketma-ket-yakshanba-jadvali-boyicha-qatnaydi-67082\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🚌 В Ташкенте 4 дня транспорт ходит по-воскресному",
    "topic": "transport"
@@ -4046,6 +4047,7 @@
    "image_prompt": "A cozy Tashkent living room on a winter evening, a family of four in modern casual clothes gathered on a sofa in front of a large wall-mounted TV, the screen glowing with a jungle adventure scene of lush green vines and a distant waterfall, soft warm lamp light and a small New Year tree with simple lights in the corner. The main object, the glowing TV screen with the jungle, sits in the upper two thirds of the frame, with the family in soft focus below; cinematic, warm color palette, photorealistic, no text, no letters, no logos, no recognizable real people.",
    "link": "https://www.afisha.uz/ru/cinema/2026/12/30/jumanji",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACArtrNLcAAV5HEg7XLfGIFZJQy-b-96MAAs4jaxsnXaBJp-oHrJScmScBAAMCAAN5AAM9BA",
+   "publish_at": 1798620178.530023,
    "reel": {
     "hook": "Джуманджи на узбекском с 31 декабря",
     "shots": [
@@ -4058,7 +4060,7 @@
    },
    "ru_text": "«Джуманджи: Великий побег» выходит в прокат в последний день года на узбекском и русском. Форматы 2D и 3D, 14+. Встретим Новый год в джунглях?",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🎬 Jumanji finali 31-dekabrda o'zbek tilida</b>\n«Jumanji: Katta qochish» yil oxirgi kuni kinoteatrlarga chiqadi, o'zbek va rus tillarida. 2D, 3D va 14+. Yangi yilni jungllarda kutib olamizmi?\n\n🇷🇺 <b>🎬 Финал «Джуманджи» на узбекском с 31 декабря</b>\n«Джуманджи: Великий побег» выходит в прокат в последний день года на узбекском и русском. Форматы 2D и 3D, 14+. Встретим Новый год в джунглях?\n\n🔗 <a href=\"https://www.afisha.uz/ru/cinema/2026/12/30/jumanji\">Afisha.uz</a>\n📲 @uz_life_today",
    "title": "🎬 Финал «Джуманджи» на узбекском с 31 декабря",
    "topic": "culture"
@@ -5074,16 +5076,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🎬 Сегодня Международный день кино",
-   "ts": 1798426868
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 1",
-   "ts": 1798427418
-  },
   {
    "agent": "scorer",
    "text": "оценил 1, отобрал с учётом микса тем: 0",
@@ -6573,6 +6565,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🎬 Финал «Джуманджи» на узбекском с 31 декабря",
    "ts": 1798616833
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 13:42: 🎬 Финал «Джуманджи» на узбекском с 31 декабря",
+   "ts": 1798617238
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 14:27: 🚌 В Ташкенте 4 дня транспорт ходит по-воскресному",
+   "ts": 1798617239
   }
  ],
  "goals": {
