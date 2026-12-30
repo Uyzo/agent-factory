@@ -654,8 +654,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 598,
-   "usd": 3.37052
+   "calls": 601,
+   "usd": 3.38392
   }
  },
  "daily": {
@@ -854,9 +854,10 @@
    "views": 90
   },
   "2026-12-30": {
+   "drafts": 1,
    "expired": 5,
    "members": 82,
-   "views": 1
+   "views": 2
   }
  },
  "drafts": {
@@ -1502,6 +1503,36 @@
    "title": "🎪 Ташкентский цирк и «Дружба народов» ищут хозяина",
    "topic": "culture"
   },
+  "346acf4d1ad3": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 679,
+   "cover": [
+    "SOXGA REYSLAR QAYTADI",
+    "РЕЙСЫ В СОХ ВЕРНУТ"
+   ],
+   "created": 1798596147.471932,
+   "id": "346acf4d1ad3",
+   "image_prompt": "A small twin-engine turboprop airplane parked on a short mountain airstrip with steep green-brown hills rising on both sides, in the Fergana valley of Uzbekistan, early spring morning light with soft clouds. The aircraft occupies the upper two-thirds of the frame in sharp focus, a modern-dressed ground technician in a jacket checking the wing, no text, no logos, no real politicians, no floating objects.",
+   "link": "https://www.gazeta.uz/ru/2026/12/29/flights/",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAqdrNGY0Y1fyt4I7GHC2rD2S-Cn_KAACMiNrGyddoElf4-aEOgUXwQEAAwIAA3kAAz0E",
+   "reel": {
+    "hook": "Рейсы в Сох вернут в 2027 году",
+    "shots": [
+     "A small white turboprop airplane standing on a short mountain airstrip in the Fergana valley, Uzbekistan, with green hills on both sides.",
+     "A ground technician in a casual jacket inspecting the propeller of a parked aircraft on a sunny spring morning.",
+     "A close-up of an aircraft wheel on a dusty runway with a faint mountain ridge in the background.",
+     "A quiet Uzbek village street near a mountain district with a few residents walking under soft afternoon light."
+    ],
+    "voice": "Полёты в Сох на Ан-2 остановили из-за износа самолётов и нехватки запчастей. Минтранс хочет вернуть рейсы на L-410 во втором квартале 2027 года."
+   },
+   "ru_text": "Полёты в Сох на Ан-2 остановили: самолёты выработали ресурс, а запчастей нет. Минтранс хочет вернуть рейсы на L-410 во втором квартале 2027 года.",
+   "rubric": "Авиация",
+   "score": 8,
+   "status": "pending",
+   "text": "🇺🇿 <b>✈️ Fargʻona–Soxga parvozlar 2027-yilda qaytishi mumkin</b>\nFargʻona va Sox oʻrtasidagi reyslar An-2 samolyotlari eskirgani va ehtiyot qismlar yoʻqligi sabab toʻxtagan. Transport vazirligi L-410 bilan parvozni 2027-yil 2-choragida tiklashni rejalashtirmoqda.\n\n🇷🇺 <b>✈️ Рейсы Фергана — Сох вернут во 2 квартале 2027</b>\nПолёты в Сох на Ан-2 остановили: самолёты выработали ресурс, а запчастей нет. Минтранс хочет вернуть рейсы на L-410 во втором квартале 2027 года.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/29/flights/\">Gazeta.uz</a>\n✈️ Больше об авиации — @Tashkent_SkyNews\n📲 @uz_life_today",
+   "title": "✈️ Рейсы Фергана — Сох вернут во 2 квартале 2027",
+   "topic": null
+  },
   "34b6412ce9f7": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 494,
@@ -1676,26 +1707,6 @@
    "text": "🇺🇿 <b>🏖 Toshkent dengizida 4 km uzunlikda dam olish zonasi qurilmoqda</b>\nToʻyabugʻiz suv ombori tubi balchiqdan tozalanmoqda. Qirgʻoqda plyaj, sayr yoʻlaklari va bolalar maydonchalari boʻladi. Yozda choʻmilamizmi?\n\n🇷🇺 <b>🏖 На Ташкентском море сделают 4 км зоны отдыха</b>\nДно Туябугузского водохранилища чистят от ила. На берегу появятся пляжи, дорожки для прогулок и детские площадки. Искупаемся летом?\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/na-tashkentskom-more-ochistyat-dno-i-obustroyat-chetyrekhkilometrovuyu-zonu-otdykha/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🏖 На Ташкентском море сделают 4 км зоны отдыха",
    "topic": "places"
-  },
-  "4517a0ba1c0c": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 425,
-   "cover": [
-    "NAMANGANDA TUMAN, REYSLAR CHEKLANDI",
-    "НАМАНГАН: ТУМАН, РЕЙСЫ ПОД УДАРОМ"
-   ],
-   "created": 1797991308.9407675,
-   "id": "4517a0ba1c0c",
-   "image_prompt": "A passenger airplane on a runway almost swallowed by thick white fog at a regional airport in Uzbekistan, early winter morning, with only the nose and front part clearly visible. Soft cold grey light, runway lights glowing dimly through the mist. Main subject in the upper two thirds of the frame, empty foggy tarmac at the bottom. No text, no logos, no people.",
-   "link": "https://kun.uz/news/2026/12/21/tuman-sababli-namangan-aeroportida-samolyotlarni-qabul-qilish-cheklandi-65727",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAalrKyuNP4csKDkAATGRyiuE6Yr0UAIAAq4naxubg1hJbv217-D1TGEBAAMCAAN5AAM9BA",
-   "ru_text": "21 декабря с 07:35 аэропорт Намангана ограничил приём самолётов из-за густого тумана. Видимость всего 550 метров. Если летите, уточните свой рейс заранее.",
-   "rubric": "Авиация",
-   "score": 6,
-   "status": "expired",
-   "text": "🇺🇿 <b>🌫 Namangan aeroportida tuman: reyslar cheklandi</b>\n21-dekabr kuni soat 07:35 dan Namangan aeroportida quyuq tuman sabab samolyotlarni qabul qilish cheklandi. Ko'rinish masofasi atigi 550 metr. Reysga chiqmoqchi bo'lsangiz, avval aeroport bilan bog'laning.\n\n🇷🇺 <b>🌫 Туман в Намангане: приём самолётов ограничен</b>\n21 декабря с 07:35 аэропорт Намангана ограничил приём самолётов из-за густого тумана. Видимость всего 550 метров. Если летите, уточните свой рейс заранее.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/21/tuman-sababli-namangan-aeroportida-samolyotlarni-qabul-qilish-cheklandi-65727\">Kun.uz (uz)</a>\n✈️ Больше об авиации — @Tashkent_SkyNews\n📲 @uz_life_today",
-   "title": "🌫 Туман в Намангане: приём самолётов ограничен",
-   "topic": null
   },
   "485d082388a7": {
    "admin_chat": "-1005642528094:104",
@@ -4098,9 +4109,9 @@
      "voice": "Edge, 8 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3878,
+     "ig_reels_avg_watch_time": 3974,
      "likes": 1,
-     "reach": 32,
+     "reach": 33,
      "saved": 0,
      "shares": 0,
      "views": 43
@@ -4882,30 +4893,6 @@
    "text": "🇺🇿 <b>🐟 Oddiy seledka pod shuba</b>\nYangi yilgacha ikki kun qoldi, shubasiz dasturxon dasturxon emas!\n6 kishiga, 45 min\n<b>Masalliqlar:</b> tovuq tuxumi — 2 dona, kartoshka — 2 dona, seld — 1 dona, lavlagi — 1 dona, mayonez — ta'bga ko'ra.\n1. Tuxum, kartoshka va lavlagini qaynatib, sovuting. Hammasini alohida-alohida taftdan o'tkazing. Seldni mayda to'g'rang.\n2. Salatnikka qavatlab joylang: kartoshka, mayonez, seld, tuxum, mayonez, lavlagi, mayonez.\n3. Ustidan tuxum sepib yoki mayonez quyib bezang.\n\n🇷🇺 <b>🐟 Простая селёдка под шубой</b>\nДо Нового года два дня, а без шубы стол не стол!\nНа 6 порций, 45 мин\n<b>Продукты:</b> куриное яйцо — 2 штуки, картофель — 2 штуки, сельдь — 1 штука, свекла — 1 штука, майонез — по вкусу.\n1. Яйца, картофель и свеклу отварите и остудите. Всё натрите на терке по отдельности. Селедку мелко нарежьте.\n2. Выкладывайте в салатник слоями: картофель, майонез, селедка, яйцо, майонез, свекла, майонез.\n3. Сверху посыпьте тертым яйцом или полейте майонезом.\n\n🔗 <a href=\"https://eda.rambler.ru/recepty/salaty/prostaja-seledka-pod-shuboj-18320\">Рецепт: Еда.ру</a>\n\n📲 @uz_life_today",
    "title": "🍲 Селёдка под шубой"
   },
-  "Утро-2026-12-23": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 434,
-   "channel_msg_id": 116,
-   "cover": [
-    "Доброе утро, Узбекистан!"
-   ],
-   "created": 1797991309.5488353,
-   "id": "Утро-2026-12-23",
-   "ig_pick": {
-    "ok": false,
-    "ts": 1798004211,
-    "why": "рубрика «Утро»"
-   },
-   "image_prompt": "Cozy illustration of a frosty, clear winter morning in Tashkent: bright low sun rising over the city skyline with a blue-tiled dome and minarets, frost-covered bare trees, people in warm coats, hats and scarves walking along a quiet street, steam rising from a cup of hot tea in the foreground, crisp blue sky, soft golden light, warm and friendly mood, no text, no letters, no numbers",
-   "link": "#",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAaprKyuORBIm_4_ON7gUkIXxAyWxQgACrydrG5uDWEmG7RonjBxQVAEAAwIAA3kAAz0E",
-   "published": 1798004210.04889,
-   "rubric": "Утро",
-   "score": 9,
-   "status": "published",
-   "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n\n🌡 Toshkentda hozir -9,9°, kunduzi -0,3° gacha, kechasi -10,2° gacha. Havo ochiq, yog'ingarchilik kutilmaydi. Issiq kiyining: kurtka, shapka va sharf kerak!\n💵 MB kursi: USD 12 058,04 (▼13,1), EUR 12 900,90 (▼22,46), RUB 146,08 (▲0,69).\n⚡️ Sovuq kunlarda elektr ta'minoti uzilmasligi uchun butun respublika bo'ylab 1 200 ta avariya brigadasi navbatda — <a href=\"https://upl.uz/obshestvo/69234-news.html\">batafsil</a>.\n\nQor-sovuqda ham kayfiyatingiz iliq bo'lsin! 🧣\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n\n🌡 В Ташкенте сейчас -9,9°, днём до -0,3°, ночью до -10,2°. Ясно, осадков не ждём. Одевайтесь потеплее: куртка, шапка и шарф обязательны!\n💵 Курс ЦБ: USD 12 058,04 (▼13,1), EUR 12 900,90 (▼22,46), RUB 146,08 (▲0,69).\n⚡️ Чтобы электроснабжение работало без сбоев в холода, по всей стране на дежурство вышли 1 200 аварийных бригад — <a href=\"https://upl.uz/obshestvo/69234-news.html\">подробнее</a>.\n\nПусть день будет тёплым, даже когда на улице мороз! 🧣\n\n📲 @uz_life_today",
-   "title": "☀️ Доброе утро, Узбекистан!"
-  },
   "Утро-2026-12-24": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 471,
@@ -5021,6 +5008,24 @@
    "status": "expired",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n🌡 Toshkentda hozir -4.1°C, kunduzi 6.9°C gacha, tunda -4.6°C gacha. ☁️ Bulutli, yog'in kutilmaydi. Maslahat: issiq kiyining!\n\nBugun o'zingizga mehr bering, yaxshi kun tilaymiz! 💛\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n🌡 Ташкент сейчас -4.1°C, днём до 6.9°C, ночью до -4.6°C. ☁️ Пасмурно, осадков не ожидается. Совет: одевайтесь тепло!\n\nПусть сегодня будет хороший день и тёплое настроение! 💛\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
+  },
+  "Утро-2026-12-30": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 681,
+   "admin_photo_msg": 680,
+   "cover": [
+    "Доброе утро, Узбекистан!"
+   ],
+   "created": 1798596148.6500697,
+   "id": "Утро-2026-12-30",
+   "image_prompt": "Cozy early winter morning in Tashkent, soft light drizzle, pale sunrise glowing behind a city skyline with domed buildings and tree-lined boulevards, wet streets reflecting warm lights, people with umbrellas, calm peaceful atmosphere, cinematic illustration style, no text, no letters, no signs",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAqhrNGY16_25GJc0s4nLUA497E-mQAACMyNrGyddoEnBj66-m5zpvAEAAwIAA3kAAz0E",
+   "rubric": "Утро",
+   "score": 9,
+   "status": "pending",
+   "text": "<b>☀️ Xayrli tong, O'zbekiston!</b>\n🌦 <b>Toshkent:</b> hozir -2,3°, kunduzi 6,9°, tunda -3,6°, mayda yomg'ir, yog'in ehtimoli 12%. Issiq kiyining, soyabon ham foydali bo'ladi.\n💵 <b>Markaziy bank kursi:</b> AQSh dollari 12 301,66 so'm ▲47,95; Yevro 13 136,94 so'm ▲52,43; Rossiya rubli 149,83 so'm ▲0,6.\n🔌 <b>Elektr:</b> Surxondaryo hokimi 30 dekabrdan 4 yanvargacha rejali o'chirishlarni to'xtatishni buyurdi. <a href=\"https://www.gazeta.uz/ru/2026/12/29/electricity/\">batafsil</a>\nYaxshi dam oling va issiq bo'ling! 🤍\n\n<b>☀️ Доброе утро, Узбекистан!</b>\n🇺🇿 🌦 <b>Ташкент:</b> сейчас -2,3°, днём до 6,9°, ночью до -3,6°, морось, осадки 12%. Тепло одевайтесь и возьмите зонт.\n💵 <b>Курс ЦБ:</b> доллар 12 301,66 сум ▲47,95; евро 13 136,94 сум ▲52,43; рубль 149,83 сум ▲0,6.\n🔌 <b>Электричество:</b> хоким Сурхандарьи поручил приостановить плановые отключения с 30 декабря по 4 января. <a href=\"https://www.gazeta.uz/ru/2026/12/29/electricity/\">подробнее</a>\nХорошего дня и берегите себя! 🤍\n\n📲 @uz_life_today",
+   "title": "☀️ Доброе утро, Узбекистан!"
   }
  },
  "errors": [
@@ -5051,41 +5056,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 2",
-   "ts": 1798345884
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 2, отобрал с учётом микса тем: 0",
-   "ts": 1798345886
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 5",
-   "ts": 1798350377
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 5, отобрал с учётом микса тем: 0",
-   "ts": 1798350380
-  },
-  {
-   "agent": "growth",
-   "text": "напомнил о задачах: не отправлено 15, молчат 4",
-   "ts": 1798351248
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 6",
-   "ts": 1798354900
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 6, отобрал с учётом микса тем: 0",
-   "ts": 1798354904
-  },
   {
    "agent": "publisher",
    "text": "отклонено: ☀️ Доброе утро, Узбекистан!",
@@ -6550,6 +6520,41 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798584358
+  },
+  {
+   "agent": "collector",
+   "text": "прочитал источники: новых материалов 0",
+   "ts": 1798596110
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Авиация»: ✈️ Рейсы Фергана — Сох вернут во 2 квартале 2027",
+   "ts": 1798596122
+  },
+  {
+   "agent": "writer",
+   "text": "написал постов: 1, пропустил пустых: 0",
+   "ts": 1798596122
+  },
+  {
+   "agent": "artist",
+   "text": "нарисовал иллюстраций: 1",
+   "ts": 1798596122
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Утро» готова",
+   "ts": 1798596147
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: ✈️ Рейсы Фергана — Сох вернут во 2 квартале 2027",
+   "ts": 1798596149
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: ☀️ Доброе утро, Узбекистан!",
+   "ts": 1798596150
   }
  ],
  "goals": {
@@ -6904,7 +6909,7 @@
   "nudge_day": "2026-12-29"
  },
  "ig": {
-  "checked": 1798591574.4979649,
+  "checked": 1798596065.5847244,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -6992,7 +6997,7 @@
    "url": "https://t.me/+-zMxTlKdrnkwNDYy"
   }
  },
- "last_collect": 1798566397.9054155,
+ "last_collect": 1798596099.7394545,
  "members": [
   [
    1797185305.388206,
@@ -8329,10 +8334,14 @@
   [
    1798591573,
    82
+  ],
+  [
+   1798596064,
+   82
   ]
  ],
  "metrics": {
-  "last": 1798591572.7531319
+  "last": 1798596063.1007564
  },
  "posts": [
   {
@@ -10168,7 +10177,7 @@
   "185": {
    "date": "2026-12-29T13:45:56",
    "text": "🇺🇿 ✈️ Aeroportlar 17 mln yo'lovchiga yetdi 2026-yilda O'zbekiston aeroportlari 17 mln yo'l",
-   "views": 5
+   "views": 6
   },
   "20": {
    "date": "2026-12-13T18:24:43",
@@ -11570,15 +11579,6 @@
     "summary": "Впервые за всю историю аэропорты страны обслужили 17 миллионов пассажиров с начала календарного года. Символично, что эта знаковая цифра была достигнута не в столице, а в Термезе, куда прибыл юбилейный пассажир.",
     "title": "В Термезе встретили 17-миллионного пассажира",
     "ts": 1798552924.6305203
-   },
-   {
-    "id": "346acf4d1ad3",
-    "link": "https://www.gazeta.uz/ru/2026/12/29/flights/",
-    "score": 8,
-    "source": "Gazeta.uz",
-    "summary": "Авиарейсы между Ферганой и Сохом приостановлены из-за исчерпания ресурса самолётов Ан-2 и невозможности поставки запчастей. Минтранс проводит испытания самолётов L-410 и рассчитывает возобновить полёты во втором квартале 2027 года. Субсидии на это направление сократятся на 71%.",
-    "title": "В Минтрансе объяснили приостановку авиарейсов между Ферганой и Сохом",
-    "ts": 1798557402.7645457
    }
   ],
   "Новое место": [],
@@ -11960,7 +11960,7 @@
  },
  "rubrics": {
   "Авиация": {
-   "last": "2026-12-28"
+   "last": "2026-12-30"
   },
   "Новое место": {
    "last": "2026-12-27"
@@ -11976,14 +11976,6 @@
   }
  },
  "runs": [
-  {
-   "candidates": 4,
-   "fetched": 11,
-   "images": 2,
-   "skipped": 0,
-   "ts": 1797999414.9782574,
-   "written": 2
-  },
   {
    "candidates": 3,
    "fetched": 27,
@@ -12775,6 +12767,14 @@
    "skipped": 0,
    "ts": 1798566425.3049512,
    "written": 0
+  },
+  {
+   "candidates": 0,
+   "fetched": 0,
+   "images": 1,
+   "skipped": 0,
+   "ts": 1798596121.7036161,
+   "written": 1
   }
  ],
  "seen": {
@@ -13037,7 +13037,6 @@
   "2e043df03215": 1798077657.777261,
   "2e1f352cfe58": 1798183866.8400156,
   "2e45a526b98f": 1798202822.9512894,
-  "2e5bb60bd173": 1797991271.4064665,
   "2e7ec3ef58ef": 1798524899.8808978,
   "2eab0bf499a6": 1798472791.2283695,
   "2eb5b7454ea7": 1798528594.8096192,
@@ -13114,7 +13113,6 @@
   "38546566bbdb": 1798191090.452849,
   "3863f703e422": 1798557402.7643194,
   "39c23dc1c482": 1798187479.6324592,
-  "39fd47c00640": 1797991271.4064665,
   "3a19ab8a0124": 1798110975.4512472,
   "3a2d7d35c4a5": 1798290335.3241534,
   "3a37fa2f8938": 1798520993.2187843,
@@ -13203,7 +13201,6 @@
   "46ed3173ab56": 1798557402.7643194,
   "473e61227e53": 1798375601.1834164,
   "477bc548aad3": 1798552924.6303034,
-  "479af85abbc8": 1797991271.4064665,
   "47b2e45cb876": 1798524899.8808978,
   "48094dddda5e": 1798199196.51679,
   "481a52ebdd7d": 1798557402.7643194,
@@ -14170,7 +14167,6 @@
   "e2a503c9912f": 1798552924.6303034,
   "e2c832945a44": 1798098557.7034214,
   "e31209abfd78": 1798452975.928002,
-  "e33fd5dba23c": 1797991271.4064665,
   "e393194a5a91": 1798119977.7126567,
   "e3e1e3037949": 1798093886.3528256,
   "e40049d398c0": 1798102881.7614405,
@@ -14345,7 +14341,7 @@
  "specials": {
   "evening": "2026-12-29",
   "holiday": "2026-12-29",
-  "morning": "2026-12-29",
+  "morning": "2026-12-30",
   "recipe": "2026-12-29",
   "weekend": "2026-12-24"
  },
@@ -15723,6 +15719,10 @@
   [
    1798591574,
    2501
+  ],
+  [
+   1798596065,
+   2502
   ]
  ],
  "views_last": {
@@ -15816,7 +15816,7 @@
   "182": 9,
   "183": 7,
   "184": 6,
-  "185": 5,
+  "185": 6,
   "20": 8,
   "21": 8,
   "22": 8,
