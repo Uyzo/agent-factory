@@ -640,9 +640,9 @@
   "week": {
    "culture": 4,
    "curious": 11,
-   "energy": 4,
+   "energy": 5,
    "holidays": 1,
-   "law": 4,
+   "law": 3,
    "money": 8,
    "people": 3,
    "places": 3,
@@ -854,12 +854,12 @@
    "views": 90
   },
   "2026-12-30": {
-   "community_tips": 1,
+   "community_tips": 2,
    "drafts": 9,
    "expired": 5,
-   "ig_posts": 3,
+   "ig_posts": 4,
    "members": 82,
-   "published": 5,
+   "published": 6,
    "views": 8
   }
  },
@@ -4239,18 +4239,40 @@
    "topic": "travel"
   },
   "f0954118eff7": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 686,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 701,
+   "channel_msg_id": 191,
    "cover": [
     "GAZ HIDI KELSA — 104",
     "ЗАПАХ ГАЗА — ЗВОНИТЕ 104"
    ],
    "created": 1798605102.215311,
    "id": "f0954118eff7",
+   "ig": {
+    "id": "18103934333387678",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhkLk1gBtCF/",
+    "made": {
+     "cuts": 8,
+     "music": "свой фоновый бит",
+     "said": "Почувствовали запах газа - не включайте свет и огонь, выйдите на улицу и позвоните на сто четыре. По оплате и поставкам газа звоните на тысяча сто четыре",
+     "seconds": 14.98,
+     "shots": "4 ИИ-кадра",
+     "voice": "Google, 14 с"
+    },
+    "ts": 1798617902.056577,
+    "video_url": "https://uyzo.github.io/agent-factory/img/9b6d477525380e8d.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798617658,
+    "why": "обычная новость"
+   },
    "image_prompt": "Close-up of a modern kitchen in an Uzbek apartment in Tashkent, a gas stove burner with a clean metal knob in sharp focus in the upper two-thirds of the frame, a light switch on the wall nearby and a window letting in soft daylight. Calm, realistic, documentary style, neutral warm tones, winter morning; no text, no letters, no logos, no people's faces.",
    "link": "https://kun.uz/news/2026/12/30/elektr-yoki-gaz-ochganda-qaerga-qongiroq-qilish-kerak-67037",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAq5rNIku7kwCwg3dkOcHQJE2B_lzIQACaCNrGyddoEkyyEAf7dyZ3QEAAwIAA3kAAz0E",
    "publish_at": 1798617478.530023,
+   "published": 1798617656.851593,
    "reel": {
     "hook": "Запах газа? Не включайте свет и звоните 104",
     "shots": [
@@ -4263,7 +4285,7 @@
    },
    "ru_text": "Почувствовали газ — не включайте и не выключайте свет, не зажигайте огонь. Выйдите в безопасное место и позвоните на 104. По оплате и поставкам газа — 1104.",
    "score": 9,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>⚡️ Gaz hidi kelsa — darhol 104 ga qo'ng'iroq qiling</b>\nGaz hidi sezilsa, yorug'likni yoqmang va o'chirmang, olovdan foydalanmang. Xavfsiz joyga chiqib, 104 ga qo'ng'iroq qiling. Gaz to'lovlari bo'yicha — 1104.\n\n🇷🇺 <b>⚡️ Запах газа? Срочно звоните 104</b>\nПочувствовали газ — не включайте и не выключайте свет, не зажигайте огонь. Выйдите в безопасное место и позвоните на 104. По оплате и поставкам газа — 1104.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/30/elektr-yoki-gaz-ochganda-qaerga-qongiroq-qilish-kerak-67037\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "⚡️ Запах газа? Срочно звоните 104",
    "topic": "energy"
@@ -5076,21 +5098,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "scorer",
-   "text": "оценил 1, отобрал с учётом микса тем: 0",
-   "ts": 1798427420
-  },
-  {
-   "agent": "writer",
-   "text": "рубрика «Регионы»: 🏥 В Фергане, Бухаре и Ургуте откроют новые большие больницы",
-   "ts": 1798427430
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 1, пропустил пустых: 0",
-   "ts": 1798427430
-  },
   {
    "agent": "artist",
    "text": "нарисовал иллюстраций: 1",
@@ -6575,6 +6582,21 @@
    "agent": "publisher",
    "text": "поставил в очередь на 14:27: 🚌 В Ташкенте 4 дня транспорт ходит по-воскресному",
    "ts": 1798617239
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: ⚡️ Запах газа? Срочно звоните 104",
+   "ts": 1798617657
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: ⚡️ Запах газа? Срочно звоните 104",
+   "ts": 1798617658
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): ⚡️ Запах газа? Срочно звоните 104",
+   "ts": 1798617902
   }
  ],
  "goals": {
@@ -6955,7 +6977,7 @@
    "still": 0
   },
   "media": 71,
-  "posts": 69,
+  "posts": 70,
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -9728,6 +9750,15 @@
    "title": "🍲 Медовик со сметанным кремом",
    "topic": null,
    "ts": 1798614968.7287588
+  },
+  {
+   "id": "f0954118eff7",
+   "msg_id": 191,
+   "rubric": null,
+   "score": 9,
+   "title": "⚡️ Запах газа? Срочно звоните 104",
+   "topic": "energy",
+   "ts": 1798617656.8515954
   }
  ],
  "posts_stats": {
