@@ -429,9 +429,36 @@
      "Тема «Приказы о приёме» и «Аэропорты» дают низкий охват: 5 и 3 просмотра против среднего ~8",
      "Лучшая тема недели по доле читающих — places (19%) и travel (16%), на них стоит смещать микс"
     ]
+   },
+   {
+    "date": "2026-12-30",
+    "done": [
+     "Опубликовано 14 постов в Telegram, из них 1 с нулевыми данными по просмотрам (банки, просмотров нет)",
+     "Сделано 6 роликов в Instagram (лимит на день), аккаунт @uz_life_today: 92 подписчика",
+     "Написано 4 поста за день (2+1+1), иллюстраций нарисовано 4, оценено 19+16+14 новостей",
+     "Отправлено на одобрение 4 материала, в очереди ещё 3 ждут одобрения"
+    ],
+    "failed": [
+     "Прироста подписчиков 0 при цели +10 в день; источников и поиска нет, за день ни одной новой подписки",
+     "Доля читающих 17% при цели 35%: в среднем 40 просмотров на 82 подписчиков, цель 29 просмотров на пост не достигнута (в среднем около 5 на пост в Telegram)",
+     "Недельные темы с долей читающих 1–4% (здоровье, праздники, места) сильно уступают цели 35%: эти рубрики стоит пересмотреть"
+    ],
+    "goal_tomorrow": "+3 подписчика, которые пришли сами (по ссылкам и поиску), и доля читающих 20% к вечеру",
+    "summary": "День провальный по росту: 0 новых подписчиков при цели +10 в день, на 82 подписчиков нужно 1000 за 90 дней. Просмотры 40 в Telegram и доля читающих 17% против цели 35%, то есть аудитория почти не вовлекается.",
+    "tomorrow": [
+     "Публиковать посты с темами транспорта, путешествий и кино (лучшие просмотры недели), не тратя слоты на темы с долей читающих 1–2%",
+     "Добавить в каждый пост ссылку-приглашение и призыв подписаться, чтобы подписчики приходили по ссылкам и поиску",
+     "Проверить, что пост с нулевыми просмотрами («Банки вернут деньги») действительно вышел в канал"
+    ],
+    "ts": 1798646544.164482,
+    "worked": [
+     "Ролик «В Ташкенте 4 дня транспорт ходит по-воскресному» получил 39 просмотров в Instagram, лучший результат дня",
+     "Ролик «Дворец Романова станет музеем» набрал 27 просмотров, «21 туристическая улица» — 33",
+     "Темы транспорта и путешествий по неделе: доля читающих 14% и 14%, выше цели 35% не дотянули, но это лучшие показатели среди тем"
+    ]
    }
   ],
-  "daily_last": "2026-12-29",
+  "daily_last": "2026-12-30",
   "last_run": 1798398965.2213054,
   "reports": [
    {
@@ -643,7 +670,7 @@
    "energy": 4,
    "health": 2,
    "holidays": 1,
-   "law": 3,
+   "law": 4,
    "money": 7,
    "people": 3,
    "places": 2,
@@ -655,8 +682,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 667,
-   "usd": 3.621432
+   "calls": 673,
+   "usd": 3.638428
   }
  },
  "daily": {
@@ -856,12 +883,12 @@
   },
   "2026-12-30": {
    "community_tips": 2,
-   "drafts": 18,
+   "drafts": 19,
    "expired": 8,
    "ig_posts": 6,
    "members": 82,
-   "published": 13,
-   "views": 32
+   "published": 14,
+   "views": 40
   }
  },
  "drafts": {
@@ -1125,12 +1152,12 @@
      "voice": "Edge, 8 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6231,
+     "ig_reels_avg_watch_time": 6346,
      "likes": 1,
-     "reach": 17,
+     "reach": 22,
      "saved": 0,
      "shares": 0,
-     "views": 32
+     "views": 39
     },
     "ts": 1798623267.7905421,
     "video_url": "https://uyzo.github.io/agent-factory/img/6e3c2f58b19082d1.mp4"
@@ -1381,12 +1408,12 @@
      "voice": "Edge, 10 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4444,
+     "ig_reels_avg_watch_time": 4311,
      "likes": 0,
-     "reach": 22,
+     "reach": 23,
      "saved": 0,
      "shares": 0,
-     "views": 32
+     "views": 33
     },
     "ts": 1798609552.2051537,
     "video_url": "https://uyzo.github.io/agent-factory/img/698350e421420b4b.mp4"
@@ -1617,18 +1644,25 @@
    "topic": null
   },
   "382c746c9c2a": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 711,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 721,
+   "channel_msg_id": 199,
    "cover": [
     "BANK ZARARNI QOPLAYDI",
     "БАНК ВЕРНЁТ УКРАДЕННОЕ"
    ],
    "created": 1798633950.6056063,
    "id": "382c746c9c2a",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798646481,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "A young Uzbek woman in modern casual clothes sits on a sofa in a bright Tashkent apartment at night, holding a smartphone with a banking app open and a calm, relieved expression, a bank card resting on the coffee table beside her. Soft warm lamp light contrasts with the blue glow of a city window behind her, showing a quiet evening skyline. Winter season, realistic photographic style, the main subject in the upper two-thirds of the frame, no text, no logos, no real people.",
    "link": "https://www.gazeta.uz/ru/2026/12/30/cybercrimes/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAsdrNPnfO6ebluU2BlEc3qtqo3EmuQACiCprGyddqEnwDxqQCm4soQEAAwIAA3kAAz0E",
    "publish_at": 1798645801.0393527,
+   "published": 1798646480.9793966,
    "reel": {
     "hook": "Банки вернут деньги, если вас обокрали",
     "shots": [
@@ -1641,7 +1675,7 @@
    },
    "ru_text": "Сенат одобрил закон: если банк нарушил требования кибербезопасности, он возместит ущерб клиенту. За передачу своей карты другим штраф от 880 тыс. до 2,2 млн сумов.",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🏦 Bank aybi bilan pul o‘g‘rilansa, qaytariladi</b>\nSenat kiberxavfsizlik qonunini ma’qulladi: bank talablarni buzsa, mijozga zararni qoplaydi. O‘z kartasini boshqaga bergan kishiga 880 ming so‘mdan 2,2 mln so‘mgacha jarima.\n\n🇷🇺 <b>🏦 Банки вернут деньги, если вас обокрали</b>\nСенат одобрил закон: если банк нарушил требования кибербезопасности, он возместит ущерб клиенту. За передачу своей карты другим штраф от 880 тыс. до 2,2 млн сумов.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/30/cybercrimes/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🏦 Банки вернут деньги, если вас обокрали",
    "topic": "law"
@@ -3183,6 +3217,35 @@
    "title": "🕶 В Нидерландах запретили продавать умные очки Meta",
    "topic": "tech"
   },
+  "a802d7b01b6f": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 722,
+   "cover": [
+    "UY-JOY SOLIG'I OSHADI",
+    "НАЛОГ НА ЖИЛЬЁ РАСТЁТ"
+   ],
+   "created": 1798646536.763147,
+   "id": "a802d7b01b6f",
+   "image_prompt": "A close-up of a modern two-storey family house with a small courtyard in Tashkent, Uzbekistan, shown at dusk in early winter, with bare trees and light frost on the lawn. The house fills the upper two-thirds of the frame, lit by warm light from the windows, in a realistic photography style with no people in focus, no text and no logos.",
+   "link": "https://kun.uz/news/2026/12/30/1-yanvardan-uy-joy-va-er-soligi-stavkalari-oshiriladi-67146",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAtJrNSsJ9EpN2mD8BWkD5HxWtTBWaQACXCtrGyddqEnhX-PFaBpjygEAAwIAA3kAAz0E",
+   "reel": {
+    "hook": "Налог на жильё растёт с 1 января 2027",
+    "shots": [
+     "A modern apartment building courtyard in Tashkent at dawn, with residents in everyday clothes walking past parked cars.",
+     "A close-up of a family house exterior with a tiled roof and a small metal garden gate, in soft morning light.",
+     "A middle-aged man in a casual jacket sits at a kitchen table with a calculator and a mug of tea, reviewing household bills.",
+     "A small commercial property in Tashkent with a shop owner in a casual shirt arranging goods on shelves, in cool winter daylight."
+    ],
+    "voice": "Для жилья ставка станет 0,38%, для больших домов в городах — 0,68%. Заранее заложите это в бюджет."
+   },
+   "ru_text": "С 1 января 2027 года вырастут ставки налога на имущество и землю. Для жилья от 0,38%, для больших домов в городах до 0,68%, для бизнес-недвижимости 1,5%.",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🏠 1-yanvardan uy-joy solig'i oshadi</b>\n2027-yil 1-yanvardan mol-mulk va yer solig'i stavkalari oshadi. Uy-joy va kvartiralar uchun stavka 0,38 foizdan, kattalari uchun 0,68 foizgacha, tadbirkorlik uchun 1,5 foiz.\n\n🇷🇺 <b>🏠 С 1 января вырастет налог на жильё</b>\nС 1 января 2027 года вырастут ставки налога на имущество и землю. Для жилья от 0,38%, для больших домов в городах до 0,68%, для бизнес-недвижимости 1,5%.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/30/1-yanvardan-uy-joy-va-er-soligi-stavkalari-oshiriladi-67146\">Kun.uz (uz)</a>\n📲 @uz_life_today",
+   "title": "🏠 С 1 января вырастет налог на жильё",
+   "topic": "money"
+  },
   "a9f130265886": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 628,
@@ -4212,12 +4275,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2027,
+     "ig_reels_avg_watch_time": 2372,
      "likes": 0,
-     "reach": 6,
+     "reach": 7,
      "saved": 0,
      "shares": 0,
-     "views": 10
+     "views": 11
     },
     "ts": 1798620611.1810703,
     "video_url": "https://uyzo.github.io/agent-factory/img/cc91f077d036cf3e.mp4"
@@ -5093,12 +5156,12 @@
      "voice": "Edge, 6 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2179,
+     "ig_reels_avg_watch_time": 2134,
      "likes": 0,
-     "reach": 7,
+     "reach": 8,
      "saved": 0,
      "shares": 0,
-     "views": 12
+     "views": 13
     },
     "ts": 1798615169.4764009,
     "video_url": "https://uyzo.github.io/agent-factory/img/cc8c201179715fca.mp4"
@@ -5291,46 +5354,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "growth",
-   "text": "@tashjobs: 🙅 Отказ / молчат",
-   "ts": 1798446476
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: ⚓️ «Железная рука» Архимеда переворачивала корабли",
-   "ts": 1798448477
-  },
-  {
-   "agent": "publisher",
-   "text": "в Instagram не беру: новость не про Узбекистан: возьму при доборе, если не хватит — ⚓️ «Железная рука» Архимеда переворачивала корабли",
-   "ts": 1798448477
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 14",
-   "ts": 1798448487
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 14, отобрал с учётом микса тем: 1",
-   "ts": 1798448490
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 0, пропустил пустых: 1",
-   "ts": 1798448492
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🪪 Пенсионерам карту выдадут после Face ID",
-   "ts": 1798451148
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v4): 🪪 Пенсионерам карту выдадут после Face ID",
-   "ts": 1798451353
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 25",
@@ -6790,6 +6813,46 @@
    "agent": "publisher",
    "text": "в Instagram не беру: рубрика «Минутка юмора» — 😄 Минутка юмора: Семейный чат и мандарины",
    "ts": 1798643754
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏦 Банки вернут деньги, если вас обокрали",
+   "ts": 1798646481
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🏦 Банки вернут деньги, если вас обокрали",
+   "ts": 1798646481
+  },
+  {
+   "agent": "collector",
+   "text": "прочитал источники: новых материалов 14",
+   "ts": 1798646498
+  },
+  {
+   "agent": "scorer",
+   "text": "оценил 14, отобрал с учётом микса тем: 1",
+   "ts": 1798646507
+  },
+  {
+   "agent": "writer",
+   "text": "написал постов: 1, пропустил пустых: 2",
+   "ts": 1798646537
+  },
+  {
+   "agent": "artist",
+   "text": "нарисовал иллюстраций: 1",
+   "ts": 1798646537
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🏠 С 1 января вырастет налог на жильё",
+   "ts": 1798646538
+  },
+  {
+   "agent": "analyst",
+   "text": "прислал итог дня",
+   "ts": 1798646544
   }
  ],
  "goals": {
@@ -7144,7 +7207,7 @@
   "nudge_day": "2026-12-30"
  },
  "ig": {
-  "checked": 1798641959.3948216,
+  "checked": 1798646463.9935958,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7235,7 +7298,7 @@
  "jokes_told": [
   "Семейный чат и мандарины"
  ],
- "last_collect": 1798641979.6805367,
+ "last_collect": 1798646483.2435782,
  "members": [
   [
    1797185305.388206,
@@ -8620,10 +8683,14 @@
   [
    1798641958,
    82
+  ],
+  [
+   1798646463,
+   82
   ]
  ],
  "metrics": {
-  "last": 1798641957.634408
+  "last": 1798646462.3327434
  },
  "posts": [
   {
@@ -10042,6 +10109,15 @@
    "title": "😄 Минутка юмора: Семейный чат и мандарины",
    "topic": null,
    "ts": 1798643754.28841
+  },
+  {
+   "id": "382c746c9c2a",
+   "msg_id": 199,
+   "rubric": null,
+   "score": 8,
+   "title": "🏦 Банки вернут деньги, если вас обокрали",
+   "topic": "law",
+   "ts": 1798646480.9794002
   }
  ],
  "posts_stats": {
@@ -10624,32 +10700,37 @@
   "192": {
    "date": "2026-12-30T08:46:38",
    "text": "🇺🇿 🎬 Jumanji finali 31-dekabrda o'zbek tilida «Jumanji: Katta qochish» yil oxirgi kuni kin",
-   "views": 5
+   "views": 6
   },
   "193": {
    "date": "2026-12-30T09:30:57",
    "text": "🇺🇿 🚌 Toshkentda 4 kun transport yakshanba jadvalida 31-dekabrdan 3-yanvargacha poytaxtda j",
-   "views": 6
+   "views": 7
   },
   "194": {
    "date": "2026-12-30T10:31:02",
    "text": "🇺🇿 🏠 40 nafar yosh yangi yilni yangi uyda kutib oladi Viloyatda 40 nafar yetim va ijtimoiy",
-   "views": 3
+   "views": 4
   },
   "195": {
    "date": "2026-12-30T11:16:27",
    "text": "🇺🇿 🏥 2027-yil 1-yanvardan yangi tartib: bepul yuqori texnologik davolash 1-yanvardan O'zbe",
-   "views": 3
+   "views": 4
   },
   "196": {
    "date": "2026-12-30T13:35:00",
    "text": "🇺🇿 😷 Yangi yil kechasi Toshkent havosi zararli bo'lishi mumkin 30 dekabrdan 3 yanvargacha ",
-   "views": 5
+   "views": 6
   },
   "197": {
    "date": "2026-12-30T14:30:55",
    "text": "🇺🇿 🎬 Toshkentda 8 ta premyera va 1-yanvar marafoni 31-dekabrdan 3-yanvargacha Toshkentda b",
-   "views": 1
+   "views": 4
+  },
+  "198": {
+   "date": "2026-12-30T15:15:54",
+   "text": "🇺🇿 😄 Bir daqiqa kulgi Oila chatida onam so'radi: «Yangi yilga mandarin kim olib keladi?» H",
+   "views": 3
   },
   "20": {
    "date": "2026-12-13T18:24:43",
@@ -11113,206 +11194,206 @@
   }
  },
  "recent_stories": [
-  "bus_tracking",
-  "tashmor-beaches",
-  "hemp-plantation-tashkent",
-  "khusanov-city-newcastle",
-  "currency_rates_dec15",
-  "notary-utility-debts",
-  "chess-nilufarkhon-blitz",
-  "usd-rate-jump",
-  "weather_today",
-  "circus-palace-private",
-  "nasa-x59",
-  "fake-call-center-seized",
-  "aristotle_mosaic",
-  "culture_cards",
-  "recycling-fee-cancel",
-  "dubai-orion-tower",
-  "japan-travel-tashkent",
-  "air-arabia-namangan-dammam",
-  "ancient-weapons",
-  "samarkand-newyear-lights",
-  "banks_weekend",
-  "cornell-student",
-  "cbu-cyberattacks-artex",
-  "teacher-pay-100-percent",
-  "uz-nature-vr",
-  "radcliffe-potter",
-  "tea-consumption-ranking",
-  "migrant_pension",
-  "petrol_payments",
-  "self-employed-social-tax",
-  "curiosity-mars",
-  "product-recall-law",
-  "clint-eastwood-death",
-  "tashkent-weekend-dec26",
   "charity-fraud-550",
-  "avengers-doom-tickets",
-  "melnikova-90",
-  "selfemployed-social-tax",
-  "gasoline-online-tracking",
+  "clint-eastwood-death",
   "chirchik-riverbank-project",
-  "meta-glasses-netherlands-ban",
-  "bank-hack-compensation",
-  "fuel_shortage_kz",
-  "marketplace-price-discrimination",
-  "paternity_leave_five_days",
-  "school_categories",
-  "google-maps-transit-uz",
-  "handball-sea",
-  "bloomberg-travel-2027",
-  "khusanov-chelsea",
-  "ev-cashback",
-  "zomin_forest",
-  "gta6-ban-iraq",
-  "labor-contract-liability",
-  "solar-payment-subsidy",
-  "doctor-germany-bukhara-aid",
-  "winter_holiday_transport",
-  "winter-holiday-students-travel",
+  "weather_frost_dec",
+  "ski_spots_tashkent",
+  "romanov_palace_restoration",
+  "pension_app",
+  "customs-export-5000",
+  "galina-melnikova-interview",
+  "university-rating",
+  "odina-own-house",
+  "student_buses_dec18",
+  "future_materials",
+  "dubai-orion-tower",
+  "capitalbank-cat-houses",
+  "marvel-multiverse-end",
+  "aristotle_mosaic",
+  "cbu-cyberattacks-artex",
+  "ny_buses_tashkent",
+  "palace-circus-private",
+  "voronezh_compensation",
+  "labor-migration-agreements-2026",
+  "teacher-pay-100-percent",
+  "recycling-fee-cancel",
+  "china_space_laser",
+  "unified_exams",
+  "bus_tracking",
+  "energy-outage-phones",
   "tashkent-drug-gang-arrest",
+  "weather-tashkent",
+  "bugatti_auction",
+  "kindergarten-winter",
+  "air-arabia-namangan-dammam",
+  "china-canals",
+  "university_admission_no_exams",
+  "taxes-2027",
+  "melnikova-90",
+  "uz-changes-from-jan-1",
+  "new-year-films",
+  "archaeology_2026",
+  "education_salary_advance",
+  "coal-compensation",
+  "direct_flights",
+  "fergana_orphan_homes",
+  "uzunbulok-winter-village",
+  "khusanov_value",
+  "gas-shortage-jan",
   "tashkent_bus_extra",
+  "weekly_digest",
+  "personal-data-law",
+  "holidays-2027",
+  "airports3d",
+  "product_safety_law",
+  "tashkent-teen-beating",
+  "mobile-tariff-constructor",
+  "fuel-export-ban",
+  "metro-newyear-schedule",
+  "radcliffe-potter",
+  "gas-shortage",
+  "gta6-ban-iraq",
+  "turan_region",
+  "sergeli-kia-crash",
+  "weather_today",
+  "young-researcher-flag",
+  "tashkent_bus_fines",
+  "andijan-fog-crash",
+  "eastwood-death",
+  "gas_decline",
+  "tashkent-weekend-dec26",
+  "kadem-finalist",
+  "gasoline-supply-problems",
+  "vat-refund-fuel-taxi",
+  "japan-travel-tashkent",
+  "cybercrime-liability-law",
+  "bloomberg-travel-2027",
+  "zomin_forest",
+  "currency-rates-dec15",
+  "navoi-checkpoint",
+  "ancient-organisms-uk",
+  "energy-tariffs",
+  "hemp-plantation-tashkent",
+  "starship_booster_intact_return",
+  "ev-cashback",
+  "tax_cuts_districts",
+  "uz-nature-vr",
+  "new_rules_2027",
+  "avengers-doom-tickets",
+  "ancient-weapons",
+  "school_categories",
+  "wc2030-qualifiers",
+  "fuel-cash-sales",
+  "jumanji-uzbek",
+  "bank_weekend_hours",
+  "tashkent-sea-rest-zone",
+  "khusanov-city-newcastle",
+  "sindarov-chess-prizes",
+  "cb-floating-rate",
+  "cinema-searches-2026",
+  "gram-drone-usa",
+  "group-ib-cyberattack",
+  "delivery_robots_tashkent",
+  "selfemployed-social-tax",
+  "tashkent-tourist-streets",
+  "air-quality-ny",
+  "tashmor-beaches",
+  "sindarov-wedding",
+  "taxi_fuel_cashback",
+  "product-recall-law",
+  "kerzhakov-uzbekistan",
+  "hiring-order-abolished",
+  "fx_rate_dec18",
+  "andijan-taxi-driver",
+  "winter-holiday-students-travel",
+  "currency_rates_dec15",
+  "hamkorbank-outage",
+  "tourism_15m",
+  "gas-poisoning-bukhara-navoi",
+  "sport_complexes",
+  "fare-fine-fivefold",
+  "fake-call-center-seized",
+  "uzbekistan-wildlife-camera-traps",
+  "abdusattorov_rapid_wc",
+  "fuel_shortage_kz",
+  "france2_uzbekistan_tourism",
+  "fuel-shortage-weekly-digest",
+  "denisovan-bone-china",
+  "turan_region_new_city",
+  "yandex-go-dreams",
+  "solar-payment-subsidy",
+  "bus-fare-fine-5x",
+  "rail_tickets",
   "ai_traffic_light",
   "power_outages",
-  "sergeli-kia-crash",
-  "uzunbulok-winter-village",
-  "tax_cuts_districts",
-  "husanov-everton",
-  "china_space_laser",
-  "turan_region",
-  "fx-points-dec27",
-  "pension_biometric_cards",
-  "sindarov-chess-prizes",
-  "fuel-shortage-weekly-digest",
-  "university_admission_no_exams",
-  "palace-circus-private",
-  "ancient-organisms-uk",
-  "tashkent_air_quality",
-  "eastwood-death",
-  "ski_spots_tashkent",
-  "lusatia-lake",
-  "wc2030-qualifiers",
-  "navoi-checkpoint",
-  "education_salary_advance",
-  "young-researcher-flag",
-  "gold-jewelry-tax-1pct",
-  "hiring-order-abolished",
-  "group-ib-cyberattack",
-  "blitz_upset_asaubayeva",
-  "sindarov-wedding",
-  "delivery_robots_tashkent",
-  "airports-17m",
-  "marvel-multiverse-end",
-  "labor-migration-agreements-2026",
-  "voronezh_compensation",
-  "china-plane-antarctica",
-  "tashkent-power-outage-dec29",
-  "new_rules_2027",
-  "uz-changes-from-jan-1",
+  "winter_holiday_transport",
   "u20-world-cup-hosts",
-  "university-winter-break",
-  "bus-fare-fine-5x",
-  "romanov_palace_restoration",
-  "fx_rate_dec18",
-  "weekly_digest",
-  "gram-drone-usa",
-  "metro-newyear-schedule",
-  "tax_cut_entrepreneurs",
-  "vat-refund-fuel-taxi",
-  "energy-tariffs",
-  "china-heps-facility",
-  "khusanov_value",
-  "unified_exams",
-  "taxi_fuel_cashback",
-  "airports3d",
-  "taxes-2027",
-  "ugom-chotqol-photo",
-  "capitalbank-cat-houses",
-  "khusanov-interview",
-  "clint_eastwood_death",
-  "hamkorbank-outage",
-  "weather-tashkent",
-  "sport_complexes",
-  "fuel-cash-sales",
-  "coal-compensation",
-  "cinema-searches-2026",
-  "university-rating",
-  "shelter-pets-new-year",
-  "tashkent_bus_fines",
-  "holidays-2027",
-  "product_safety_law",
-  "gas-shortage",
-  "odina-own-house",
-  "starship_booster_intact_return",
+  "property-land-tax-2027",
   "deserts-shrinking",
-  "gas-shortage-jan",
-  "fergana_orphan_homes",
-  "fuel-export-ban",
-  "reserve_feeding",
-  "new-year-films",
-  "bugatti_auction",
-  "turan_region_new_city",
-  "maktab_film_release",
-  "gas_decline",
-  "tashkent-air-quality",
-  "china-canals",
-  "future_materials",
-  "gas-poisoning-bukhara-navoi",
-  "tashkent-air-pollution",
-  "turkey-entry-warning",
-  "sport-year-2026",
-  "personal-data-law",
-  "direct_flights",
-  "yandex-go-dreams",
-  "fare-fine-fivefold",
-  "cybercab",
-  "weather_frost_dec",
-  "pension_app",
-  "uzb_football_japan_win",
-  "cb-floating-rate",
-  "samarkand_bypass_road",
-  "customs-export-5000",
-  "energy-outage-phones",
-  "galina-melnikova-interview",
-  "tashkent-transport-newyear",
+  "banks_weekend",
+  "culture_cards",
+  "blitz_upset_asaubayeva",
+  "gasoline-online-tracking",
+  "pension_biometric_cards",
+  "tashkent-power-outage-dec29",
+  "chess-nilufarkhon-blitz",
   "tashkent-drive-game",
-  "tashkent-tourist-streets",
-  "rail_tickets",
-  "uzbekistan-wildlife-camera-traps",
-  "andijan-fog-crash",
-  "student_buses_dec18",
-  "tashkent-weekend-events",
-  "kadem-finalist",
-  "tashkent-teen-beating",
-  "zohidov-interview",
+  "cybercab",
+  "airports-17m",
+  "bank-hack-compensation",
+  "circus-palace-private",
+  "turkey-entry-warning",
+  "handball-sea",
+  "sport-year-2026",
+  "china-heps-facility",
+  "china-plane-antarctica",
+  "nasa-x59",
+  "petrol_payments",
+  "husanov-everton",
+  "ugom-chotqol-photo",
+  "uzb_football_japan_win",
   "tajik-doctor-success",
-  "tashkent-sea-rest-zone",
-  "ny_buses_tashkent",
-  "uz_boxers_world_rating",
-  "kindergarten-winter",
-  "bank_weekend_hours",
-  "tashkent_pedestrian_plan",
-  "abdusattorov_rapid_wc",
-  "air-quality-ny",
-  "chust-greenhouses",
-  "taxi-vat-fuel",
-  "student-tickets",
-  "kerzhakov-uzbekistan",
-  "pensioner-cards-faceid",
-  "france2_uzbekistan_tourism",
-  "gasoline-supply-problems",
-  "mobile-tariff-constructor",
-  "archaeology_2026",
-  "cybercrime-liability-law",
-  "weather-cold-week",
-  "currency-rates-dec15",
-  "tourism_15m",
-  "cold-snap-snow-weather",
   "bukhara-co-poisoning",
-  "andijan-taxi-driver",
-  "denisovan-bone-china",
-  "jumanji-uzbek"
+  "curiosity-mars",
+  "google-maps-transit-uz",
+  "doctor-germany-bukhara-aid",
+  "migrant_pension",
+  "lusatia-lake",
+  "labor-contract-liability",
+  "cold-snap-snow-weather",
+  "tashkent-air-pollution",
+  "khusanov-chelsea",
+  "samarkand-newyear-lights",
+  "clint_eastwood_death",
+  "cornell-student",
+  "self-employed-social-tax",
+  "university-winter-break",
+  "khusanov-interview",
+  "marketplace-price-discrimination",
+  "student-tickets",
+  "uz_boxers_world_rating",
+  "tashkent-air-quality",
+  "taxi-vat-fuel",
+  "usd-rate-jump",
+  "notary-utility-debts",
+  "pensioner-cards-faceid",
+  "tax_cut_entrepreneurs",
+  "fx-points-dec27",
+  "meta-glasses-netherlands-ban",
+  "maktab_film_release",
+  "zohidov-interview",
+  "tashkent_air_quality",
+  "tashkent-weekend-events",
+  "gold-jewelry-tax-1pct",
+  "chust-greenhouses",
+  "weather-cold-week",
+  "shelter-pets-new-year",
+  "tashkent_pedestrian_plan",
+  "reserve_feeding",
+  "tashkent-transport-newyear",
+  "samarkand_bypass_road",
+  "tea-consumption-ranking"
  ],
  "recipes_shown": {
   "salaty/novogodnij-sovetskij-olive-s-govjadinoj-41519": "2026-12-28",
@@ -11456,6 +11537,18 @@
    "topic": "money",
    "ts": 1798624900.2476273
   },
+  "3d32b3a0c2c7": {
+   "id": "3d32b3a0c2c7",
+   "link": "https://podrobno.uz/cat/obchestvo/v-uzbekistan-razreshat-vvozit-pravorulnye-avtomobili-no-ne-dlya-vsekh/",
+   "published": 1798642980,
+   "score": 7,
+   "source": "Podrobno.uz",
+   "story_key": "rhd-cars-import",
+   "summary": "",
+   "title": "В Узбекистан разрешат ввозить праворульные автомобили, но не для всех",
+   "topic": "money",
+   "ts": 1798646507.3443468
+  },
   "468a8de6489f": {
    "id": "468a8de6489f",
    "link": "https://www.spot.uz/ru/2026/12/30/budget-2027/",
@@ -11467,6 +11560,18 @@
    "title": "Шавкат Мирзиёев подписал закон о госбюджете на 2027 год",
    "topic": "money",
    "ts": 1798641998.729314
+  },
+  "4c1216479fe7": {
+   "id": "4c1216479fe7",
+   "link": "https://upl.uz/obshestvo/69407-news.html",
+   "published": 1798643001,
+   "score": 6,
+   "source": "UPL",
+   "story_key": "uzairways-a350-arrival",
+   "summary": "Флот национальной авиакомпании Uzbekistan Airways пополнился флагманским дальнемагистральным лайнером нового поколения. В международном аэропорту Ташкента приземлился Airbus A350-941 с регистрационным номером UK35000 - это первый самолёт данного типа, который будет эксплуатироваться в Центральной Азии. Как уточняет Telegram-канал \"Новости Ташкентского неба\", воздушное судно прибыло в столицу из Стамбула. Там борт прошёл этап покраски, получив фирменную ливрею узбекского национального перевозчика",
+   "title": "В Ташкент прибыл первый Airbus A350 Uzbekistan Airways, он стал первым таким лайнером в Центральной Азии",
+   "topic": "transport",
+   "ts": 1798646507.3443468
   },
   "4d7c4a0cc389": {
    "id": "4d7c4a0cc389",
@@ -11575,6 +11680,18 @@
    "title": "Средний размер декретных работницам частного сектора Узбекистана вырос в 5,5 раза — вице-премьер",
    "topic": "money",
    "ts": 1798620633.2783542
+  },
+  "67904f76f329": {
+   "id": "67904f76f329",
+   "link": "https://www.spot.uz/ru/2026/12/30/bank-cyberthreats/",
+   "published": 1798644300,
+   "score": 7,
+   "source": "Spot.uz",
+   "story_key": "bank-app-restrictions",
+   "summary": "Некоторые функции сервисов могут временно ограничить на время внедрения новых решений по кибербезопасности.",
+   "title": "ЦБ и банки Узбекистана обсудили перебои в мобильных приложениях",
+   "topic": "money",
+   "ts": 1798646507.3443468
   },
   "7163ab0e2219": {
    "id": "7163ab0e2219",
@@ -11695,6 +11812,18 @@
    "title": "В Узбекистане утвердили дополнительные выходные дни на 2027 год",
    "topic": "holidays",
    "ts": 1798616797.1829455
+  },
+  "9171f5a4720f": {
+   "id": "9171f5a4720f",
+   "link": "https://www.gazeta.uz/ru/2026/12/30/airbus-a350-uzbekistan-airways/",
+   "published": 1798642800,
+   "score": 6,
+   "source": "Gazeta.uz",
+   "story_key": "uzairways-a350-arrival",
+   "summary": "Uzbekistan Airways получила один из самых дальнемагистральных самолётов — Airbus A350−900. Он рассчитан на 338 пассажиров (в том числе 32 в бизнес-классе) и способен преодолевать до 15,75 тысячи км. До того, как самолёт начнёт выполнять дальние маршруты, на нём можно будет полетать внутри страны.",
+   "title": "Фото: Uzbekistan Airways первой в регионе получила Airbus A350−900",
+   "topic": "transport",
+   "ts": 1798646507.3443468
   },
   "9228e25e1e1e": {
    "id": "9228e25e1e1e",
@@ -11852,6 +11981,18 @@
    "topic": "health",
    "ts": 1798608710.0989099
   },
+  "c52b0daa9a64": {
+   "id": "c52b0daa9a64",
+   "link": "https://kun.uz/news/2026/12/30/bank-mobil-ilovalarining-ayrim-funktsiyalari-vaqtincha-cheklanishi-mumkin-67142",
+   "published": 1798643758,
+   "score": 7,
+   "source": "Kun.uz (uz)",
+   "story_key": "bank-app-restrictions",
+   "summary": "Özbekistonda banklarning raqamli xizmatlari barqarorligini taʼminlaş va kiberhujumlarga qarşi kuraşiş çoralari kuçaytiriladi. Markaziy bankda tijorat banklari vakillari bilan ötkazilgan yiğilişda mobil ilovalardagi vaqtinçalik çeklovlar va moliyaviy firibgarlikka qarşi kuraşiş masalalari muhokama qilindi.",
+   "title": "Bank mobil ilovalarining ayrim funksiyalari vaqtinça çeklanişi mumkin",
+   "topic": "money",
+   "ts": 1798646507.3443468
+  },
   "c58feb0bc6b4": {
    "id": "c58feb0bc6b4",
    "link": "https://www.gazeta.uz/ru/2026/12/30/bus-stops-tashkent/",
@@ -11875,6 +12016,18 @@
    "title": "«Узбекнефтегаз» 29 декабря продал на бирже почти 13 тыс. тонн бензина",
    "topic": "energy",
    "ts": 1798629412.7703
+  },
+  "c879eda14610": {
+   "id": "c879eda14610",
+   "link": "https://www.gazeta.uz/ru/2026/12/30/banks/",
+   "published": 1798644480,
+   "score": 7,
+   "source": "Gazeta.uz",
+   "story_key": "bank-app-restrictions",
+   "summary": "На фоне роста киберугроз с использованием ИИ Центробанк Узбекистана усилил требования к безопасности банков. Регулятор предупредил о возможных временных ограничениях в работе банковских приложений. Для противодействия угрозам создадут межбанковские оперативные группы.",
+   "title": "Центробанк предупредил о возможных ограничениях в работе банковских приложений",
+   "topic": "money",
+   "ts": 1798646507.3443468
   },
   "c87c5c5d59e1": {
    "id": "c87c5c5d59e1",
@@ -11947,6 +12100,18 @@
    "title": "Сколько дней узбекистанцы смогут отдохнуть на Новый 2027 год",
    "topic": "holidays",
    "ts": 1798616797.1829455
+  },
+  "ed5e1691d3b0": {
+   "id": "ed5e1691d3b0",
+   "link": "https://upl.uz/obshestvo/69406-news.html",
+   "published": 1798642410,
+   "score": 6,
+   "source": "UPL",
+   "story_key": "cefekon-price",
+   "summary": "Проводится проверка - сообщает пресс-служба Комитета по развитию конкуренции и защите прав потребителей. В социальных сетях распространилась информация о том, что граждане жалуются на высокую стоимость в аптеках препарата \"Цефекон Д 250мг\". На основании этого была проведена проверка. По предварительным данным Комитет выяснил, что этот препарат российской компании \"Нижфмарм\" (Stada) зарегистрирован в государственном реестре как лекарственный препарат, отпускаемый без рецепта. Согласно законодател",
+   "title": "В Узбекистане пожаловались на высокую цену препарата \"Цефекон Д 250мг\"",
+   "topic": "money",
+   "ts": 1798646507.3443468
   },
   "f00adcd81eab": {
    "id": "f00adcd81eab",
@@ -12166,6 +12331,24 @@
     "summary": "Самолет планируют ставить на самые востребованные дальние рейсы.",
     "title": "Uzbekistan Airways получила первый Airbus A350−900",
     "ts": 1798637752.0530112
+   },
+   {
+    "id": "4c1216479fe7",
+    "link": "https://upl.uz/obshestvo/69407-news.html",
+    "score": 6,
+    "source": "UPL",
+    "summary": "Флот национальной авиакомпании Uzbekistan Airways пополнился флагманским дальнемагистральным лайнером нового поколения. В международном аэропорту Ташкента приземлился Airbus A350-941 с регистрационным номером UK35000 - это первый самолёт данного типа, который будет эксплуатироваться в Центральной Азии. Как уточняет Telegram-канал \"Новости Ташкентского неба\", воздушное судно прибыло в столицу из Стамбула. Там борт прошёл этап покраски, получив фирменную ливрею узбекского национального перевозчика",
+    "title": "В Ташкент прибыл первый Airbus A350 Uzbekistan Airways, он стал первым таким лайнером в Центральной Азии",
+    "ts": 1798646507.3438575
+   },
+   {
+    "id": "9171f5a4720f",
+    "link": "https://www.gazeta.uz/ru/2026/12/30/airbus-a350-uzbekistan-airways/",
+    "score": 6,
+    "source": "Gazeta.uz",
+    "summary": "Uzbekistan Airways получила один из самых дальнемагистральных самолётов — Airbus A350−900. Он рассчитан на 338 пассажиров (в том числе 32 в бизнес-классе) и способен преодолевать до 15,75 тысячи км. До того, как самолёт начнёт выполнять дальние маршруты, на нём можно будет полетать внутри страны.",
+    "title": "Фото: Uzbekistan Airways первой в регионе получила Airbus A350−900",
+    "ts": 1798646507.3438575
    }
   ],
   "Новое место": [],
@@ -12514,6 +12697,15 @@
     "summary": "С 1 января 2027 года в Узбекистане вводят новый порядок оказания бесплатной высокотехнологичной медицинской помощи. Право на неё получат граждане, соответствующие определённым налоговым или социальным критериям. В рамках государственного медицинского страхования бесплатно получить высокотехнологичную медпомощь смогут: граждане, уплачивавшие НДФЛ или социальный налог не менее шести месяцев за последний год; лица, уплатившие налоги в установленном размере […] Сообщение Кто сможет получить бесплатн",
     "title": "Кто сможет получить бесплатную высокотехнологичную медпомощь с 1 января в Узбекистане",
     "ts": 1798624900.247006
+   },
+   {
+    "id": "a802d7b01b6f",
+    "link": "https://kun.uz/news/2026/12/30/1-yanvardan-uy-joy-va-er-soligi-stavkalari-oshiriladi-67146",
+    "score": 9,
+    "source": "Kun.uz (uz)",
+    "summary": "2027-yil 1-yanvardan aholi va taşkilotlar uçun mol-mulk hamda yer soliği stavkalari oşiriladi. Yangi stavkalar «Soliq va byudjet siyosatining 2027-yilga möljallangan asosiy yönalişlari» munosabati bilan qabul qilingan qonun bilan belgilandi.",
+    "title": "1-yanvardan uy-joy va yer soliği stavkalari oşiriladi",
+    "ts": 1798646507.3438575
    }
   ]
  },
@@ -12535,14 +12727,6 @@
   }
  },
  "runs": [
-  {
-   "candidates": 1,
-   "fetched": 6,
-   "images": 1,
-   "skipped": 0,
-   "ts": 1798047835.4896429,
-   "written": 1
-  },
   {
    "candidates": 0,
    "fetched": 3,
@@ -13334,6 +13518,14 @@
    "skipped": 2,
    "ts": 1798642021.3451262,
    "written": 1
+  },
+  {
+   "candidates": 1,
+   "fetched": 14,
+   "images": 1,
+   "skipped": 2,
+   "ts": 1798646536.7550545,
+   "written": 1
   }
  ],
  "seen": {
@@ -13562,6 +13754,7 @@
   "26fe32e7b339": 1798612516.4657052,
   "270664c2f5fc": 1798090263.4541132,
   "2715ca6a18da": 1798544790.7466404,
+  "2796772d6d26": 1798646507.3436527,
   "27a0a8bf4cc5": 1798102881.7614405,
   "27c39731861c": 1798362991.7190757,
   "28190fa123b3": 1798115474.6447146,
@@ -13701,6 +13894,7 @@
   "3c8355be219c": 1798183866.8400156,
   "3cdf65a47d02": 1798524899.8808978,
   "3d186ae4fd4b": 1798461095.186416,
+  "3d32b3a0c2c7": 1798646507.3436527,
   "3d68df9fc9ee": 1798444002.2745833,
   "3df147ca1820": 1798187479.6324592,
   "3e46d197705b": 1798191090.452849,
@@ -13793,6 +13987,7 @@
   "4bd7134f1cc3": 1798431399.482518,
   "4bf0fe6fa124": 1798524899.8808978,
   "4bf641e7a3ab": 1798616797.181966,
+  "4c1216479fe7": 1798646507.3436527,
   "4c1aadaba89c": 1798115474.6447146,
   "4c24dc987644": 1798552924.6303034,
   "4c54cb283a57": 1798444002.2745833,
@@ -13826,6 +14021,7 @@
   "4f6c199e5e8b": 1798290335.3241534,
   "4f6df64fee11": 1798183866.8400156,
   "4f74f26836f6": 1798215358.888819,
+  "4f92eb7cf2cf": 1798646507.3436527,
   "4f9338c41835": 1798557402.7643194,
   "4fd60e94d226": 1798098557.7034214,
   "50126376fc78": 1798520993.2187843,
@@ -13989,6 +14185,7 @@
   "67799e094752": 1798211766.6487837,
   "6781bc133ba5": 1798439514.108598,
   "678ec2786c4c": 1798274953.3687105,
+  "67904f76f329": 1798646507.3436527,
   "68293a99e2a9": 1798102881.7614405,
   "686049ed3f32": 1798271244.239816,
   "6871bdd037bc": 1798098557.7034214,
@@ -14020,6 +14217,7 @@
   "6ccb1d5564b3": 1798608710.0981116,
   "6cd7ef94a5da": 1798164066.828549,
   "6cfa57df15d6": 1798183866.8400156,
+  "6d023558f241": 1798646507.3436527,
   "6d1f1d947b8e": 1798345885.8179097,
   "6d30a9106a4d": 1798093886.3528256,
   "6d4d89bcc432": 1798612516.4657052,
@@ -14152,6 +14350,7 @@
   "81ea33d15718": 1798175762.5939298,
   "81eab896ab0b": 1798132586.0206978,
   "81f1cdedf0e6": 1798187479.6324592,
+  "82013933d319": 1798646507.3436527,
   "82138a55c62e": 1798641998.728582,
   "82c6f91f82db": 1798183866.8400156,
   "82fe82fe5915": 1798102881.7614405,
@@ -14247,6 +14446,7 @@
   "90efd9da9471": 1798093886.3528256,
   "90f0368ec0c3": 1798199196.51679,
   "915d82da8df3": 1798279323.1919892,
+  "9171f5a4720f": 1798646507.3436527,
   "91899df6814e": 1798093886.3528256,
   "91b5699511b2": 1798119977.7126567,
   "91ffbad41b5b": 1798110975.4512472,
@@ -14310,6 +14510,7 @@
   "996cce8be8f4": 1798179548.8502004,
   "996d277881c4": 1798171291.515581,
   "99a5faf55d94": 1798110975.4512472,
+  "99b0f3c763a5": 1798646507.3436527,
   "99c2a344ee36": 1798548399.6664398,
   "99fc32a3ad4f": 1798167659.1345127,
   "9a047a3c7f84": 1798524899.8808978,
@@ -14386,6 +14587,7 @@
   "a77cefe65d5b": 1798171291.515581,
   "a77d9f7af3d2": 1798620633.2778206,
   "a79460b40b43": 1798187479.6324592,
+  "a802d7b01b6f": 1798646507.3436527,
   "a812650b53f1": 1798098557.7034214,
   "a824d4d1712e": 1798282870.0892742,
   "a84821352596": 1798179548.8502004,
@@ -14553,6 +14755,7 @@
   "c4b9f7608e3b": 1798528594.8096192,
   "c4d8ef0a9b7e": 1798207309.7301204,
   "c4e9edf70c06": 1798448489.6676283,
+  "c52b0daa9a64": 1798646507.3436527,
   "c5342b421417": 1798119977.7126567,
   "c5404116d62c": 1798093886.3528256,
   "c57f07760599": 1798171291.515581,
@@ -14568,6 +14771,7 @@
   "c7ca536b77f8": 1798608710.0981116,
   "c808c998af95": 1798183866.8400156,
   "c84e10fad468": 1798187479.6324592,
+  "c879eda14610": 1798646507.3436527,
   "c87c5c5d59e1": 1798624900.2467813,
   "c88e5a0afc03": 1798552924.6303034,
   "c89dbfa9cff6": 1798175762.5939298,
@@ -14674,6 +14878,7 @@
   "d9b230bb95da": 1798477310.919684,
   "d9c830e18cfb": 1798548399.6664398,
   "da15f88aa698": 1798616797.181966,
+  "da318670781b": 1798646507.3436527,
   "da7d774acadc": 1798456614.6965885,
   "dac62d6fe2a0": 1798350380.2678564,
   "dad2fa64b45d": 1798119977.7126567,
@@ -14793,6 +14998,7 @@
   "ecb9fb3381f1": 1798612516.4657052,
   "ed25a54d703e": 1798375601.1834164,
   "ed5247bd90f3": 1798191090.452849,
+  "ed5e1691d3b0": 1798646507.3436527,
   "ed6d4578f482": 1798110975.4512472,
   "eda44a99163f": 1798263062.507959,
   "edf449c8e95d": 1798171291.515581,
@@ -16341,6 +16547,10 @@
   [
    1798641959,
    2566
+  ],
+  [
+   1798646464,
+   2577
   ]
  ],
  "views_last": {
@@ -16441,12 +16651,13 @@
   "189": 6,
   "190": 5,
   "191": 5,
-  "192": 5,
-  "193": 6,
-  "194": 3,
-  "195": 3,
-  "196": 5,
-  "197": 1,
+  "192": 6,
+  "193": 7,
+  "194": 4,
+  "195": 4,
+  "196": 6,
+  "197": 4,
+  "198": 3,
   "20": 8,
   "21": 8,
   "22": 8,
