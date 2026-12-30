@@ -650,7 +650,7 @@
    "sport": 5,
    "tech": 3,
    "transport": 4,
-   "travel": 4
+   "travel": 3
   }
  },
  "costs": {
@@ -4303,32 +4303,6 @@
    "title": "🚗 Водителям Yandex Go раздали 1,5 млрд сумов",
    "topic": "people"
   },
-  "efd2ed0a21ff": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 454,
-   "channel_msg_id": 124,
-   "cover": [
-    "YANGI VIZA MARKAZI",
-    "НОВЫЙ ВИЗОВЫЙ ЦЕНТР"
-   ],
-   "created": 1798027314.9843142,
-   "id": "efd2ed0a21ff",
-   "ig_pick": {
-    "ok": false,
-    "ts": 1798027793,
-    "why": "лимит 6 роликов на сегодня"
-   },
-   "image_prompt": "A close-up of a traveler's hands holding a passport with a visa application folder, in front of a bright modern visa service office counter in Tashkent. A world map and a small airplane model sit on the counter, with a friendly clerk blurred in the background. Soft daylight, winter mood, main objects in the upper two thirds of the frame, no text, no letters, no logos.",
-   "link": "https://www.gazeta.uz/ru/2026/12/23/vfs-global/",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAcVrK7gzAAElnT2qOpPCA7AT-qjHBZcAAoUoaxubg2BJIylR4gPKr7EBAAMCAAN5AAM9BA",
-   "published": 1798027793.0238738,
-   "ru_text": "В январе 2027 года в центре Intil в Учтепинском районе начнёт работу филиал VFS Global. Там будут принимать документы на рабочие визы. Очередей станет меньше?",
-   "score": 6,
-   "status": "published",
-   "text": "🇺🇿 <b>🛂 Toshkentda yangi VFS Global filiali ochiladi</b>\n2027-yil yanvarda Uchtepa tumanidagi Intil markazida VFS Global filiali ishga tushadi. Ish vizasiga hujjat topshirish uchun endi navbat bir oz yengillashadimi?\n\n🇷🇺 <b>🛂 В Ташкенте откроют новый визовый центр VFS</b>\nВ январе 2027 года в центре Intil в Учтепинском районе начнёт работу филиал VFS Global. Там будут принимать документы на рабочие визы. Очередей станет меньше?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/23/vfs-global/\">Gazeta.uz</a>\n📲 @uz_life_today",
-   "title": "🛂 В Ташкенте откроют новый визовый центр VFS",
-   "topic": "travel"
-  },
   "f0954118eff7": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 701,
@@ -4433,33 +4407,6 @@
    "status": "expired",
    "text": "🇺🇿 <b>🏆 Sindarov oilasi davlat mukofotlarini oldi</b>\nPrezident Javohir Sindarov, onasi va bobosiga orden topshirdi. 2027-yilda Yangi Toshkentda uning nomidagi shaxmat maktabi qurilishi aytildi.\n\n🇷🇺 <b>🏆 Семья Синдарова получила госордена</b>\nПрезидент вручил ордена Жавохиру Синдарову, его маме и дедушке. А в 2027 году в Новом Ташкенте построят шахматную школу его имени.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/25/prezident-nagradil-javoxira-sindarova-ego-mat-i-dedushku-gosudarstvennimi-ordenami/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🏆 Семья Синдарова получила госордена",
-   "topic": "people"
-  },
-  "f77969769ab5": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 455,
-   "channel_msg_id": 125,
-   "cover": [
-    "200 KG YORDAM ROMITANGA",
-    "200 КГ МЕДПОМОЩИ ИЗ ГЕРМАНИИ"
-   ],
-   "created": 1798027313.2601738,
-   "id": "f77969769ab5",
-   "ig_pick": {
-    "ok": false,
-    "ts": 1798030850,
-    "why": "лимит 6 роликов на сегодня"
-   },
-   "image_prompt": "A large open cardboard box close-up filled with medical supplies: bandages, orthopedic braces, sterile suture packs and folded soft blankets, placed next to an airplane suitcase cart at a bright airport. In the background a small silhouette of an airplane wing through a window, with warm soft daylight. Main subject in the upper two thirds of the frame, clean uncluttered composition, no text, no letters, no logos, no recognizable people.",
-   "link": "https://podrobno.uz/cat/obchestvo/uzbekskiy-vrach-iz-germanii-otpravil-v-bukharskuyu-oblast-meditsinskuyu-pomoshch-na-7-tysyach-evro/",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAcRrK7gyHa84ZtC7-xwRNTEZk3lP6wAChChrG5uDYEltaIXfJMfu9AEAAwIAA3kAAz0E",
-   "publish_at": 1798030493.0238767,
-   "published": 1798030850.1183162,
-   "ru_text": "Узбекский врач Ойбек Хокимов из Германии отправил в Ромитанский район медтехнику и расходники на 7 тысяч евро. Груз получат больницы и детский интернат. Вот это посылочка!",
-   "score": 6,
-   "status": "published",
-   "text": "🇺🇿 <b>🏥 Germaniyadan Romitanga 200 kg tibbiy yordam</b>\nGermaniyada ishlovchi o'zbek shifokori Oybek Hokimov Romitan tumaniga 7 ming yevrolik tibbiy uskuna va materiallar yubordi. Yuk shifoxonalar va bolalar internatiga boradi. Yurakdan yurakka, Frankfurtdan Romitanga!\n\n🇷🇺 <b>🏥 Из Германии в Ромитан: 200 кг помощи для врачей</b>\nУзбекский врач Ойбек Хокимов из Германии отправил в Ромитанский район медтехнику и расходники на 7 тысяч евро. Груз получат больницы и детский интернат. Вот это посылочка!\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/uzbekskiy-vrach-iz-germanii-otpravil-v-bukharskuyu-oblast-meditsinskuyu-pomoshch-na-7-tysyach-evro/\">Podrobno.uz</a>\n📲 @uz_life_today",
-   "title": "🏥 Из Германии в Ромитан: 200 кг помощи для врачей",
    "topic": "people"
   },
   "f9e60e91d08b": {
