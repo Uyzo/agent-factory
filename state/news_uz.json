@@ -856,7 +856,7 @@
   "2026-12-30": {
    "community_tips": 2,
    "drafts": 9,
-   "expired": 5,
+   "expired": 6,
    "ig_posts": 4,
    "members": 82,
    "published": 6,
@@ -5054,7 +5054,6 @@
   "Утро-2026-12-30": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 681,
-   "admin_photo_msg": 680,
    "cover": [
     "Доброе утро, Узбекистан!"
    ],
@@ -5065,7 +5064,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAqhrNGY16_25GJc0s4nLUA497E-mQAACMyNrGyddoEnBj66-m5zpvAEAAwIAA3kAAz0E",
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "<b>☀️ Xayrli tong, O'zbekiston!</b>\n🌦 <b>Toshkent:</b> hozir -2,3°, kunduzi 6,9°, tunda -3,6°, mayda yomg'ir, yog'in ehtimoli 12%. Issiq kiyining, soyabon ham foydali bo'ladi.\n💵 <b>Markaziy bank kursi:</b> AQSh dollari 12 301,66 so'm ▲47,95; Yevro 13 136,94 so'm ▲52,43; Rossiya rubli 149,83 so'm ▲0,6.\n🔌 <b>Elektr:</b> Surxondaryo hokimi 30 dekabrdan 4 yanvargacha rejali o'chirishlarni to'xtatishni buyurdi. <a href=\"https://www.gazeta.uz/ru/2026/12/29/electricity/\">batafsil</a>\nYaxshi dam oling va issiq bo'ling! 🤍\n\n<b>☀️ Доброе утро, Узбекистан!</b>\n🇺🇿 🌦 <b>Ташкент:</b> сейчас -2,3°, днём до 6,9°, ночью до -3,6°, морось, осадки 12%. Тепло одевайтесь и возьмите зонт.\n💵 <b>Курс ЦБ:</b> доллар 12 301,66 сум ▲47,95; евро 13 136,94 сум ▲52,43; рубль 149,83 сум ▲0,6.\n🔌 <b>Электричество:</b> хоким Сурхандарьи поручил приостановить плановые отключения с 30 декабря по 4 января. <a href=\"https://www.gazeta.uz/ru/2026/12/29/electricity/\">подробнее</a>\nХорошего дня и берегите себя! 🤍\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -5098,11 +5097,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 1",
-   "ts": 1798427430
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🏥 В Фергане, Бухаре и Ургуте откроют новые большие больницы",
@@ -6597,6 +6591,11 @@
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v4): ⚡️ Запах газа? Срочно звоните 104",
    "ts": 1798617902
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798618553
   }
  ],
  "goals": {
