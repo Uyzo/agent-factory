@@ -671,7 +671,7 @@
    "health": 2,
    "holidays": 1,
    "law": 5,
-   "money": 7,
+   "money": 8,
    "people": 3,
    "places": 2,
    "sport": 5,
@@ -887,7 +887,7 @@
    "expired": 8,
    "ig_posts": 6,
    "members": 82,
-   "published": 15,
+   "published": 16,
    "views": 50
   }
  },
@@ -960,18 +960,25 @@
    "topic": "transport"
   },
   "15ff204df398": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 714,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 725,
+   "channel_msg_id": 201,
    "cover": [
     "OYIGA 707 MING SO'M QAYTADI",
     "ДО 707 ТЫС. СУМОВ В МЕСЯЦ"
    ],
    "created": 1798637786.4851499,
    "id": "15ff204df398",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798651871,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "A modern Tashkent street at dusk in early evening, a smiling young taxi driver in casual everyday clothes leaning against a white sedan at a gas station, a fuel pump in the foreground with a small receipt in his hand, city lights and apartment blocks softly blurred behind, warm natural lighting, photorealistic editorial style, no text, no logos, no recognizable real people, main subject in the upper two-thirds of the frame.",
    "link": "https://kun.uz/news/2026/12/30/taksichilar-benzin-va-propan-xaridida-tolangan-soliqni-qanday-qaytarib-oladi-66938",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAsprNQjbV_NQbN2azmwmEoDwSS8l7wAC0SprGyddqEkymIznLGhOcAEAAwIAA3kAAz0E",
    "publish_at": 1798651201.0393527,
+   "published": 1798651871.3470736,
    "reel": {
     "hook": "Таксистам вернут до 707 тыс. сумов в месяц",
     "shots": [
@@ -984,7 +991,7 @@
    },
    "ru_text": "Официальным таксистам, курьерам и грузоперевозчикам возвращают НДС 12% с бензина и пропана. Чек нужно внести в приложение Soliq, акция действует до 1 мая 2027 года.",
    "score": 9,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>💸 Taksichilarga benzin uchun oyiga 707 ming so'mgacha qaytadi</b>\nRasmiy ishlaydigan taksichi, kuryer va yuk tashuvchilarga benzin va propandagi 12% QQS qaytariladi. Chekni Soliq ilovasiga kiritish kifoya, 1-maygacha amal qiladi.\n\n🇷🇺 <b>💸 Таксистам вернут до 707 тыс. сумов в месяц за бензин</b>\nОфициальным таксистам, курьерам и грузоперевозчикам возвращают НДС 12% с бензина и пропана. Чек нужно внести в приложение Soliq, акция действует до 1 мая 2027 года.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/30/taksichilar-benzin-va-propan-xaridida-tolangan-soliqni-qanday-qaytarib-oladi-66938\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "💸 Таксистам вернут до 707 тыс. сумов в месяц за бензин",
    "topic": "money"
@@ -5363,16 +5370,6 @@
  "events": [
   {
    "agent": "publisher",
-   "text": "прислал на одобрение: 🚌 Штраф за безбилетный проезд могут поднять до 220 тысяч",
-   "ts": 1798453004
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 📺 Галине Мельниковой 90: вся сеть поздравляет",
-   "ts": 1798453853
-  },
-  {
-   "agent": "publisher",
    "text": "в Instagram не беру: новость не про Узбекистан: возьму при доборе, если не хватит — 📺 Галине Мельниковой 90: вся сеть поздравляет",
    "ts": 1798453853
   },
@@ -6860,6 +6857,16 @@
    "agent": "writer",
    "text": "написал постов: 0, пропустил пустых: 2",
    "ts": 1798651003
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 💸 Таксистам вернут до 707 тыс. сумов в месяц за бензин",
+   "ts": 1798651871
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 💸 Таксистам вернут до 707 тыс. сумов в месяц за бензин",
+   "ts": 1798651871
   }
  ],
  "goals": {
@@ -10138,6 +10145,15 @@
    "title": "💸 Проезд без оплаты: штраф 220 тысяч вместо 44",
    "topic": "law",
    "ts": 1798649167.9486938
+  },
+  {
+   "id": "15ff204df398",
+   "msg_id": 201,
+   "rubric": null,
+   "score": 9,
+   "title": "💸 Таксистам вернут до 707 тыс. сумов в месяц за бензин",
+   "topic": "money",
+   "ts": 1798651871.3470762
   }
  ],
  "posts_stats": {
