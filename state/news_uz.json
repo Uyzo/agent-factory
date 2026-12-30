@@ -3682,6 +3682,7 @@
    "image_prompt": "A calm family evening in a modern Uzbek apartment in Surkhandarya during winter, a warm lamp glowing on a table with a small New Year tree softly lit in the background, a family member relaxing in everyday clothes while the lights stay on. Through the window behind them a quiet city street with lamps shining at dusk, soft warm lighting, natural composition with the main subject in the upper two-thirds of the frame, no text, no logos, no recognizable real people.",
    "link": "https://www.gazeta.uz/ru/2026/12/29/electricity/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAqprNHeSH6GzdgQgkIm96oYSFYyj2gACWSNrGyddoEk1AAHYmaAWJS4BAAMCAAN5AAM9BA",
+   "publish_at": 1798604160.3906684,
    "reel": {
     "hook": "Свет в Сурхандарье не отключат на праздники",
     "shots": [
@@ -3695,7 +3696,7 @@
    "ru_text": "Хоким поручил с 30 декабря по 4 января остановить плановые отключения. 31 декабря и 1 января ограничений в подаче света быть не должно.",
    "rubric": "Регионы",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>💡 Surxondaryoda bayramda svet o‘chirilmaydi</b>\nHokim 30 dekabrdan 4 yanvargacha rejali o‘chirishlarni to‘xtatishni buyurdi. 31 dekabr va 1 yanvarda svetga cheklov bo‘lmasligi kerak.\n\n🇷🇺 <b>💡 В Сурхандарье на праздники не будут отключать свет</b>\nХоким поручил с 30 декабря по 4 января остановить плановые отключения. 31 декабря и 1 января ограничений в подаче света быть не должно.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/29/electricity/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "💡 В Сурхандарье на праздники не будут отключать свет",
    "topic": null
@@ -5045,11 +5046,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 13",
-   "ts": 1798362986
-  },
   {
    "agent": "scorer",
    "text": "оценил 13, отобрал с учётом микса тем: 0",
@@ -6544,6 +6540,11 @@
    "agent": "publisher",
    "text": "в Instagram не беру: узкая региональная новость — ✈️ Рейсы Фергана — Сох вернут во 2 квартале 2027",
    "ts": 1798601460
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 09:16: 💡 В Сурхандарье на праздники не будут отключать свет",
+   "ts": 1798601577
   }
  ],
  "goals": {
