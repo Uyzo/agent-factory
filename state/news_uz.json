@@ -639,12 +639,12 @@
   },
   "week": {
    "culture": 5,
-   "curious": 11,
+   "curious": 10,
    "energy": 5,
    "holidays": 1,
    "law": 3,
    "money": 7,
-   "people": 3,
+   "people": 4,
    "places": 3,
    "sport": 5,
    "tech": 3,
@@ -859,7 +859,7 @@
    "expired": 6,
    "ig_posts": 6,
    "members": 82,
-   "published": 8,
+   "published": 9,
    "views": 23
   }
  },
@@ -1801,18 +1801,25 @@
    "topic": "transport"
   },
   "4d6f5ad8aa7d": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 705,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 706,
+   "channel_msg_id": 194,
    "cover": [
     "40 YOSHGA YANGI UY",
     "40 КВАРТИР К НОВОМУ ГОДУ"
    ],
    "created": 1798624921.6449,
    "id": "4d6f5ad8aa7d",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798626663,
+    "why": "лимит 6 роликов на сегодня"
+   },
    "image_prompt": "A young Uzbek man in modern casual clothes stands in a bright, empty new apartment living room in Tashkent region, holding a set of shiny silver keys in the foreground, close-up in the upper two-thirds of the frame. Soft winter daylight comes through a large window showing a snowy residential street outside, warm and hopeful mood, realistic photography style. No text, no letters, no logos, no recognizable real people, no floating objects.",
    "link": "https://uza.uz/ru/posts/molodezh-vstretit-novyy-god-v-novyx-domax_965972",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAsFrNNaaPy8amfr94GtXJSOJI7uj4QAC8yRrGyddoElVMUPJ0tqUsgEAAwIAA3kAAz0E",
    "publish_at": 1798625757.9080775,
+   "published": 1798626662.7916818,
    "reel": {
     "hook": "40 молодых людей получили ключи от квартир",
     "shots": [
@@ -1825,7 +1832,7 @@
    },
    "ru_text": "В области 40 молодым людям из числа нуждающихся в соцзащите вручили ключи от новых квартир. На жильё в этом году выделили 20,1 млрд сумов. Подарок так подарок!",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🏠 40 nafar yosh yangi yilni yangi uyda kutib oladi</b>\nViloyatda 40 nafar yetim va ijtimoiy himoyaga muhtoj yoshga yangi kvartira kalitlari topshirildi. Bu yil uy-joyga 20,1 milliard so‘m ajratilgan. Yaxshi sovg‘a-a?\n\n🇷🇺 <b>🏠 40 молодых людей встретят Новый год в новых домах</b>\nВ области 40 молодым людям из числа нуждающихся в соцзащите вручили ключи от новых квартир. На жильё в этом году выделили 20,1 млрд сумов. Подарок так подарок!\n\n🔗 <a href=\"https://uza.uz/ru/posts/molodezh-vstretit-novyy-god-v-novyx-domax_965972\">UzA</a>\n📲 @uz_life_today",
    "title": "🏠 40 молодых людей встретят Новый год в новых домах",
    "topic": "people"
@@ -5207,16 +5214,6 @@
  ],
  "events": [
   {
-   "agent": "publisher",
-   "text": "в Instagram не беру: обычная новость: оценка 7 < 8, возьму при доборе, если не хватит — 🏥 В Фергане, Бухаре и Ургуте откроют новые большие больницы",
-   "ts": 1798434956
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 23",
-   "ts": 1798435898
-  },
-  {
    "agent": "scorer",
    "text": "оценил 23, отобрал с учётом микса тем: 2",
    "ts": 1798435909
@@ -6705,6 +6702,16 @@
    "agent": "publisher",
    "text": "поставил в очередь на 16:00: 🏥 С 1 января 2027 новые правила бесплатной медпомощи",
    "ts": 1798625036
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏠 40 молодых людей встретят Новый год в новых домах",
+   "ts": 1798626663
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🏠 40 молодых людей встретят Новый год в новых домах",
+   "ts": 1798626663
   }
  ],
  "goals": {
@@ -9893,6 +9900,15 @@
    "title": "🚌 В Ташкенте 4 дня транспорт ходит по-воскресному",
    "topic": "transport",
    "ts": 1798623057.9080775
+  },
+  {
+   "id": "4d6f5ad8aa7d",
+   "msg_id": 194,
+   "rubric": null,
+   "score": 6,
+   "title": "🏠 40 молодых людей встретят Новый год в новых домах",
+   "topic": "people",
+   "ts": 1798626662.7916849
   }
  ],
  "posts_stats": {
