@@ -655,8 +655,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 666,
-   "usd": 3.620221
+   "calls": 667,
+   "usd": 3.621432
   }
  },
  "daily": {
@@ -4815,32 +4815,6 @@
    "title": "🎻 Сегодня День виолончели: инструменту с 16 века",
    "topic": null
   },
-  "Вечер-2026-12-23": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 466,
-   "admin_photo_msg": 465,
-   "channel_msg_id": 129,
-   "cover": [
-    "Главное за день"
-   ],
-   "created": 1798038068.2693539,
-   "id": "Вечер-2026-12-23",
-   "ig_pick": {
-    "ok": false,
-    "ts": 1798043482,
-    "why": "рубрика «Вечер»"
-   },
-   "image_prompt": "Cozy evening in Tashkent: warm golden-hour dusk over the city, softly glowing street lights, tree-lined avenue with light traffic, modern buildings and a hint of traditional Uzbek architecture with blue-tiled domes, a calm purple and orange sky with the first stars, welcoming and peaceful mood, flat modern illustration style, no text, no letters, no logos",
-   "link": "#",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAcxrK-I1jzCJ7Bpkle0-eEWDqg1XXgACqiRrG8KvYEn-XS-DdN3ZqAEAAwIAA3kAAz0E",
-   "publish_at": 1798042728.9614766,
-   "published": 1798043482.0377347,
-   "rubric": "Вечер",
-   "score": 9,
-   "status": "published",
-   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/117\">🚧 Chinoz tumanida M-39 trassasidagi ko‘prik ta’mirlanmoqda</a>\n<a href=\"https://t.me/uz_life_today/121\">🚧 «O‘zbekiston ovozi» 17 kunga mashinalar uchun yopiladi</a>\n<a href=\"https://t.me/uz_life_today/119\">👶 Otalarga farzand tug‘ilganda 5 kunlik ta’til beriladi</a>\n<a href=\"https://t.me/uz_life_today/120\">⛽️ Taksichi va kuryerlarga benzin uchun 12% qaytariladi</a>\n<a href=\"https://t.me/uz_life_today/118\">🚀 Starship birinchi marta butunlay Yerga qaytdi</a>\n\n<i>Qaysi biri ko‘proq hayratlantirdi — Starship Yerga qaytgani yoki otalarga 5 kunlik ta’til?</i>\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/117\">🚧 В Чиназском районе ремонтируют мост на трассе М-39</a>\n<a href=\"https://t.me/uz_life_today/121\">🚧 «Узбекистан овози» закроют для машин на 17 дней</a>\n<a href=\"https://t.me/uz_life_today/119\">👶 Отцам дадут 5 дней отпуска при рождении ребёнка</a>\n<a href=\"https://t.me/uz_life_today/120\">⛽️ Таксистам и курьерам вернут 12% за бензин</a>\n<a href=\"https://t.me/uz_life_today/118\">🚀 Starship впервые вернулся на Землю целиком</a>\n\n<i>Что удивило больше — Starship, вернувшийся на Землю, или 5 дней отпуска для пап?</i>\n\n📲 @uz_life_today",
-   "title": "🌙 Главное за день"
-  },
   "Вечер-2026-12-24": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 498,
@@ -4941,6 +4915,24 @@
    "score": 9,
    "status": "expired",
    "text": "<b>🇺🇿 🌙 Kun yangiliklari</b>\n\n🚇 <a href=\"https://t.me/uz_life_today/178\">Yangi yil kechasida metro soat 01:00 gacha ishlaydi</a>\n💡 <a href=\"https://t.me/uz_life_today/180\">Toshkentda 28 ta mahallada elektr o‘chishi mumkin</a>\n📵 <a href=\"https://t.me/uz_life_today/182\">Hamkorbank ilovasi 2 kun ishlamayapti</a>\n📸 <a href=\"https://t.me/uz_life_today/177\">Fotoka‘mera‘lar O‘zbekiston yovvoyi tabiatini ko‘rsatdi</a>\n🐱 <a href=\"https://t.me/uz_life_today/179\">Uch oyoqli Syoma birinchi Yangi yilni uyda kutadi</a>\n\nQaysi yangilik ko‘proq esingizda qoldi: metro yoki uch oyoqli Syoma?\n\n<b>🇷🇺 🌙 Главное за день</b>\n\n🚇 <a href=\"https://t.me/uz_life_today/178\">В новогоднюю ночь метро ходит до 01:00</a>\n💡 <a href=\"https://t.me/uz_life_today/180\">В Ташкенте свет могут отключить в 28 махаллях</a>\n📵 <a href=\"https://t.me/uz_life_today/182\">Приложение Hamkorbank не работает 2 дня</a>\n📸 <a href=\"https://t.me/uz_life_today/177\">Фотоловушки показали дикую природу Узбекистана</a>\n🐱 <a href=\"https://t.me/uz_life_today/179\">Трёхлапый Сёма встретит первый Новый год дома</a>\n\nЧто удивило больше: метро до ночи или трёхлапый Сёма, который уже готов к празднику?\n\n📲 @uz_life_today",
+   "title": "🌙 Главное за день"
+  },
+  "Вечер-2026-12-30": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 719,
+   "admin_photo_msg": 718,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1798642870.9837763,
+   "id": "Вечер-2026-12-30",
+   "image_prompt": "Evening view of Tashkent city at dusk, warm street lights along a wide avenue, modern buildings mixed with traditional domes and minarets silhouetted against a soft orange and purple sky, cozy illustrated style, no text, no letters, no signs",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAs5rNRy3tGu4kcN5XV3bEprTRnl1pAACKCtrGyddqEkKRt4Z-B3cxwEAAwIAA3kAAz0E",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n✈️ <a href=\"https://t.me/uz_life_today/186\">Farg'ona — Sox reyslari 2027-yil 2-chorakda qaytariladi</a>\n💡 <a href=\"https://t.me/uz_life_today/187\">Surxondaryoda bayram kunlari elektr o'chirilmaydi</a>\n⚡️ <a href=\"https://t.me/uz_life_today/191\">Gaz hidimi keldimi? Darhol 104 ga qo'ng'iroq qiling</a>\n🚌 <a href=\"https://t.me/uz_life_today/193\">Toshkentda 4 kun transport yakshanba jadvali bo'yicha yuradi</a>\n😷 <a href=\"https://t.me/uz_life_today/196\">Yangi yil kechasida Toshkentda havo zararli bo'ladi</a>\n\nQaysi yangilik sizni ko'proq hayron qoldirdi? 🤔\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n✈️ <a href=\"https://t.me/uz_life_today/186\">Рейсы Фергана — Сох вернут во 2 квартале 2027</a>\n💡 <a href=\"https://t.me/uz_life_today/187\">В Сурхандарье на праздники свет отключать не будут</a>\n⚡️ <a href=\"https://t.me/uz_life_today/191\">Запах газа? Срочно звоните по номеру 104</a>\n🚌 <a href=\"https://t.me/uz_life_today/193\">В Ташкенте 4 дня транспорт ходит по-воскресному</a>\n😷 <a href=\"https://t.me/uz_life_today/196\">В новогоднюю ночь воздух в Ташкенте будет вредным</a>\n\nКакая новость удивила вас больше всего? 🤔\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
   "Выходные-2026-12-24": {
@@ -5318,16 +5310,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "growth",
-   "text": "@Kvartiritashkenta: ✉️ Написали — ждём ответа",
-   "ts": 1798445456
-  },
-  {
-   "agent": "growth",
-   "text": "@Avtomastera_Tashkenta: 🚫 Не подходит",
-   "ts": 1798445456
-  },
   {
    "agent": "growth",
    "text": "@edulanduz: ✉️ Написали — ждём ответа",
@@ -6817,6 +6799,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🔌 Туристическая махалля зимой: ни света, ни газа",
    "ts": 1798642022
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1798642871
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1798642872
   }
  ],
  "goals": {
@@ -14944,7 +14936,7 @@
   }
  },
  "specials": {
-  "evening": "2026-12-29",
+  "evening": "2026-12-30",
   "holiday": "2026-12-30",
   "humor": "2026-12-30",
   "morning": "2026-12-30",
