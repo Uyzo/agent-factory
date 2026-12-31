@@ -45,14 +45,12 @@ FORCED = {}  # агенты, вызванные командой боту: {"gro
 HELP = ("🏭 <b>Фабрика агентов</b>\n"
         "/agents — поговорить с любым сотрудником офиса (просто пишите ему)\n"
         "/stats — расходы и черновики\n"
-        "/growth — найти 5 каналов для взаимопиара, /growth 10 — десять\n"
         "/report — недельный отчёт аналитика, /day — итог дня сейчас\n"
         "/rubric — пост рубрики (например, «Авиация») прямо сейчас\n"
         "/morning, /evening, /weekend, /deals — утренняя сводка, дайджест дня, «Выходные», «Скидки недели» сейчас\n"
         "/holiday, /recipe, /humor — праздник дня, рецепт, минутка юмора сейчас\n"
         "/welcome — приветственный пост (после публикации закрепится)\n"
         "/reel — пробный ролик для Instagram из последнего поста (только посмотреть)\n"
-        "/tasks — задачи по росту с дедлайнами (сами приходят каждый день в 11:00)\n"
         "/link имя — пригласительная ссылка для источника (instagram, партнёр, чат, реклама)\n"
         "/links — какие источники приводят подписчиков и кто остаётся\n"
         "/queue — очередь публикаций (посты выходят не чаще раза в 45 минут)\n"
@@ -583,6 +581,9 @@ def handle_update(upd, bot, states, cfgs):
                          f"ждут одобрения: {sum(x['status'] == 'pending' for x in dr)}, "
                          f"опубликовано за 7 дней: {sum(x['status'] == 'published' for x in dr)}")
         tg.send(here, "\n".join(lines))
+    elif (cmd in ("/growth", "/tasks") or (cmd == "/start" and text.endswith("growth"))) \
+            and not cfgs[dept].get("growth", {}).get("enabled"):
+        tg.send(here, "🌱 Взаимопиар выключен 31.12. Включить снова: config.yaml → growth.enabled: true.")
     elif cmd == "/growth" or (cmd == "/start" and text.endswith("growth")):
         n = re.search(r"\d+", text)
         FORCED["growth"] = max(1, min(20, int(n.group()) if n else cfgs[dept]["growth"].get("per_request", 5)))
@@ -760,6 +761,7 @@ def run_department(dept, cfg, s, force):
         report_error(s, e)
     due = time.time() - s.get("last_collect", 0) >= cfg["collect_every_hours"] * 3600
     pipeline = importlib.import_module(f"departments.{dept}.pipeline")
+    st.spent_today(s)  # точка отсчёта расхода за день
     drafts = []
     try:
         q = cfg.get("schedule", {}).get("quiet_hours")  # ночью новости не собираем — копятся до утра
@@ -767,6 +769,11 @@ def run_department(dept, cfg, s, force):
         if (due and not quiet) or force:
             s["last_collect"] = time.time()
             drafts = pipeline.collect(cfg, s, st.month_cost(s))
+            cap = (cfg.get("spend") or {}).get("day_usd")
+            if cap and st.spent_today(s) >= cap and not st.day(s).get("cap_told"):
+                st.day(s)["cap_told"] = 1
+                tg.send(room("queue"), f"💰 Дневной предел расхода на ИИ ({cfg['spend']['day_usd'] * 100:.0f} центов) выбран. "
+                                       "Обычные новости подождут утра, срочные и рубрики пришлю как всегда.")
         specials = importlib.import_module(f"departments.{dept}.specials")
         drafts += specials.due(cfg, s, st.month_cost(s), forced=FORCED.get("specials", ()))
         if FORCED.get("rubric") and not any(d.get("rubric") for d in drafts):
@@ -867,7 +874,7 @@ def main():
             s["cfg"] = {"name": c["name"], "channel": c["channel"], "sources": len(c["sources"]),
                         **{k: c.get(k) for k in ("collect_every_hours", "max_drafts_per_run", "min_score",
                                                  "auto_publish", "models", "goals", "queue", "draft_ttl_hours")},
-                        "growth": {k: c.get("growth", {}).get(k) for k in ("every_days", "per_week", "per_request")},
+                        "growth": {k: c.get("growth", {}).get(k) for k in ("enabled", "every_days", "per_week", "per_request")},
                         "rubrics": [{k: r.get(k) for k in ("name", "days", "credit")} for r in c.get("rubrics", [])],
                         "daily_hour": c.get("analyst", {}).get("daily_hour", 21),
                         "schedule": c.get("schedule", {}),
