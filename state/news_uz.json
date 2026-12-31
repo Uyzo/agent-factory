@@ -6827,7 +6827,7 @@
  ],
  "goals": {
   "days_left": 89,
-  "err_now": 17,
+  "err_now": 16,
   "err_pct": 35,
   "need_per_day": 10.2,
   "new_per_day": 10,
@@ -8710,10 +8710,14 @@
   [
    1798696866,
    81
+  ],
+  [
+   1798701361,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798696865.4991329
+  "last": 1798701360.8028848
  },
  "posts": [
   {
@@ -10738,6 +10742,7 @@
   "189": {
    "date": "2026-12-30T06:31:28",
    "text": "🇺🇿 🏛 Toshkentda Romanov saroyi muzeyga aylanadi Toshkentda knyaz Nikolay Romanov saroyini ",
+   "v24": 6,
    "views": 6
   },
   "190": {
@@ -16045,6 +16050,10 @@
   ],
   [
    1798696867,
+   2606
+  ],
+  [
+   1798701362,
    2606
   ]
  ],
