@@ -897,7 +897,7 @@
   },
   "2026-12-31": {
    "drafts": 8,
-   "expired": 3,
+   "expired": 4,
    "ig_posts": 1,
    "members": 81,
    "published": 2,
@@ -5284,7 +5284,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAthrNbeIob0rSrPBTITCE2_5BFhOrgACqi1rGyddqEmBeYm-zUajKQEAAwIAA3kAAz0E",
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n🌤 Toshkentda hozir 3.7°C, kunduz 11.7°C gacha, tunda 2.3°C. Bulutli, yog'ingarchilik ehtimoli 12%. Yengil kurtka kiying!\n💵 Dollar 12 303,85 so'm ▲2,19 | Yevro 13 049,46 so'm ▼87,48 | Rubl 147,66 so'm ▼2,17\nBugun kuningiz xayrli bo'lsin! 💛\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n🌤 В Ташкенте сейчас 3.7°C, днём до 11.7°C, ночью 2.3°C. Пасмурно, осадки маловероятны (12%). Одевайтесь легко, но с курткой.\n💵 Доллар 12 303,85 сум ▲2,19 | Евро 13 049,46 сум ▼87,48 | Рубль 147,66 сум ▼2,17\nПусть сегодняшний день будет добрым! 💛\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -5317,11 +5317,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ☀️ Доброе утро, Узбекистан!",
-   "ts": 1798509792
-  },
   {
    "agent": "writer",
    "text": "рубрика «Праздник дня» готова",
@@ -6816,13 +6811,18 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🏙 В Петербурге хотят построить башню в 703 метра",
    "ts": 1798703262
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798704958
   }
  ],
  "goals": {
   "days_left": 89,
   "err_now": 16,
   "err_pct": 35,
-  "need_per_day": 10.2,
+  "need_per_day": 10.3,
   "new_per_day": 10,
   "posts_per_day": 3,
   "subscribers_now": 81,
