@@ -9047,10 +9047,14 @@
   [
    1798734658,
    81
+  ],
+  [
+   1798739159,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798734657.2270377
+  "last": 1798739158.8441
  },
  "posts": [
   {
@@ -11219,11 +11223,13 @@
   "200": {
    "date": "2026-12-30T16:46:07",
    "text": "🇺🇿 💸 Avtobusda pul to'lamasangiz — jarima 220 ming Transport vazirligi biletsiz yurish jar",
+   "v24": 7,
    "views": 7
   },
   "201": {
    "date": "2026-12-30T17:31:11",
    "text": "🇺🇿 💸 Taksichilarga benzin uchun oyiga 707 ming so'mgacha qaytadi Rasmiy ishlaydigan taksic",
+   "v24": 4,
    "views": 4
   },
   "202": {
@@ -16681,6 +16687,10 @@
   ],
   [
    1798734659,
+   2648
+  ],
+  [
+   1798739160,
    2648
   ]
  ],
