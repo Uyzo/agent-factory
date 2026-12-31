@@ -667,7 +667,7 @@
   },
   "week": {
    "culture": 6,
-   "curious": 7,
+   "curious": 8,
    "energy": 3,
    "health": 2,
    "holidays": 1,
@@ -901,9 +901,9 @@
    "expired": 5,
    "ig_posts": 4,
    "members": 81,
-   "published": 7,
+   "published": 8,
    "usd_from": 3.726865,
-   "views": 10
+   "views": 15
   }
  },
  "drafts": {
@@ -4464,18 +4464,25 @@
    "topic": "energy"
   },
   "f252759d549e": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 737,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 753,
+   "channel_msg_id": 210,
    "cover": [
     "MIYA 13:10 DA ENG TEZ",
     "МОЗГ ЛУЧШЕ ВСЕГО В 13:10"
    ],
    "created": 1798699646.9406605,
    "id": "f252759d549e",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798718467,
+    "why": "новость не про Узбекистан: возьму при доборе, если не хватит"
+   },
    "image_prompt": "A calm Uzbek office worker in modern casual clothes sits by a bright window in Tashkent at midday, sunlight falling on a laptop and a notebook, with a half-empty cup of tea; the main subject is in the upper two-thirds of the frame, soft natural light, spring season, realistic editorial style, no text, no letters, no logos, no identifiable real people.",
    "link": "https://kun.uz/news/2026/12/31/olimlar-inson-miyasi-eng-tez-ishlaydigan-vaqtni-aniqladi-67206",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAuFrNfp_EpUFZXpeTjkWZxkqHgWyGwACeRxrG_rysElZHw1W2io_OgEAAwIAA3kAAz0E",
    "publish_at": 1798718462.7244084,
+   "published": 1798718467.1458306,
    "reel": {
     "hook": "Мозг острее всего в 13:10",
     "shots": [
@@ -4488,7 +4495,7 @@
    },
    "ru_text": "Учёные изучили более 1,8 млн опросов: информацию мозг обрабатывает быстрее всего около 13:10, а внимание и логика на пике в 06:46. Кто тут жаворонок?",
    "score": 6,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🧠 Miya soat 13:10 da eng tez ishlaydi</b>\nOlimlar 1,8 milliondan ortiq so'rovnomani tahlil qildi: axborotni eng tez qayta ishlash 13:10 atrofida, diqqat va mantiq esa 06:46 da kuchli. Tushlikdan keyin qiyin ishga o'tamizmi?\n\n🇷🇺 <b>🧠 Мозг быстрее всего думает в 13:10</b>\nУчёные изучили более 1,8 млн опросов: информацию мозг обрабатывает быстрее всего около 13:10, а внимание и логика на пике в 06:46. Кто тут жаворонок?\n\n🔗 <a href=\"https://kun.uz/news/2026/12/31/olimlar-inson-miyasi-eng-tez-ishlaydigan-vaqtni-aniqladi-67206\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🧠 Мозг быстрее всего думает в 13:10",
    "topic": "curious"
@@ -5392,16 +5399,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 📸 Фотоловушки показали дикую природу Узбекистана",
-   "ts": 1798524654
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v4): 📸 Фотоловушки показали дикую природу Узбекистана",
-   "ts": 1798524842
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 27",
@@ -6891,6 +6888,16 @@
    "agent": "scorer",
    "text": "оценил 6, отобрал с учётом микса тем: 0",
    "ts": 1798715791
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🧠 Мозг быстрее всего думает в 13:10",
+   "ts": 1798718467
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: новость не про Узбекистан: возьму при доборе, если не хватит — 🧠 Мозг быстрее всего думает в 13:10",
+   "ts": 1798718467
   }
  ],
  "goals": {
@@ -8868,10 +8875,14 @@
   [
    1798714864,
    81
+  ],
+  [
+   1798718466,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798714863.4731073
+  "last": 1798718465.0501847
  },
  "posts": [
   {
@@ -10380,6 +10391,15 @@
    "title": "🏗 В Индии без остановки залили 20 350 кубов бетона",
    "topic": "places",
    "ts": 1798715777.1849866
+  },
+  {
+   "id": "f252759d549e",
+   "msg_id": 210,
+   "rubric": null,
+   "score": 6,
+   "title": "🧠 Мозг быстрее всего думает в 13:10",
+   "topic": "curious",
+   "ts": 1798718467.1458335
   }
  ],
  "posts_stats": {
@@ -10986,6 +11006,7 @@
   "195": {
    "date": "2026-12-30T11:16:27",
    "text": "🇺🇿 🏥 2027-yil 1-yanvardan yangi tartib: bepul yuqori texnologik davolash 1-yanvardan O'zbe",
+   "v24": 6,
    "views": 6
   },
   "196": {
@@ -11006,7 +11027,7 @@
   "199": {
    "date": "2026-12-30T16:01:20",
    "text": "🇺🇿 🏦 Bank aybi bilan pul o‘g‘rilansa, qaytariladi Senat kiberxavfsizlik qonunini ma’qullad",
-   "views": 7
+   "views": 8
   },
   "20": {
    "date": "2026-12-13T18:24:43",
@@ -11047,17 +11068,22 @@
   "206": {
    "date": "2026-12-31T09:06:34",
    "text": "🇺🇿 🐟 Kartoshka va piyozli pechda pishirilgan karp Bugun yangi yil dasturxoni, bu issiq tao",
-   "views": 2
+   "views": 3
   },
   "207": {
    "date": "2026-12-31T10:01:06",
    "text": "🇺🇿 💳 10-yanvardan kartadan hamma pulni yechib bo'lmaydi 10-yanvardan banklar qarz uchun ka",
-   "views": 4
+   "views": 5
   },
   "208": {
    "date": "2026-12-31T10:45:54",
    "text": "🇺🇿 🏷 2027-yildan uy-joy va yer solig'i oshadi 1 yanvar 2027-yildan uy-joy va yer solig'i s",
-   "views": 2
+   "views": 4
+  },
+  "209": {
+   "date": "2026-12-31T11:16:17",
+   "text": "🇺🇿 🏗 Hindistonda 20 350 kub metr beton to'xtamay quyildi Amaravati shahrida qonunchilik as",
+   "views": 4
   },
   "21": {
    "date": "2026-12-13T18:48:34",
@@ -16410,6 +16436,10 @@
   [
    1798714865,
    2628
+  ],
+  [
+   1798718466,
+   2637
   ]
  ],
  "views_last": {
@@ -16517,7 +16547,7 @@
   "196": 7,
   "197": 5,
   "198": 6,
-  "199": 7,
+  "199": 8,
   "20": 8,
   "200": 7,
   "201": 4,
@@ -16525,9 +16555,10 @@
   "203": 4,
   "204": 2,
   "205": 2,
-  "206": 2,
-  "207": 4,
-  "208": 2,
+  "206": 3,
+  "207": 5,
+  "208": 4,
+  "209": 4,
   "21": 8,
   "22": 8,
   "23": 9,
