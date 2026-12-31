@@ -1918,12 +1918,12 @@
      "voice": "Edge, 17 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3902,
+     "ig_reels_avg_watch_time": 3612,
      "likes": 1,
-     "reach": 8,
+     "reach": 9,
      "saved": 0,
      "shares": 0,
-     "views": 14
+     "views": 15
     },
     "ts": 1798725905.7164145,
     "video_url": "https://uyzo.github.io/agent-factory/img/22e30826a716429d.mp4"
@@ -2198,12 +2198,12 @@
      "voice": "Edge, 9 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6582,
+     "ig_reels_avg_watch_time": 6542,
      "likes": 2,
-     "reach": 118,
+     "reach": 119,
      "saved": 0,
      "shares": 0,
-     "views": 162
+     "views": 164
     },
     "ts": 1798382362.523335,
     "video_url": "https://uyzo.github.io/agent-factory/img/da3a1439ff217315.mp4"
@@ -7394,7 +7394,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798740965.5592628,
+  "checked": 1798745460.768663,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7413,7 +7413,8 @@
    "2026-12-28": 89,
    "2026-12-29": 91,
    "2026-12-30": 92,
-   "2026-12-31": 92
+   "2026-12-31": 92,
+   "2027-01-01": 92
   },
   "live_test": {
    "live": 0,
@@ -7444,12 +7445,12 @@
      "group": "новости",
      "seconds": 18.41,
      "stats": {
-      "ig_reels_avg_watch_time": 3902,
+      "ig_reels_avg_watch_time": 3612,
       "likes": 1,
-      "reach": 8,
+      "reach": 9,
       "saved": 0,
       "shares": 0,
-      "views": 14
+      "views": 15
      },
      "title": "🚦 В Ташкенте заработал второй светофор с ИИ",
      "ts": 1798725905.7164145
