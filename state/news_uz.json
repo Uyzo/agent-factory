@@ -667,12 +667,12 @@
   },
   "week": {
    "culture": 6,
-   "curious": 8,
+   "curious": 7,
    "energy": 4,
    "health": 2,
    "holidays": 1,
    "law": 5,
-   "money": 8,
+   "money": 9,
    "people": 3,
    "places": 2,
    "sport": 4,
@@ -898,10 +898,10 @@
   "2026-12-31": {
    "community_tips": 2,
    "drafts": 9,
-   "expired": 4,
-   "ig_posts": 3,
+   "expired": 5,
+   "ig_posts": 4,
    "members": 81,
-   "published": 5,
+   "published": 6,
    "usd_from": 3.726865,
    "views": 7
   }
@@ -2265,18 +2265,41 @@
    "topic": "law"
   },
   "5aca3bf72fcc": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 734,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 749,
+   "channel_msg_id": 208,
    "cover": [
     "SOLIQ STAVKALARI OSHADI",
     "НАЛОГИ НА ЖИЛЬЁ РАСТУТ"
    ],
    "created": 1798695127.3368738,
    "id": "5aca3bf72fcc",
+   "ig": {
+    "id": "17983551395932264",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhnDJEozzKK/",
+    "made": {
+     "cuts": 6,
+     "music": "свой фоновый бит",
+     "said": "С первого января две тысячи двадцать седьмого года повышаются ставки налога на жильё и земельного налога. Излишне удержанный налог на доходы вернут за десять рабочих дней",
+     "seconds": 11.36,
+     "shots": "4 ИИ-кадра",
+     "style": "new",
+     "voice": "Edge, 10 с"
+    },
+    "ts": 1798714147.3861382,
+    "video_url": "https://uyzo.github.io/agent-factory/img/ddee3f370acd6c74.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798713955,
+    "why": "тема money"
+   },
    "image_prompt": "A calm close-up of a modern tax form and a small house key resting on a wooden table, with a softly blurred Tashkent apartment window behind them showing a daytime city skyline in early winter light. The main object sits in the upper two-thirds of the frame, soft natural side lighting, shallow depth of field, muted warm colors, no text, no letters, no logos, no people's faces.",
    "link": "https://daryo.uz/ru/2026/12/31/v-uzbekistane-s-1-yanvarya-2027-goda-povisyatsya-stavki-naloga-na-jile-i-zemelnogo-naloga/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAt5rNejXdASUL1FgiNEl3QxM3I7X4QACRBxrG_rysEn02-3zT6CJCAEAAwIAA3kAAz0E",
    "publish_at": 1798713062.7244084,
+   "published": 1798713954.8091063,
    "reel": {
     "hook": "Налоги на жильё и землю вырастут с 1 января",
     "shots": [
@@ -2289,7 +2312,7 @@
    },
    "ru_text": "С 1 января 2027 года повысятся ставки налога на жильё и земельного налога. А лишний налог на доходы физлиц обязаны вернуть за 10 рабочих дней.",
    "score": 9,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🏷 2027-yildan uy-joy va yer solig'i oshadi</b>\n1 yanvar 2027-yildan uy-joy va yer solig'i stavkalari oshadi. Ortiqcha to'langan jismoniy shaxslar daromad solig'i 10 ish kuni ichida qaytariladi.\n\n🇷🇺 <b>🏷 С 2027 года налоги на жильё и землю вырастут</b>\nС 1 января 2027 года повысятся ставки налога на жильё и земельного налога. А лишний налог на доходы физлиц обязаны вернуть за 10 рабочих дней.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/31/v-uzbekistane-s-1-yanvarya-2027-goda-povisyatsya-stavki-naloga-na-jile-i-zemelnogo-naloga/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🏷 С 2027 года налоги на жильё и землю вырастут",
    "topic": "money"
@@ -4551,7 +4574,7 @@
    },
    "ru_text": "С 31 декабря по 3 января билеты в госмузеи и на памятники истории подешевеют до 50%. Может, на праздниках заглянете в историю?",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏛 Muzeylarga kirish 50% gacha arzon</b>\n31-dekabrdan 3-yanvargacha davlat muzeylari va tarixiy obidalarga chiptalar 50 foizgacha arzon bo'ladi. Bayram dam olishda tarixga bir kirib chiqsangiz-chi?\n\n🇷🇺 <b>🏛 Билеты в музеи дешевле до 50%</b>\nС 31 декабря по 3 января билеты в госмузеи и на памятники истории подешевеют до 50%. Может, на праздниках заглянете в историю?\n\n🔗 <a href=\"https://kun.uz/news/2026/12/31/bugundan-3-yanvargacha-muzey-va-tarixiy-obidalarga-kirish-50-foizgacha-arzonlashadi-67169\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🏛 Билеты в музеи дешевле до 50%",
    "topic": "culture"
@@ -5396,21 +5419,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🍲 Селёдка под шубой",
-   "ts": 1798520477
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🍲 Селёдка под шубой",
-   "ts": 1798520774
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал в Instagram (reel v4): 🍲 Селёдка под шубой",
-   "ts": 1798520952
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 18",
@@ -6895,6 +6903,21 @@
    "agent": "scorer",
    "text": "оценил 8, отобрал с учётом микса тем: 0",
    "ts": 1798712184
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798713954
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏷 С 2027 года налоги на жильё и землю вырастут",
+   "ts": 1798713955
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 🏷 С 2027 года налоги на жильё и землю вырастут",
+   "ts": 1798714147
   }
  ],
  "goals": {
@@ -7277,7 +7300,7 @@
    "still": 0
   },
   "media": 78,
-  "posts": 75,
+  "posts": 76,
   "style_test": {
    "log": {
     "10296db24c95": {
@@ -7328,7 +7351,7 @@
    },
    "n": {
     "новости": {
-     "new": 1,
+     "new": 2,
      "old": 1
     },
     "рубрики": {
@@ -10347,6 +10370,15 @@
    "title": "💳 С 10 января с карты не спишут все деньги",
    "topic": "money",
    "ts": 1798711266.680611
+  },
+  {
+   "id": "5aca3bf72fcc",
+   "msg_id": 208,
+   "rubric": null,
+   "score": 9,
+   "title": "🏷 С 2027 года налоги на жильё и землю вырастут",
+   "topic": "money",
+   "ts": 1798713954.8091092
   }
  ],
  "posts_stats": {
