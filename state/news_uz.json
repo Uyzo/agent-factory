@@ -898,7 +898,8 @@
    "drafts": 1,
    "expired": 3,
    "members": 81,
-   "published": 1
+   "published": 1,
+   "views": 1
   }
  },
  "drafts": {
@@ -8713,10 +8714,14 @@
   [
    1798685658,
    81
+  ],
+  [
+   1798689654,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798685657.6102862
+  "last": 1798689653.715219
  },
  "posts": [
   {
@@ -10723,6 +10728,7 @@
   "186": {
    "date": "2026-12-30T03:31:00",
    "text": "🇺🇿 ✈️ Fargʻona–Soxga parvozlar 2027-yilda qaytishi mumkin Fargʻona va Sox oʻrtasidagi reys",
+   "v24": 7,
    "views": 7
   },
   "187": {
@@ -10809,7 +10815,7 @@
   "202": {
    "date": "2026-12-31T02:00:58",
    "text": "🇺🇿 🚦 Toshkentda ikkinchi aqlli svetofor ishga tushdi Yangishahar va Chinobod ko'chalari ch",
-   "views": 2
+   "views": 3
   },
   "21": {
    "date": "2026-12-13T18:48:34",
@@ -15990,6 +15996,10 @@
   [
    1798685659,
    2605
+  ],
+  [
+   1798689655,
+   2606
   ]
  ],
  "views_last": {
@@ -16101,7 +16111,7 @@
   "20": 8,
   "200": 5,
   "201": 2,
-  "202": 2,
+  "202": 3,
   "21": 8,
   "22": 8,
   "23": 9,
