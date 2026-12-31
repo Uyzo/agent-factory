@@ -2324,12 +2324,12 @@
      "voice": "Edge, 10 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4644,
+     "ig_reels_avg_watch_time": 4426,
      "likes": 0,
-     "reach": 11,
+     "reach": 12,
      "saved": 0,
      "shares": 0,
-     "views": 24
+     "views": 25
     },
     "ts": 1798714147.3861382,
     "video_url": "https://uyzo.github.io/agent-factory/img/ddee3f370acd6c74.mp4"
@@ -4832,12 +4832,12 @@
      "voice": "Edge, 8 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3905,
+     "ig_reels_avg_watch_time": 3872,
      "likes": 0,
-     "reach": 81,
+     "reach": 82,
      "saved": 0,
      "shares": 0,
-     "views": 99
+     "views": 101
     },
     "ts": 1798524841.548488,
     "video_url": "https://uyzo.github.io/agent-factory/img/ce6e5235cb6e2d79.mp4"
@@ -7394,7 +7394,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798745460.768663,
+  "checked": 1798749063.895777,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7460,12 +7460,12 @@
      "group": "новости",
      "seconds": 11.36,
      "stats": {
-      "ig_reels_avg_watch_time": 4644,
+      "ig_reels_avg_watch_time": 4426,
       "likes": 0,
-      "reach": 11,
+      "reach": 12,
       "saved": 0,
       "shares": 0,
-      "views": 24
+      "views": 25
      },
      "title": "🏷 С 2027 года налоги на жильё и землю вырастут",
      "ts": 1798714147.3861382
