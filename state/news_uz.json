@@ -897,8 +897,9 @@
   "2026-12-31": {
    "drafts": 7,
    "expired": 3,
+   "ig_posts": 1,
    "members": 81,
-   "published": 1,
+   "published": 2,
    "views": 1
   }
  },
@@ -934,6 +935,7 @@
    "image_prompt": "A young Uzbek man in modern casual clothes sits calmly on a sofa in a bright apartment, holding a payment card in his hand near a closed laptop, with the Tashkent city night lights softly visible through the window behind him. Soft warm interior lighting contrasts with cool blue winter night outside, realistic editorial illustration style, no text, no logos, no recognizable people, main subject in the upper two-thirds of the frame.",
    "link": "https://www.gazeta.uz/ru/2026/12/31/changes/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAt1rNejXtPd72O9jf-_qI74FgsTZpAACQxxrG_rysEkDCRxfX8nWwAEAAwIAA3kAAz0E",
+   "publish_at": 1798710362.7244084,
    "reel": {
     "hook": "Банк не тронет 680 тысяч сумов на карте",
     "shots": [
@@ -946,7 +948,7 @@
    },
    "ru_text": "С 10 января банки не смогут забирать с карты все деньги в счёт кредита. На ней обязаны оставлять не менее 680 тысяч сумов, это половина МРОТ.",
    "score": 9,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>💳 10-yanvardan kartadan hamma pulni yechib bo'lmaydi</b>\n10-yanvardan banklar qarz uchun karta puli hammasini yecha olmaydi. Kartada kamida 680 ming so'm qoladi. Bu eng kam ish haqining yarmi.\n\n🇷🇺 <b>💳 С 10 января с карты не спишут все деньги</b>\nС 10 января банки не смогут забирать с карты все деньги в счёт кредита. На ней обязаны оставлять не менее 680 тысяч сумов, это половина МРОТ.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/31/changes/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "💳 С 10 января с карты не спишут все деньги",
    "topic": "money"
@@ -1286,6 +1288,7 @@
    "image_prompt": "A vast flat concrete foundation slab of a government building under construction in Amaravati, India, seen from an elevated angle at dawn, smooth wet grey concrete surface with neat rebar grid edges and a few construction workers in modern work clothes and helmets standing at the far edge, cranes and a concrete pump boom in soft morning light, dry-season sky with pale haze. Main subject, the enormous fresh concrete slab, fills the upper two-thirds of the frame; no text, letters, logos, or recognizable real people.",
    "link": "https://kun.uz/news/2026/12/31/hindistonda-quruvchilar-100-soatdan-ortiq-tinimsiz-beton-quyib-rekord-ornatdi-67204",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAuBrNfp-Ja1x8i4IyoX-9poWyTxsPAACeBxrG_rysEm8HXX4IdE1cwEAAwIAA3kAAz0E",
+   "publish_at": 1798715762.7244084,
    "reel": {
     "hook": "20 350 кубов бетона залили без перерыва",
     "shots": [
@@ -1298,7 +1301,7 @@
    },
    "ru_text": "В Амараввати для фундамента здания законодательной ассамблеи лили бетон с 22 по 26 декабря без перерыва. Это попало в Золотую книгу мировых рекордов. Вот это смена!",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🏗 Hindistonda 20 350 kub metr beton to'xtamay quyildi</b>\nAmaravati shahrida qonunchilik assambleyasi poydevoriga 22-dekabrdan 26-dekabrgacha to'xtovsiz beton quyildi. Natija jahon rekordi bo'ldi. Qotib qolmadimikin?\n\n🇷🇺 <b>🏗 В Индии без остановки залили 20 350 кубов бетона</b>\nВ Амараввати для фундамента здания законодательной ассамблеи лили бетон с 22 по 26 декабря без перерыва. Это попало в Золотую книгу мировых рекордов. Вот это смена!\n\n🔗 <a href=\"https://kun.uz/news/2026/12/31/hindistonda-quruvchilar-100-soatdan-ortiq-tinimsiz-beton-quyib-rekord-ornatdi-67204\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🏗 В Индии без остановки залили 20 350 кубов бетона",
    "topic": "places"
@@ -2258,6 +2261,7 @@
    "image_prompt": "A calm close-up of a modern tax form and a small house key resting on a wooden table, with a softly blurred Tashkent apartment window behind them showing a daytime city skyline in early winter light. The main object sits in the upper two-thirds of the frame, soft natural side lighting, shallow depth of field, muted warm colors, no text, no letters, no logos, no people's faces.",
    "link": "https://daryo.uz/ru/2026/12/31/v-uzbekistane-s-1-yanvarya-2027-goda-povisyatsya-stavki-naloga-na-jile-i-zemelnogo-naloga/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAt5rNejXdASUL1FgiNEl3QxM3I7X4QACRBxrG_rysEn02-3zT6CJCAEAAwIAA3kAAz0E",
+   "publish_at": 1798713062.7244084,
    "reel": {
     "hook": "Налоги на жильё и землю вырастут с 1 января",
     "shots": [
@@ -2270,7 +2274,7 @@
    },
    "ru_text": "С 1 января 2027 года повысятся ставки налога на жильё и земельного налога. А лишний налог на доходы физлиц обязаны вернуть за 10 рабочих дней.",
    "score": 9,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🏷 2027-yildan uy-joy va yer solig'i oshadi</b>\n1 yanvar 2027-yildan uy-joy va yer solig'i stavkalari oshadi. Ortiqcha to'langan jismoniy shaxslar daromad solig'i 10 ish kuni ichida qaytariladi.\n\n🇷🇺 <b>🏷 С 2027 года налоги на жильё и землю вырастут</b>\nС 1 января 2027 года повысятся ставки налога на жильё и земельного налога. А лишний налог на доходы физлиц обязаны вернуть за 10 рабочих дней.\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/31/v-uzbekistane-s-1-yanvarya-2027-goda-povisyatsya-stavki-naloga-na-jile-i-zemelnogo-naloga/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🏷 С 2027 года налоги на жильё и землю вырастут",
    "topic": "money"
@@ -2772,6 +2776,7 @@
    "image_prompt": "A dense winter fog rolling over the apron of Andijan international airport at dawn, a single passenger jet partly hidden in the mist in the upper two thirds of the frame, soft blue-grey light, visibility low, distant terminal lights glowing faintly, no people in close-up, realistic photography style, Uzbekistan, winter season, no text, no logos, no visible letters.",
    "link": "https://kun.uz/news/2026/12/31/andijon-aeroportida-quyuq-tuman-sabab-samolyotlarning-uchishi-va-qonishi-cheklandi-67192",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAtprNdrBq1uAtOpJ924cXhLF57KckwACIBxrG_rysEnsqrNNlfe7VgEAAwIAA3kAAz0E",
+   "publish_at": 1798704962.7244084,
    "reel": {
     "hook": "Туман в Андижане: рейсы под угрозой задержки",
     "shots": [
@@ -2784,7 +2789,7 @@
    },
    "ru_text": "В аэропорту Андижана 31 декабря видимость упала до 400 метров, посадку и взлёт ограничили. Летите к Новому году? Сначала проверьте рейс, туман ждать не любит, а вот вы будете.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🌫 Andijonda tuman: samolyotlar kechikishi mumkin</b>\nAndijon aeroportida 31-dekabr ertalab ko'rinish 400 metrgacha tushdi, qo'nish va uchishga cheklov qo'yildi. Yangi yilga uchmoqchilar, reysni avval tekshiring: osmonda ham tirbandlik bo'ladi.\n\n🇷🇺 <b>🌫 Туман в Андижане: рейсы могут задержать</b>\nВ аэропорту Андижана 31 декабря видимость упала до 400 метров, посадку и взлёт ограничили. Летите к Новому году? Сначала проверьте рейс, туман ждать не любит, а вот вы будете.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/31/andijon-aeroportida-quyuq-tuman-sabab-samolyotlarning-uchishi-va-qonishi-cheklandi-67192\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🌫 Туман в Андижане: рейсы могут задержать",
    "topic": "transport"
@@ -3358,17 +3363,39 @@
    "topic": "energy"
   },
   "b5330bc0dc1b": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 727,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 738,
+   "channel_msg_id": 203,
    "cover": [
     "BOJXONA QIYMATI OLDINDAN",
     "ТАМОЖЕННАЯ СТОИМОСТЬ ЗАРАНЕЕ"
    ],
    "created": 1798682502.9237273,
    "id": "b5330bc0dc1b",
+   "ig": {
+    "id": "17932057143448763",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhmtVCsJyRU/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "С первого января таможенную стоимость можно узнать заранее. С первого января две тысячи двадцать седьмого года предприниматели смогут заранее получить решение по таможенной стоимости товара. Заявку рассмотрят за десять рабочих дней, решение действует девяносто дней",
+     "seconds": 18.09,
+     "shots": "ИИ-кадры",
+     "style": "old",
+     "voice": "Edge, 16 с"
+    },
+    "ts": 1798702709.425464,
+    "video_url": "https://uyzo.github.io/agent-factory/img/df455f8c0c26c1a3.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798702263,
+    "why": "рубрика «Что изменится»"
+   },
    "image_prompt": "A young Uzbek entrepreneur in modern casual clothes sits at a desk by a bright window in Tashkent, reviewing printed invoices and a laptop showing a calm customs form, with a few neatly stacked cardboard boxes of goods visible in the soft-focused background. Natural daylight from the left, clean cool winter tones, shallow depth of field, main subject placed in the upper two thirds of the frame with empty space at the bottom.",
    "link": "https://kun.uz/ru/news/2026/12/30/s-1-yanvarya-mozhno-budet-predvaritelno-opredelit-tamozhennuyu-stoimost-tovara-67061",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAtdrNbeH1F1RH90mJmxcIGP8POLGlQACqS1rGyddqEkJKwZ3GDIW0AEAAwIAA3kAAz0E",
+   "published": 1798702262.724406,
    "reel": {
     "hook": "Таможенную стоимость теперь узнают заранее",
     "shots": [
@@ -3382,7 +3409,7 @@
    "ru_text": "С 1 января 2027 года предприниматели смогут заранее получить решение по таможенной стоимости товара. Заявку рассмотрят за 10 рабочих дней, решение действует 90 дней.",
    "rubric": "Что изменится",
    "score": 7,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🛃 1-yanvardan bojxona qiymatini oldindan bilish mumkin</b>\n2027-yil 1-yanvardan tadbirkorlar yuk chegaradan o'tishidan oldin bojxona qiymati bo'yicha oldindan qaror olishi mumkin. Ariza 10 ish kunida ko'riladi, qaror 90 kun amal qiladi.\n\n🇷🇺 <b>🛃 С 1 января таможенную стоимость можно узнать заранее</b>\nС 1 января 2027 года предприниматели смогут заранее получить решение по таможенной стоимости товара. Заявку рассмотрят за 10 рабочих дней, решение действует 90 дней.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/30/s-1-yanvarya-mozhno-budet-predvaritelno-opredelit-tamozhennuyu-stoimost-tovara-67061\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "🛃 С 1 января таможенную стоимость можно узнать заранее",
    "topic": null
@@ -4423,6 +4450,7 @@
    "image_prompt": "A calm Uzbek office worker in modern casual clothes sits by a bright window in Tashkent at midday, sunlight falling on a laptop and a notebook, with a half-empty cup of tea; the main subject is in the upper two-thirds of the frame, soft natural light, spring season, realistic editorial style, no text, no letters, no logos, no identifiable real people.",
    "link": "https://kun.uz/news/2026/12/31/olimlar-inson-miyasi-eng-tez-ishlaydigan-vaqtni-aniqladi-67206",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAuFrNfp_EpUFZXpeTjkWZxkqHgWyGwACeRxrG_rysElZHw1W2io_OgEAAwIAA3kAAz0E",
+   "publish_at": 1798718462.7244084,
    "reel": {
     "hook": "Мозг острее всего в 13:10",
     "shots": [
@@ -4435,7 +4463,7 @@
    },
    "ru_text": "Учёные изучили более 1,8 млн опросов: информацию мозг обрабатывает быстрее всего около 13:10, а внимание и логика на пике в 06:46. Кто тут жаворонок?",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🧠 Miya soat 13:10 da eng tez ishlaydi</b>\nOlimlar 1,8 milliondan ortiq so'rovnomani tahlil qildi: axborotni eng tez qayta ishlash 13:10 atrofida, diqqat va mantiq esa 06:46 da kuchli. Tushlikdan keyin qiyin ishga o'tamizmi?\n\n🇷🇺 <b>🧠 Мозг быстрее всего думает в 13:10</b>\nУчёные изучили более 1,8 млн опросов: информацию мозг обрабатывает быстрее всего около 13:10, а внимание и логика на пике в 06:46. Кто тут жаворонок?\n\n🔗 <a href=\"https://kun.uz/news/2026/12/31/olimlar-inson-miyasi-eng-tez-ishlaydigan-vaqtni-aniqladi-67206\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🧠 Мозг быстрее всего думает в 13:10",
    "topic": "curious"
@@ -5153,6 +5181,7 @@
    "image_prompt": "Close-up of a whole baked carp with golden mayonnaise crust on a bed of roasted potatoes and onions, lemon slices in the cuts, fresh dill and parsley, on a home kitchen table, warm natural window light, no text, no letters",
    "link": "https://eda.rambler.ru/recepty/osnovnye-blyuda/zapechennij-karp-ili-sazan-s-kartoshkoj-i-lukom-43039",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAttrNeGb_hqDjw98a1dtnqE8uuqp2gACKRxrG_rysEnAnaGCFIJW_AEAAwIAA3kAAz0E",
+   "publish_at": 1798707662.7244084,
    "reel": {
     "hook": "Карп к новогоднему столу",
     "shots": [
@@ -5165,7 +5194,7 @@
    },
    "rubric": "Рецепт",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🐟 Kartoshka va piyozli pechda pishirilgan karp</b>\nBugun yangi yil dasturxoni, bu issiq taom esa o'zi pishadi, siz esa shu orada tayyorlanasiz.\nNa 6 kishiga, 2 soat\n<b>Masalliqlar:</b> kartoshka 1 kg, piyoz 150 g, tuz 1 osh qoshiq, qora murch mazasiga qarab, mayonez 300 g, karp 1½ kg, ko'kat mazasiga qarab, limon 1 dona, o'simlik moyi 25 ml.\n1. Kartoshkani somoncha qilib to'g'rang, tuz seping. Piyozni yarim halqa qiling.\n2. Yarim limon sharbati, mayonez va tuzdan marinad qiling, baliqni 1 soatga qoldiring.\n3. Moy surtilgan patnisga piyoz, kartoshka va butun karpni qo'ying, baliqqa sayoz kesiklar qilib limon bo'laklarini suqing.\n4. Ustidan mayonez surting, ukrop va petrushka seping.\n5. 200–220 gradusda 30–40 minut pishiring.\n\n🇷🇺 <b>🐟 Запечённый карп с картошкой и луком</b>\nСегодня новогодний стол, и это горячее готовится само, пока вы наряжаетесь.\nНа 6 порций, 2 ч\n<b>Продукты:</b> картофель 1 кг, лук 150 г, соль 1 столовая ложка, молотый чёрный перец по вкусу, майонез 300 г, карп 1½ кг, зелень по вкусу, лимон 1 штука, растительное масло 25 мл.\n1. Картофель нарежьте соломкой и посолите, лук нарежьте полукольцами.\n2. Из сока половины лимона, майонеза и соли сделайте маринад, оставьте рыбу в нём на час.\n3. На смазанный маслом противень выложите лук, картофель и целого карпа с неглубокими надрезами, в них вставьте дольки лимона.\n4. Смажьте всё майонезом, посыпьте укропом и петрушкой.\n5. Запекайте при 200–220 градусах 30–40 минут.\n\n🔗 <a href=\"https://eda.rambler.ru/recepty/osnovnye-blyuda/zapechennij-karp-ili-sazan-s-kartoshkoj-i-lukom-43039\">Рецепт: Еда.ру</a>\n\n📲 @uz_life_today",
    "title": "🍲 Карп с картошкой в духовке"
   },
@@ -5324,46 +5353,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
-   "ts": 1798479049
-  },
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
-   "ts": 1798483553
-  },
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
-   "ts": 1798487154
-  },
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
-   "ts": 1798492548
-  },
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
-   "ts": 1798495254
-  },
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
-   "ts": 1798499750
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 3",
-   "ts": 1798509691
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 3, отобрал с учётом микса тем: 0",
-   "ts": 1798509692
-  },
   {
    "agent": "writer",
    "text": "рубрика «Что изменится»: 📅 С 1 января рассрочка — не больше 12 месяцев",
@@ -6823,6 +6812,46 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🧠 Мозг быстрее всего думает в 13:10",
    "ts": 1798699648
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🛃 С 1 января таможенную стоимость можно узнать заранее",
+   "ts": 1798702263
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🛃 С 1 января таможенную стоимость можно узнать заранее",
+   "ts": 1798702709
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 13:16: 🌫 Туман в Андижане: рейсы могут задержать",
+   "ts": 1798702711
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 14:01: 🍲 Карп с картошкой в духовке",
+   "ts": 1798702712
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 14:46: 💳 С 10 января с карты не спишут все деньги",
+   "ts": 1798702712
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 15:31: 🏷 С 2027 года налоги на жильё и землю вырастут",
+   "ts": 1798702713
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 16:16: 🏗 В Индии без остановки залили 20 350 кубов бетона",
+   "ts": 1798702717
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 17:01: 🧠 Мозг быстрее всего думает в 13:10",
+   "ts": 1798702718
   }
  ],
  "goals": {
@@ -7204,7 +7233,15 @@
    "still": 0
   },
   "media": 74,
-  "posts": 72,
+  "posts": 73,
+  "style_test": {
+   "log": {},
+   "n": {
+    "новости": {
+     "old": 1
+    }
+   }
+  },
   "trial_probe": {
    "feed_false": "Instagram: Application does not have permission for this action (код 10)",
    "feed_true": "Instagram: Application does not have permission for this action (код 10)",
@@ -10172,6 +10209,15 @@
    "title": "🚦 В Ташкенте заработал второй светофор с ИИ",
    "topic": "tech",
    "ts": 1798682458.3557706
+  },
+  {
+   "id": "b5330bc0dc1b",
+   "msg_id": 203,
+   "rubric": "Что изменится",
+   "score": 7,
+   "title": "🛃 С 1 января таможенную стоимость можно узнать заранее",
+   "topic": null,
+   "ts": 1798702262.7244084
   }
  ],
  "posts_stats": {
