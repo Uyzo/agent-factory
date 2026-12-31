@@ -904,7 +904,7 @@
    "published": 9,
    "rejected": 1,
    "usd_from": 3.726865,
-   "views": 20
+   "views": 21
   }
  },
  "drafts": {
@@ -8973,10 +8973,14 @@
   [
    1798726563,
    81
+  ],
+  [
+   1798731055,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798726563.0702298
+  "last": 1798731054.4337723
  },
  "posts": [
   {
@@ -11121,11 +11125,13 @@
   "197": {
    "date": "2026-12-30T14:30:55",
    "text": "🇺🇿 🎬 Toshkentda 8 ta premyera va 1-yanvar marafoni 31-dekabrdan 3-yanvargacha Toshkentda b",
+   "v24": 5,
    "views": 5
   },
   "198": {
    "date": "2026-12-30T15:15:54",
    "text": "🇺🇿 😄 Bir daqiqa kulgi Oila chatida onam so'radi: «Yangi yilga mandarin kim olib keladi?» H",
+   "v24": 6,
    "views": 6
   },
   "199": {
@@ -11198,6 +11204,11 @@
   "210": {
    "date": "2026-12-31T12:01:06",
    "text": "🇺🇿 🧠 Miya soat 13:10 da eng tez ishlaydi Olimlar 1,8 milliondan ortiq so'rovnomani tahlil ",
+   "views": 3
+  },
+  "211": {
+   "date": "2026-12-31T14:52:04",
+   "text": "🇺🇿 💼 1 martdan chet elga ishga faqat xususiy agentliklar yuboradi 2027-yil 1-martdan chet ",
    "views": 2
   },
   "22": {
@@ -16635,6 +16646,10 @@
   [
    1798726564,
    2644
+  ],
+  [
+   1798731056,
+   2647
   ]
  ],
  "views_last": {
@@ -16755,7 +16770,8 @@
   "208": 5,
   "209": 6,
   "21": 8,
-  "210": 2,
+  "210": 3,
+  "211": 2,
   "22": 8,
   "23": 9,
   "24": 9,
