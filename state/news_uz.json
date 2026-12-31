@@ -934,6 +934,7 @@
    "views": 22
   },
   "2027-01-01": {
+   "expired": 1,
    "members": 81,
    "usd_from": 3.819509
   }
@@ -5080,7 +5081,6 @@
   "Вечер-2026-12-31": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 759,
-   "admin_photo_msg": 758,
    "cover": [
     "Главное за день"
    ],
@@ -5091,7 +5091,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAvZrNm42Nc__1K1PAAGqDI_mywcu-OAAAvseaxv68rBJdKQcq5qA7woBAAMCAAN5AAM9BA",
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n💳 <a href='https://t.me/uz_life_today/207'>10-yanvardan kartadan hamma pul yechib olinmaydi</a>\n🏷 <a href='https://t.me/uz_life_today/208'>2027-yildan uy va yer solig'i oshadi</a>\n🏗 <a href='https://t.me/uz_life_today/209'>Hindistonda to'xtovsiz 20 350 kub beton quyildi</a>\n🛃 <a href='https://t.me/uz_life_today/203'>1-yanvardan bojxona qiymatini oldindan bilish mumkin</a>\n🚦 <a href='https://t.me/uz_life_today/202'>Toshkentda sun'iy intellekt bilan ikkinchi svetofor ishga tushdi</a>\n\nKim nimani ko'proq hayron qoldirdi: 20 350 kub beton yoki sun'iy intellektli svetofor?\n\n🇷🇺 <b>🌙 Главное за день</b>\n💳 <a href='https://t.me/uz_life_today/207'>С 10 января с карты не спишут все деньги</a>\n🏷 <a href='https://t.me/uz_life_today/208'>С 2027 года налоги на жильё и землю вырастут</a>\n🏗 <a href='https://t.me/uz_life_today/209'>В Индии без остановки залили 20 350 кубов бетона</a>\n🛃 <a href='https://t.me/uz_life_today/203'>С 1 января таможенную стоимость можно узнать заранее</a>\n🚦 <a href='https://t.me/uz_life_today/202'>В Ташкенте заработал второй светофор с ИИ</a>\n\nЧто удивило больше: 20 350 кубов бетона или светофор с ИИ?\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
@@ -5540,11 +5540,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "scorer",
-   "text": "оценил 16, отобрал с учётом микса тем: 3",
-   "ts": 1798535807
-  },
   {
    "agent": "writer",
    "text": "написал постов: 2, пропустил пустых: 0",
@@ -7039,6 +7034,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🦅 Гриф врезался в стройкран и пошёл на поправку",
    "ts": 1798737452
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798751755
   }
  ],
  "goals": {
@@ -9064,10 +9064,14 @@
   [
    1798747271,
    81
+  ],
+  [
+   1798751753,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798747271.099423
+  "last": 1798751752.2154272
  },
  "posts": [
   {
@@ -16712,6 +16716,10 @@
   ],
   [
    1798747272,
+   2648
+  ],
+  [
+   1798751754,
    2648
   ]
  ],
