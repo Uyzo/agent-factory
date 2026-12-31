@@ -683,8 +683,8 @@
  },
  "costs": {
   "2026-12": {
-   "calls": 716,
-   "usd": 3.796479
+   "calls": 717,
+   "usd": 3.797314
   }
  },
  "daily": {
@@ -5024,6 +5024,24 @@
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n✈️ <a href=\"https://t.me/uz_life_today/186\">Farg'ona — Sox reyslari 2027-yil 2-chorakda qaytariladi</a>\n💡 <a href=\"https://t.me/uz_life_today/187\">Surxondaryoda bayram kunlari elektr o'chirilmaydi</a>\n⚡️ <a href=\"https://t.me/uz_life_today/191\">Gaz hidimi keldimi? Darhol 104 ga qo'ng'iroq qiling</a>\n🚌 <a href=\"https://t.me/uz_life_today/193\">Toshkentda 4 kun transport yakshanba jadvali bo'yicha yuradi</a>\n😷 <a href=\"https://t.me/uz_life_today/196\">Yangi yil kechasida Toshkentda havo zararli bo'ladi</a>\n\nQaysi yangilik sizni ko'proq hayron qoldirdi? 🤔\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n✈️ <a href=\"https://t.me/uz_life_today/186\">Рейсы Фергана — Сох вернут во 2 квартале 2027</a>\n💡 <a href=\"https://t.me/uz_life_today/187\">В Сурхандарье на праздники свет отключать не будут</a>\n⚡️ <a href=\"https://t.me/uz_life_today/191\">Запах газа? Срочно звоните по номеру 104</a>\n🚌 <a href=\"https://t.me/uz_life_today/193\">В Ташкенте 4 дня транспорт ходит по-воскресному</a>\n😷 <a href=\"https://t.me/uz_life_today/196\">В новогоднюю ночь воздух в Ташкенте будет вредным</a>\n\nКакая новость удивила вас больше всего? 🤔\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
+  "Вечер-2026-12-31": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 759,
+   "admin_photo_msg": 758,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1798729269.5474792,
+   "id": "Вечер-2026-12-31",
+   "image_prompt": "Evening view of Tashkent at dusk, warm golden and blue twilight sky, illuminated traditional domes and modern buildings, glowing street lights and a futuristic traffic light, cozy urban atmosphere, cinematic digital illustration, no text, no letters, no signs with words",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAvZrNm42Nc__1K1PAAGqDI_mywcu-OAAAvseaxv68rBJdKQcq5qA7woBAAMCAAN5AAM9BA",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n💳 <a href='https://t.me/uz_life_today/207'>10-yanvardan kartadan hamma pul yechib olinmaydi</a>\n🏷 <a href='https://t.me/uz_life_today/208'>2027-yildan uy va yer solig'i oshadi</a>\n🏗 <a href='https://t.me/uz_life_today/209'>Hindistonda to'xtovsiz 20 350 kub beton quyildi</a>\n🛃 <a href='https://t.me/uz_life_today/203'>1-yanvardan bojxona qiymatini oldindan bilish mumkin</a>\n🚦 <a href='https://t.me/uz_life_today/202'>Toshkentda sun'iy intellekt bilan ikkinchi svetofor ishga tushdi</a>\n\nKim nimani ko'proq hayron qoldirdi: 20 350 kub beton yoki sun'iy intellektli svetofor?\n\n🇷🇺 <b>🌙 Главное за день</b>\n💳 <a href='https://t.me/uz_life_today/207'>С 10 января с карты не спишут все деньги</a>\n🏷 <a href='https://t.me/uz_life_today/208'>С 2027 года налоги на жильё и землю вырастут</a>\n🏗 <a href='https://t.me/uz_life_today/209'>В Индии без остановки залили 20 350 кубов бетона</a>\n🛃 <a href='https://t.me/uz_life_today/203'>С 1 января таможенную стоимость можно узнать заранее</a>\n🚦 <a href='https://t.me/uz_life_today/202'>В Ташкенте заработал второй светофор с ИИ</a>\n\nЧто удивило больше: 20 350 кубов бетона или светофор с ИИ?\n\n📲 @uz_life_today",
+   "title": "🌙 Главное за день"
+  },
   "Выходные-2026-12-31": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 751,
@@ -5469,16 +5487,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 13:30: 💡 В Ташкенте свет могут отключить в 28 махаллях",
-   "ts": 1798531380
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 14:15: 🦴 В Китае нашли кость денисовца возрастом 140 тысяч лет",
-   "ts": 1798531381
-  },
   {
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
@@ -6968,6 +6976,16 @@
    "agent": "publisher",
    "text": "в Instagram не беру: обычная новость: последние 2 места держу под приоритетные темы — 💼 С 1 марта 2027 за границу на работу — только через частные агентства",
    "ts": 1798728725
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1798729270
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1798729271
   }
  ],
  "goals": {
@@ -15121,7 +15139,7 @@
   }
  },
  "specials": {
-  "evening": "2026-12-30",
+  "evening": "2026-12-31",
   "holiday": "2026-12-31",
   "humor": "2026-12-30",
   "morning": "2026-12-31",
