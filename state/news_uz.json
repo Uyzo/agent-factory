@@ -654,7 +654,7 @@
  "content_mix": {
   "perf": {
    "culture": 11,
-   "curious": 12,
+   "curious": 11,
    "energy": 10,
    "law": 10,
    "money": 11,
@@ -902,7 +902,7 @@
    "members": 81,
    "published": 8,
    "usd_from": 3.726865,
-   "views": 15
+   "views": 19
   }
  },
  "drafts": {
@@ -8907,10 +8907,14 @@
   [
    1798718466,
    81
+  ],
+  [
+   1798722074,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798718465.0501847
+  "last": 1798722072.5313294
  },
  "posts": [
   {
@@ -11096,28 +11100,33 @@
   "206": {
    "date": "2026-12-31T09:06:34",
    "text": "🇺🇿 🐟 Kartoshka va piyozli pechda pishirilgan karp Bugun yangi yil dasturxoni, bu issiq tao",
-   "views": 3
+   "views": 4
   },
   "207": {
    "date": "2026-12-31T10:01:06",
    "text": "🇺🇿 💳 10-yanvardan kartadan hamma pulni yechib bo'lmaydi 10-yanvardan banklar qarz uchun ka",
-   "views": 5
+   "views": 6
   },
   "208": {
    "date": "2026-12-31T10:45:54",
    "text": "🇺🇿 🏷 2027-yildan uy-joy va yer solig'i oshadi 1 yanvar 2027-yildan uy-joy va yer solig'i s",
-   "views": 4
+   "views": 5
   },
   "209": {
    "date": "2026-12-31T11:16:17",
    "text": "🇺🇿 🏗 Hindistonda 20 350 kub metr beton to'xtamay quyildi Amaravati shahrida qonunchilik as",
-   "views": 4
+   "views": 5
   },
   "21": {
    "date": "2026-12-13T18:48:34",
    "text": "🇺🇿 🔇 11 dekabrdan yangi shovqin qoidalari: jarima 2,2 mln so'mgacha 11 dekabrdan shovqinga",
    "v24": null,
    "views": 8
+  },
+  "210": {
+   "date": "2026-12-31T12:01:06",
+   "text": "🇺🇿 🧠 Miya soat 13:10 da eng tez ishlaydi Olimlar 1,8 milliondan ortiq so'rovnomani tahlil ",
+   "views": 2
   },
   "22": {
    "date": "2026-12-14T03:47:38",
@@ -16519,6 +16528,10 @@
   [
    1798718466,
    2637
+  ],
+  [
+   1798722075,
+   2643
   ]
  ],
  "views_last": {
@@ -16634,11 +16647,12 @@
   "203": 4,
   "204": 2,
   "205": 2,
-  "206": 3,
-  "207": 5,
-  "208": 4,
-  "209": 4,
+  "206": 4,
+  "207": 6,
+  "208": 5,
+  "209": 5,
   "21": 8,
+  "210": 2,
   "22": 8,
   "23": 9,
   "24": 9,
