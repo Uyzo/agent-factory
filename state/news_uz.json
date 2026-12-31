@@ -949,6 +949,14 @@
      "style": "new",
      "voice": "Edge, 9 с"
     },
+    "stats": {
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 0
+    },
     "ts": 1798711493.883657,
     "video_url": "https://uyzo.github.io/agent-factory/img/abb43dffd04d333b.mp4"
    },
@@ -3385,7 +3393,7 @@
      "reach": 5,
      "saved": 0,
      "shares": 0,
-     "views": 9
+     "views": 10
     },
     "ts": 1798702709.425464,
     "video_url": "https://uyzo.github.io/agent-factory/img/df455f8c0c26c1a3.mp4"
@@ -3567,12 +3575,12 @@
      "voice": "Edge, 9 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 9066,
+     "ig_reels_avg_watch_time": 8517,
      "likes": 1,
-     "reach": 14,
+     "reach": 15,
      "saved": 0,
      "shares": 1,
-     "views": 27
+     "views": 28
     },
     "ts": 1798612488.509791,
     "video_url": "https://uyzo.github.io/agent-factory/img/5b4ad4e5c1bc1f2c.mp4"
@@ -4751,9 +4759,9 @@
      "voice": "Edge, 8 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3046,
+     "ig_reels_avg_watch_time": 3051,
      "likes": 0,
-     "reach": 22,
+     "reach": 23,
      "saved": 0,
      "shares": 0,
      "views": 30
@@ -5195,6 +5203,14 @@
      "shots": "ИИ-кадры",
      "style": "old",
      "voice": "Edge, 10 с"
+    },
+    "stats": {
+     "ig_reels_avg_watch_time": 5974,
+     "likes": 1,
+     "reach": 6,
+     "saved": 0,
+     "shares": 0,
+     "views": 12
     },
     "ts": 1798708159.4898791,
     "video_url": "https://uyzo.github.io/agent-factory/img/ce4df02115006937.mp4"
@@ -7234,7 +7250,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798707976.865873,
+  "checked": 1798711697.9485793,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7260,10 +7276,25 @@
    "log": {},
    "still": 0
   },
-  "media": 76,
+  "media": 78,
   "posts": 75,
   "style_test": {
    "log": {
+    "10296db24c95": {
+     "arm": "new",
+     "group": "новости",
+     "seconds": 10.59,
+     "stats": {
+      "ig_reels_avg_watch_time": 0,
+      "likes": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0
+     },
+     "title": "💳 С 10 января с карты не спишут все деньги",
+     "ts": 1798711493.883657
+    },
     "b5330bc0dc1b": {
      "arm": "old",
      "group": "новости",
@@ -7274,10 +7305,25 @@
       "reach": 5,
       "saved": 0,
       "shares": 0,
-      "views": 9
+      "views": 10
      },
      "title": "🛃 С 1 января таможенную стоимость можно узнать заранее",
      "ts": 1798702709.425464
+    },
+    "Рецепт-2026-12-31": {
+     "arm": "old",
+     "group": "рубрики",
+     "seconds": 11.34,
+     "stats": {
+      "ig_reels_avg_watch_time": 5974,
+      "likes": 1,
+      "reach": 6,
+      "saved": 0,
+      "shares": 0,
+      "views": 12
+     },
+     "title": "🍲 Карп с картошкой в духовке",
+     "ts": 1798708159.4898791
     }
    },
    "n": {
