@@ -1169,12 +1169,12 @@
      "voice": "Edge, 8 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5657,
+     "ig_reels_avg_watch_time": 5710,
      "likes": 1,
-     "reach": 25,
+     "reach": 28,
      "saved": 0,
      "shares": 0,
-     "views": 48
+     "views": 51
     },
     "ts": 1798623267.7905421,
     "video_url": "https://uyzo.github.io/agent-factory/img/6e3c2f58b19082d1.mp4"
@@ -7192,7 +7192,7 @@
   "nudge_day": "2026-12-30"
  },
  "ig": {
-  "checked": 1798679754.8178613,
+  "checked": 1798683359.7136152,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
