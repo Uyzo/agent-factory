@@ -662,7 +662,7 @@
    "places": 13,
    "sport": 10,
    "tech": 12,
-   "transport": 14,
+   "transport": 11,
    "travel": 14
   },
   "week": {
@@ -903,7 +903,7 @@
    "members": 81,
    "published": 4,
    "usd_from": 3.726865,
-   "views": 5
+   "views": 7
   }
  },
  "drafts": {
@@ -8779,10 +8779,14 @@
   [
    1798705863,
    81
+  ],
+  [
+   1798710360,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798705862.5587013
+  "last": 1798710359.3175888
  },
  "posts": [
   {
@@ -10852,11 +10856,13 @@
   "192": {
    "date": "2026-12-30T08:46:38",
    "text": "🇺🇿 🎬 Jumanji finali 31-dekabrda o'zbek tilida «Jumanji: Katta qochish» yil oxirgi kuni kin",
+   "v24": 7,
    "views": 7
   },
   "193": {
    "date": "2026-12-30T09:30:57",
    "text": "🇺🇿 🚌 Toshkentda 4 kun transport yakshanba jadvalida 31-dekabrdan 3-yanvargacha poytaxtda j",
+   "v24": 8,
    "views": 8
   },
   "194": {
@@ -10913,7 +10919,22 @@
   "203": {
    "date": "2026-12-31T07:31:02",
    "text": "🇺🇿 🛃 1-yanvardan bojxona qiymatini oldindan bilish mumkin 2027-yil 1-yanvardan tadbirkorla",
+   "views": 4
+  },
+  "204": {
+   "date": "2026-12-31T08:31:04",
+   "text": "🇺🇿 🌫 Andijonda tuman: samolyotlar kechikishi mumkin Andijon aeroportida 31-dekabr ertalab ",
    "views": 2
+  },
+  "205": {
+   "date": "2026-12-31T09:01:22",
+   "text": "🇺🇿 🐟 Kartoshka va piyozli pechda pishirilgan karp Bugun yangi yil dasturxoni, bu issiq tao",
+   "views": 2
+  },
+  "206": {
+   "date": "2026-12-31T09:06:34",
+   "text": "🇺🇿 🐟 Kartoshka va piyozli pechda pishirilgan karp Bugun yangi yil dasturxoni, bu issiq tao",
+   "views": 1
   },
   "21": {
    "date": "2026-12-13T18:48:34",
@@ -16240,6 +16261,10 @@
   [
    1798705864,
    2612
+  ],
+  [
+   1798710361,
+   2619
   ]
  ],
  "views_last": {
@@ -16352,7 +16377,10 @@
   "200": 6,
   "201": 3,
   "202": 4,
-  "203": 2,
+  "203": 4,
+  "204": 2,
+  "205": 2,
+  "206": 1,
   "21": 8,
   "22": 8,
   "23": 9,
