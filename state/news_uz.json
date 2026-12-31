@@ -902,7 +902,7 @@
    "members": 81,
    "published": 8,
    "usd_from": 3.726865,
-   "views": 19
+   "views": 20
   }
  },
  "drafts": {
@@ -8955,10 +8955,14 @@
   [
    1798722074,
    81
+  ],
+  [
+   1798726563,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798722072.5313294
+  "last": 1798726563.0702298
  },
  "posts": [
   {
@@ -11088,6 +11092,7 @@
   "196": {
    "date": "2026-12-30T13:35:00",
    "text": "🇺🇿 😷 Yangi yil kechasi Toshkent havosi zararli bo'lishi mumkin 30 dekabrdan 3 yanvargacha ",
+   "v24": 7,
    "views": 7
   },
   "197": {
@@ -11159,7 +11164,7 @@
   "209": {
    "date": "2026-12-31T11:16:17",
    "text": "🇺🇿 🏗 Hindistonda 20 350 kub metr beton to'xtamay quyildi Amaravati shahrida qonunchilik as",
-   "views": 5
+   "views": 6
   },
   "21": {
    "date": "2026-12-13T18:48:34",
@@ -16594,6 +16599,10 @@
   [
    1798722075,
    2643
+  ],
+  [
+   1798726564,
+   2644
   ]
  ],
  "views_last": {
@@ -16712,7 +16721,7 @@
   "206": 4,
   "207": 6,
   "208": 5,
-  "209": 5,
+  "209": 6,
   "21": 8,
   "210": 2,
   "22": 8,
