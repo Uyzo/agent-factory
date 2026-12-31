@@ -931,7 +931,7 @@
    "published": 9,
    "rejected": 1,
    "usd_from": 3.726865,
-   "views": 21
+   "views": 22
   }
  },
  "drafts": {
@@ -9014,10 +9014,14 @@
   [
    1798731055,
    81
+  ],
+  [
+   1798734658,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798731054.4337723
+  "last": 1798734657.2270377
  },
  "posts": [
   {
@@ -11174,6 +11178,7 @@
   "199": {
    "date": "2026-12-30T16:01:20",
    "text": "🇺🇿 🏦 Bank aybi bilan pul o‘g‘rilansa, qaytariladi Senat kiberxavfsizlik qonunini ma’qullad",
+   "v24": 8,
    "views": 8
   },
   "20": {
@@ -11246,7 +11251,7 @@
   "211": {
    "date": "2026-12-31T14:52:04",
    "text": "🇺🇿 💼 1 martdan chet elga ishga faqat xususiy agentliklar yuboradi 2027-yil 1-martdan chet ",
-   "views": 2
+   "views": 3
   },
   "22": {
    "date": "2026-12-14T03:47:38",
@@ -16660,6 +16665,10 @@
   [
    1798731056,
    2647
+  ],
+  [
+   1798734659,
+   2648
   ]
  ],
  "views_last": {
@@ -16781,7 +16790,7 @@
   "209": 6,
   "21": 8,
   "210": 3,
-  "211": 2,
+  "211": 3,
   "22": 8,
   "23": 9,
   "24": 9,
