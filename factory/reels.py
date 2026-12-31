@@ -359,6 +359,7 @@ def make(card, prompt, hook, text="", cta="", voice="", pronounce=None, stress=F
         k = max(1.0, (dur + 1.2) / (sum(BASE) - 2 * XF)) if dur else 1.0
         SHOTS = tuple(round(x * k, 2) for x in BASE)
         s2, s3, total = _times()
+        LAST["seconds"] = round(total, 2)
         LAST["cover_ms"] = int((s2 - 0.3) * 1000)   # обложка в ленте — кадр, где виден весь заголовок
         paths = []
         for i, im in enumerate(shots):

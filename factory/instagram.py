@@ -22,7 +22,7 @@ import time
 
 import requests
 
-from factory import hosting, livetest
+from factory import hosting, livetest, styletest
 from factory import state as st
 
 TOKEN = os.environ.get("INSTAGRAM_TOKEN", "")
@@ -51,18 +51,20 @@ def profile(cfg):
     return _call("GET", cfg["instagram"]["account_id"], fields="username,followers_count,media_count")
 
 
-def caption(text, cfg):
-    """Текст поста из Telegram → подпись Instagram: без HTML, ссылки словами, + хэштеги."""
+def caption(text, cfg, old=False):
+    """Текст поста из Telegram → подпись Instagram: без HTML, ссылки словами, + хэштеги.
+    old — подпись как до 27.12.2026: узбекская часть первой и прежние хэштеги (для сравнения видов, styletest)."""
     ig = cfg["instagram"]
     t = re.sub(r"<a [^>]*>(.*?)</a>", r"\1", text, flags=re.S)
     t = html.unescape(re.sub(r"<[^>]+>", "", t))
     # диктор говорит по-русски — в подписи русская часть первой, узбекская следом
     m = re.match(r"^(🇺🇿.*?)\n\n(🇷🇺.*?)(\n\n.*)?$", t.strip(), flags=re.S)
-    if m:
+    if m and not old:
         t = f"{m.group(2)}\n\n{m.group(1)}{m.group(3) or ''}"
     t = t.replace(cfg.get("footer", ""), "").strip()
     t += "\n\n" + ig.get("cta", "")
-    t += "\n\n" + " ".join(ig.get("hashtags", [])[:5])  # Instagram принимает не больше 5
+    tags = (ig.get("style_test") or {}).get("old_hashtags") if old else None
+    t += "\n\n" + " ".join(tags or ig.get("hashtags", [])[:5])  # Instagram принимает не больше 5
     return t.strip()[:2200]
 
 
@@ -159,7 +161,7 @@ def variant_args(cfg, draft, variant=None):
     """Аргументы для reels.make: обычный ролик или пробный вариант (см. VARIANTS)."""
     ig_cfg = cfg["instagram"]
     title = re.sub(r"^\W+", "", draft.get("title", "")).strip()
-    text = draft.get("ru_text") or (draft.get("cover") or [""])[-1]
+    text = draft.get("ru_text") or (draft.get("reel") or {}).get("voice") or (draft.get("cover") or [""])[-1]
     a = dict(hook=title, text=text, cta=ig_cfg.get("reel_cta", ""), voice=ig_cfg.get("voice", ""),
              pronounce=ig_cfg.get("pronounce") or {}, stress=bool(ig_cfg.get("stress_marks")), rate="+5%",
              question_pitch=ig_cfg.get("question_pitch", ""), question_mode=ig_cfg.get("question_mode", "text"))
@@ -197,7 +199,8 @@ def build_reel(cfg, s, draft, photo, variant=None):
     RUN["reels"] += 1
     card = hosting._bytes(photo)
     video, cover_ms, made, kind_v = None, None, {}, "v2"
-    if draft.get("image_prompt") and cfg["instagram"].get("reel_style") == "v4" and not variant:
+    style = None if variant else styletest.choose(cfg, s, draft)   # сравнение видов: "old" (v3), "new" (v4) или None
+    if draft.get("image_prompt") and cfg["instagram"].get("reel_style") == "v4" and not variant and style != "old":
         try:  # v4: смена кадра каждые ~2 с, короткий голос, заголовок без обрезки
             from factory import reels4
             arm = livetest.choose(cfg, s, draft)          # тест живого начала: "live", "still" или None
@@ -218,6 +221,7 @@ def build_reel(cfg, s, draft, photo, variant=None):
     if not video:
         a = variant_args(cfg, draft, variant)
         video = reel_video(card, a["hook"], a["cta"])
+    made["style"] = styletest.result(style, kind_v)
     url = hosting.publish_file(video, "mp4")
     if not url:
         raise RuntimeError("не удалось выложить ролик по публичной ссылке")
@@ -243,6 +247,8 @@ def publish(cfg, s, draft, photo):
     if ig_cfg.get("format") == "reels":
         try:
             url, kind_v, made, cover_ms = build_reel(cfg, s, draft, photo)
+            if made.get("style") == "old":      # прежний вид — вместе с прежней подписью
+                text = caption(draft["text"], cfg, old=True)
             box = _container(acc, url, text, cover_ms)
             kind = "reel " + kind_v
             _wait(box, "ролик", tries=40, pause=5)
@@ -262,8 +268,9 @@ def publish(cfg, s, draft, photo):
     if kind != "photo":
         draft["ig"]["video_url"] = url
         if made:
-            draft["ig"]["made"] = {k: made.get(k) for k in ("voice", "music", "shots", "said", "seconds", "cuts", "live", "arm") if made.get(k)}
+            draft["ig"]["made"] = {k: made.get(k) for k in ("voice", "music", "shots", "said", "seconds", "cuts", "live", "arm", "style") if made.get(k)}
         livetest.count(cfg, s, made.get("arm"))
+        styletest.count(cfg, s, draft, made.get("style"))
         plan_trials(cfg, s, draft, ["cover"], gap_min=(ig_cfg.get("trials") or {}).get("copy_gap_minutes", 20))
     ig = s.setdefault("ig", {})
     ig["posts"] = ig.get("posts", 0) + 1
@@ -412,3 +419,4 @@ def track(cfg, s):
             if m.get("id") and time.time() - m.get("ts", 0) <= 7 * 86400:
                 _insights(m)
     livetest.log(s)
+    styletest.log(cfg, s)
