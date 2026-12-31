@@ -674,6 +674,7 @@
    "money": 9,
    "people": 3,
    "places": 3,
+   "society": 1,
    "sport": 4,
    "tech": 3,
    "transport": 4,
@@ -900,7 +901,8 @@
    "expired": 6,
    "ig_posts": 5,
    "members": 81,
-   "published": 8,
+   "published": 9,
+   "rejected": 1,
    "usd_from": 3.726865,
    "views": 20
   }
@@ -2398,17 +2400,24 @@
    "topic": "culture"
   },
   "65246bee7cfc": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 754,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 757,
+   "channel_msg_id": 211,
    "cover": [
     "CHET ELGA ISHGA YUBORISH O'ZGARADI",
     "РАБОТА ЗА РУБЕЖОМ: НОВЫЕ ПРАВИЛА"
    ],
    "created": 1798719430.345896,
    "id": "65246bee7cfc",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798728725,
+    "why": "обычная новость: последние 2 места держу под приоритетные темы"
+   },
    "image_prompt": "A young Uzbek woman in modern casual clothes sits at a kitchen table in a Tashkent apartment, holding a passport and a laptop showing a job listing, with a calm focused expression. Soft morning daylight from a window, a city skyline with apartment blocks in the background, spring season, warm neutral tones. Main subject in the upper two thirds of the frame, no text, no logos, no readable documents, no floating objects.",
    "link": "https://www.gazeta.uz/ru/2026/12/31/migration/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAvJrNkfHWOolEhIjRaG9YFFJ9CI67AACAx5rG_rysEliezy8--50rQEAAwIAA3kAAz0E",
+   "published": 1798728724.5118036,
    "reel": {
     "hook": "С 1 марта работу за рубежом ищем через агентства",
     "shots": [
@@ -2421,7 +2430,7 @@
    },
    "ru_text": "С 1 марта 2027 года организованным трудоустройством граждан за рубежом будут заниматься только лицензированные частные агентства. Для них введут рейтинг и выплаты за каждого устроенного.",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>💼 1 martdan chet elga ishga faqat xususiy agentliklar yuboradi</b>\n2027-yil 1-martdan chet elga uyushgan tartibda ishga yuborish xususiy bandlik agentliklariga o'tadi. Ular uchun reyting va rag'batlantiruvchi to'lovlar joriy etiladi.\n\n🇷🇺 <b>💼 С 1 марта 2027 за границу на работу — только через частные агентства</b>\nС 1 марта 2027 года организованным трудоустройством граждан за рубежом будут заниматься только лицензированные частные агентства. Для них введут рейтинг и выплаты за каждого устроенного.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/31/migration/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "💼 С 1 марта 2027 за границу на работу — только через частные агентства",
    "topic": "society"
@@ -4146,8 +4155,8 @@
    "topic": "energy"
   },
   "e0e5edbae518": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 755,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 756,
    "cover": [
     "MUZEYLAR 50% ARZON",
     "МУЗЕИ СО СКИДКОЙ 50%"
@@ -4169,7 +4178,7 @@
    },
    "ru_text": "С 31 декабря по 3 января госмузеи и памятники культурного наследия открыты, билеты дешевле до 50%. Отдохнёте от оливье и заглянете в историю?",
    "score": 7,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>🏛 Muzeylarga kirish 50% gacha arzon</b>\n31 dekabrdan 3 yanvargacha davlat muzeylari va madaniy meros obyektlari ochiq, chiptalarga 50% gacha chegirma bor. Salatdan dam olib, tarix bilan tanishasizmi?\n\n🇷🇺 <b>🏛 Музеи на Новый год — со скидкой до 50%</b>\nС 31 декабря по 3 января госмузеи и памятники культурного наследия открыты, билеты дешевле до 50%. Отдохнёте от оливье и заглянете в историю?\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/31/v-novogodnie-prazdniki-v-uzbekistane-muzei-i-istoricheskie-pamyatniki-mojno-budet-posetit-so-skidkoy-do-50/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🏛 Музеи на Новый год — со скидкой до 50%",
    "topic": "culture"
@@ -5460,21 +5469,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🦴 В Китае нашли кость денисовца возрастом 140 тысяч лет",
-   "ts": 1798528629
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🐱 Трёхлапый Сёма встретит первый Новый год дома",
-   "ts": 1798530349
-  },
-  {
-   "agent": "publisher",
-   "text": "в Instagram не беру: новость не про Узбекистан: возьму при доборе, если не хватит — 🐱 Трёхлапый Сёма встретит первый Новый год дома",
-   "ts": 1798530349
-  },
   {
    "agent": "publisher",
    "text": "поставил в очередь на 13:30: 💡 В Ташкенте свет могут отключить в 28 махаллях",
@@ -6959,6 +6953,21 @@
    "agent": "scorer",
    "text": "оценил 6, отобрал с учётом микса тем: 0",
    "ts": 1798728394
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🏛 Музеи на Новый год — со скидкой до 50%",
+   "ts": 1798728722
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 💼 С 1 марта 2027 за границу на работу — только через частные агентства",
+   "ts": 1798728725
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: обычная новость: последние 2 места держу под приоритетные темы — 💼 С 1 марта 2027 за границу на работу — только через частные агентства",
+   "ts": 1798728725
   }
  ],
  "goals": {
@@ -10484,6 +10493,15 @@
    "title": "🧠 Мозг быстрее всего думает в 13:10",
    "topic": "curious",
    "ts": 1798718467.1458335
+  },
+  {
+   "id": "65246bee7cfc",
+   "msg_id": 211,
+   "rubric": null,
+   "score": 8,
+   "title": "💼 С 1 марта 2027 за границу на работу — только через частные агентства",
+   "topic": "society",
+   "ts": 1798728724.5118089
   }
  ],
  "posts_stats": {
