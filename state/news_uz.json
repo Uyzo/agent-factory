@@ -8709,10 +8709,14 @@
   [
    1798681576,
    81
+  ],
+  [
+   1798685658,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798681575.6186228
+  "last": 1798685657.6102862
  },
  "posts": [
   {
@@ -10800,6 +10804,11 @@
   "201": {
    "date": "2026-12-30T17:31:11",
    "text": "🇺🇿 💸 Taksichilarga benzin uchun oyiga 707 ming so'mgacha qaytadi Rasmiy ishlaydigan taksic",
+   "views": 2
+  },
+  "202": {
+   "date": "2026-12-31T02:00:58",
+   "text": "🇺🇿 🚦 Toshkentda ikkinchi aqlli svetofor ishga tushdi Yangishahar va Chinobod ko'chalari ch",
    "views": 2
   },
   "21": {
@@ -16098,6 +16107,10 @@
   [
    1798681578,
    2603
+  ],
+  [
+   1798685659,
+   2605
   ]
  ],
  "views_last": {
@@ -16209,6 +16222,7 @@
   "20": 8,
   "200": 5,
   "201": 2,
+  "202": 2,
   "21": 8,
   "22": 8,
   "23": 9,
