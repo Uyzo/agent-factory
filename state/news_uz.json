@@ -934,7 +934,7 @@
    "views": 22
   },
   "2027-01-01": {
-   "expired": 2,
+   "expired": 3,
    "members": 81,
    "usd_from": 3.819509
   }
@@ -3088,7 +3088,7 @@
    },
    "ru_text": "В Ташкентском зоопарке выхаживают чёрного грифа, который столкнулся с краном. Он уже сам ест, раны заживают, скоро его переведут в другой отдел. Крепкий птенец!",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🦅 Qora karkidon qurilish krani bilan to'qnashdi</b>\nToshkent hayvonot bog'ida kran bilan to'qnashgan qora kalxat davolanmoqda. U endi o'zi ovqatlanyapti, tez orada boshqa bo'limga o'tkaziladi. Kran bu safar yutqazdi, deymizmi?\n\n🇷🇺 <b>🦅 Гриф врезался в стройкран и пошёл на поправку</b>\nВ Ташкентском зоопарке выхаживают чёрного грифа, который столкнулся с краном. Он уже сам ест, раны заживают, скоро его переведут в другой отдел. Крепкий птенец!\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-tashkentskom-zooparke-spasayut-chyernogo-grifa-stolknuvshegosya-so-stroitelnym-kranom-video/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🦅 Гриф врезался в стройкран и пошёл на поправку",
    "topic": "curious"
@@ -5541,11 +5541,6 @@
  ],
  "events": [
   {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798535841
-  },
-  {
    "agent": "publisher",
    "text": "прислал на одобрение: 🔌 Ввоз электромобилей подешевеет на $4300",
    "ts": 1798535843
@@ -7039,6 +7034,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798755358
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798759857
   }
  ],
  "goals": {
@@ -9072,10 +9072,14 @@
   [
    1798755357,
    81
+  ],
+  [
+   1798759855,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798755356.4531353
+  "last": 1798759854.9086742
  },
  "posts": [
   {
@@ -16728,6 +16732,10 @@
   ],
   [
    1798755357,
+   2648
+  ],
+  [
+   1798759856,
    2648
   ]
  ],
