@@ -898,7 +898,7 @@
   "2026-12-31": {
    "community_tips": 2,
    "drafts": 11,
-   "expired": 6,
+   "expired": 7,
    "ig_posts": 5,
    "members": 81,
    "published": 9,
@@ -3710,7 +3710,7 @@
    },
    "ru_text": "Afisha.uz выбрал десять лучших сериалов года. Главный совет: «Бухта вдов» — 14 «Эмми», рекорд среди комедий. Что включите сегодня вечером?",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>📺 2026-yilning eng yaxshi seriallari ro'yxati</b>\nAfisha.uz o'nta eng yaxshi serialni tanladi. Bosh tavsiya: «Buxta bevalari» — 14 ta «Emmi» bilan komediyalar orasida rekord. Bugun kechqurun nima ko'rasiz?\n\n🇷🇺 <b>📺 Лучшие сериалы 2026: что смотреть вечером</b>\nAfisha.uz выбрал десять лучших сериалов года. Главный совет: «Бухта вдов» — 14 «Эмми», рекорд среди комедий. Что включите сегодня вечером?\n\n🔗 <a href=\"https://www.afisha.uz/ru/cinema/2026/12/31/best-and-worst-tv-shows-2026\">Afisha.uz</a>\n📲 @uz_life_today",
    "title": "📺 Лучшие сериалы 2026: что смотреть вечером",
    "topic": "culture"
@@ -4905,23 +4905,6 @@
    "title": "🎻 Сегодня День виолончели: инструменту с 16 века",
    "topic": null
   },
-  "Вечер-2026-12-24": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 498,
-   "cover": [
-    "Главное за день"
-   ],
-   "created": 1798124501.9703374,
-   "id": "Вечер-2026-12-24",
-   "image_prompt": "Evening Tashkent skyline at dusk, warm golden and purple sky, softly lit city streets with modern electric buses gliding along a wide avenue, glowing street lamps, Tashkent TV tower in the distance, cozy calm atmosphere, a crescent moon rising, illustration style, no text, no letters, no logos",
-   "link": "#",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAfFrLTPWL2Mqigiu64xlXvlV6fVvtgACbyVrG8KvaEnVocr1s1v44wEAAwIAA3kAAz0E",
-   "rubric": "Вечер",
-   "score": 9,
-   "status": "expired",
-   "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n\n<a href=\"https://t.me/uz_life_today/131\">🏥 1-yanvardan tibbiyot xodimlariga boshlang'ich badalning 25 foizi qaytariladi</a>\n<a href=\"https://t.me/uz_life_today/132\">✈️ Istanbuldan 4 nafar o'zbekistonlik yurtiga qaytariladi</a>\n<a href=\"https://t.me/uz_life_today/136\">🚌 Toshkent 500 ta BYD elektrobusiga ega bo'lishi mumkin</a>\n<a href=\"https://t.me/uz_life_today/135\">💸 O'zini o'zi band qilganlar ijtimoiy soliq to'lashga majbur bo'ladi</a>\n<a href=\"https://t.me/uz_life_today/133\">🏆 Xusanov tan oldi: orzum — barcha kuboklarni yutish</a>\n\nQaysi biri ko'proq hayratga soldi — 500 ta elektrobus yoki 25 foiz badalni qaytarish? 🙂\n\n🇷🇺 <b>🌙 Главное за день</b>\n\n<a href=\"https://t.me/uz_life_today/131\">🏥 С 1 января медикам вернут 25% первоначального взноса</a>\n<a href=\"https://t.me/uz_life_today/132\">✈️ Из Стамбула вернут домой четверых узбекистанцев</a>\n<a href=\"https://t.me/uz_life_today/136\">🚌 Ташкент может получить 500 электробусов BYD</a>\n<a href=\"https://t.me/uz_life_today/135\">💸 Самозанятых в Узбекистане обяжут платить соцналог</a>\n<a href=\"https://t.me/uz_life_today/133\">🏆 Хусанов признался: мечта — выиграть все трофеи</a>\n\nЧто удивило больше — 500 электробусов или возврат 25% взноса? 🙂\n\n📲 @uz_life_today",
-   "title": "🌙 Главное за день"
-  },
   "Вечер-2026-12-25": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 536,
@@ -5487,11 +5470,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
-   "ts": 1798531433
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 12",
@@ -6986,6 +6964,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🌙 Главное за день",
    "ts": 1798729271
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798730160
   }
  ],
  "goals": {
