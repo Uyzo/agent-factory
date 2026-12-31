@@ -35,6 +35,12 @@ def month_cost(state):
     return state.setdefault("costs", {}).setdefault(key, {})
 
 
+def spent_today(state):
+    """Расход на ИИ за сегодня по Ташкенту, $. Точка отсчёта ставится первым вызовом дня (run.py, начало запуска)."""
+    total = sum(m.get("usd", 0) for m in state.get("costs", {}).values())
+    return max(0.0, total - day(state).setdefault("usd_from", round(total, 6)))
+
+
 TZ_OFFSET = 5 * 3600  # Ташкент, UTC+5
 
 

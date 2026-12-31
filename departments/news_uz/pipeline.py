@@ -201,6 +201,29 @@ def render(post, item, cfg, credit=""):
             + f"{esc(cfg['footer'])}")
 
 
+def capped(cfg, state):
+    """Дневной предел расхода выбран? Учитываем и дорогие рубрики по графику, которые сегодня ещё впереди."""
+    c = cfg.get("spend") or {}
+    if not c.get("day_usd"):
+        return False
+    weekday, ahead = DAYS[time.gmtime(time.time() + st.TZ_OFFSET).tm_wday], 0
+    for name, usd in (c.get("reserve") or {}).items():
+        r = cfg.get("schedule", {}).get(name) or {}
+        if r.get("enabled") and r.get("day") == weekday and st.local_hour() < r.get("hour", 0):
+            ahead += usd
+    return st.spent_today(state) + ahead >= c["day_usd"]
+
+
+def hold(cfg, state, items):
+    """Обычные новости, которые не написали из-за предела: ждут утра, лучшие первыми."""
+    c, now = cfg.get("spend") or {}, time.time()
+    box = {h["item"]["id"]: h for h in state.get("held", []) if now - h["ts"] < c.get("hold_hours", 18) * 3600}
+    for item, score, topic in items:
+        box[item["id"]] = {"item": {k: item.get(k, "") for k in ("id", "title", "summary", "link", "source")},
+                           "score": score, "topic": topic, "ts": now}
+    state["held"] = sorted(box.values(), key=lambda h: (-h["score"], -h["ts"]))[:c.get("hold_max", 6)]
+
+
 def collect(cfg, state, cost, dry_run=False):
     """Возвращает список новых черновиков: [{id, text, score, link, title, image?, rubric?}]."""
     seen = state.setdefault("seen", {})
@@ -241,19 +264,35 @@ def collect(cfg, state, cost, dry_run=False):
         st.event(state, "scorer", f"оценил {len(scored)}, отобрал с учётом микса тем: {len(candidates)}")
     print(f"[info] кандидатов: {len(candidates)}")
 
+    # Дневной предел расхода: обычное ждёт утра, срочное пишем. Утром отложенное встаёт рядом с новым
+    urgent, full = (cfg.get("spend") or {}).get("urgent_score", 9), capped(cfg, state)
+    if full:
+        hold(cfg, state, [c for c in candidates if c[1] < urgent])
+        if len(candidates) > sum(c[1] >= urgent for c in candidates):
+            st.event(state, "writer", f"дневной предел расхода: обычные новости ждут утра ({len(state['held'])})")
+        candidates = [c for c in candidates if c[1] >= urgent]
+    elif state.get("held"):
+        hold(cfg, state, [])      # убираем устаревшее
+        candidates = sorted(candidates + [(h["item"], h["score"], h["topic"]) for h in state["held"]], key=lambda c: -c[1])
+
     # 2. Автор: пост на двух языках; пустые материалы пропускает и берёт следующий
     drafts = []
     for item, score, topic in candidates:
         if len(drafts) >= cfg["max_drafts_per_run"]:
             break
+        if not full and capped(cfg, state) and score < urgent:   # предел выбрали посреди запуска
+            hold(cfg, state, [(item, score, topic)])
+            continue
+        state["held"] = [h for h in state.get("held", []) if h["item"]["id"] != item["id"]]
         draft = write(cfg, item, score, cost, stats, extra=tone(cfg, topic), topic=topic)
         if draft:
             drafts.append(draft)
-    rubric = rubric_draft(cfg, state, cost, stats, {d["id"] for d in drafts})
+    full = capped(cfg, state)
+    rubric = None if full else rubric_draft(cfg, state, cost, stats, {d["id"] for d in drafts})
     if rubric:
         drafts.append(rubric)
     # 3. Тихий день: добираем из новостей, которые чуть не дотянули до порога
-    extra, need = topup(cfg, state, len(drafts)), (cfg.get("content", {}).get("topup") or {}).get("min_news", 0)
+    extra, need = [] if full else topup(cfg, state, len(drafts)), (cfg.get("content", {}).get("topup") or {}).get("min_news", 0)
     for item, score, topic in extra[:6]:
         if len(drafts) >= cfg["max_drafts_per_run"] or news_today(state) + len(drafts) >= need:
             break

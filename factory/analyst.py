@@ -57,7 +57,7 @@ def collect_facts(cfg, s):
         "сборов_новостей": len(runs),
         "новостей_найдено": sum(r.get("fetched", 0) for r in runs),
         "пропущено_пустых": sum(r.get("skipped", 0) for r in runs),
-        "взаимопиар_статусы": by_status,
+        **({"взаимопиар_статусы": by_status} if cfg.get("growth", {}).get("enabled") else {}),
         "источники_подписчиков_всё_время": invites.summary(s),
         "пришли_сами_за_неделю": sum(v.get("organic", 0) for k, v in s.get("daily", {}).items()
                                      if k >= st.today(week)),
@@ -68,9 +68,15 @@ def collect_facts(cfg, s):
     }
 
 
+def no_pr(cfg):
+    """Взаимопиар выключен — советы про него владельцу не нужны."""
+    return "" if cfg.get("growth", {}).get("enabled") else \
+        "\nВзаимопиар с другими каналами остановлен решением владельца: не упоминай его и не советуй."
+
+
 def report(admin, cfg, s, cost):
     facts = collect_facts(cfg, s)
-    r = llm.ask_json(cfg.get("analyst", {}).get("model", "claude-haiku-5-5"), SYSTEM,
+    r = llm.ask_json(cfg.get("analyst", {}).get("model", "claude-haiku-5-5"), SYSTEM + no_pr(cfg),
                      json.dumps(facts, ensure_ascii=False, indent=1), REPORT_SCHEMA, cost,
                      effort="low", max_tokens=3000)
     delta = ""
@@ -189,7 +195,7 @@ def ig_facts(cfg, s):
 
 def daily(admin, cfg, s, cost):
     facts = daily_facts(cfg, s)
-    r = llm.ask_json(cfg.get("analyst", {}).get("model", "claude-haiku-5-5"), DAILY_SYSTEM,
+    r = llm.ask_json(cfg.get("analyst", {}).get("model", "claude-haiku-5-5"), DAILY_SYSTEM + no_pr(cfg),
                      json.dumps(facts, ensure_ascii=False, indent=1), DAILY_SCHEMA, cost,
                      effort="low", max_tokens=3000)
     g = facts["цели"]

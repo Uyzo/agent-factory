@@ -617,7 +617,8 @@ function plan(k, D) {
   if (k === "analyst") { out.push([when(nextMetric), "замер подписчиков и просмотров (раз в час)"]);
     out.push([when(nextDaily), "итог дня с планом на завтра"]);
     if (s.analyst?.last_run) out.push([when(s.analyst.last_run + 7 * 86400), "недельный отчёт"]); }
-  if (k === "growth") { const g = s.growth || {}, every = c.growth?.every_days || 7;
+  if (k === "growth" && c.growth?.enabled === false) out.push(["выключено", "взаимопиар остановлен 31.12, карточки и статистика сохранены"]);
+  else if (k === "growth") { const g = s.growth || {}, every = c.growth?.every_days || 7;
     out.push([g.last_run ? when(g.last_run + every * 86400) : "скоро", `найти ${c.growth?.per_week || 10} новых каналов для взаимопиара`]);
     const sent = Object.values(g.contacts || {}).filter(x => x.status === "sent").length;
     if (sent) out.push(["по ответу", `помочь с перепиской: ждём ответа от ${sent}`]);
@@ -784,7 +785,7 @@ function openCabinet(k) {
         <div style="margin-top:12px">
           <a class="btn" href="https://t.me/${BOT}?start=ag_${k}" target="_blank">💬 Поговорить</a>
           <a class="btn ghost" href="${CONFIG_EDIT}" target="_blank">⚙️ Настройки</a>
-          ${k === "growth" ? `<a class="btn ghost" href="https://t.me/${BOT}?start=growth" target="_blank">🔎 Найти каналы</a>` : ""}
+          ${k === "growth" && s.cfg?.growth?.enabled !== false ? `<a class="btn ghost" href="https://t.me/${BOT}?start=growth" target="_blank">🔎 Найти каналы</a>` : ""}
         </div>
       </div>
       <div class="card"><h2>План</h2><ul class="plan">${pl.map(p => `<li><span class="when">${esc(p[0])}</span><span>${esc(p[1])}</span></li>`).join("") || "<li>—</li>"}</ul>
