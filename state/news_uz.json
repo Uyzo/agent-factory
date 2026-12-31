@@ -672,12 +672,12 @@
    "health": 2,
    "holidays": 1,
    "law": 5,
-   "money": 8,
+   "money": 7,
    "people": 3,
    "places": 2,
    "sport": 4,
    "tech": 3,
-   "transport": 4,
+   "transport": 5,
    "travel": 2
   }
  },
@@ -896,13 +896,14 @@
    "views": 53
   },
   "2026-12-31": {
+   "community_tips": 1,
    "drafts": 8,
    "expired": 4,
    "ig_posts": 1,
    "members": 81,
-   "published": 2,
+   "published": 3,
    "usd_from": 3.726865,
-   "views": 1
+   "views": 5
   }
  },
  "drafts": {
@@ -2748,18 +2749,25 @@
    "topic": null
   },
   "8b5355b6e66b": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 730,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 741,
+   "channel_msg_id": 204,
    "cover": [
     "ANDIJONDA TUMAN, REYSLAR KUTADI",
     "АНДИЖАН: ТУМАН, РЕЙСЫ ЖДУТ"
    ],
    "created": 1798691521.1813192,
    "id": "8b5355b6e66b",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798705865,
+    "why": "слово «туман» (погода, отключения, происшествия)"
+   },
    "image_prompt": "A dense winter fog rolling over the apron of Andijan international airport at dawn, a single passenger jet partly hidden in the mist in the upper two thirds of the frame, soft blue-grey light, visibility low, distant terminal lights glowing faintly, no people in close-up, realistic photography style, Uzbekistan, winter season, no text, no logos, no visible letters.",
    "link": "https://kun.uz/news/2026/12/31/andijon-aeroportida-quyuq-tuman-sabab-samolyotlarning-uchishi-va-qonishi-cheklandi-67192",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAtprNdrBq1uAtOpJ924cXhLF57KckwACIBxrG_rysEnsqrNNlfe7VgEAAwIAA3kAAz0E",
    "publish_at": 1798704962.7244084,
+   "published": 1798705864.8999236,
    "reel": {
     "hook": "Туман в Андижане: рейсы под угрозой задержки",
     "shots": [
@@ -2772,7 +2780,7 @@
    },
    "ru_text": "В аэропорту Андижана 31 декабря видимость упала до 400 метров, посадку и взлёт ограничили. Летите к Новому году? Сначала проверьте рейс, туман ждать не любит, а вот вы будете.",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🌫 Andijonda tuman: samolyotlar kechikishi mumkin</b>\nAndijon aeroportida 31-dekabr ertalab ko'rinish 400 metrgacha tushdi, qo'nish va uchishga cheklov qo'yildi. Yangi yilga uchmoqchilar, reysni avval tekshiring: osmonda ham tirbandlik bo'ladi.\n\n🇷🇺 <b>🌫 Туман в Андижане: рейсы могут задержать</b>\nВ аэропорту Андижана 31 декабря видимость упала до 400 метров, посадку и взлёт ограничили. Летите к Новому году? Сначала проверьте рейс, туман ждать не любит, а вот вы будете.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/31/andijon-aeroportida-quyuq-tuman-sabab-samolyotlarning-uchishi-va-qonishi-cheklandi-67192\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🌫 Туман в Андижане: рейсы могут задержать",
    "topic": "transport"
@@ -5318,21 +5326,6 @@
  ],
  "events": [
   {
-   "agent": "writer",
-   "text": "рубрика «Праздник дня» готова",
-   "ts": 1798513274
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🎻 Сегодня День виолончели: инструменту с 16 века",
-   "ts": 1798513275
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🎻 Сегодня День виолончели: инструменту с 16 века",
-   "ts": 1798513434
-  },
-  {
    "agent": "publisher",
    "text": "ролик дня для теста: 4 пробных варианта — 🎻 Сегодня День виолончели: инструменту с 16 века",
    "ts": 1798513434
@@ -6816,6 +6809,21 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798704958
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🌫 Туман в Андижане: рейсы могут задержать",
+   "ts": 1798705865
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: 🌫 Туман в Андижане: рейсы могут задержать",
+   "ts": 1798705865
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: слово «туман» (погода, отключения, происшествия) — 🌫 Туман в Андижане: рейсы могут задержать",
+   "ts": 1798705865
   }
  ],
  "goals": {
@@ -8732,10 +8740,14 @@
   [
    1798701361,
    81
+  ],
+  [
+   1798705863,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798701360.8028848
+  "last": 1798705862.5587013
  },
  "posts": [
   {
@@ -10199,6 +10211,15 @@
    "title": "🛃 С 1 января таможенную стоимость можно узнать заранее",
    "topic": null,
    "ts": 1798702262.7244084
+  },
+  {
+   "id": "8b5355b6e66b",
+   "msg_id": 204,
+   "rubric": null,
+   "score": 8,
+   "title": "🌫 Туман в Андижане: рейсы могут задержать",
+   "topic": "transport",
+   "ts": 1798705864.8999271
   }
  ],
  "posts_stats": {
@@ -10775,11 +10796,13 @@
   "190": {
    "date": "2026-12-30T07:16:08",
    "text": "🇺🇿 🍯 «Asalli tort» smetanali krem bilan Ertaga yangi yil dasturxoni, asalli tortga esa bir",
+   "v24": 5,
    "views": 5
   },
   "191": {
    "date": "2026-12-30T08:00:56",
    "text": "🇺🇿 ⚡️ Gaz hidi kelsa — darhol 104 ga qo'ng'iroq qiling Gaz hidi sezilsa, yorug'likni yoqma",
+   "v24": 5,
    "views": 5
   },
   "192": {
@@ -10820,7 +10843,7 @@
   "199": {
    "date": "2026-12-30T16:01:20",
    "text": "🇺🇿 🏦 Bank aybi bilan pul o‘g‘rilansa, qaytariladi Senat kiberxavfsizlik qonunini ma’qullad",
-   "views": 6
+   "views": 7
   },
   "20": {
    "date": "2026-12-13T18:24:43",
@@ -10831,17 +10854,22 @@
   "200": {
    "date": "2026-12-30T16:46:07",
    "text": "🇺🇿 💸 Avtobusda pul to'lamasangiz — jarima 220 ming Transport vazirligi biletsiz yurish jar",
-   "views": 5
+   "views": 6
   },
   "201": {
    "date": "2026-12-30T17:31:11",
    "text": "🇺🇿 💸 Taksichilarga benzin uchun oyiga 707 ming so'mgacha qaytadi Rasmiy ishlaydigan taksic",
-   "views": 2
+   "views": 3
   },
   "202": {
    "date": "2026-12-31T02:00:58",
    "text": "🇺🇿 🚦 Toshkentda ikkinchi aqlli svetofor ishga tushdi Yangishahar va Chinobod ko'chalari ch",
-   "views": 3
+   "views": 4
+  },
+  "203": {
+   "date": "2026-12-31T07:31:02",
+   "text": "🇺🇿 🛃 1-yanvardan bojxona qiymatini oldindan bilish mumkin 2027-yil 1-yanvardan tadbirkorla",
+   "views": 2
   },
   "21": {
    "date": "2026-12-13T18:48:34",
@@ -16101,6 +16129,10 @@
   [
    1798701362,
    2606
+  ],
+  [
+   1798705864,
+   2612
   ]
  ],
  "views_last": {
@@ -16208,11 +16240,12 @@
   "196": 7,
   "197": 5,
   "198": 6,
-  "199": 6,
+  "199": 7,
   "20": 8,
-  "200": 5,
-  "201": 2,
-  "202": 3,
+  "200": 6,
+  "201": 3,
+  "202": 4,
+  "203": 2,
   "21": 8,
   "22": 8,
   "23": 9,
