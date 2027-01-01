@@ -939,7 +939,7 @@
   },
   "2027-01-01": {
    "drafts": 5,
-   "expired": 5,
+   "expired": 6,
    "members": 81,
    "usd_from": 3.819509,
    "views": 3
@@ -1645,7 +1645,7 @@
    "ru_text": "Хоким велел с 30 декабря по 4 января остановить плановые отключения. А 31 декабря и 1 января ограничений на подачу света не будет вообще.",
    "rubric": "Регионы",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>💡 Surxondaryoda bayramda svet o'chirilmaydi</b>\nHokim 30-dekabrdan 4-yanvargacha rejali o'chirishlarni to'xtatishni buyurdi. 31-dekabr va 1-yanvar kunlari svetga umuman cheklov qo'yilmaydi.\n\n🇷🇺 <b>💡 В Сурхандарье на праздники не будут гасить свет</b>\nХоким велел с 30 декабря по 4 января остановить плановые отключения. А 31 декабря и 1 января ограничений на подачу света не будет вообще.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/khokim-surkhandarinskoy-oblasti-poruchil-ne-otklyuchat-svet-v-novogodnie-prazdniki-video/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "💡 В Сурхандарье на праздники не будут гасить свет",
    "topic": null
@@ -1930,12 +1930,12 @@
      "voice": "Edge, 17 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3612,
+     "ig_reels_avg_watch_time": 3623,
      "likes": 1,
-     "reach": 9,
+     "reach": 10,
      "saved": 0,
      "shares": 0,
-     "views": 15
+     "views": 17
     },
     "ts": 1798725905.7164145,
     "video_url": "https://uyzo.github.io/agent-factory/img/22e30826a716429d.mp4"
@@ -3506,7 +3506,7 @@
      "reach": 15,
      "saved": 0,
      "shares": 1,
-     "views": 28
+     "views": 30
     },
     "ts": 1798612488.509791,
     "video_url": "https://uyzo.github.io/agent-factory/img/5b4ad4e5c1bc1f2c.mp4"
@@ -5191,12 +5191,12 @@
      "voice": "Edge, 10 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5790,
+     "ig_reels_avg_watch_time": 5466,
      "likes": 1,
-     "reach": 8,
+     "reach": 9,
      "saved": 0,
      "shares": 0,
-     "views": 13
+     "views": 15
     },
     "ts": 1798708159.4898791,
     "video_url": "https://uyzo.github.io/agent-factory/img/ce4df02115006937.mp4"
@@ -5404,11 +5404,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🎬 «Maktab» в кино с 24 декабря",
-   "ts": 1798557438
-  },
   {
    "agent": "analyst",
    "text": "прислал итог дня",
@@ -6903,6 +6898,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🥊 Халоков возглавил мировой рейтинг боксёров",
    "ts": 1798794108
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798794980
   }
  ],
  "goals": {
@@ -7258,7 +7258,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798791357.3041105,
+  "checked": 1798794958.8615558,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7309,12 +7309,12 @@
      "group": "новости",
      "seconds": 18.41,
      "stats": {
-      "ig_reels_avg_watch_time": 3612,
+      "ig_reels_avg_watch_time": 3623,
       "likes": 1,
-      "reach": 9,
+      "reach": 10,
       "saved": 0,
       "shares": 0,
-      "views": 15
+      "views": 17
      },
      "title": "🚦 В Ташкенте заработал второй светофор с ИИ",
      "ts": 1798725905.7164145
@@ -7354,12 +7354,12 @@
      "group": "рубрики",
      "seconds": 11.34,
      "stats": {
-      "ig_reels_avg_watch_time": 5790,
+      "ig_reels_avg_watch_time": 5466,
       "likes": 1,
-      "reach": 8,
+      "reach": 9,
       "saved": 0,
       "shares": 0,
-      "views": 13
+      "views": 15
      },
      "title": "🍲 Карп с картошкой в духовке",
      "ts": 1798708159.4898791
