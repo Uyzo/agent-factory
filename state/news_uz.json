@@ -1869,12 +1869,12 @@
      "voice": "Edge, 9 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 3147,
+     "ig_reels_avg_watch_time": 2946,
      "likes": 0,
-     "reach": 10,
+     "reach": 11,
      "saved": 0,
      "shares": 0,
-     "views": 21
+     "views": 22
     },
     "ts": 1798807785.4692676,
     "video_url": "https://uyzo.github.io/agent-factory/img/b81d56e70842aa87.mp4"
@@ -2719,12 +2719,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5043,
+     "ig_reels_avg_watch_time": 6395,
      "likes": 0,
-     "reach": 8,
+     "reach": 10,
      "saved": 0,
      "shares": 0,
-     "views": 13
+     "views": 16
     },
     "ts": 1798802329.8701367,
     "video_url": "https://uyzo.github.io/agent-factory/img/8a25385e484cb5ff.mp4"
@@ -5242,12 +5242,12 @@
      "voice": "Google, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 5297,
+     "ig_reels_avg_watch_time": 4897,
      "likes": 1,
-     "reach": 7,
+     "reach": 8,
      "saved": 0,
      "shares": 0,
-     "views": 11
+     "views": 12
     },
     "ts": 1798805086.8232515,
     "video_url": "https://uyzo.github.io/agent-factory/img/afda28756c4d5d7f.mp4"
@@ -7281,7 +7281,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798826482.1761363,
+  "checked": 1798830962.0454044,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7301,7 +7301,8 @@
    "2026-12-29": 91,
    "2026-12-30": 92,
    "2026-12-31": 92,
-   "2027-01-01": 92
+   "2027-01-01": 92,
+   "2027-01-02": 92
   },
   "live_test": {
    "live": 0,
@@ -7332,12 +7333,12 @@
      "group": "новости",
      "seconds": 10.56,
      "stats": {
-      "ig_reels_avg_watch_time": 3147,
+      "ig_reels_avg_watch_time": 2946,
       "likes": 0,
-      "reach": 10,
+      "reach": 11,
       "saved": 0,
       "shares": 0,
-      "views": 21
+      "views": 22
      },
      "title": "🦩 В Хорезме приземлились 120+ фламинго",
      "ts": 1798807785.4692676
@@ -7377,12 +7378,12 @@
      "group": "новости",
      "seconds": 11.98,
      "stats": {
-      "ig_reels_avg_watch_time": 5043,
+      "ig_reels_avg_watch_time": 6395,
       "likes": 0,
-      "reach": 8,
+      "reach": 10,
       "saved": 0,
       "shares": 0,
-      "views": 13
+      "views": 16
      },
      "title": "📲 С 1 января пенсионные документы на бумаге не примут",
      "ts": 1798802329.8701367
@@ -7452,12 +7453,12 @@
      "group": "новости",
      "seconds": 15.91,
      "stats": {
-      "ig_reels_avg_watch_time": 5297,
+      "ig_reels_avg_watch_time": 4897,
       "likes": 1,
-      "reach": 7,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
-      "views": 11
+      "views": 12
      },
      "title": "🏷 Скидки недели: что действует сейчас",
      "ts": 1798805086.8232515
