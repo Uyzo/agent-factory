@@ -2636,54 +2636,6 @@
    "title": "🚌 Жители Карасу-6 остались без маршруток до метро",
    "topic": "transport"
   },
-  "7fa1f514d7cb": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 549,
-   "channel_msg_id": 150,
-   "cover": [
-    "TOSHKENTDA DAM OLISH KUNLARI",
-    "КУДА СХОДИТЬ 26 И 27 ДЕКАБРЯ"
-   ],
-   "created": 1798219015.0508182,
-   "id": "7fa1f514d7cb",
-   "ig": {
-    "id": "18139440280668750",
-    "kind": "reel v3",
-    "link": "https://www.instagram.com/reel/DhZPApLBTHw/",
-    "made": {
-     "music": "свой фоновый бит",
-     "said": "Выходные в Ташке́нте: семь кинопремьер и не только. двадцать шесть и двадцать седьмого декабря в Ташке́нте ждут семь кинопремьер, новогодний квартирник, спектакли, ярмарка хендмейда и шоу «Прожарка Деда Мороза»",
-     "shots": "ИИ-кадры",
-     "voice": "Edge, 14 с"
-    },
-    "stats": {
-     "ig_reels_avg_watch_time": 5067,
-     "likes": 1,
-     "reach": 109,
-     "saved": 0,
-     "shares": 0,
-     "views": 139
-    },
-    "ts": 1798250600.3422694,
-    "video_url": "https://uyzo.github.io/agent-factory/img/6f6753f38fcc31bc.mp4"
-   },
-   "ig_pick": {
-    "ok": true,
-    "ts": 1798250442,
-    "why": "тема culture"
-   },
-   "image_prompt": "A cheerful close-up of a hand holding a cinema ticket and a festive New Year ornament, with a glowing decorated gastronomic street in Tashkent in the background at winter dusk. Warm string lights, light snow, cozy festive mood. Main subject in the upper two thirds of the frame, empty space at the bottom. No text, no letters, no logos.",
-   "link": "https://www.gazeta.uz/ru/2026/12/25/afisha/",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAh1rLqUI568WPzUZwDv_wlc1XzG-IwAClydrGytbeEnava94xilBpQEAAwIAA3kAAz0E",
-   "publish_at": 1798250400.8418505,
-   "published": 1798250441.8935769,
-   "ru_text": "26 и 27 декабря в Ташкенте ждут семь кинопремьер, новогодний квартирник, спектакли, ярмарка хендмейда и шоу «Прожарка Деда Мороза». Диван переживёт?",
-   "score": 7,
-   "status": "published",
-   "text": "🇺🇿 <b>🎄 Dam olish kunlari Toshkentda: 7 ta kino premyera</b>\n26 va 27 dekabr kunlari Toshkentda yetti kino premyera, yangi yil kvartirnigi, spektakllar, qo'l mehnati yarmarkasi va \"Ded Moroz prajarkasi\" shousi bor. Divanda yotishga ulgurasizmi?\n\n🇷🇺 <b>🎄 Выходные в Ташкенте: 7 кинопремьер и не только</b>\n26 и 27 декабря в Ташкенте ждут семь кинопремьер, новогодний квартирник, спектакли, ярмарка хендмейда и шоу «Прожарка Деда Мороза». Диван переживёт?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/25/afisha/\">Gazeta.uz</a>\n📲 @uz_life_today",
-   "title": "🎄 Выходные в Ташкенте: 7 кинопремьер и не только",
-   "topic": "culture"
-  },
   "818593e8639e": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 657,
@@ -2800,25 +2752,6 @@
    "text": "🇺🇿 <b>📲 1-yanvardan pensiya hujjatlari qog'ozda qabul qilinmaydi</b>\nPensiya jamg'armasi qog'oz hujjat olishni to'xtatadi. Xizmatlar Yagona portal va davlat xizmatlari markazlarida, yangi \"Mening pensiyam\" xizmatida staj ham tekshiriladi.\n\n🇷🇺 <b>📲 С 1 января пенсионные документы на бумаге не примут</b>\nПенсионный фонд перестанет брать бумажные документы. Услуги перейдут на единый портал и в центры госуслуг, а в новом сервисе «Моя пенсия» можно проверить стаж.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/ot-pensionnykh-vyplat-do-nauchnykh-stepeney-chto-izmenilos-v-uzbekistane-s-1-yanvarya/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "📲 С 1 января пенсионные документы на бумаге не примут",
    "topic": "money"
-  },
-  "8929e896f1c4": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 542,
-   "cover": [
-    "1734 TUR O'SIMLIK",
-    "1734 ВИДА РАСТЕНИЙ"
-   ],
-   "created": 1798219016.4884987,
-   "id": "8929e896f1c4",
-   "image_prompt": "A majestic snow leopard resting on a rocky ridge in the Western Tien Shan mountains of Uzbekistan, with wildflowers and red tulips in the foreground. Snowy peaks and a blue mountain lake in the background, soft golden morning light, late spring. The main subject sits in the upper two thirds of the frame, leaving the bottom area calm and uncluttered. No text, no letters, no logos.",
-   "link": "https://kun.uz/news/2026/12/25/ugom-chotqol-tabiatuz-obektivi-nigohida-66574",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAh5rLqUL6Quz0UI7mKFKCde7GGdoqQACmCdrGytbeEmvk9TNLeeTLgEAAwIAA3kAAz0E",
-   "ru_text": "В Угам-Чаткальском нацпарке растёт 1734 вида растений и живёт 325 видов позвоночных. В Красную книгу занесены 66 видов растений и 42 вида животных, есть и снежный барс.",
-   "score": 6,
-   "status": "expired",
-   "text": "🇺🇿 <b>🏔 Ugom-Chotqolda 1734 tur o'simlik topildi</b>\nUgom-Chotqol bog'ida 1734 tur o'simlik va 325 tur umurtqali hayvon bor. 66 turi o'simlik va 42 turi hayvon Qizil kitobga kiritilgan. Qor qoploni ham shu yerda.\n\n🇷🇺 <b>🏔 В Угам-Чаткале нашли 1734 вида растений</b>\nВ Угам-Чаткальском нацпарке растёт 1734 вида растений и живёт 325 видов позвоночных. В Красную книгу занесены 66 видов растений и 42 вида животных, есть и снежный барс.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/25/ugom-chotqol-tabiatuz-obektivi-nigohida-66574\">Kun.uz (uz)</a>\n📲 @uz_life_today",
-   "title": "🏔 В Угам-Чаткале нашли 1734 вида растений",
-   "topic": "places"
   },
   "8b5355b6e66b": {
    "admin_chat": "-1005642528094:106",
@@ -13758,7 +13691,6 @@
   "004209fd0985": 1798350380.2678564,
   "0084f83c9965": 1798509692.4850786,
   "008806ce26e9": 1798535806.5080824,
-  "0132e998bb4d": 1798218995.6615007,
   "014f14a090ed": 1798477310.919684,
   "018e68a3799b": 1798612516.4657052,
   "01b7fa52625b": 1798708180.197186,
@@ -13914,7 +13846,6 @@
   "2226f29fb86f": 1798464697.6553266,
   "2230817f57a6": 1798461095.186416,
   "2250f0cf8159": 1798435908.6548424,
-  "2268840f1687": 1798218995.6615007,
   "22a08515b2d9": 1798274953.3687105,
   "22e45457ab3d": 1798719410.052925,
   "2302ba80f614": 1798452975.928002,
@@ -14370,7 +14301,6 @@
   "7dab66d1b83d": 1798616797.181966,
   "7df8e4fcd6fb": 1798822000.1656559,
   "7f6b49b8436c": 1798448489.6676283,
-  "7fa1f514d7cb": 1798218995.6615007,
   "7faf970f522f": 1798362991.7190757,
   "7fafd4792edd": 1798286488.5098538,
   "7ff219532e49": 1798477310.919684,
@@ -14399,7 +14329,6 @@
   "87a9adde3937": 1798641998.728582,
   "87ede16c76c4": 1798528594.8096192,
   "882f77eaf9b3": 1798266666.0709856,
-  "8929e896f1c4": 1798218995.6615007,
   "893b640afcf4": 1798472791.2283695,
   "8943b79dee9e": 1798439514.108598,
   "894bd3b07e40": 1798561907.8537617,
@@ -14484,7 +14413,6 @@
   "981a91e899b6": 1798612516.4657052,
   "9821034f43ec": 1798540323.7196639,
   "98545a09f453": 1798362991.7190757,
-  "988eeb831a2a": 1798218995.6615007,
   "98cad6cb6f2e": 1798448489.6676283,
   "98cb0b410ecc": 1798444002.2745833,
   "9915dd704d17": 1798380123.263464,
@@ -14538,7 +14466,6 @@
   "a4d071e8fe24": 1798608710.0981116,
   "a4d2d7024077": 1798250612.129223,
   "a4f1b9183c39": 1798535806.5080824,
-  "a591e77df69c": 1798218995.6615007,
   "a63357e237ee": 1798624900.2467813,
   "a64bceec9640": 1798557402.7643194,
   "a677e0dcafb3": 1798637752.0528145,
@@ -14699,7 +14626,6 @@
   "cc3968635a2b": 1798695093.3546486,
   "cc3c23c254f7": 1798650991.9486065,
   "cca51abac9a6": 1798682469.6688874,
-  "cd10aecd3950": 1798218995.6615007,
   "cd34098fb628": 1798472791.2283695,
   "cd3552e1d623": 1798298351.5864818,
   "cd7ad1004f35": 1798444002.2745833,
@@ -14754,7 +14680,6 @@
   "d71c49996459": 1798566415.9492958,
   "d763923d615a": 1798629412.7695389,
   "d770e949940b": 1798362991.7190757,
-  "d7914d3ac642": 1798218995.6615007,
   "d82aad13227f": 1798431399.482518,
   "d84bd5f0647d": 1798813909.196207,
   "d86536e39c08": 1798629412.7695389,
