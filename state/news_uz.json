@@ -714,8 +714,8 @@
    "usd": 3.819509
   },
   "2027-01": {
-   "calls": 40,
-   "usd": 0.10244
+   "calls": 41,
+   "usd": 0.103597
   }
  },
  "daily": {
@@ -4918,6 +4918,24 @@
    "text": "🇺🇿 <b>🌙 Kun yangiliklari</b>\n💳 <a href='https://t.me/uz_life_today/207'>10-yanvardan kartadan hamma pul yechib olinmaydi</a>\n🏷 <a href='https://t.me/uz_life_today/208'>2027-yildan uy va yer solig'i oshadi</a>\n🏗 <a href='https://t.me/uz_life_today/209'>Hindistonda to'xtovsiz 20 350 kub beton quyildi</a>\n🛃 <a href='https://t.me/uz_life_today/203'>1-yanvardan bojxona qiymatini oldindan bilish mumkin</a>\n🚦 <a href='https://t.me/uz_life_today/202'>Toshkentda sun'iy intellekt bilan ikkinchi svetofor ishga tushdi</a>\n\nKim nimani ko'proq hayron qoldirdi: 20 350 kub beton yoki sun'iy intellektli svetofor?\n\n🇷🇺 <b>🌙 Главное за день</b>\n💳 <a href='https://t.me/uz_life_today/207'>С 10 января с карты не спишут все деньги</a>\n🏷 <a href='https://t.me/uz_life_today/208'>С 2027 года налоги на жильё и землю вырастут</a>\n🏗 <a href='https://t.me/uz_life_today/209'>В Индии без остановки залили 20 350 кубов бетона</a>\n🛃 <a href='https://t.me/uz_life_today/203'>С 1 января таможенную стоимость можно узнать заранее</a>\n🚦 <a href='https://t.me/uz_life_today/202'>В Ташкенте заработал второй светофор с ИИ</a>\n\nЧто удивило больше: 20 350 кубов бетона или светофор с ИИ?\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
+  "Вечер-2027-01-01": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 783,
+   "admin_photo_msg": 782,
+   "cover": [
+    "Главное за день"
+   ],
+   "created": 1798815667.5545607,
+   "id": "Вечер-2027-01-01",
+   "image_prompt": "Evening view of Tashkent, Uzbekistan, at dusk: warm golden streetlights, the silhouette of a historic madrasa dome and modern towers against a deep blue-purple sky, soft glowing windows, gentle city atmosphere, cinematic digital illustration, no text, no letters, no signs, no writing",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAw5rN7-09LqNOBDu9FzG56qUy-QWYAAC6yJrG_rywEmUZWZQY8e7ZQEAAwIAA3kAAz0E",
+   "rubric": "Вечер",
+   "score": 9,
+   "status": "pending",
+   "text": "<b>🇺🇿 🌙 Kun yangiliklari</b>\n📲 <a href=\"https://t.me/uz_life_today/213\">1 yanvardan qog'ozdagi pensiya hujjatlari qabul qilinmaydi</a>\n🏷 <a href=\"https://t.me/uz_life_today/214\">Hafta chegirmalari: hozir nima amal qilmoqda</a>\n🦩 <a href=\"https://t.me/uz_life_today/215\">Xorazmga 120 dan ortiq flamingo qo'nishdi</a>\n🧵 <a href=\"https://t.me/uz_life_today/217\">Toshkent suzane maktabi YuNESKO ro'yxatiga tushdi</a>\nSizni nima ko'proq hayratga soldi — Xorazmdagi flamingolarmi yoki hafta chegirmalarimi?\n\n<b>🇷🇺 🌙 Главное за день</b>\n📲 <a href=\"https://t.me/uz_life_today/213\">С 1 января пенсионные документы на бумаге не примут</a>\n🏷 <a href=\"https://t.me/uz_life_today/214\">Скидки недели: смотрим, что действует прямо сейчас</a>\n🦩 <a href=\"https://t.me/uz_life_today/215\">В Хорезме приземлились больше 120 фламинго</a>\n🧵 <a href=\"https://t.me/uz_life_today/217\">Ташкентская школа сюзане попала в ЮНЕСКО</a>\nЧто удивило больше — фламинго в Хорезме или скидки недели?\n\n📲 @uz_life_today",
+   "title": "🌙 Главное за день"
+  },
   "Выходные-2026-12-31": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 751,
@@ -5443,16 +5461,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "рубрика «Рецепт» готова",
-   "ts": 1798606884
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🍲 Медовик со сметанным кремом",
-   "ts": 1798606886
-  },
   {
    "agent": "collector",
    "text": "прочитал источники: новых материалов 27",
@@ -6942,6 +6950,16 @@
    "agent": "writer",
    "text": "написал постов: 0, пропустил пустых: 1",
    "ts": 1798813921
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Вечер» готова",
+   "ts": 1798815668
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🌙 Главное за день",
+   "ts": 1798815669
   }
  ],
  "goals": {
@@ -14927,7 +14945,7 @@
  },
  "specials": {
   "deals": "2027-01-01",
-  "evening": "2026-12-31",
+  "evening": "2027-01-01",
   "holiday": "2027-01-01",
   "humor": "2027-01-01",
   "morning": "2027-01-01",
