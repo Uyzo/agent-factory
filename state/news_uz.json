@@ -714,8 +714,8 @@
    "usd": 3.819509
   },
   "2027-01": {
-   "calls": 4,
-   "usd": 0.015
+   "calls": 8,
+   "usd": 0.024349
   }
  },
  "daily": {
@@ -938,7 +938,7 @@
    "views": 22
   },
   "2027-01-01": {
-   "drafts": 1,
+   "drafts": 2,
    "expired": 3,
    "members": 81,
    "usd_from": 3.819509,
@@ -1631,6 +1631,36 @@
    "text": "🇺🇿 <b>🎪 Toshkent sirki va «Xalqlar do'stligi» egasini kutmoqda</b>\nMadaniyat vazirligi ikkala obyektni xususiy sektorga berish bo'yicha investorlar bilan gaplashmoqda. Muddatlar noma'lum. Sirk o'z hisobidan yashashni o'rganarmikan?\n\n🇷🇺 <b>🎪 Ташкентский цирк и «Дружба народов» ищут хозяина</b>\nМинкультуры ведёт переговоры с инвесторами о передаче обоих зданий частному сектору. Сроков пока нет. Научится ли цирк жить на свои деньги?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/29/circus/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "🎪 Ташкентский цирк и «Дружба народов» ищут хозяина",
    "topic": "culture"
+  },
+  "33e6d8ccd5f4": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 765,
+   "cover": [
+    "BAYRAMDA SVET O'CHMAYDI",
+    "СВЕТ НЕ ОТКЛЮЧАТ НА НОВЫЙ ГОД"
+   ],
+   "created": 1798772533.564136,
+   "id": "33e6d8ccd5f4",
+   "image_prompt": "Cozy Uzbek family apartment in Surkhandarya on New Year's Eve, a warm table lamp and a glowing window overlooking a quiet winter town at night, a bright steady light in the room as a symbol of uninterrupted power. Close-up of a lit lamp and a festive tablecloth in the upper two thirds of the frame, modern everyday clothing, soft warm lighting, winter season, no text, no logos, no recognizable people.",
+   "link": "https://podrobno.uz/cat/obchestvo/khokim-surkhandarinskoy-oblasti-poruchil-ne-otklyuchat-svet-v-novogodnie-prazdniki-video/",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAv1rNxc2_HBbMov0xSgm6bins0G_GQACBh1rG_ryuElMDivWnPiKWQEAAwIAA3kAAz0E",
+   "reel": {
+    "hook": "Свет не отключат с 30 декабря по 4 января",
+    "shots": [
+     "A modern apartment kitchen in Surkhandarya with a warm lamp lit on a festive New Year's table.",
+     "A young Uzbek man in casual clothes checking a backup generator in a courtyard on a winter night.",
+     "A close-up of an electric pole with a transformer on a quiet street in a town in Surkhandarya.",
+     "A family in everyday clothes sitting by a bright window while the city lights stay on behind them."
+    ],
+    "voice": "На праздники в Сурхандарье плановых отключений света не будет. С 31 декабря по 1 января ограничений на подачу не введут вообще."
+   },
+   "ru_text": "Хоким велел с 30 декабря по 4 января остановить плановые отключения. А 31 декабря и 1 января ограничений на подачу света не будет вообще.",
+   "rubric": "Регионы",
+   "score": 7,
+   "status": "pending",
+   "text": "🇺🇿 <b>💡 Surxondaryoda bayramda svet o'chirilmaydi</b>\nHokim 30-dekabrdan 4-yanvargacha rejali o'chirishlarni to'xtatishni buyurdi. 31-dekabr va 1-yanvar kunlari svetga umuman cheklov qo'yilmaydi.\n\n🇷🇺 <b>💡 В Сурхандарье на праздники не будут гасить свет</b>\nХоким велел с 30 декабря по 4 января остановить плановые отключения. А 31 декабря и 1 января ограничений на подачу света не будет вообще.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/khokim-surkhandarinskoy-oblasti-poruchil-ne-otklyuchat-svet-v-novogodnie-prazdniki-video/\">Podrobno.uz</a>\n📲 @uz_life_today",
+   "title": "💡 В Сурхандарье на праздники не будут гасить свет",
+   "topic": null
   },
   "346acf4d1ad3": {
    "admin_chat": "-1005642528094:106",
@@ -2821,34 +2851,6 @@
    "text": "🇺🇿 <b>🏔 Ugom-Chotqolda 1734 tur o'simlik topildi</b>\nUgom-Chotqol bog'ida 1734 tur o'simlik va 325 tur umurtqali hayvon bor. 66 turi o'simlik va 42 turi hayvon Qizil kitobga kiritilgan. Qor qoploni ham shu yerda.\n\n🇷🇺 <b>🏔 В Угам-Чаткале нашли 1734 вида растений</b>\nВ Угам-Чаткальском нацпарке растёт 1734 вида растений и живёт 325 видов позвоночных. В Красную книгу занесены 66 видов растений и 42 вида животных, есть и снежный барс.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/25/ugom-chotqol-tabiatuz-obektivi-nigohida-66574\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🏔 В Угам-Чаткале нашли 1734 вида растений",
    "topic": "places"
-  },
-  "8a48e04d6436": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 509,
-   "channel_msg_id": 142,
-   "cover": [
-    "IS GAZIDAN 7 KISHI HALOK BO‘LDI",
-    "УГАРНЫЙ ГАЗ: 7 ЖЕРТВ"
-   ],
-   "created": 1798167669.0603034,
-   "id": "8a48e04d6436",
-   "ig_pick": {
-    "ok": false,
-    "ts": 1798173971,
-    "why": "слово «погиб» (погода, отключения, происшествия)"
-   },
-   "image_prompt": "A cozy but silent village house in Uzbekistan in winter at dusk, with a small homemade metal stove and a pipe in the foreground, faint ghostly gray fumes drifting through a dim room. Warm window light contrasts with cold blue snowy yard outside. Somber, respectful mood, no people visible, no text or logos, main object in the upper two thirds of the frame.",
-   "link": "https://kun.uz/ru/news/2026/12/24/v-bukharskoy-oblasti-ot-ugarnogo-gaza-pogibli-chetyre-chlena-odnoy-semi-v-navoiyskoy-troe-66265",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAfhrLdx1uEuVQTReeD0xmv6OAAEuJigAAmIsaxsrW3BJgoJifz4v664BAAMCAAN5AAM9BA",
-   "publish_at": 1798173409.4674013,
-   "published": 1798173971.2143097,
-   "ru_text": "23 декабря в Гиждуване Бухарской области погибли четверо из одной семьи, в Карманинском районе Навоийской области мать и две дочери. В Гиждуване в доме нашли самодельное отопление.",
-   "rubric": "Регионы",
-   "score": 7,
-   "status": "published",
-   "text": "🇺🇿 <b>⚡️ Buxoro va Navoiyda tutun gazidan 7 kishi halok bo‘ldi</b>\n23-dekabr kuni Buxoroning G‘ijduvon tumanida bir oila 4 a’zosi, Navoiyning Karmana tumanida ona va ikki qizi is gazidan zaharlanib vafot etdi. G‘ijduvonda uyda o‘zi yasalgan isitish tizimi topilgan.\n\n🇷🇺 <b>⚡️ В Бухарской и Навоийской областях от угарного газа погибли 7 человек</b>\n23 декабря в Гиждуване Бухарской области погибли четверо из одной семьи, в Карманинском районе Навоийской области мать и две дочери. В Гиждуване в доме нашли самодельное отопление.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/24/v-bukharskoy-oblasti-ot-ugarnogo-gaza-pogibli-chetyre-chlena-odnoy-semi-v-navoiyskoy-troe-66265\">Kun.uz</a>\n📲 @uz_life_today",
-   "title": "⚡️ В Бухарской и Навоийской областях от угарного газа погибли 7 человек",
-   "topic": null
   },
   "8b5355b6e66b": {
    "admin_chat": "-1005642528094:106",
@@ -4973,6 +4975,36 @@
    "title": "🎻 Сегодня День виолончели: инструменту с 16 века",
    "topic": null
   },
+  "holiday-2027-01-01": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 766,
+   "cover": [
+    "BALIDA YANGI YIL — SUKUNAT",
+    "НА БАЛИ — ТИШИНА"
+   ],
+   "created": 1798772534.6273284,
+   "id": "holiday-2027-01-01",
+   "image_prompt": "Close-up of a young man in casual clothes sitting on a wooden veranda in Bali at dusk, one finger pressed to his lips in a quiet gesture. Behind him an empty village road lined with palm trees under soft golden light, calm and still atmosphere. No text, no letters, no logos, no recognizable real people.",
+   "link": "https://www.calend.ru/holidays/0/0/293/",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAv5rNxc3zciTNaGpIE8Y_e4m4bwqDgACBx1rG_ryuEnDwIqHi_zzWgEAAwIAA3kAAz0E",
+   "reel": {
+    "hook": "Сегодня Новый год, а на Бали — тишина",
+    "shots": [
+     "A quiet empty village road in Bali at dusk lined with palm trees and stone gates.",
+     "A closed airport departure board with no flights, seen from behind a glass window in a tropical terminal.",
+     "A young man in casual clothes sitting on a wooden veranda with a finger pressed to his lips.",
+     "A silent family sharing tea on a low wooden table, speaking in whispers, with a closed speaker on a shelf."
+    ],
+    "voice": "На Бали Новый год Ниепи — полная тишина: аэропорт закрыт, музыка выключена. Смогли бы так день?"
+   },
+   "ru_text": "На Бали Новый год Ниепи — полная тишина: аэропорт закрыт, громкую музыку не включают, люди говорят шепотом. Смогли бы вы так день прожить?",
+   "rubric": "Праздник дня",
+   "score": 8,
+   "status": "pending",
+   "text": "🇺🇿 <b>🎉 Bugun Yangi yil. Balida uni pichirlab kutishadi</b>\nBalida Nyepi Yangi yili to'liq sukunatda o'tadi: aeroport yopiladi, baland musiqa taqiqlanadi, odamlar pichirlab gaplashadi. Bir kun baland musiqasiz yashay olasizmi?\n\n🇷🇺 <b>🎉 Сегодня Новый год. А на Бали его встречают шепотом</b>\nНа Бали Новый год Ниепи — полная тишина: аэропорт закрыт, громкую музыку не включают, люди говорят шепотом. Смогли бы вы так день прожить?\n\n🔗 <a href=\"https://www.calend.ru/holidays/0/0/293/\">Calend.ru</a>\n📲 @uz_life_today",
+   "title": "🎉 Сегодня Новый год. А на Бали его встречают шепотом",
+   "topic": null
+  },
   "Вечер-2026-12-25": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 536,
@@ -5530,41 +5562,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798540356
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 📄 Приказы о приёме на работу отменяют",
-   "ts": 1798540364
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ✈️ Аэропорты обслужили 17 млн пассажиров",
-   "ts": 1798540366
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🔌 Ввоз электромобилей подешевеет на $4300",
-   "ts": 1798541159
-  },
-  {
-   "agent": "publisher",
-   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🔌 Ввоз электромобилей подешевеет на $4300",
-   "ts": 1798541159
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 21",
-   "ts": 1798544782
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 21, отобрал с учётом микса тем: 2",
-   "ts": 1798544791
-  },
   {
    "agent": "writer",
    "text": "написал постов: 2, пропустил пустых: 0",
@@ -7029,6 +7026,41 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ☀️ Доброе утро, Узбекистан!",
    "ts": 1798768946
+  },
+  {
+   "agent": "collector",
+   "text": "прочитал источники: новых материалов 0",
+   "ts": 1798772504
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Регионы»: 💡 В Сурхандарье на праздники не будут гасить свет",
+   "ts": 1798772514
+  },
+  {
+   "agent": "writer",
+   "text": "написал постов: 1, пропустил пустых: 0",
+   "ts": 1798772514
+  },
+  {
+   "agent": "artist",
+   "text": "нарисовал иллюстраций: 1",
+   "ts": 1798772514
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Праздник дня» готова",
+   "ts": 1798772534
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 💡 В Сурхандарье на праздники не будут гасить свет",
+   "ts": 1798772535
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🎉 Сегодня Новый год. А на Бали его встречают шепотом",
+   "ts": 1798772536
   }
  ],
  "goals": {
@@ -7565,7 +7597,7 @@
  "jokes_told": [
   "Семейный чат и мандарины"
  ],
- "last_collect": 1798768857.146545,
+ "last_collect": 1798772473.8534174,
  "members": [
   [
    1797185305.388206,
@@ -12187,15 +12219,6 @@
     "ts": 1798561907.8540092
    },
    {
-    "id": "33e6d8ccd5f4",
-    "link": "https://podrobno.uz/cat/obchestvo/khokim-surkhandarinskoy-oblasti-poruchil-ne-otklyuchat-svet-v-novogodnie-prazdniki-video/",
-    "score": 7,
-    "source": "Podrobno.uz",
-    "summary": "",
-    "title": "Хоким Сурхандарьинской области поручил не отключать свет в регионе на новогодние праздники. Видео",
-    "ts": 1798566415.949522
-   },
-   {
     "id": "ce87aee11b61",
     "link": "https://www.gazeta.uz/ru/2026/12/30/uzbekistan-airports/",
     "score": 4,
@@ -12588,21 +12611,13 @@
    "last": "2026-12-28"
   },
   "Регионы": {
-   "last": "2026-12-30"
+   "last": "2027-01-01"
   },
   "Что изменится": {
    "last": "2026-12-31"
   }
  },
  "runs": [
-  {
-   "candidates": 3,
-   "fetched": 9,
-   "images": 2,
-   "skipped": 0,
-   "ts": 1798171306.918491,
-   "written": 2
-  },
   {
    "candidates": 2,
    "fetched": 22,
@@ -13394,6 +13409,14 @@
    "skipped": 0,
    "ts": 1798768900.8254595,
    "written": 1
+  },
+  {
+   "candidates": 0,
+   "fetched": 0,
+   "images": 1,
+   "skipped": 0,
+   "ts": 1798772514.1363497,
+   "written": 1
   }
  ],
  "seen": {
@@ -13971,7 +13994,6 @@
   "634877e71895": 1798350380.2678564,
   "634974e7ab88": 1798691490.4162047,
   "634e34986d84": 1798439514.108598,
-  "63569f2d36af": 1798167659.1345127,
   "63890079eca0": 1798183866.8400156,
   "639bab6b5c21": 1798435908.6548424,
   "63bdeab616de": 1798298351.5864818,
@@ -14280,7 +14302,6 @@
   "997f1e1997f0": 1798691490.4162047,
   "99b0f3c763a5": 1798646507.3436527,
   "99c2a344ee36": 1798548399.6664398,
-  "99fc32a3ad4f": 1798167659.1345127,
   "9a047a3c7f84": 1798524899.8808978,
   "9a0b927b0789": 1798535806.5080824,
   "9a395403d536": 1798612516.4657052,
@@ -14846,7 +14867,7 @@
  },
  "specials": {
   "evening": "2026-12-31",
-  "holiday": "2026-12-31",
+  "holiday": "2027-01-01",
   "humor": "2026-12-30",
   "morning": "2027-01-01",
   "recipe": "2026-12-31",
