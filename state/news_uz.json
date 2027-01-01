@@ -684,7 +684,7 @@
    "curious": 11,
    "energy": 10,
    "law": 10,
-   "money": 11,
+   "money": 10,
    "people": 14,
    "places": 13,
    "sport": 10,
@@ -945,7 +945,7 @@
    "published": 3,
    "rejected": 1,
    "usd_from": 3.819509,
-   "views": 3
+   "views": 5
   }
  },
  "deals_shown": {
@@ -6942,7 +6942,7 @@
  ],
  "goals": {
   "days_left": 88,
-  "err_now": 15,
+  "err_now": 16,
   "err_pct": 35,
   "need_per_day": 10.4,
   "new_per_day": 10,
@@ -9047,10 +9047,14 @@
   [
    1798801259,
    81
+  ],
+  [
+   1798805250,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798801258.1847064
+  "last": 1798805249.9685638
  },
  "posts": [
   {
@@ -11300,6 +11304,7 @@
   "209": {
    "date": "2026-12-31T11:16:17",
    "text": "🇺🇿 🏗 Hindistonda 20 350 kub metr beton to'xtamay quyildi Amaravati shahrida qonunchilik as",
+   "v24": 7,
    "views": 7
   },
   "21": {
@@ -11311,17 +11316,28 @@
   "210": {
    "date": "2026-12-31T12:01:06",
    "text": "🇺🇿 🧠 Miya soat 13:10 da eng tez ishlaydi Olimlar 1,8 milliondan ortiq so'rovnomani tahlil ",
+   "v24": 4,
    "views": 4
   },
   "211": {
    "date": "2026-12-31T14:52:04",
    "text": "🇺🇿 💼 1 martdan chet elga ishga faqat xususiy agentliklar yuboradi 2027-yil 1-martdan chet ",
-   "views": 4
+   "views": 5
   },
   "212": {
    "date": "2027-01-01T10:29:57",
    "text": "🇺🇿 🎉 Bugun Yangi yil. Balida uni pichirlab kutishadi Balida Nyepi Yangi yili to'liq sukuna",
+   "views": 3
+  },
+  "213": {
+   "date": "2027-01-01T11:15:57",
+   "text": "🇺🇿 📲 1-yanvardan pensiya hujjatlari qog'ozda qabul qilinmaydi Pensiya jamg'armasi qog'oz h",
    "views": 2
+  },
+  "214": {
+   "date": "2027-01-01T12:01:03",
+   "text": "🇺🇿 Chegirmalar haftasi 🏷 🛍 AVVA : 50% gacha chegirma, qishki kolleksiyaga (kurtka va palto",
+   "views": 1
   },
   "22": {
    "date": "2026-12-14T03:47:38",
@@ -16372,6 +16388,10 @@
   [
    1798801260,
    2653
+  ],
+  [
+   1798805251,
+   2658
   ]
  ],
  "views_last": {
@@ -16493,8 +16513,10 @@
   "209": 7,
   "21": 8,
   "210": 4,
-  "211": 4,
-  "212": 2,
+  "211": 5,
+  "212": 3,
+  "213": 2,
+  "214": 1,
   "22": 8,
   "23": 9,
   "24": 9,
