@@ -975,7 +975,7 @@
    "views": 44
   },
   "2027-01-02": {
-   "expired": 1,
+   "expired": 3,
    "members": 81,
    "usd_from": 3.947608
   }
@@ -1012,7 +1012,7 @@
    },
    "ru_text": "В Яшнабадском районе на 45 гектарах появится автомотокомплекс. Карting откроют в августе 2027 года, остальное до конца 2028-го. Газ в пол готовы?",
    "score": 6,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏎 Toshkentda $10 mln lik avtodrom quriladi</b>\nYashnobodda 45 gektarda avtomotosport majmuasi quriladi. Kartingchilar avgust 2027 da uchadi, qolgani 2028 gacha. Gaz pedali tayyor, yo'l ham bo'ladi!\n\n🇷🇺 <b>🏎 В Ташкенте построят автодром за $10 млн</b>\nВ Яшнабадском районе на 45 гектарах появится автомотокомплекс. Карting откроют в августе 2027 года, остальное до конца 2028-го. Газ в пол готовы?\n\n🔗 <a href=\"https://daryo.uz/ru/2027/01/01/v-tashkente-postroyat-avtomotosportivniy-kompleks-stoimostyu-10-mln/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🏎 В Ташкенте построят автодром за $10 млн",
    "topic": "places"
@@ -2194,7 +2194,7 @@
    },
    "ru_text": "Садовод из Кувасая вырастил на 1,5 га яблоки «Пинк леди»: держатся на ветках до -5. Кило стоит 15–25 тысяч сумов. Вот это морозоустойчивый урожай!",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🍎 Bir tupdan 30 kg olma: qishda ham uzilmayapti</b>\nQuvasoylik bog‘bon Azizbek Abiljovov 1,5 gektarda “Pink ledi” olmasini yetishtiryapti: minus 5 gacha sovuqqa chidaydi. Kilosi 15–25 ming so‘m. Sovuq olmaga ham yoqadi shekilli?\n\n🇷🇺 <b>🍎 30 кг яблок с одного дерева и в мороз</b>\nСадовод из Кувасая вырастил на 1,5 га яблоки «Пинк леди»: держатся на ветках до -5. Кило стоит 15–25 тысяч сумов. Вот это морозоустойчивый урожай!\n\n🔗 <a href=\"https://kun.uz/news/2027/01/01/bir-tupida-30-kilogacha-meva-qishda-ham-uzilmagan-qirmizi-olmalar-66869\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "🍎 30 кг яблок с одного дерева и в мороз",
    "topic": "curious"
@@ -5429,11 +5429,6 @@
  ],
  "events": [
   {
-   "agent": "growth",
-   "text": "напомнил о задачах: не отправлено 5, молчат 4",
-   "ts": 1798610460
-  },
-  {
    "agent": "publisher",
    "text": "опубликовал: 🏛 Дворец Романова в Ташкенте станет музеем",
    "ts": 1798612288
@@ -6927,6 +6922,11 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
    "ts": 1798838173
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798844462
   }
  ],
  "goals": {
@@ -9122,10 +9122,14 @@
   [
    1798840860,
    81
+  ],
+  [
+   1798844461,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798840859.553019
+  "last": 1798844460.2383645
  },
  "posts": [
   {
@@ -16526,6 +16530,10 @@
   ],
   [
    1798840861,
+   2706
+  ],
+  [
+   1798844462,
    2706
   ]
  ],
