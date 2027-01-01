@@ -8949,10 +8949,14 @@
   [
    1798796757,
    81
+  ],
+  [
+   1798801259,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798796756.6611812
+  "last": 1798801258.1847064
  },
  "posts": [
   {
@@ -11172,11 +11176,13 @@
   "207": {
    "date": "2026-12-31T10:01:06",
    "text": "🇺🇿 💳 10-yanvardan kartadan hamma pulni yechib bo'lmaydi 10-yanvardan banklar qarz uchun ka",
+   "v24": 6,
    "views": 6
   },
   "208": {
    "date": "2026-12-31T10:45:54",
    "text": "🇺🇿 🏷 2027-yildan uy-joy va yer solig'i oshadi 1 yanvar 2027-yildan uy-joy va yer solig'i s",
+   "v24": 5,
    "views": 5
   },
   "209": {
@@ -11199,6 +11205,11 @@
    "date": "2026-12-31T14:52:04",
    "text": "🇺🇿 💼 1 martdan chet elga ishga faqat xususiy agentliklar yuboradi 2027-yil 1-martdan chet ",
    "views": 4
+  },
+  "212": {
+   "date": "2027-01-01T10:29:57",
+   "text": "🇺🇿 🎉 Bugun Yangi yil. Balida uni pichirlab kutishadi Balida Nyepi Yangi yili to'liq sukuna",
+   "views": 2
   },
   "22": {
    "date": "2026-12-14T03:47:38",
@@ -16277,6 +16288,10 @@
   [
    1798796758,
    2651
+  ],
+  [
+   1798801260,
+   2653
   ]
  ],
  "views_last": {
@@ -16399,6 +16414,7 @@
   "21": 8,
   "210": 4,
   "211": 4,
+  "212": 2,
   "22": 8,
   "23": 9,
   "24": 9,
