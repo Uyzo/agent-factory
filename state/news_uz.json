@@ -1920,7 +1920,7 @@
      "reach": 10,
      "saved": 0,
      "shares": 0,
-     "views": 17
+     "views": 18
     },
     "ts": 1798725905.7164145,
     "video_url": "https://uyzo.github.io/agent-factory/img/22e30826a716429d.mp4"
@@ -2739,6 +2739,14 @@
      "shots": "4 ИИ-кадра",
      "style": "new",
      "voice": "Edge, 11 с"
+    },
+    "stats": {
+     "ig_reels_avg_watch_time": 0,
+     "likes": 0,
+     "reach": 0,
+     "saved": 0,
+     "shares": 0,
+     "views": 6
     },
     "ts": 1798802329.8701367,
     "video_url": "https://uyzo.github.io/agent-factory/img/8a25385e484cb5ff.mp4"
@@ -4811,6 +4819,14 @@
      "style": "new",
      "voice": "Edge, 6 с"
     },
+    "stats": {
+     "ig_reels_avg_watch_time": 7787,
+     "likes": 1,
+     "reach": 6,
+     "saved": 0,
+     "shares": 0,
+     "views": 13
+    },
     "ts": 1798799564.9275572,
     "video_url": "https://uyzo.github.io/agent-factory/img/bfffe1d8dff1a882.mp4"
    },
@@ -5097,12 +5113,12 @@
      "voice": "Edge, 8 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4172,
+     "ig_reels_avg_watch_time": 4232,
      "likes": 0,
      "reach": 23,
      "saved": 0,
      "shares": 0,
-     "views": 37
+     "views": 40
     },
     "ts": 1798520951.7338977,
     "video_url": "https://uyzo.github.io/agent-factory/img/af069d9d33f65482.mp4"
@@ -7282,7 +7298,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798798573.2628264,
+  "checked": 1798803057.089281,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7309,7 +7325,7 @@
    "log": {},
    "still": 0
   },
-  "media": 80,
+  "media": 82,
   "posts": 79,
   "style_test": {
    "log": {
@@ -7338,7 +7354,7 @@
       "reach": 10,
       "saved": 0,
       "shares": 0,
-      "views": 17
+      "views": 18
      },
      "title": "🚦 В Ташкенте заработал второй светофор с ИИ",
      "ts": 1798725905.7164145
@@ -7358,6 +7374,21 @@
      "title": "🏷 С 2027 года налоги на жильё и землю вырастут",
      "ts": 1798714147.3861382
     },
+    "86bc3564dc15": {
+     "arm": "new",
+     "group": "новости",
+     "seconds": 11.98,
+     "stats": {
+      "ig_reels_avg_watch_time": 0,
+      "likes": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 6
+     },
+     "title": "📲 С 1 января пенсионные документы на бумаге не примут",
+     "ts": 1798802329.8701367
+    },
     "b5330bc0dc1b": {
      "arm": "old",
      "group": "новости",
@@ -7372,6 +7403,21 @@
      },
      "title": "🛃 С 1 января таможенную стоимость можно узнать заранее",
      "ts": 1798702709.425464
+    },
+    "holiday-2027-01-01": {
+     "arm": "new",
+     "group": "рубрики",
+     "seconds": 6.94,
+     "stats": {
+      "ig_reels_avg_watch_time": 7787,
+      "likes": 1,
+      "reach": 6,
+      "saved": 0,
+      "shares": 0,
+      "views": 13
+     },
+     "title": "🎉 Сегодня Новый год. А на Бали его встречают шепотом",
+     "ts": 1798799564.9275572
     },
     "Рецепт-2026-12-31": {
      "arm": "old",
