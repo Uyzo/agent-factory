@@ -2721,12 +2721,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 6395,
+     "ig_reels_avg_watch_time": 8428,
      "likes": 0,
      "reach": 10,
      "saved": 0,
      "shares": 0,
-     "views": 16
+     "views": 20
     },
     "ts": 1798802329.8701367,
     "video_url": "https://uyzo.github.io/agent-factory/img/8a25385e484cb5ff.mp4"
@@ -4747,12 +4747,12 @@
      "voice": "Edge, 6 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 7774,
+     "ig_reels_avg_watch_time": 7444,
      "likes": 1,
-     "reach": 7,
+     "reach": 8,
      "saved": 0,
      "shares": 0,
-     "views": 17
+     "views": 18
     },
     "ts": 1798799564.9275572,
     "video_url": "https://uyzo.github.io/agent-factory/img/bfffe1d8dff1a882.mp4"
@@ -7282,7 +7282,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798835458.597073,
+  "checked": 1798839059.379054,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7379,12 +7379,12 @@
      "group": "новости",
      "seconds": 11.98,
      "stats": {
-      "ig_reels_avg_watch_time": 6395,
+      "ig_reels_avg_watch_time": 8428,
       "likes": 0,
       "reach": 10,
       "saved": 0,
       "shares": 0,
-      "views": 16
+      "views": 20
      },
      "title": "📲 С 1 января пенсионные документы на бумаге не примут",
      "ts": 1798802329.8701367
@@ -7424,12 +7424,12 @@
      "group": "рубрики",
      "seconds": 6.94,
      "stats": {
-      "ig_reels_avg_watch_time": 7774,
+      "ig_reels_avg_watch_time": 7444,
       "likes": 1,
-      "reach": 7,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
-      "views": 17
+      "views": 18
      },
      "title": "🎉 Сегодня Новый год. А на Бали его встречают шепотом",
      "ts": 1798799564.9275572
