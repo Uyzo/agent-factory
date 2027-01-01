@@ -939,7 +939,7 @@
   },
   "2027-01-01": {
    "drafts": 3,
-   "expired": 3,
+   "expired": 5,
    "members": 81,
    "usd_from": 3.819509,
    "views": 3
@@ -3275,7 +3275,7 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2527,
+     "ig_reels_avg_watch_time": 2366,
      "likes": 0,
      "reach": 9,
      "saved": 0,
@@ -3524,7 +3524,7 @@
    "ru_text": "В начале ноября в аэропорт Бухары сел грузовой An-124 авиакомпании Maximus Air из Абу-Даби. Он берёт до 120 тонн груза, а высотой с 7-этажный дом.",
    "rubric": "Авиация",
    "score": 7,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>✈️ Buxoroga dunyoning eng og‘ir yuk samolyoti qo‘ndi</b>\nNoyabr boshida Buxoro aeroportiga Abu-Dabidagi Maximus Air kompaniyasining An-124 yuk samolyoti qo‘ndi. U 120 tonna yuk ko‘taradi, balandligi esa 7 qavatli uyday.\n\n🇷🇺 <b>✈️ В Бухару приземлился самый тяжёлый грузовой самолёт</b>\nВ начале ноября в аэропорт Бухары сел грузовой An-124 авиакомпании Maximus Air из Абу-Даби. Он берёт до 120 тонн груза, а высотой с 7-этажный дом.\n\n🔗 <a href=\"https://kun.uz/news/2026/12/30/ginnessning-rekordlar-kitobiga-kirgan-an-124-dunyoning-eng-ogir-yuk-kotaruvchi-samolyoti-67054\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "✈️ В Бухару приземлился самый тяжёлый грузовой самолёт",
    "topic": null
@@ -4361,7 +4361,7 @@
     "stats": {
      "ig_reels_avg_watch_time": 3030,
      "likes": 1,
-     "reach": 7,
+     "reach": 8,
      "saved": 0,
      "shares": 0,
      "views": 13
@@ -5351,7 +5351,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAvxrNwkxM3uqZTk_YU0V9nB-PngiyAAC_hxrG_ryuEl_sN-51T6V8gEAAwIAA3kAAz0E",
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n☁️ Ob-havo: hozir 4°C, kunduz 12°C, tun 2,8°C, bulutli, yog'ingarchilik yo'q. Ustingizga issiqroq kiying, kurtka olib chiqing!\n💵 Kurs MB: USD 12 303,85 so'm ▲2,19 | EUR 13 049,46 so'm ▼87,48 | RUB 147,66 so'm ▼2,17\n❤️ Yangi yil bilan! Kuningiz xayrli va omadli bo'lsin!\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n☁️ Погода: сейчас 4°C, днём 12°C, ночью 2,8°C, пасмурно, осадков не будет. Одевайтесь теплее, куртка не помешает!\n💵 Курс ЦБ: USD 12 303,85 сум ▲2,19 | EUR 13 049,46 сум ▼87,48 | RUB 147,66 сум ▼2,17\n❤️ С Новым годом! Пусть день будет добрым и удачным!\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -5384,11 +5384,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "рубрика «Вечер» готова",
-   "ts": 1798556465
-  },
   {
    "agent": "publisher",
    "text": "прислал на одобрение: 🌙 Главное за день",
@@ -6883,6 +6878,11 @@
    "agent": "writer",
    "text": "написал постов: 0, пропустил пустых: 3",
    "ts": 1798789600
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798791385
   }
  ],
  "goals": {
@@ -7238,7 +7238,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798786871.9960563,
+  "checked": 1798791357.3041105,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7319,7 +7319,7 @@
      "group": "новости",
      "seconds": 18.09,
      "stats": {
-      "ig_reels_avg_watch_time": 2527,
+      "ig_reels_avg_watch_time": 2366,
       "likes": 0,
       "reach": 9,
       "saved": 0,
