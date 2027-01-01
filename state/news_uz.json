@@ -700,7 +700,7 @@
    "law": 5,
    "money": 8,
    "people": 3,
-   "places": 3,
+   "places": 2,
    "society": 1,
    "sport": 4,
    "tech": 2,
@@ -714,8 +714,8 @@
    "usd": 3.819509
   },
   "2027-01": {
-   "calls": 16,
-   "usd": 0.048072
+   "calls": 17,
+   "usd": 0.049973
   }
  },
  "daily": {
@@ -944,6 +944,13 @@
    "usd_from": 3.819509,
    "views": 3
   }
+ },
+ "deals_shown": {
+  "https://www.afisha.uz/ru/discount/2026/12/24/avva2312": "2027-01-01",
+  "https://www.afisha.uz/ru/discount/2026/12/24/ax1712": "2027-01-01",
+  "https://www.afisha.uz/ru/discount/2026/12/24/dickies2012": "2027-01-01",
+  "https://www.afisha.uz/ru/discount/2026/12/24/timber1812": "2027-01-01",
+  "https://www.afisha.uz/ru/discount/2026/12/24/urban2112": "2027-01-01"
  },
  "drafts": {
   "03e42bbba380": {
@@ -3292,7 +3299,7 @@
      "reach": 9,
      "saved": 0,
      "shares": 0,
-     "views": 16
+     "views": 17
     },
     "ts": 1798702709.425464,
     "video_url": "https://uyzo.github.io/agent-factory/img/df455f8c0c26c1a3.mp4"
@@ -5238,6 +5245,35 @@
    "text": "🇺🇿 <b>🐟 Kartoshka va piyozli pechda pishirilgan karp</b>\nBugun yangi yil dasturxoni, bu issiq taom esa o'zi pishadi, siz esa shu orada tayyorlanasiz.\nNa 6 kishiga, 2 soat\n<b>Masalliqlar:</b> kartoshka 1 kg, piyoz 150 g, tuz 1 osh qoshiq, qora murch mazasiga qarab, mayonez 300 g, karp 1½ kg, ko'kat mazasiga qarab, limon 1 dona, o'simlik moyi 25 ml.\n1. Kartoshkani somoncha qilib to'g'rang, tuz seping. Piyozni yarim halqa qiling.\n2. Yarim limon sharbati, mayonez va tuzdan marinad qiling, baliqni 1 soatga qoldiring.\n3. Moy surtilgan patnisga piyoz, kartoshka va butun karpni qo'ying, baliqqa sayoz kesiklar qilib limon bo'laklarini suqing.\n4. Ustidan mayonez surting, ukrop va petrushka seping.\n5. 200–220 gradusda 30–40 minut pishiring.\n\n🇷🇺 <b>🐟 Запечённый карп с картошкой и луком</b>\nСегодня новогодний стол, и это горячее готовится само, пока вы наряжаетесь.\nНа 6 порций, 2 ч\n<b>Продукты:</b> картофель 1 кг, лук 150 г, соль 1 столовая ложка, молотый чёрный перец по вкусу, майонез 300 г, карп 1½ кг, зелень по вкусу, лимон 1 штука, растительное масло 25 мл.\n1. Картофель нарежьте соломкой и посолите, лук нарежьте полукольцами.\n2. Из сока половины лимона, майонеза и соли сделайте маринад, оставьте рыбу в нём на час.\n3. На смазанный маслом противень выложите лук, картофель и целого карпа с неглубокими надрезами, в них вставьте дольки лимона.\n4. Смажьте всё майонезом, посыпьте укропом и петрушкой.\n5. Запекайте при 200–220 градусах 30–40 минут.\n\n🔗 <a href=\"https://eda.rambler.ru/recepty/osnovnye-blyuda/zapechennij-karp-ili-sazan-s-kartoshkoj-i-lukom-43039\">Рецепт: Еда.ру</a>\n\n📲 @uz_life_today",
    "title": "🍲 Карп с картошкой в духовке"
   },
+  "Скидки-2027-01-01": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 769,
+   "admin_photo_msg": 768,
+   "cover": [
+    "Скидки недели: что действует сейчас"
+   ],
+   "created": 1798786911.9804485,
+   "id": "Скидки-2027-01-01",
+   "image_prompt": "Cozy winter evening street scene in a modern city, warm glowing shop windows, folded wool sweaters and boots arranged on a wooden display table, soft string lights, festive New Year mood, photorealistic, no text, no letters, no logos",
+   "link": "https://www.afisha.uz/ru/shops",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAwABazdPYJV94cL_0UB6qgvUB7usZXAAAlQdaxv68rhJChrodBKhF20BAAMCAAN5AAM9BA",
+   "reel": {
+    "hook": "Скидки до 60% до 6 января",
+    "shots": [
+     "Close-up of folded winter sweaters stacked on a wooden shelf, warm lighting, shallow depth of field",
+     "Pair of leather boots standing on a cobblestone street at dusk, soft city lights in background",
+     "Shoppers walking past illuminated shop windows on a winter evening, blurred motion, festive atmosphere",
+     "Hanging wool coats and scarves on a rack inside a cozy boutique, warm golden light"
+    ],
+    "voice": "Скидки недели: AVVA, Armani Exchange, Timberland, Dickies и Urban Store. Действуют до 6 января."
+   },
+   "rubric": "Скидки",
+   "score": 8,
+   "status": "pending",
+   "text": "🇺🇿 <b>Chegirmalar haftasi</b> 🏷\n\n🛍 <b>AVVA</b>: 50% gacha chegirma, qishki kolleksiyaga (kurtka va palto bundan mustasno). 2 va undan ortiq narsa olinsa, yana 20%. Manzillar: Tashkent City Mall, Samarqand Darvoza, Next, High Town Mall, Chimgan, Riviera. 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/avva2312'>shartlar</a>\n\n🧥 <b>Armani Exchange</b>: 60% gacha chegirma. 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/ax1712'>shartlar</a>\n\n🥾 <b>Timberland</b>: 50% gacha chegirma issiq kiyim, poyabzal va aksessuarlarga. Manzillar: Tashkent City Mall (3-qavat), Amir Temur ko'chasi 60, Shevchenko 40A (Urban Store). 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/timber1812'>shartlar</a>\n\n👖 <b>Dickies</b>: 60% chegirma butun assortimentga, Urban Store do'konida. 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/dickies2012'>shartlar</a>\n\n👟 <b>Urban Store</b>: 60% gacha chegirma krossovka va kiyimga. 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/urban2112'>shartlar</a>\n\nReklama emas. Bugun tekshirildi, shartlarni do'konda aniqlang.\n\n🇷🇺 <b>Скидки недели</b> 🏷\n\n🛍 <b>AVVA</b>: скидки до 50% на зимнюю коллекцию (кроме курток и пальто). При покупке двух и более вещей дополнительно 20%. Адреса: Tashkent City Mall, Samarqand Darvoza, Next, High Town Mall, Chimgan, Riviera. До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/avva2312'>условия</a>\n\n🧥 <b>Armani Exchange</b>: скидки до 60%. До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/ax1712'>условия</a>\n\n🥾 <b>Timberland</b>: скидки до 50% на теплую одежду, обувь и аксессуары. Адреса: Tashkent City Mall (3-й этаж), просп. Амира Темура, 60; ул. Тараса Шевченко, 40А (Urban Store). До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/timber1812'>условия</a>\n\n👖 <b>Dickies</b>: скидка 60% на весь ассортимент в Urban Store. До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/dickies2012'>условия</a>\n\n👟 <b>Urban Store</b>: скидки до 60% на кеды и одежду. До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/urban2112'>условия</a>\n\nНе реклама. Проверено сегодня, условия уточняйте в магазине\n\n📲 @uz_life_today",
+   "title": "🏷 Скидки недели: что действует сейчас",
+   "valid_until": "2027-01-06"
+  },
   "Утро-2026-12-26": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 551,
@@ -5386,16 +5422,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "scorer",
-   "text": "оценил 26, отобрал с учётом микса тем: 2",
-   "ts": 1798552925
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 1, пропустил пустых: 1",
-   "ts": 1798552948
-  },
   {
    "agent": "artist",
    "text": "нарисовал иллюстраций: 1",
@@ -6885,6 +6911,16 @@
    "agent": "writer",
    "text": "написал постов: 0, пропустил пустых: 1",
    "ts": 1798785982
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Скидки» готова",
+   "ts": 1798786912
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🏷 Скидки недели: что действует сейчас",
+   "ts": 1798786913
   }
  ],
  "goals": {
@@ -7240,7 +7276,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798783254.2234464,
+  "checked": 1798786871.9960563,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7326,7 +7362,7 @@
       "reach": 9,
       "saved": 0,
       "shares": 0,
-      "views": 16
+      "views": 17
      },
      "title": "🛃 С 1 января таможенную стоимость можно узнать заранее",
      "ts": 1798702709.425464
@@ -14738,6 +14774,7 @@
   }
  },
  "specials": {
+  "deals": "2027-01-01",
   "evening": "2026-12-31",
   "holiday": "2027-01-01",
   "humor": "2026-12-30",
