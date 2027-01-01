@@ -945,7 +945,7 @@
    "published": 4,
    "rejected": 1,
    "usd_from": 3.819509,
-   "views": 5
+   "views": 12
   }
  },
  "deals_shown": {
@@ -3338,6 +3338,7 @@
    "image_prompt": "Close-up of hands in modern everyday clothes stitching a round suzani embroidery on a wooden hoop, with bright red and yellow floral motifs and a circular sun-moon-star pattern visible on the fabric, in a sunlit workshop in Tashkent, Uzbekistan, soft warm daylight from a window, autumn season. The main subject fills the upper two thirds of the frame, the lower third left clean and empty, no text, no letters, no logos, no identifiable people.",
    "link": "https://www.afisha.uz/ru/fashion/2027/01/01/unesco-recognized-embroidery-school-in-tashkent",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAwdrN4u8lKHBLP9oC96V9NSdj4finAACSh5rG_ryuEkxAWwFLCPKSAEAAwIAA3kAAz0E",
+   "publish_at": 1798812955.3262863,
    "reel": {
     "hook": "Ташкентская школа сюзане попала в ЮНЕСКО",
     "shots": [
@@ -3350,7 +3351,7 @@
    },
    "ru_text": "Школу Мадины Касымбаевой внесли в онлайн-платформу ЮНЕСКО. Тут обучили больше 1000 мастериц, 60% из них молодые девушки. Игла с ниткой теперь на мировом уровне!",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🧵 Toshkent suzani maktabi YUNESKO platformasida</b>\nMadina Qosimboyevaning suzani maktabi YUNESKO onlayn platformasiga kiritildi. Bu yerda 1000 dan ortiq usta o'qigan, 60% yosh qizlar. Ignaga ip o'tkazish endi jahon darajasida!\n\n🇷🇺 <b>🧵 Ташкентская школа сюзане попала в ЮНЕСКО</b>\nШколу Мадины Касымбаевой внесли в онлайн-платформу ЮНЕСКО. Тут обучили больше 1000 мастериц, 60% из них молодые девушки. Игла с ниткой теперь на мировом уровне!\n\n🔗 <a href=\"https://www.afisha.uz/ru/fashion/2027/01/01/unesco-recognized-embroidery-school-in-tashkent\">Afisha.uz</a>\n📲 @uz_life_today",
    "title": "🧵 Ташкентская школа сюзане попала в ЮНЕСКО",
    "topic": "culture"
@@ -4993,10 +4994,11 @@
    "image_prompt": "A yellow taxi crawling through thick morning fog on a quiet Tashkent street, the driver leaning out of the window listening carefully while the passenger sits in the back seat, blurred apartment buildings in the background.",
    "link": "#",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAwprN5Z8mTiCoe6OvOC9i7X6DUxtNAACdR5rG_ryuEl-HAmTyHIGEAEAAwIAA3kAAz0E",
+   "publish_at": 1798810255.3262863,
    "ru_text": "Туман такой, что таксист едет почти вслепую.\n— Налево или направо?\n— Вы меня видите?\n— Нет, но гудок слышу, значит, дом близко.",
    "rubric": "Минутка юмора",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>😄 Bir daqiqa kulgi</b>\nTuman shunchalik qalinki, taksichi deyarli ko'rmay ketyapti.\n— Chapga yoki o'ngga?\n— Meni ko'ryapsizmi?\n— Yo'q, lekin gudokni eshitib, uy yaqinligini bilaman.\n\n🇷🇺 <b>😄 Минутка юмора</b>\nТуман такой, что таксист едет почти вслепую.\n— Налево или направо?\n— Вы меня видите?\n— Нет, но гудок слышу, значит, дом близко.\n\n📲 @uz_life_today",
    "title": "😄 Минутка юмора: Такси в тумане"
   },
@@ -5443,16 +5445,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 💡 В Сурхандарье на праздники не будут отключать свет",
-   "ts": 1798600595
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: ✈️ Рейсы Фергана — Сох вернут во 2 квартале 2027",
-   "ts": 1798601460
-  },
   {
    "agent": "publisher",
    "text": "в Instagram не беру: узкая региональная новость — ✈️ Рейсы Фергана — Сох вернут во 2 квартале 2027",
@@ -6942,6 +6934,16 @@
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v4): 🦩 В Хорезме приземлились 120+ фламинго",
    "ts": 1798807785
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 18:30: 😄 Минутка юмора: Такси в тумане",
+   "ts": 1798809180
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 19:15: 🧵 Ташкентская школа сюзане попала в ЮНЕСКО",
+   "ts": 1798809181
   }
  ],
  "goals": {
@@ -9070,10 +9072,14 @@
   [
    1798805250,
    81
+  ],
+  [
+   1798809185,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798805249.9685638
+  "last": 1798809184.7167072
  },
  "posts": [
   {
@@ -11327,13 +11333,13 @@
    "date": "2026-12-31T10:45:54",
    "text": "🇺🇿 🏷 2027-yildan uy-joy va yer solig'i oshadi 1 yanvar 2027-yildan uy-joy va yer solig'i s",
    "v24": 5,
-   "views": 5
+   "views": 6
   },
   "209": {
    "date": "2026-12-31T11:16:17",
    "text": "🇺🇿 🏗 Hindistonda 20 350 kub metr beton to'xtamay quyildi Amaravati shahrida qonunchilik as",
    "v24": 7,
-   "views": 7
+   "views": 8
   },
   "21": {
    "date": "2026-12-13T18:48:34",
@@ -11345,27 +11351,32 @@
    "date": "2026-12-31T12:01:06",
    "text": "🇺🇿 🧠 Miya soat 13:10 da eng tez ishlaydi Olimlar 1,8 milliondan ortiq so'rovnomani tahlil ",
    "v24": 4,
-   "views": 4
+   "views": 5
   },
   "211": {
    "date": "2026-12-31T14:52:04",
    "text": "🇺🇿 💼 1 martdan chet elga ishga faqat xususiy agentliklar yuboradi 2027-yil 1-martdan chet ",
-   "views": 5
+   "views": 6
   },
   "212": {
    "date": "2027-01-01T10:29:57",
    "text": "🇺🇿 🎉 Bugun Yangi yil. Balida uni pichirlab kutishadi Balida Nyepi Yangi yili to'liq sukuna",
-   "views": 3
+   "views": 4
   },
   "213": {
    "date": "2027-01-01T11:15:57",
    "text": "🇺🇿 📲 1-yanvardan pensiya hujjatlari qog'ozda qabul qilinmaydi Pensiya jamg'armasi qog'oz h",
-   "views": 2
+   "views": 3
   },
   "214": {
    "date": "2027-01-01T12:01:03",
    "text": "🇺🇿 Chegirmalar haftasi 🏷 🛍 AVVA : 50% gacha chegirma, qishki kolleksiyaga (kurtka va palto",
-   "views": 1
+   "views": 2
+  },
+  "215": {
+   "date": "2027-01-01T12:45:55",
+   "text": "🇺🇿 🦩 Xorazmda 120 dan ortiq flamingo qo'ndi Xiva tumanidagi ko'llarda 120 dan ortiq flamin",
+   "views": 2
   },
   "22": {
    "date": "2026-12-14T03:47:38",
@@ -16411,6 +16422,10 @@
   [
    1798805251,
    2658
+  ],
+  [
+   1798809186,
+   2667
   ]
  ],
  "views_last": {
@@ -16528,14 +16543,15 @@
   "205": 2,
   "206": 4,
   "207": 6,
-  "208": 5,
-  "209": 7,
+  "208": 6,
+  "209": 8,
   "21": 8,
-  "210": 4,
-  "211": 5,
-  "212": 3,
-  "213": 2,
-  "214": 1,
+  "210": 5,
+  "211": 6,
+  "212": 4,
+  "213": 3,
+  "214": 2,
+  "215": 2,
   "22": 8,
   "23": 9,
   "24": 9,
