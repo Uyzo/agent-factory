@@ -975,6 +975,7 @@
    "views": 44
   },
   "2027-01-02": {
+   "expired": 1,
    "members": 81,
    "usd_from": 3.947608
   }
@@ -4888,7 +4889,6 @@
   "Вечер-2027-01-01": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 783,
-   "admin_photo_msg": 782,
    "cover": [
     "Главное за день"
    ],
@@ -4899,7 +4899,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAw5rN7-09LqNOBDu9FzG56qUy-QWYAAC6yJrG_rywEmUZWZQY8e7ZQEAAwIAA3kAAz0E",
    "rubric": "Вечер",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "<b>🇺🇿 🌙 Kun yangiliklari</b>\n📲 <a href=\"https://t.me/uz_life_today/213\">1 yanvardan qog'ozdagi pensiya hujjatlari qabul qilinmaydi</a>\n🏷 <a href=\"https://t.me/uz_life_today/214\">Hafta chegirmalari: hozir nima amal qilmoqda</a>\n🦩 <a href=\"https://t.me/uz_life_today/215\">Xorazmga 120 dan ortiq flamingo qo'nishdi</a>\n🧵 <a href=\"https://t.me/uz_life_today/217\">Toshkent suzane maktabi YuNESKO ro'yxatiga tushdi</a>\nSizni nima ko'proq hayratga soldi — Xorazmdagi flamingolarmi yoki hafta chegirmalarimi?\n\n<b>🇷🇺 🌙 Главное за день</b>\n📲 <a href=\"https://t.me/uz_life_today/213\">С 1 января пенсионные документы на бумаге не примут</a>\n🏷 <a href=\"https://t.me/uz_life_today/214\">Скидки недели: смотрим, что действует прямо сейчас</a>\n🦩 <a href=\"https://t.me/uz_life_today/215\">В Хорезме приземлились больше 120 фламинго</a>\n🧵 <a href=\"https://t.me/uz_life_today/217\">Ташкентская школа сюзане попала в ЮНЕСКО</a>\nЧто удивило больше — фламинго в Хорезме или скидки недели?\n\n📲 @uz_life_today",
    "title": "🌙 Главное за день"
   },
@@ -5428,11 +5428,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 12:57: ⚡️ Запах газа? Срочно звоните 104",
-   "ts": 1798609555
-  },
   {
    "agent": "growth",
    "text": "напомнил о задачах: не отправлено 5, молчат 4",
@@ -6927,6 +6922,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🍎 30 кг яблок с одного дерева и в мороз",
    "ts": 1798822041
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 1",
+   "ts": 1798838173
   }
  ],
  "goals": {
