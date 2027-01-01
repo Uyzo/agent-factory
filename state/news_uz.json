@@ -940,7 +940,10 @@
   "2027-01-01": {
    "drafts": 5,
    "expired": 6,
+   "ig_posts": 1,
    "members": 81,
+   "published": 1,
+   "rejected": 1,
    "usd_from": 3.819509,
    "views": 3
   }
@@ -953,25 +956,6 @@
   "https://www.afisha.uz/ru/discount/2026/12/24/urban2112": "2027-01-01"
  },
  "drafts": {
-  "03e42bbba380": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 528,
-   "cover": [
-    "HAR KUNI 10 TA SHAHARGA",
-    "РЕЙСЫ В 10 ГОРОДОВ КАЖДЫЙ ДЕНЬ"
-   ],
-   "created": 1798194715.4136055,
-   "id": "03e42bbba380",
-   "image_prompt": "A large passenger airplane taking off at golden sunset from an airport in Uzbekistan, with a traveler's suitcase and a vintage globe in the foreground, and the turquoise domes of an ancient Silk Road city on the horizon. Main objects in the upper two thirds of the frame, warm cinematic light, clear sky, no text, no letters, no logos, no recognizable people.",
-   "link": "https://www.spot.uz/ru/2026/12/25/tourism-2027/",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAhBrLkYcaGGuiqWAfiNuYRbJD5QeGwACvyRrGytbeEnnx14T3GV-8wEAAwIAA3kAAz0E",
-   "ru_text": "В списке Франкфурт, Париж, Мюнхен и Лондон. Полетят и иностранные авиакомпании, а ещё построят 200 отелей и 5 тысяч кафе. Чемодан уже собрали?",
-   "score": 6,
-   "status": "expired",
-   "text": "🇺🇿 <b>✈️ 2027-yilda 10 ta yirik shaharga har kuni reys</b>\nFrankfurt, Parij, Myunxen va London ham ro'yxatda. Prezident aytishicha, parvozlarga xorijiy aviakompaniyalar jalb qilinadi, yana 200 ta mehmonxona quriladi. Chamodon tayyormi?\n\n🇷🇺 <b>✈️ С 2027 года рейсы в 10 мегаполисов каждый день</b>\nВ списке Франкфурт, Париж, Мюнхен и Лондон. Полетят и иностранные авиакомпании, а ещё построят 200 отелей и 5 тысяч кафе. Чемодан уже собрали?\n\n🔗 <a href=\"https://www.spot.uz/ru/2026/12/25/tourism-2027/\">Spot.uz</a>\n📲 @uz_life_today",
-   "title": "✈️ С 2027 года рейсы в 10 мегаполисов каждый день",
-   "topic": "travel"
-  },
   "10296db24c95": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 748,
@@ -1861,6 +1845,7 @@
    "image_prompt": "A flock of pink flamingos standing in shallow lake water at golden hour on the edge of Khorezm region, Uzbekistan, with reed beds and dry flat steppe in the background. One flamingo lifts a wing in the foreground, close-up composition with the main birds in the upper two thirds of the frame and open sky above, soft warm sunlight, early autumn. No text, no letters, no logos, no people.",
    "link": "https://podrobno.uz/cat/obchestvo/v-khorezmskoy-oblasti-uzbekistana-zafiksirovali-redkoe-skoplenie-flamingo/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAwJrN2t7Q16kbyTNB3wzOeQ2xVWadAACsh1rG_ryuEmrOYuCbdI1EwEAAwIAA3kAAz0E",
+   "publish_at": 1798807497.9786596,
    "reel": {
     "hook": "120 фламинго сели на озёра Хорезма",
     "shots": [
@@ -1873,7 +1858,7 @@
    },
    "ru_text": "На озёрах Хивинского района остановилась стая из 120 с лишним фламинго. 15 лет назад здесь заметили лишь одну птицу. Похоже, о местных озёрах пошла хорошая молва.",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🦩 Xorazmda 120 dan ortiq flamingo qo'ndi</b>\nXiva tumanidagi ko'llarda 120 dan ortiq flamingo to'xtadi. 15 yil avval bu yerda bor-yo'g'i bitta flamingo ko'rilgan edi. Ko'l mehmonlari sezilarli o'sibdi-da!\n\n🇷🇺 <b>🦩 В Хорезме приземлились 120+ фламинго</b>\nНа озёрах Хивинского района остановилась стая из 120 с лишним фламинго. 15 лет назад здесь заметили лишь одну птицу. Похоже, о местных озёрах пошла хорошая молва.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-khorezmskoy-oblasti-uzbekistana-zafiksirovali-redkoe-skoplenie-flamingo/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🦩 В Хорезме приземлились 120+ фламинго",
    "topic": "curious"
@@ -2083,8 +2068,8 @@
    "topic": "people"
   },
   "4ee4a80fb4e5": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 771,
+   "admin_chat": "-1005642528094:108",
+   "admin_msg_id": 773,
    "cover": [
     "HALOKOV REYTING YETAKCHISI",
     "ХАЛОКОВ — №1 В МИРЕ"
@@ -2106,7 +2091,7 @@
    },
    "ru_text": "Узбекский боксёр Абдумалик Халоков стал первым в рейтинге лучших боксёров-любителей мира. Забраться на вершину сложно, а удержаться ещё сложнее.",
    "score": 6,
-   "status": "pending",
+   "status": "rejected",
    "text": "🇺🇿 <b>🥊 Halokov dunyo amaterlari reytingida birinchi o'rinda</b>\nO'zbek bokschisi Abdumalik Halokov dunyodagi eng kuchli havaskor bokschilar reytingini boshqarib turibdi. Cho'qqidan tushmaslik qiyinroq, a?\n\n🇷🇺 <b>🥊 Халоков возглавил мировой рейтинг боксёров</b>\nУзбекский боксёр Абдумалик Халоков стал первым в рейтинге лучших боксёров-любителей мира. Забраться на вершину сложно, а удержаться ещё сложнее.\n\n🔗 <a href=\"https://upl.uz/sport/69433-news.html\">UPL</a>\n📲 @uz_life_today",
    "title": "🥊 Халоков возглавил мировой рейтинг боксёров",
    "topic": "sport"
@@ -2744,6 +2729,7 @@
    "image_prompt": "Close-up of an elderly Uzbek man in everyday modern clothes sitting at a sunlit wooden table in a bright Tashkent room, holding a smartphone that displays a simple blank pension app screen, with a soft window light and a stack of paper folders pushed aside at the lower edge of the frame; winter morning, calm natural lighting, shallow depth of field, main subject in the upper two thirds of the frame, no text or letters, no logos, no recognizable real people.",
    "link": "https://podrobno.uz/cat/obchestvo/ot-pensionnykh-vyplat-do-nauchnykh-stepeney-chto-izmenilos-v-uzbekistane-s-1-yanvarya/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAv9rNzo9EcWLis-cBZFhX9ibtCsgSQACMB1rG_ryuEnWW7Sh8B4x1AEAAwIAA3kAAz0E",
+   "publish_at": 1798802097.9786596,
    "reel": {
     "hook": "С 1 января пенсионные документы на бумаге не примут",
     "shots": [
@@ -2756,7 +2742,7 @@
    },
    "ru_text": "Пенсионный фонд перестанет брать бумажные документы. Услуги перейдут на единый портал и в центры госуслуг, а в новом сервисе «Моя пенсия» можно проверить стаж.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>📲 1-yanvardan pensiya hujjatlari qog'ozda qabul qilinmaydi</b>\nPensiya jamg'armasi qog'oz hujjat olishni to'xtatadi. Xizmatlar Yagona portal va davlat xizmatlari markazlarida, yangi \"Mening pensiyam\" xizmatida staj ham tekshiriladi.\n\n🇷🇺 <b>📲 С 1 января пенсионные документы на бумаге не примут</b>\nПенсионный фонд перестанет брать бумажные документы. Услуги перейдут на единый портал и в центры госуслуг, а в новом сервисе «Моя пенсия» можно проверить стаж.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/ot-pensionnykh-vyplat-do-nauchnykh-stepeney-chto-izmenilos-v-uzbekistane-s-1-yanvarya/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "📲 С 1 января пенсионные документы на бумаге не примут",
    "topic": "money"
@@ -4751,17 +4737,40 @@
    "topic": null
   },
   "holiday-2027-01-01": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 766,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 772,
+   "channel_msg_id": 212,
    "cover": [
     "BALIDA YANGI YIL — SUKUNAT",
     "НА БАЛИ — ТИШИНА"
    ],
    "created": 1798772534.6273284,
    "id": "holiday-2027-01-01",
+   "ig": {
+    "id": "17954438919374208",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhpmD7eBrWY/",
+    "made": {
+     "cuts": 4,
+     "music": "свой фоновый бит",
+     "said": "На Бали Новый год Ниепи - полная тишина: аэропорт закрыт, музыка выключена",
+     "seconds": 6.94,
+     "shots": "4 ИИ-кадра",
+     "style": "new",
+     "voice": "Edge, 6 с"
+    },
+    "ts": 1798799564.9275572,
+    "video_url": "https://uyzo.github.io/agent-factory/img/bfffe1d8dff1a882.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798799398,
+    "why": "рубрика «Праздник дня»"
+   },
    "image_prompt": "Close-up of a young man in casual clothes sitting on a wooden veranda in Bali at dusk, one finger pressed to his lips in a quiet gesture. Behind him an empty village road lined with palm trees under soft golden light, calm and still atmosphere. No text, no letters, no logos, no recognizable real people.",
    "link": "https://www.calend.ru/holidays/0/0/293/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAv5rNxc3zciTNaGpIE8Y_e4m4bwqDgACBx1rG_ryuEnDwIqHi_zzWgEAAwIAA3kAAz0E",
+   "published": 1798799397.978656,
    "reel": {
     "hook": "Сегодня Новый год, а на Бали — тишина",
     "shots": [
@@ -4775,7 +4784,7 @@
    "ru_text": "На Бали Новый год Ниепи — полная тишина: аэропорт закрыт, громкую музыку не включают, люди говорят шепотом. Смогли бы вы так день прожить?",
    "rubric": "Праздник дня",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🎉 Bugun Yangi yil. Balida uni pichirlab kutishadi</b>\nBalida Nyepi Yangi yili to'liq sukunatda o'tadi: aeroport yopiladi, baland musiqa taqiqlanadi, odamlar pichirlab gaplashadi. Bir kun baland musiqasiz yashay olasizmi?\n\n🇷🇺 <b>🎉 Сегодня Новый год. А на Бали его встречают шепотом</b>\nНа Бали Новый год Ниепи — полная тишина: аэропорт закрыт, громкую музыку не включают, люди говорят шепотом. Смогли бы вы так день прожить?\n\n🔗 <a href=\"https://www.calend.ru/holidays/0/0/293/\">Calend.ru</a>\n📲 @uz_life_today",
    "title": "🎉 Сегодня Новый год. А на Бали его встречают шепотом",
    "topic": null
@@ -5201,6 +5210,7 @@
    "image_prompt": "Cozy winter evening street scene in a modern city, warm glowing shop windows, folded wool sweaters and boots arranged on a wooden display table, soft string lights, festive New Year mood, photorealistic, no text, no letters, no logos",
    "link": "https://www.afisha.uz/ru/shops",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAwABazdPYJV94cL_0UB6qgvUB7usZXAAAlQdaxv68rhJChrodBKhF20BAAMCAAN5AAM9BA",
+   "publish_at": 1798804797.9786596,
    "reel": {
     "hook": "Скидки до 60% до 6 января",
     "shots": [
@@ -5213,7 +5223,7 @@
    },
    "rubric": "Скидки",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>Chegirmalar haftasi</b> 🏷\n\n🛍 <b>AVVA</b>: 50% gacha chegirma, qishki kolleksiyaga (kurtka va palto bundan mustasno). 2 va undan ortiq narsa olinsa, yana 20%. Manzillar: Tashkent City Mall, Samarqand Darvoza, Next, High Town Mall, Chimgan, Riviera. 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/avva2312'>shartlar</a>\n\n🧥 <b>Armani Exchange</b>: 60% gacha chegirma. 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/ax1712'>shartlar</a>\n\n🥾 <b>Timberland</b>: 50% gacha chegirma issiq kiyim, poyabzal va aksessuarlarga. Manzillar: Tashkent City Mall (3-qavat), Amir Temur ko'chasi 60, Shevchenko 40A (Urban Store). 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/timber1812'>shartlar</a>\n\n👖 <b>Dickies</b>: 60% chegirma butun assortimentga, Urban Store do'konida. 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/dickies2012'>shartlar</a>\n\n👟 <b>Urban Store</b>: 60% gacha chegirma krossovka va kiyimga. 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/urban2112'>shartlar</a>\n\nReklama emas. Bugun tekshirildi, shartlarni do'konda aniqlang.\n\n🇷🇺 <b>Скидки недели</b> 🏷\n\n🛍 <b>AVVA</b>: скидки до 50% на зимнюю коллекцию (кроме курток и пальто). При покупке двух и более вещей дополнительно 20%. Адреса: Tashkent City Mall, Samarqand Darvoza, Next, High Town Mall, Chimgan, Riviera. До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/avva2312'>условия</a>\n\n🧥 <b>Armani Exchange</b>: скидки до 60%. До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/ax1712'>условия</a>\n\n🥾 <b>Timberland</b>: скидки до 50% на теплую одежду, обувь и аксессуары. Адреса: Tashkent City Mall (3-й этаж), просп. Амира Темура, 60; ул. Тараса Шевченко, 40А (Urban Store). До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/timber1812'>условия</a>\n\n👖 <b>Dickies</b>: скидка 60% на весь ассортимент в Urban Store. До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/dickies2012'>условия</a>\n\n👟 <b>Urban Store</b>: скидки до 60% на кеды и одежду. До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/urban2112'>условия</a>\n\nНе реклама. Проверено сегодня, условия уточняйте в магазине\n\n📲 @uz_life_today",
    "title": "🏷 Скидки недели: что действует сейчас",
    "valid_until": "2027-01-06"
@@ -5366,36 +5376,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "writer",
-   "text": "написал постов: 1, пропустил пустых: 0",
-   "ts": 1798561933
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 1",
-   "ts": 1798561933
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🔑 8 сирот в Кашкадарье получили ключи от новых домов",
-   "ts": 1798561934
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 11",
-   "ts": 1798566410
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 11, отобрал с учётом микса тем: 0",
-   "ts": 1798566416
-  },
-  {
-   "agent": "publisher",
-   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
-   "ts": 1798567278
-  },
   {
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 1",
@@ -6865,6 +6845,36 @@
    "agent": "writer",
    "text": "написал постов: 0, пропустил пустых: 1",
    "ts": 1798797688
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🎉 Сегодня Новый год. А на Бали его встречают шепотом",
+   "ts": 1798799398
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 🎉 Сегодня Новый год. А на Бали его встречают шепотом",
+   "ts": 1798799565
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 16:14: 📲 С 1 января пенсионные документы на бумаге не примут",
+   "ts": 1798799566
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 16:59: 🏷 Скидки недели: что действует сейчас",
+   "ts": 1798799567
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 17:44: 🦩 В Хорезме приземлились 120+ фламинго",
+   "ts": 1798799567
+  },
+  {
+   "agent": "publisher",
+   "text": "отклонено: 🥊 Халоков возглавил мировой рейтинг боксёров",
+   "ts": 1798799568
   }
  ],
  "goals": {
@@ -7248,7 +7258,7 @@
    "still": 0
   },
   "media": 80,
-  "posts": 77,
+  "posts": 78,
   "style_test": {
    "log": {
     "10296db24c95": {
@@ -7333,6 +7343,7 @@
      "old": 2
     },
     "рубрики": {
+     "new": 1,
      "old": 1
     }
    }
@@ -10468,6 +10479,15 @@
    "title": "💼 С 1 марта 2027 за границу на работу — только через частные агентства",
    "topic": "society",
    "ts": 1798728724.5118089
+  },
+  {
+   "id": "holiday-2027-01-01",
+   "msg_id": 212,
+   "rubric": "Праздник дня",
+   "score": 8,
+   "title": "🎉 Сегодня Новый год. А на Бали его встречают шепотом",
+   "topic": null,
+   "ts": 1798799397.9786596
   }
  ],
  "posts_stats": {
@@ -13391,21 +13411,18 @@
  ],
  "seen": {
   "0001901c2fce": 1798456614.6965885,
-  "0025171f2420": 1798194706.2817953,
   "0038ee3cf314": 1798435908.6548424,
   "004209fd0985": 1798350380.2678564,
   "0084f83c9965": 1798509692.4850786,
   "008806ce26e9": 1798535806.5080824,
   "011f89d70640": 1798199196.51679,
   "0132e998bb4d": 1798218995.6615007,
-  "013b2c01660d": 1798194706.2817953,
   "014f14a090ed": 1798477310.919684,
   "018e68a3799b": 1798612516.4657052,
   "01b7fa52625b": 1798708180.197186,
   "02023cd315ce": 1798695093.3546486,
   "02b68b9a9576": 1798452975.928002,
   "030586c20ff5": 1798271244.239816,
-  "03e42bbba380": 1798194706.2817953,
   "041fd42737e2": 1798633915.9282794,
   "043ced94f572": 1798535806.5080824,
   "04477b9ce878": 1798629412.7695389,
@@ -13497,7 +13514,6 @@
   "14177bde2a6b": 1798202822.9512894,
   "1443794384bf": 1798266666.0709856,
   "149d7ac4d9ff": 1798624900.2467813,
-  "14b30c4107bc": 1798194706.2817953,
   "15072fc5c677": 1798477310.919684,
   "151ec9d02834": 1798715791.3472242,
   "1541c88784bb": 1798271244.239816,
@@ -13517,7 +13533,6 @@
   "18b7ae29a0b3": 1798703237.6931596,
   "18bb7e408f0d": 1798532198.3001869,
   "18c9f45fd300": 1798695093.3546486,
-  "19096684c043": 1798194706.2817953,
   "191b03d90f30": 1798552924.6303034,
   "194122565308": 1798271244.239816,
   "19fccb5509d8": 1798732905.8709376,
@@ -13561,7 +13576,6 @@
   "2158e033864c": 1798561907.8537617,
   "21aeb61f6a9e": 1798552924.6303034,
   "21cf2c011e5c": 1798544790.7466404,
-  "21d49e19b73a": 1798194706.2817953,
   "2226f29fb86f": 1798464697.6553266,
   "222e4e35914f": 1798199196.51679,
   "2230817f57a6": 1798461095.186416,
@@ -13600,7 +13614,6 @@
   "29a9cb107147": 1798708180.197186,
   "29b9376b1995": 1798468295.9727194,
   "2a0f04f1c431": 1798202822.9512894,
-  "2a251a8c103b": 1798194706.2817953,
   "2a6cfb2f4337": 1798477310.919684,
   "2a8760d65888": 1798540323.7196639,
   "2ae69f7a60e7": 1798431399.482518,
@@ -13633,12 +13646,10 @@
   "302e224c33ed": 1798202822.9512894,
   "3040b26be356": 1798435908.6548424,
   "308b280ecb29": 1798362991.7190757,
-  "310d81ce44bb": 1798194706.2817953,
   "31502f512548": 1798641998.728582,
   "3159b258669a": 1798477310.919684,
   "315fa31d4e8f": 1798202822.9512894,
   "31ea232a7566": 1798266666.0709856,
-  "31feda6bab63": 1798194706.2817953,
   "3215662ec018": 1798266666.0709856,
   "322276bae82e": 1798366665.5692997,
   "3235026f550c": 1798274953.3687105,
@@ -13663,7 +13674,6 @@
   "354a64361f90": 1798723893.7582526,
   "356a8c6d8d21": 1798608710.0981116,
   "35aee6f4adef": 1798461095.186416,
-  "35db5d261e61": 1798194706.2817953,
   "367164012c3f": 1798456614.6965885,
   "3683df75fa20": 1798708180.197186,
   "36e103f12c95": 1798207309.7301204,
@@ -13685,7 +13695,6 @@
   "3a2d7d35c4a5": 1798290335.3241534,
   "3a37fa2f8938": 1798520993.2187843,
   "3a3d4f69fe18": 1798719410.052925,
-  "3a7d07040300": 1798194706.2817953,
   "3aadc0c29fc6": 1798535806.5080824,
   "3ac45e3a705c": 1798461095.186416,
   "3ac8648b0ceb": 1798375601.1834164,
@@ -13701,7 +13710,6 @@
   "3c2519ce700a": 1798435908.6548424,
   "3c4f1377524b": 1798371116.5509562,
   "3c54fc618391": 1798695093.3546486,
-  "3c5888de0c8c": 1798194706.2817953,
   "3cdf65a47d02": 1798524899.8808978,
   "3d186ae4fd4b": 1798461095.186416,
   "3d32b3a0c2c7": 1798646507.3436527,
@@ -13724,7 +13732,6 @@
   "41c55377ec01": 1798202822.9512894,
   "41ce0b6b9f1b": 1798263062.507959,
   "41ff680107ac": 1798776990.06071,
-  "42643801e6e0": 1798194706.2817953,
   "428f6e78ed9d": 1798612516.4657052,
   "42b058409056": 1798468295.9727194,
   "430b0e3fb834": 1798616797.181966,
@@ -13802,7 +13809,6 @@
   "4d5da46aa9ba": 1798282870.0892742,
   "4d6f5ad8aa7d": 1798624900.2467813,
   "4d7c4a0cc389": 1798637752.0528145,
-  "4da6fbed65cc": 1798194706.2817953,
   "4e02f37e12ee": 1798566415.9492958,
   "4e34f133f650": 1798263062.507959,
   "4e451dcce588": 1798207309.7301204,
@@ -14011,7 +14017,6 @@
   "721a4d6f0266": 1798633915.9282794,
   "7232c098bf92": 1798703237.6931596,
   "72a4bbf0a036": 1798294569.0881357,
-  "7319c7e820db": 1798194706.2817953,
   "731c01f9567d": 1798794069.7412844,
   "73246a7d85f3": 1798266666.0709856,
   "7370cb84bb50": 1798211766.6487837,
@@ -14049,7 +14054,6 @@
   "78fd0d3d38ab": 1798464697.6553266,
   "7923168ffa1c": 1798605088.8045785,
   "7958257340ff": 1798532198.3001869,
-  "7961e7442621": 1798194706.2817953,
   "799beac47502": 1798520993.2187843,
   "799fbe4df77d": 1798263062.507959,
   "79b5e45b60e8": 1798202822.9512894,
@@ -14065,7 +14069,6 @@
   "7b6837fd3fc6": 1798624900.2467813,
   "7b706e2e8fcb": 1798776990.06071,
   "7b7b8bf98abe": 1798444002.2745833,
-  "7beb0c202399": 1798194706.2817953,
   "7c75e0dd1eb0": 1798439514.108598,
   "7c8c94def817": 1798271244.239816,
   "7c8f3caf7c7b": 1798608710.0981116,
@@ -14119,7 +14122,6 @@
   "89e7bae15810": 1798444002.2745833,
   "8a1513af7490": 1798271244.239816,
   "8a3ee8014aba": 1798561907.8537617,
-  "8a428db940f3": 1798194706.2817953,
   "8a4c71f36012": 1798461095.186416,
   "8ae4593d0414": 1798215358.888819,
   "8afd11529560": 1798699612.6973116,
@@ -14129,7 +14131,6 @@
   "8bacffe797f9": 1798468295.9727194,
   "8bc30cb528dd": 1798199196.51679,
   "8bc558f0cc94": 1798477310.919684,
-  "8bc7f7c159db": 1798194706.2817953,
   "8bf47bdc0df9": 1798608710.0981116,
   "8c3ee541f989": 1798633915.9282794,
   "8c411b21c3b1": 1798608710.0981116,
@@ -14167,7 +14168,6 @@
   "935f0c87f501": 1798468295.9727194,
   "936b1dd3cfb0": 1798456614.6965885,
   "9386a92ba155": 1798528594.8096192,
-  "93ab7925f121": 1798194706.2817953,
   "93b73ba21f7a": 1798375601.1834164,
   "93c042b6f214": 1798271244.239816,
   "9419b008674a": 1798461095.186416,
@@ -14210,7 +14210,6 @@
   "9a047a3c7f84": 1798524899.8808978,
   "9a0b927b0789": 1798535806.5080824,
   "9a395403d536": 1798612516.4657052,
-  "9a5f4d330871": 1798194706.2817953,
   "9a88fc0ff612": 1798199196.51679,
   "9aaede025feb": 1798608710.0981116,
   "9ad11e7f2648": 1798435908.6548424,
@@ -14250,7 +14249,6 @@
   "a391178dcf9a": 1798557402.7643194,
   "a39d1a612373": 1798271244.239816,
   "a3d0390ae651": 1798695093.3546486,
-  "a400cade466e": 1798194706.2817953,
   "a402144b1951": 1798620633.2778206,
   "a4248771ed54": 1798517278.3878546,
   "a48b3303b5db": 1798202822.9512894,
@@ -14280,7 +14278,6 @@
   "aafa033c04c6": 1798202822.9512894,
   "ab489357d192": 1798540323.7196639,
   "ab48fe98cf27": 1798444002.2745833,
-  "abc94c739467": 1798194706.2817953,
   "abd4de6cd79c": 1798552924.6303034,
   "abe0db92de9a": 1798616797.181966,
   "ac26481ba23c": 1798641998.728582,
@@ -14301,7 +14298,6 @@
   "afe3aed43319": 1798708180.197186,
   "b00f5c94da02": 1798271244.239816,
   "b04bc7c7a14e": 1798375601.1834164,
-  "b0701f3c5a07": 1798194706.2817953,
   "b0daf09aa188": 1798540323.7196639,
   "b13c72fe1f5b": 1798452975.928002,
   "b19d0a06c4cc": 1798464697.6553266,
@@ -14335,7 +14331,6 @@
   "b751eef49111": 1798211766.6487837,
   "b78da8855d7f": 1798271244.239816,
   "b7a3d0f2c464": 1798620633.2778206,
-  "b7ad7beb3943": 1798194706.2817953,
   "b7ca8cab9951": 1798540323.7196639,
   "b7d4fdfc8a99": 1798732905.8709376,
   "b7e7697bc15b": 1798616797.181966,
@@ -14452,7 +14447,6 @@
   "ced99e692b24": 1798699612.6973116,
   "cee16c5fa673": 1798528594.8096192,
   "cf08cb53fdde": 1798461095.186416,
-  "cf1a7a165e10": 1798194706.2817953,
   "cf4a2ade587f": 1798561907.8537617,
   "cfde38daadeb": 1798612516.4657052,
   "cfe05635c24f": 1798629412.7695389,
@@ -14481,7 +14475,6 @@
   "d4c3fc5deff9": 1798286488.5098538,
   "d4ca80804afe": 1798207309.7301204,
   "d4d28af04daa": 1798719410.052925,
-  "d4f34a80c6e3": 1798194706.2817953,
   "d5437ed65ead": 1798699612.6973116,
   "d5581e58f8aa": 1798723893.7582526,
   "d574975b9ad4": 1798703237.6931596,
@@ -14524,7 +14517,6 @@
   "dc41c9259e82": 1798520993.2187843,
   "dc974458d36a": 1798540323.7196639,
   "dca16d048aca": 1798298351.5864818,
-  "dca2ac0c234c": 1798194706.2817953,
   "dcda0be5fdac": 1798605088.8045785,
   "dce6b1c1e9ab": 1798274953.3687105,
   "dd25d192c03a": 1798271244.239816,
@@ -14581,12 +14573,10 @@
   "e892be325370": 1798789584.1320286,
   "e8a5d327be87": 1798544790.7466404,
   "e8bd344cdc27": 1798354903.8457496,
-  "e8bdce8dc3a4": 1798194706.2817953,
   "e8ea0fd33f2d": 1798520993.2187843,
   "e9059e859827": 1798452975.928002,
   "e94a96c2a3ef": 1798612516.4657052,
   "e94bcd9ff424": 1798524899.8808978,
-  "e9572f7104bf": 1798194706.2817953,
   "e9eb7bc8e471": 1798633915.9282794,
   "ea64474f1a74": 1798263062.507959,
   "eaadebc1fc7a": 1798435908.6548424,
@@ -14620,7 +14610,6 @@
   "f12d10beff3f": 1798461095.186416,
   "f12fce1c6195": 1798608710.0981116,
   "f182a727af20": 1798266666.0709856,
-  "f1b7e334b17b": 1798194706.2817953,
   "f1e83d1bf63b": 1798524899.8808978,
   "f1fa7f7ad220": 1798544790.7466404,
   "f209ec77bef6": 1798552924.6303034,
@@ -14632,7 +14621,6 @@
   "f3972ee4087b": 1798699612.6973116,
   "f39cccd9da0a": 1798452975.928002,
   "f3fa2b8b7609": 1798624900.2467813,
-  "f41105065aff": 1798194706.2817953,
   "f41c97ae1155": 1798266666.0709856,
   "f4d22ecd3204": 1798552924.6303034,
   "f4d83ec96d4c": 1798517278.3878546,
