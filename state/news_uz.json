@@ -972,7 +972,7 @@
    "published": 6,
    "rejected": 1,
    "usd_from": 3.819509,
-   "views": 41
+   "views": 44
   }
  },
  "deals_shown": {
@@ -9102,10 +9102,14 @@
   [
    1798817455,
    81
+  ],
+  [
+   1798821067,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798817455.0575697
+  "last": 1798821066.8012276
  },
  "posts": [
   {
@@ -11406,17 +11410,17 @@
   "212": {
    "date": "2027-01-01T10:29:57",
    "text": "🇺🇿 🎉 Bugun Yangi yil. Balida uni pichirlab kutishadi Balida Nyepi Yangi yili to'liq sukuna",
-   "views": 6
+   "views": 7
   },
   "213": {
    "date": "2027-01-01T11:15:57",
    "text": "🇺🇿 📲 1-yanvardan pensiya hujjatlari qog'ozda qabul qilinmaydi Pensiya jamg'armasi qog'oz h",
-   "views": 5
+   "views": 6
   },
   "214": {
    "date": "2027-01-01T12:01:03",
    "text": "🇺🇿 Chegirmalar haftasi 🏷 🛍 AVVA : 50% gacha chegirma, qishki kolleksiyaga (kurtka va palto",
-   "views": 4
+   "views": 5
   },
   "215": {
    "date": "2027-01-01T12:45:55",
@@ -16497,6 +16501,10 @@
   [
    1798817456,
    2703
+  ],
+  [
+   1798821068,
+   2706
   ]
  ],
  "views_last": {
@@ -16619,9 +16627,9 @@
   "21": 8,
   "210": 7,
   "211": 8,
-  "212": 6,
-  "213": 5,
-  "214": 4,
+  "212": 7,
+  "213": 6,
+  "214": 5,
   "215": 5,
   "216": 5,
   "217": 4,
