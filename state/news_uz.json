@@ -5563,11 +5563,6 @@
  ],
  "events": [
   {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 0",
-   "ts": 1798544818
-  },
-  {
    "agent": "artist",
    "text": "нарисовал иллюстраций: 2",
    "ts": 1798544818
@@ -7061,6 +7056,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🎉 Сегодня Новый год. А на Бали его встречают шепотом",
    "ts": 1798772536
+  },
+  {
+   "agent": "publisher",
+   "text": "проверка пробных Reels: Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Ree",
+   "ts": 1798774261
   }
  ],
  "goals": {
@@ -7416,7 +7416,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798770656.7108724,
+  "checked": 1798774260.041999,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7540,11 +7540,11 @@
   },
   "trial_queue": [],
   "trial_status": {
-   "checked": 1798686962.5991054,
+   "checked": 1798774260.9134984,
    "error": "Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Reels, error_user_msg Аккаунт Instagram не соответствует требованию к числу подписчиков для создания пробных видео Reels.)",
    "followers": 92,
    "ok": false,
-   "retry_at": 1798773362.5991073
+   "retry_at": 1798860660.9135
   },
   "username": "uz_life_today"
  },
