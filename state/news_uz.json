@@ -714,8 +714,8 @@
    "usd": 3.819509
   },
   "2027-01": {
-   "calls": 33,
-   "usd": 0.086196
+   "calls": 34,
+   "usd": 0.088107
   }
  },
  "daily": {
@@ -940,9 +940,9 @@
   "2027-01-01": {
    "drafts": 6,
    "expired": 6,
-   "ig_posts": 2,
+   "ig_posts": 3,
    "members": 81,
-   "published": 2,
+   "published": 3,
    "rejected": 1,
    "usd_from": 3.819509,
    "views": 3
@@ -2453,33 +2453,6 @@
    "title": "💼 С 1 марта 2027 за границу на работу — только через частные агентства",
    "topic": "society"
   },
-  "699c49c83a25": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 539,
-   "channel_msg_id": 149,
-   "cover": [
-    "ROBOT-KURYER TOSHKENTDA",
-    "РОБОТ-КУРЬЕР В ТАШКЕНТЕ"
-   ],
-   "created": 1798199213.760226,
-   "id": "699c49c83a25",
-   "ig_pick": {
-    "ok": false,
-    "ts": 1798213544,
-    "why": "обычная новость: оценка 7 < 8, возьму при доборе, если не хватит"
-   },
-   "image_prompt": "A small white six-wheeled delivery robot rover with an open cargo compartment rolling along a clean sidewalk in central Tashkent, shown in close-up in the upper two thirds of the frame. Tree-lined street with modern buildings softly blurred in the background, a pedestrian stepping aside in the distance. Warm daylight, early autumn, friendly cheerful mood, no text or logos.",
-   "link": "https://www.gazeta.uz/ru/2026/12/25/lavka-rovers/",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAhJrLleuiECmZAIQcZh8ZhUhLVVI-wACNCVrGytbeEmdpeoBWybL8gEAAwIAA3kAAz0E",
-   "publish_at": 1798212830.4678407,
-   "published": 1798213543.920686,
-   "ru_text": "Yandex Lavka запустила роботов-курьеров в районе улицы Фурката. Доставка бесплатная, робот ждёт у подъезда до 15 минут. Не обгонит ли он вас пешком?",
-   "score": 7,
-   "status": "published",
-   "text": "🇺🇿 <b>🤖 Toshkentda buyurtmani robot olib keladi</b>\nYandex Lavka Furqat ko'chasi atrofida robot-kuryerlarni ishga tushirdi. Robot yetkazib berishi bepul, 15 daqiqagacha kutadi. Pitsa sovub qolmasa, robotga omad!\n\n🇷🇺 <b>🤖 В Ташкенте заказы теперь возит робот</b>\nYandex Lavka запустила роботов-курьеров в районе улицы Фурката. Доставка бесплатная, робот ждёт у подъезда до 15 минут. Не обгонит ли он вас пешком?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/25/lavka-rovers/\">Gazeta.uz</a>\n📲 @uz_life_today",
-   "title": "🤖 В Ташкенте заказы теперь возит робот",
-   "topic": "tech"
-  },
   "7370cb84bb50": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 538,
@@ -3329,25 +3302,6 @@
    "text": "🇺🇿 <b>🛃 1-yanvardan bojxona qiymatini oldindan bilish mumkin</b>\n2027-yil 1-yanvardan tadbirkorlar yuk chegaradan o'tishidan oldin bojxona qiymati bo'yicha oldindan qaror olishi mumkin. Ariza 10 ish kunida ko'riladi, qaror 90 kun amal qiladi.\n\n🇷🇺 <b>🛃 С 1 января таможенную стоимость можно узнать заранее</b>\nС 1 января 2027 года предприниматели смогут заранее получить решение по таможенной стоимости товара. Заявку рассмотрят за 10 рабочих дней, решение действует 90 дней.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/30/s-1-yanvarya-mozhno-budet-predvaritelno-opredelit-tamozhennuyu-stoimost-tovara-67061\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "🛃 С 1 января таможенную стоимость можно узнать заранее",
    "topic": null
-  },
-  "b960efa64731": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 529,
-   "cover": [
-    "MADANIYAT KARTALARI",
-    "КАРТЫ КУЛЬТУРЫ БЕСПЛАТНО"
-   ],
-   "created": 1798199212.6925218,
-   "id": "b960efa64731",
-   "image_prompt": "A close-up of a young Uzbek teenager holding a glowing plastic access card in front of a grand theater entrance with a ticket turnstile, smiling happily. Set in Tashkent with elegant classical architecture, a few friends laughing in the background. Warm golden evening light, winter atmosphere, main subject in the upper two thirds of the frame, no text, no letters, no logos.}",
-   "link": "https://www.gazeta.uz/ru/2026/12/25/maps/",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAhFrLletyeZZBXqshnt8v6E5IRM3mAACMyVrGytbeEmA2eNFu-9hpwEAAwIAA3kAAz0E",
-   "ru_text": "Вводят «Карты культуры»: 5,3 млн молодых людей от 14 до 22 лет смогут бесплатно ходить в театры и музеи за счёт государства. Куда пойдёте первым делом?",
-   "score": 6,
-   "status": "expired",
-   "text": "🇺🇿 <b>🎭 14–22 yoshlilar teatr va muzeyga bepul kiradi</b>\n«Madaniyat kartalari» joriy etiladi: 14 yoshdan 22 yoshgacha bo'lgan 5,3 million yosh teatr va muzeylarga davlat hisobidan kiradi. Bugun spektakl, ertaga muzey?\n\n🇷🇺 <b>🎭 Молодёжь 14–22 лет пойдёт в театры бесплатно</b>\nВводят «Карты культуры»: 5,3 млн молодых людей от 14 до 22 лет смогут бесплатно ходить в театры и музеи за счёт государства. Куда пойдёте первым делом?\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/25/maps/\">Gazeta.uz</a>\n📲 @uz_life_today",
-   "title": "🎭 Молодёжь 14–22 лет пойдёт в театры бесплатно",
-   "topic": "culture"
   },
   "b9c7e2f80d4a": {
    "admin_chat": "-1005642528094:104",
@@ -5031,6 +4985,25 @@
    "text": "🇺🇿 <b>😄 Bir daqiqa kulgi</b>\nOila chatida onam so'radi: «Yangi yilga mandarin kim olib keladi?» Hamma jim. Otam: «Men oldim». Onam: «Barakalla!» Otam: «Yigirma kilo. Endi mahalla ham Yangi yilga keladi».\n\n🇷🇺 <b>😄 Минутка юмора</b>\nМама в семейном чате: «Кто купит мандарины на Новый год?» Все молчат. Папа: «Я купил». Мама: «Молодец!» Папа: «Двадцать килограммов. Теперь и махалля на Новый год придёт».\n\n📲 @uz_life_today",
    "title": "😄 Минутка юмора: Семейный чат и мандарины"
   },
+  "Минутка юмора-2027-01-01": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 778,
+   "cover": [
+    "Bir daqiqa kulgi",
+    "Минутка юмора"
+   ],
+   "created": 1798805115.8486156,
+   "id": "Минутка юмора-2027-01-01",
+   "image_prompt": "A yellow taxi crawling through thick morning fog on a quiet Tashkent street, the driver leaning out of the window listening carefully while the passenger sits in the back seat, blurred apartment buildings in the background.",
+   "link": "#",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAwprN5Z8mTiCoe6OvOC9i7X6DUxtNAACdR5rG_ryuEl-HAmTyHIGEAEAAwIAA3kAAz0E",
+   "ru_text": "Туман такой, что таксист едет почти вслепую.\n— Налево или направо?\n— Вы меня видите?\n— Нет, но гудок слышу, значит, дом близко.",
+   "rubric": "Минутка юмора",
+   "score": 7,
+   "status": "pending",
+   "text": "🇺🇿 <b>😄 Bir daqiqa kulgi</b>\nTuman shunchalik qalinki, taksichi deyarli ko'rmay ketyapti.\n— Chapga yoki o'ngga?\n— Meni ko'ryapsizmi?\n— Yo'q, lekin gudokni eshitib, uy yaqinligini bilaman.\n\n🇷🇺 <b>😄 Минутка юмора</b>\nТуман такой, что таксист едет почти вслепую.\n— Налево или направо?\n— Вы меня видите?\n— Нет, но гудок слышу, значит, дом близко.\n\n📲 @uz_life_today",
+   "title": "😄 Минутка юмора: Такси в тумане"
+  },
   "Рецепт-2026-12-28": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 611,
@@ -5267,18 +5240,40 @@
    "title": "🍲 Карп с картошкой в духовке"
   },
   "Скидки-2027-01-01": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 769,
-   "admin_photo_msg": 768,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 777,
+   "admin_photo_msg": 776,
+   "channel_msg_id": 214,
    "cover": [
     "Скидки недели: что действует сейчас"
    ],
    "created": 1798786911.9804485,
    "id": "Скидки-2027-01-01",
+   "ig": {
+    "id": "18001057449098887",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/Dhpwl2YhLuA/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "Скидки недели: что действует сейчас. Скидки недели: AVVA, Armani Exchange, Timberland, Dickies и Urban Store. Действуют до шестого января",
+     "seconds": 15.91,
+     "shots": "ИИ-кадры",
+     "style": "old",
+     "voice": "Google, 14 с"
+    },
+    "ts": 1798805086.8232515,
+    "video_url": "https://uyzo.github.io/agent-factory/img/afda28756c4d5d7f.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798804864,
+    "why": "рубрика «Скидки»"
+   },
    "image_prompt": "Cozy winter evening street scene in a modern city, warm glowing shop windows, folded wool sweaters and boots arranged on a wooden display table, soft string lights, festive New Year mood, photorealistic, no text, no letters, no logos",
    "link": "https://www.afisha.uz/ru/shops",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAwABazdPYJV94cL_0UB6qgvUB7usZXAAAlQdaxv68rhJChrodBKhF20BAAMCAAN5AAM9BA",
    "publish_at": 1798804797.9786596,
+   "published": 1798804864.1724198,
    "reel": {
     "hook": "Скидки до 60% до 6 января",
     "shots": [
@@ -5291,7 +5286,7 @@
    },
    "rubric": "Скидки",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>Chegirmalar haftasi</b> 🏷\n\n🛍 <b>AVVA</b>: 50% gacha chegirma, qishki kolleksiyaga (kurtka va palto bundan mustasno). 2 va undan ortiq narsa olinsa, yana 20%. Manzillar: Tashkent City Mall, Samarqand Darvoza, Next, High Town Mall, Chimgan, Riviera. 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/avva2312'>shartlar</a>\n\n🧥 <b>Armani Exchange</b>: 60% gacha chegirma. 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/ax1712'>shartlar</a>\n\n🥾 <b>Timberland</b>: 50% gacha chegirma issiq kiyim, poyabzal va aksessuarlarga. Manzillar: Tashkent City Mall (3-qavat), Amir Temur ko'chasi 60, Shevchenko 40A (Urban Store). 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/timber1812'>shartlar</a>\n\n👖 <b>Dickies</b>: 60% chegirma butun assortimentga, Urban Store do'konida. 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/dickies2012'>shartlar</a>\n\n👟 <b>Urban Store</b>: 60% gacha chegirma krossovka va kiyimga. 06 yanvargacha. <a href='https://www.afisha.uz/ru/discount/2026/12/24/urban2112'>shartlar</a>\n\nReklama emas. Bugun tekshirildi, shartlarni do'konda aniqlang.\n\n🇷🇺 <b>Скидки недели</b> 🏷\n\n🛍 <b>AVVA</b>: скидки до 50% на зимнюю коллекцию (кроме курток и пальто). При покупке двух и более вещей дополнительно 20%. Адреса: Tashkent City Mall, Samarqand Darvoza, Next, High Town Mall, Chimgan, Riviera. До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/avva2312'>условия</a>\n\n🧥 <b>Armani Exchange</b>: скидки до 60%. До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/ax1712'>условия</a>\n\n🥾 <b>Timberland</b>: скидки до 50% на теплую одежду, обувь и аксессуары. Адреса: Tashkent City Mall (3-й этаж), просп. Амира Темура, 60; ул. Тараса Шевченко, 40А (Urban Store). До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/timber1812'>условия</a>\n\n👖 <b>Dickies</b>: скидка 60% на весь ассортимент в Urban Store. До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/dickies2012'>условия</a>\n\n👟 <b>Urban Store</b>: скидки до 60% на кеды и одежду. До 06 января. <a href='https://www.afisha.uz/ru/discount/2026/12/24/urban2112'>условия</a>\n\nНе реклама. Проверено сегодня, условия уточняйте в магазине\n\n📲 @uz_life_today",
    "title": "🏷 Скидки недели: что действует сейчас",
    "valid_until": "2027-01-06"
@@ -5444,26 +5439,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 1",
-   "ts": 1798596122
-  },
-  {
-   "agent": "writer",
-   "text": "рубрика «Утро» готова",
-   "ts": 1798596147
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ✈️ Рейсы Фергана — Сох вернут во 2 квартале 2027",
-   "ts": 1798596149
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: ☀️ Доброе утро, Узбекистан!",
-   "ts": 1798596150
-  },
   {
    "agent": "publisher",
    "text": "проверка пробных Reels: Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Ree",
@@ -6943,6 +6918,26 @@
    "agent": "publisher",
    "text": "прислал на одобрение: 🧵 Ташкентская школа сюзане попала в ЮНЕСКО",
    "ts": 1798802365
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏷 Скидки недели: что действует сейчас",
+   "ts": 1798804864
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🏷 Скидки недели: что действует сейчас",
+   "ts": 1798805087
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Минутка юмора» готова",
+   "ts": 1798805116
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 😄 Минутка юмора: Такси в тумане",
+   "ts": 1798805117
   }
  ],
  "goals": {
@@ -7326,7 +7321,7 @@
    "still": 0
   },
   "media": 82,
-  "posts": 79,
+  "posts": 80,
   "style_test": {
    "log": {
     "10296db24c95": {
@@ -7438,7 +7433,7 @@
    "n": {
     "новости": {
      "new": 3,
-     "old": 2
+     "old": 3
     },
     "рубрики": {
      "new": 1,
@@ -7508,7 +7503,8 @@
   }
  },
  "jokes_told": [
-  "Семейный чат и мандарины"
+  "Семейный чат и мандарины",
+  "Такси в тумане"
  ],
  "last_collect": 1798802331.2575464,
  "members": [
@@ -10599,6 +10595,15 @@
    "title": "📲 С 1 января пенсионные документы на бумаге не примут",
    "topic": "money",
    "ts": 1798802157.2461116
+  },
+  {
+   "id": "Скидки-2027-01-01",
+   "msg_id": 214,
+   "rubric": "Скидки",
+   "score": 8,
+   "title": "🏷 Скидки недели: что действует сейчас",
+   "topic": null,
+   "ts": 1798804864.1724231
   }
  ],
  "posts_stats": {
@@ -13527,7 +13532,6 @@
   "004209fd0985": 1798350380.2678564,
   "0084f83c9965": 1798509692.4850786,
   "008806ce26e9": 1798535806.5080824,
-  "011f89d70640": 1798199196.51679,
   "0132e998bb4d": 1798218995.6615007,
   "014f14a090ed": 1798477310.919684,
   "018e68a3799b": 1798612516.4657052,
@@ -13591,7 +13595,6 @@
   "0c931309589d": 1798290335.3241534,
   "0cefcbfc557c": 1798456614.6965885,
   "0d1fe107b58c": 1798380123.263464,
-  "0d7abd757ff7": 1798199196.51679,
   "0e39da8288b8": 1798566415.9492958,
   "0e730e77e098": 1798263062.507959,
   "0e8f0cb2eee8": 1798524899.8808978,
@@ -13638,7 +13641,6 @@
   "1675e8e8e0a4": 1798517278.3878546,
   "17410f7b8e3a": 1798286488.5098538,
   "1754ed0aff6f": 1798215358.888819,
-  "176f45a73205": 1798199196.51679,
   "1784deea4643": 1798435908.6548424,
   "17a3eb3a8ad5": 1798435908.6548424,
   "17eae4cacc54": 1798728394.4593673,
@@ -13689,7 +13691,6 @@
   "21aeb61f6a9e": 1798552924.6303034,
   "21cf2c011e5c": 1798544790.7466404,
   "2226f29fb86f": 1798464697.6553266,
-  "222e4e35914f": 1798199196.51679,
   "2230817f57a6": 1798461095.186416,
   "2250f0cf8159": 1798435908.6548424,
   "2268840f1687": 1798218995.6615007,
@@ -13754,7 +13755,6 @@
   "2efc0fbd68ce": 1798789584.1320286,
   "2f24d04adba9": 1798302676.6875782,
   "2fa334d532ee": 1798794069.7412844,
-  "2fc05231aee4": 1798199196.51679,
   "302e224c33ed": 1798202822.9512894,
   "3040b26be356": 1798435908.6548424,
   "308b280ecb29": 1798362991.7190757,
@@ -13855,7 +13855,6 @@
   "43b3cbb15bf2": 1798279323.1919892,
   "43b4db37bf3d": 1798448489.6676283,
   "43c5a79eae55": 1798528594.8096192,
-  "43e89703f71c": 1798199196.51679,
   "43f797d92995": 1798732905.8709376,
   "442b2e9e5e9e": 1798629412.7695389,
   "444ed7c430e1": 1798290335.3241534,
@@ -13876,7 +13875,6 @@
   "473e61227e53": 1798375601.1834164,
   "477bc548aad3": 1798552924.6303034,
   "47b2e45cb876": 1798524899.8808978,
-  "48094dddda5e": 1798199196.51679,
   "481a52ebdd7d": 1798557402.7643194,
   "484e8aa89362": 1798637752.0528145,
   "485d082388a7": 1798294569.0881357,
@@ -13884,7 +13882,6 @@
   "48e88390b803": 1798719410.052925,
   "490d22ca284b": 1798629412.7695389,
   "491e576ab3e4": 1798392931.2236688,
-  "4920800ea640": 1798199196.51679,
   "4979e74414c5": 1798444002.2745833,
   "497c8f0a87e2": 1798544790.7466404,
   "49e9c15d4df9": 1798624900.2467813,
@@ -13916,7 +13913,6 @@
   "4ce952139d44": 1798202822.9512894,
   "4cf6210271a6": 1798435908.6548424,
   "4d32db960e11": 1798274953.3687105,
-  "4d33365f3269": 1798199196.51679,
   "4d39d155ca7b": 1798789584.1320286,
   "4d43f6271da5": 1798691490.4162047,
   "4d528c9e061f": 1798624900.2467813,
@@ -13956,7 +13952,6 @@
   "5296b3832a95": 1798207309.7301204,
   "531bd30f1c38": 1798380123.263464,
   "5338fff78dd6": 1798557402.7643194,
-  "537c32da93fe": 1798199196.51679,
   "539516bedca9": 1798392931.2236688,
   "53eddb6e238b": 1798637752.0528145,
   "53f1b832b586": 1798776990.06071,
@@ -13983,7 +13978,6 @@
   "564e12ef68d0": 1798211766.6487837,
   "56c508bafa8e": 1798620633.2778206,
   "56d2108969ac": 1798712184.4180179,
-  "5786caa0e6ad": 1798199196.51679,
   "57875e6cd02a": 1798620633.2778206,
   "5857884ec996": 1798528594.8096192,
   "58825dd06cff": 1798456614.6965885,
@@ -14014,7 +14008,6 @@
   "5ba01a9d4396": 1798703237.6931596,
   "5bc3b352a849": 1798215358.888819,
   "5bc6ab0c28e0": 1798616797.181966,
-  "5c512b5b1d86": 1798199196.51679,
   "5c8e9f65518b": 1798274953.3687105,
   "5cb4a0f8181b": 1798785970.1310554,
   "5cf0d0eaa9b6": 1798641998.728582,
@@ -14056,7 +14049,6 @@
   "63bdeab616de": 1798298351.5864818,
   "63c1e40d3f13": 1798286488.5098538,
   "63c5241ce390": 1798797676.8980231,
-  "6412d18010f9": 1798199196.51679,
   "647195b46b25": 1798388194.3389184,
   "6473bbdb8260": 1798699612.6973116,
   "6486598ec3e7": 1798358889.2211351,
@@ -14092,13 +14084,11 @@
   "68b6b8875050": 1798544790.7466404,
   "6947740a94c4": 1798737426.7145562,
   "697f4dc72d07": 1798540323.7196639,
-  "699c49c83a25": 1798199196.51679,
   "69a9d53f8b44": 1798461095.186416,
   "69e64eb3af50": 1798552924.6303034,
   "6a150076c3cf": 1798535806.5080824,
   "6a6862fae728": 1798282870.0892742,
   "6adc67052b0a": 1798517278.3878546,
-  "6b121f6a3659": 1798199196.51679,
   "6b63023f1b68": 1798637752.0528145,
   "6b6892bef6fa": 1798468295.9727194,
   "6bb1129fc7f7": 1798524899.8808978,
@@ -14137,7 +14127,6 @@
   "739a8f0b10d9": 1798472791.2283695,
   "739e5bf14dff": 1798279323.1919892,
   "7419b8de978d": 1798544790.7466404,
-  "742af9574528": 1798199196.51679,
   "746673c241c9": 1798544790.7466404,
   "748a8f42db1d": 1798279323.1919892,
   "74eb5c6fcb55": 1798633915.9282794,
@@ -14219,7 +14208,6 @@
   "87233c708be6": 1798354903.8457496,
   "8726ccf2bf54": 1798444002.2745833,
   "87650a24eb2d": 1798557402.7643194,
-  "877390e2d92e": 1798199196.51679,
   "878ed4f48dad": 1798302676.6875782,
   "87a9adde3937": 1798641998.728582,
   "87ede16c76c4": 1798528594.8096192,
@@ -14243,7 +14231,6 @@
   "8b5355b6e66b": 1798691490.4162047,
   "8b73a18a55b6": 1798294569.0881357,
   "8bacffe797f9": 1798468295.9727194,
-  "8bc30cb528dd": 1798199196.51679,
   "8bc558f0cc94": 1798477310.919684,
   "8bf47bdc0df9": 1798608710.0981116,
   "8c3ee541f989": 1798633915.9282794,
@@ -14266,13 +14253,11 @@
   "9031b4e81248": 1798371116.5509562,
   "905707fd48e4": 1798781474.8404756,
   "90e81a01e937": 1798448489.6676283,
-  "90f0368ec0c3": 1798199196.51679,
   "915d82da8df3": 1798279323.1919892,
   "9171f5a4720f": 1798646507.3436527,
   "9206da766358": 1798633915.9282794,
   "9228e25e1e1e": 1798608710.0981116,
   "925957141ddf": 1798266666.0709856,
-  "928605162662": 1798199196.51679,
   "928f8fbf2a02": 1798715791.3472242,
   "92d0ad91e44d": 1798266666.0709856,
   "92e4512a8f12": 1798452975.928002,
@@ -14324,7 +14309,6 @@
   "9a047a3c7f84": 1798524899.8808978,
   "9a0b927b0789": 1798535806.5080824,
   "9a395403d536": 1798612516.4657052,
-  "9a88fc0ff612": 1798199196.51679,
   "9aaede025feb": 1798608710.0981116,
   "9ad11e7f2648": 1798435908.6548424,
   "9adb0715f0e4": 1798207309.7301204,
@@ -14396,7 +14380,6 @@
   "abe0db92de9a": 1798616797.181966,
   "ac26481ba23c": 1798641998.728582,
   "ac3c5e429bf2": 1798552924.6303034,
-  "acf1049e8d6a": 1798199196.51679,
   "ad337c8aa419": 1798544790.7466404,
   "ad47c4c5cffd": 1798444002.2745833,
   "ad7646e516ed": 1798286488.5098538,
@@ -14436,7 +14419,6 @@
   "b567dd700bb7": 1798202822.9512894,
   "b57d550bc4f8": 1798776990.06071,
   "b587a5d86f7c": 1798207309.7301204,
-  "b5bea3384e87": 1798199196.51679,
   "b635b3e35a27": 1798624900.2467813,
   "b6587a874246": 1798608710.0981116,
   "b666502b2355": 1798723893.7582526,
@@ -14453,7 +14435,6 @@
   "b8ac4fce09a3": 1798789584.1320286,
   "b8d668807b3f": 1798263062.507959,
   "b939530b320e": 1798266666.0709856,
-  "b960efa64731": 1798199196.51679,
   "b979d69cdda2": 1798366665.5692997,
   "b9af79f20c39": 1798468295.9727194,
   "b9c7e2f80d4a": 1798802344.2174256,
@@ -14479,12 +14460,10 @@
   "bdd33618abb5": 1798439514.108598,
   "be1160a907cd": 1798464697.6553266,
   "be5ae375c879": 1798456614.6965885,
-  "be95973abe82": 1798199196.51679,
   "bed0be4f5264": 1798266666.0709856,
   "bf2f36dad36d": 1798548399.6664398,
   "bf4963c42668": 1798612516.4657052,
   "bf78fdaf2a3e": 1798375601.1834164,
-  "bf8eecef92e3": 1798199196.51679,
   "c02a76ec3d10": 1798520993.2187843,
   "c02e9e271809": 1798439514.108598,
   "c03f826971aa": 1798431399.482518,
@@ -14506,7 +14485,6 @@
   "c2e47889cc11": 1798211766.6487837,
   "c3041aaf75ed": 1798472791.2283695,
   "c30747e1cec0": 1798366665.5692997,
-  "c33dd7dfc679": 1798199196.51679,
   "c3a0c3025146": 1798620633.2778206,
   "c4a8b50d6a83": 1798294569.0881357,
   "c4a9cb654653": 1798461095.186416,
@@ -14580,7 +14558,6 @@
   "d2bcfd00ea81": 1798532198.3001869,
   "d2f77c6e0a0f": 1798271244.239816,
   "d351a1c616bd": 1798699612.6973116,
-  "d354117f94b6": 1798199196.51679,
   "d36b8a530d6c": 1798695093.3546486,
   "d3f5f75b64e6": 1798279323.1919892,
   "d44bdc39276d": 1798650991.9486065,
@@ -14636,7 +14613,6 @@
   "dcda0be5fdac": 1798605088.8045785,
   "dce6b1c1e9ab": 1798274953.3687105,
   "dd25d192c03a": 1798271244.239816,
-  "dd98d7bd2911": 1798199196.51679,
   "ddb53c6655f3": 1798279323.1919892,
   "dde5b4889900": 1798566415.9492958,
   "de17686521b2": 1798362991.7190757,
@@ -14787,7 +14763,6 @@
   "fe1c31750daa": 1798477310.919684,
   "fe25de581b8f": 1798431399.482518,
   "fe332ba88403": 1798375601.1834164,
-  "fe35bd56c9e2": 1798199196.51679,
   "fe5bbf0263cd": 1798279323.1919892,
   "fe67e4ae0deb": 1798691490.4162047,
   "feadaa83bc79": 1798439514.108598,
@@ -14814,7 +14789,7 @@
   "deals": "2027-01-01",
   "evening": "2026-12-31",
   "holiday": "2027-01-01",
-  "humor": "2026-12-30",
+  "humor": "2027-01-01",
   "morning": "2027-01-01",
   "recipe": "2027-01-01",
   "weekend": "2026-12-31"
