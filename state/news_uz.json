@@ -978,9 +978,9 @@
    "community_tips": 1,
    "drafts": 8,
    "expired": 6,
-   "ig_posts": 2,
+   "ig_posts": 3,
    "members": 81,
-   "published": 3,
+   "published": 4,
    "usd_from": 3.947608,
    "views": 3
   }
@@ -1405,32 +1405,6 @@
    "text": "🇺🇿 <b>🎙 Telegram o'zbekcha va ruscha aralash gapni tushunadi</b>\nTelegram nutqni matnga aylantirishni o'rganyapti: lotin, kirill va ruscha so'zlar aralash variant bor. Xato taxminan 100 ta so'zdan 7 tasida. \"Probka\"da turib ham yozdirsa bo'ladi!\n\n🇷🇺 <b>🎙 Telegram понимает узбекский вперемешку с русским</b>\nTelegram учится превращать речь в текст: есть латиница, кириллица и микс с русскими словами. Ошибается примерно в 7 словах из 100. Длинные голосовые теперь можно читать!\n\n🔗 <a href=\"https://daryo.uz/ru/2026/12/29/telegram-teper-ponimaet-uzbekskiy-daje-vperemeshku-s-russkim/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🎙 Telegram понимает узбекский вперемешку с русским",
    "topic": "tech"
-  },
-  "2b12c2d8c574": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 565,
-   "channel_msg_id": 154,
-   "cover": [
-    "SINDAROV: 2,04 MLN DOLLAR",
-    "СИНДАРОВ: 2,04 МЛН $"
-   ],
-   "created": 1798282888.6502554,
-   "id": "2b12c2d8c574",
-   "ig_pick": {
-    "ok": false,
-    "ts": 1798284526,
-    "why": "обычная новость: оценка 6 < 8, возьму при доборе, если не хватит"
-   },
-   "image_prompt": "A close-up of a golden chess king piece standing triumphantly on a chessboard, with neatly stacked gold coins and a glossy trophy beside it. Soft warm studio light, blurred Tashkent skyline with blue-domed architecture in the background at sunset, winter feeling. Main subject in the upper two thirds of the frame, empty space at the bottom, no text, no logos, no real people.",
-   "link": "https://www.gazeta.uz/ru/2026/12/26/sindarov-prize-money/",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAjRrL56Jo7pATL-zET3MZpDK5zm1CAACoidrGytbgElFOiBhJBegmwEAAwIAA3kAAz0E",
-   "published": 1798284526.381612,
-   "ru_text": "Жавохир Синдаров возглавил рейтинг World Chess по призовым: 2,04 млн долларов за 16 турниров. Больше 2 млн не набрал никто другой. Вот это ходы!",
-   "score": 6,
-   "status": "published",
-   "text": "🇺🇿 <b>♟ Sindarov 2 mln dollardan oshdi: birinchi o'rin</b>\nWorld Chess reytingida Javohir Sindarov mukofotlar bo'yicha birinchi bo'ldi: 16 turnirda 2,04 mln dollar. Bu 2 mln dan oshgan yagona shaxmatchi. Cho'ntak yo'qolmasin-a?\n\n🇷🇺 <b>♟ Синдаров заработал больше 2 млн долларов</b>\nЖавохир Синдаров возглавил рейтинг World Chess по призовым: 2,04 млн долларов за 16 турниров. Больше 2 млн не набрал никто другой. Вот это ходы!\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/26/sindarov-prize-money/\">Gazeta.uz</a>\n📲 @uz_life_today",
-   "title": "♟ Синдаров заработал больше 2 млн долларов",
-   "topic": "sport"
   },
   "2d232fd565a8": {
    "admin_chat": "-1005642528094:106",
@@ -2483,33 +2457,6 @@
    "text": "🇺🇿 <b>💼 1 martdan chet elga ishga faqat xususiy agentliklar yuboradi</b>\n2027-yil 1-martdan chet elga uyushgan tartibda ishga yuborish xususiy bandlik agentliklariga o'tadi. Ular uchun reyting va rag'batlantiruvchi to'lovlar joriy etiladi.\n\n🇷🇺 <b>💼 С 1 марта 2027 за границу на работу — только через частные агентства</b>\nС 1 марта 2027 года организованным трудоустройством граждан за рубежом будут заниматься только лицензированные частные агентства. Для них введут рейтинг и выплаты за каждого устроенного.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/31/migration/\">Gazeta.uz</a>\n📲 @uz_life_today",
    "title": "💼 С 1 марта 2027 за границу на работу — только через частные агентства",
    "topic": "society"
-  },
-  "766bffae90dc": {
-   "admin_chat": "-1005642528094:106",
-   "admin_msg_id": 568,
-   "channel_msg_id": 155,
-   "cover": [
-    "ARIZANI ONLAYN KUZATING",
-    "ЗАЯВЛЕНИЕ — ПОД КОНТРОЛЕМ"
-   ],
-   "created": 1798282887.4803863,
-   "id": "766bffae90dc",
-   "ig_pick": {
-    "ok": false,
-    "ts": 1798287357,
-    "why": "обычная новость: последние 2 места держу под приоритетные темы"
-   },
-   "image_prompt": "A close-up of a person's hands holding a smartphone showing a generic case-tracking screen with a progress bar and a checkmark, no readable text. Behind them, a blurred modern Tashkent street in daylight with a police car in the background. Bright, clear winter daylight, composition with the phone in the upper two thirds of the frame.",
-   "link": "https://www.gazeta.uz/ru/2026/12/26/reduction-of-crime/",
-   "photo": "AgACAgIAAyEGAAMBUFIlXgACAjNrL56IG9mWvXiMCF_Mrn2uT3zsYAACoSdrGytbgEnCz87t8wfK3wEAAwIAA3kAAz0E",
-   "publish_at": 1798287226.381615,
-   "published": 1798287356.8280258,
-   "ru_text": "Каждому заявлению о преступлении дадут свой номер. Через личный кабинет можно будет увидеть, у какого сотрудника оно и какое по нему решение.",
-   "score": 8,
-   "status": "published",
-   "text": "🇺🇿 <b>📲 Ariza taqdirini telefondan kuzatasiz</b>\nHar bir jinoyat haqidagi arizaga alohida raqam beriladi. Shaxsiy kabinet orqali ariza kimda ekanini va qanday qaror chiqqanini ko‘rish mumkin bo‘ladi.\n\n🇷🇺 <b>📲 Заявление в полицию теперь можно отследить</b>\nКаждому заявлению о преступлении дадут свой номер. Через личный кабинет можно будет увидеть, у какого сотрудника оно и какое по нему решение.\n\n🔗 <a href=\"https://www.gazeta.uz/ru/2026/12/26/reduction-of-crime/\">Gazeta.uz</a>\n📲 @uz_life_today",
-   "title": "📲 Заявление в полицию теперь можно отследить",
-   "topic": "law"
   },
   "782f7f705956": {
    "admin_chat": "-1005642528094:104",
@@ -5286,18 +5233,41 @@
    "title": "🍲 Карп с картошкой в духовке"
   },
   "Рецепт-2027-01-02": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 793,
-   "admin_photo_msg": 792,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 804,
+   "admin_photo_msg": 803,
+   "channel_msg_id": 221,
    "cover": [
     "Шурпа с говядиной"
    ],
    "created": 1798866072.7640264,
    "id": "Рецепт-2027-01-02",
+   "ig": {
+    "id": "18156046471538320",
+    "kind": "reel v4",
+    "link": "https://www.instagram.com/reel/DhsOeqnBtCo/",
+    "made": {
+     "cuts": 5,
+     "music": "свой фоновый бит",
+     "said": "Суббота, все дома - самое время сварить наваристую шурпу с говядиной. Всё просто, и хватит на десятерых",
+     "seconds": 9.03,
+     "shots": "4 ИИ-кадра",
+     "style": "new",
+     "voice": "Edge, 8 с"
+    },
+    "ts": 1798887861.2340827,
+    "video_url": "https://uyzo.github.io/agent-factory/img/a2bbf66df29f6c5d.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798887671,
+    "why": "рубрика «Рецепт»"
+   },
    "image_prompt": "Close-up of a steaming bowl of homemade beef shurpa soup with large chunks of beef, potato wedges, carrot cubes and onion, on a wooden table in a cozy home kitchen, natural window light, no text, no letters",
    "link": "https://eda.rambler.ru/recepty/supy/shurpa-s-govjadinoj-25466",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAxhrOISZVqGaeYG4vrTr104YAT_kcQAChCFrG-dQyUkTTNcLg7mPogEAAwIAA3kAAz0E",
    "publish_at": 1798887182.0093558,
+   "published": 1798887670.8934548,
    "reel": {
     "hook": "Субботняя шурпа на 10 порций",
     "shots": [
@@ -5310,7 +5280,7 @@
    },
    "rubric": "Рецепт",
    "score": 8,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🍲 Mol go'shtli sho'rva</b>\nShanba, hamma uyda, shoshmasdan mazali sho'rva pishirishga vaqt bor.\n10 kishiga, 1 soat 30 daqiqa\n<b>Masalliqlar:</b> mol go'shti 500 g; suv 2½ l; kartoshka 750 g; piyoz 2 bosh; sabzi 2 dona; tomat pastasi 2 osh qoshiq; o'simlik moyi 2 osh qoshiq; tuz va qora qalampir ziravori ta'bga ko'ra.\n1. Go'shtdan qaynatma tayyorlang.\n2. Piyozni ingichka to'g'rab qovuring.\n3. Go'shtni bo'laklab qovuring, piyoz bilan aralashtiring, kubik qilib to'g'ralgan sabzi va tomat pastasini qo'shib yana 5 daqiqa qovuring.\n4. Hammasini qozonga solib, qaynatma quying va qaynating. Bo'laklangan kartoshka, tuz, qalampir qo'shib 15–20 daqiqa pishiring.\n\n🇷🇺 <b>🍲 Шурпа с говядиной</b>\nСегодня суббота, все дома, а значит есть время сварить шурпу не спеша.\nНа 10 порций, 1 ч 30 мин\n<b>Продукты:</b> говядина 500 г; вода 2½ л; картофель 750 г; репчатый лук 2 головки; морковь 2 штуки; томатная паста 2 столовые ложки; растительное масло 2 столовые ложки; соль по вкусу; молотый чёрный перец по вкусу.\n1. Сварите бульон на мясе.\n2. Лук нарежьте соломкой и обжарьте.\n3. Мясо нарежьте кусочками и обжарьте, соедините с луком, добавьте морковь кубиками и томатную пасту, жарьте ещё 5 минут.\n4. Переложите всё в кастрюлю, залейте бульоном и доведите до кипения. Добавьте картофель дольками, соль, перец и варите 15–20 минут.\n\n🔗 <a href=\"https://eda.rambler.ru/recepty/supy/shurpa-s-govjadinoj-25466\">Рецепт: Еда.ру</a>\n\n📲 @uz_life_today",
    "title": "🍲 Шурпа с говядиной"
   },
@@ -5522,16 +5492,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 21:35: 💸 Проезд без оплаты: штраф 220 тысяч вместо 44",
-   "ts": 1798637709
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 20",
-   "ts": 1798637743
-  },
   {
    "agent": "scorer",
    "text": "оценил 19, отобрал с учётом микса тем: 2",
@@ -7021,6 +6981,16 @@
    "agent": "scorer",
    "text": "оценил 4, отобрал с учётом микса тем: 0",
    "ts": 1798886789
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🍲 Шурпа с говядиной",
+   "ts": 1798887671
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v4): 🍲 Шурпа с говядиной",
+   "ts": 1798887861
   }
  ],
  "goals": {
@@ -7405,7 +7375,7 @@
    "still": 0
   },
   "media": 87,
-  "posts": 84,
+  "posts": 85,
   "style_test": {
    "log": {
     "10296db24c95": {
@@ -7595,7 +7565,7 @@
      "old": 4
     },
     "рубрики": {
-     "new": 1,
+     "new": 2,
      "old": 2
     }
    }
@@ -10901,6 +10871,15 @@
    "title": "❤️ 12 идей для свиданий в Ташкенте на весь год",
    "topic": "places",
    "ts": 1798884956.5903685
+  },
+  {
+   "id": "Рецепт-2027-01-02",
+   "msg_id": 221,
+   "rubric": "Рецепт",
+   "score": 8,
+   "title": "🍲 Шурпа с говядиной",
+   "topic": null,
+   "ts": 1798887670.8934586
   }
  ],
  "posts_stats": {
@@ -14047,7 +14026,6 @@
   "2a8760d65888": 1798540323.7196639,
   "2ae69f7a60e7": 1798431399.482518,
   "2b0572c0120d": 1798427420.4861403,
-  "2b12c2d8c574": 1798282870.0892742,
   "2b9d8f7117d7": 1798452975.928002,
   "2bb36aea7515": 1798629412.7695389,
   "2cdca147aa44": 1798524899.8808978,
@@ -14216,7 +14194,6 @@
   "4d39d155ca7b": 1798789584.1320286,
   "4d43f6271da5": 1798691490.4162047,
   "4d528c9e061f": 1798624900.2467813,
-  "4d5da46aa9ba": 1798282870.0892742,
   "4d6f5ad8aa7d": 1798624900.2467813,
   "4d7c4a0cc389": 1798637752.0528145,
   "4e02f37e12ee": 1798566415.9492958,
@@ -14366,7 +14343,6 @@
   "69a9d53f8b44": 1798461095.186416,
   "69e64eb3af50": 1798552924.6303034,
   "6a150076c3cf": 1798535806.5080824,
-  "6a6862fae728": 1798282870.0892742,
   "6adc67052b0a": 1798517278.3878546,
   "6b63023f1b68": 1798637752.0528145,
   "6b6892bef6fa": 1798468295.9727194,
@@ -14406,7 +14382,6 @@
   "753bc6686df4": 1798785970.1310554,
   "7640e8f17378": 1798302676.6875782,
   "766800864420": 1798535806.5080824,
-  "766bffae90dc": 1798282870.0892742,
   "766f4b95ab32": 1798517278.3878546,
   "76c0c3596734": 1798629412.7695389,
   "7736667153e2": 1798461095.186416,
@@ -14579,7 +14554,6 @@
   "9b8f92970310": 1798461095.186416,
   "9bacb1f5b64e": 1798776990.06071,
   "9c18e2ae9e2c": 1798561907.8537617,
-  "9cd65df6e932": 1798282870.0892742,
   "9d58fedc804a": 1798354903.8457496,
   "9d610daa872f": 1798544790.7466404,
   "9d79ac209604": 1798461095.186416,
@@ -14624,7 +14598,6 @@
   "a7cd3488610a": 1798737426.7145562,
   "a802d7b01b6f": 1798646507.3436527,
   "a80995e1c09c": 1798818395.379885,
-  "a824d4d1712e": 1798282870.0892742,
   "a850d29724ef": 1798691490.4162047,
   "a85b23289c02": 1798354903.8457496,
   "a8652be4f96e": 1798871473.9417179,
