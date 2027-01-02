@@ -729,7 +729,7 @@
    "people": 3,
    "places": 2,
    "society": 1,
-   "sport": 3,
+   "sport": 4,
    "tech": 1,
    "transport": 3,
    "travel": 2
@@ -975,11 +975,12 @@
    "views": 44
   },
   "2027-01-02": {
+   "community_tips": 1,
    "drafts": 8,
    "expired": 6,
    "ig_posts": 1,
    "members": 81,
-   "published": 1,
+   "published": 2,
    "usd_from": 3.947608
   }
  },
@@ -1831,7 +1832,7 @@
      "reach": 15,
      "saved": 0,
      "shares": 0,
-     "views": 30
+     "views": 31
     },
     "ts": 1798807785.4692676,
     "video_url": "https://uyzo.github.io/agent-factory/img/b81d56e70842aa87.mp4"
@@ -2711,7 +2712,7 @@
      "reach": 13,
      "saved": 0,
      "shares": 0,
-     "views": 25
+     "views": 26
     },
     "ts": 1798802329.8701367,
     "video_url": "https://uyzo.github.io/agent-factory/img/8a25385e484cb5ff.mp4"
@@ -2781,18 +2782,25 @@
    "topic": "transport"
   },
   "8da0ae9916e4": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 790,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 801,
+   "channel_msg_id": 219,
    "cover": [
     "YANGI TOSHKENTDA FORMULA-1",
     "ФОРМУЛА-1 В НОВОМ ТАШКЕНТЕ"
    ],
    "created": 1798863408.238243,
    "id": "8da0ae9916e4",
+   "ig_pick": {
+    "ok": false,
+    "ts": 1798882278,
+    "why": "обычная новость: оценка 7 < 8, возьму при доборе, если не хватит"
+   },
    "image_prompt": "A modern race track at dusk in the outskirts of Tashkent, Uzbekistan, with a sleek red racing car in sharp focus in the foreground, its glossy bodywork catching warm evening light from low sun. Behind it, a smooth new asphalt road curves past contemporary glass buildings of New Tashkent under a clear spring sky. Wide cinematic composition, main car placed in the upper two-thirds of the frame, leaving the lower area open and uncluttered. No text, no letters, no logos, no recognizable real people.",
    "link": "https://daryo.uz/ru/2027/01/02/dorogi-novogo-tashkenta-adaptiruyut-pod-gonki-formuli-1/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAxZrOHoxRh5OYLVRW45t9UPpLJL8swACeyFrG-dQyUmQpvIUKbShtwEAAwIAA3kAAz0E",
    "publish_at": 1798881782.0093558,
+   "published": 1798882277.702901,
    "reel": {
     "hook": "Дороги Ташкента готовят под «Формулу-1»",
     "shots": [
@@ -2805,7 +2813,7 @@
    },
    "ru_text": "До 2030 года в стране построят постоянную гоночную трассу мирового уровня, а Самарканд станет центром автоспортивного туризма. Готовы выжать газ до пола?",
    "score": 7,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🏎 Yangi Toshkent yo'llari Formula-1 uchun moslashtiriladi</b>\n2030-yilgacha mamlakatda xalqaro darajadagi doimiy poyga trassasi quriladi. Samarqand avtosport turizmi markaziga aylanadi. Gaz bosib ketamizmi?\n\n🇷🇺 <b>🏎 Дороги Нового Ташкента подгонят под «Формулу-1»</b>\nДо 2030 года в стране построят постоянную гоночную трассу мирового уровня, а Самарканд станет центром автоспортивного туризма. Готовы выжать газ до пола?\n\n🔗 <a href=\"https://daryo.uz/ru/2027/01/02/dorogi-novogo-tashkenta-adaptiruyut-pod-gonki-formuli-1/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🏎 Дороги Нового Ташкента подгонят под «Формулу-1»",
    "topic": "sport"
@@ -4772,6 +4780,14 @@
      "style": "old",
      "voice": "Edge, 15 с"
     },
+    "stats": {
+     "ig_reels_avg_watch_time": 1153,
+     "likes": 0,
+     "reach": 3,
+     "saved": 0,
+     "shares": 0,
+     "views": 6
+    },
     "ts": 1798879293.122242,
     "video_url": "https://uyzo.github.io/agent-factory/img/1277a9e9a21803f7.mp4"
    },
@@ -5474,21 +5490,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798633951
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🏦 Банки вернут деньги, если вас обокрали",
-   "ts": 1798633952
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 💸 Проезд без оплаты: штраф 220 тысяч вместо 44",
-   "ts": 1798633953
-  },
   {
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
@@ -6973,6 +6974,21 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ♟ Шахматисты Узбекистана — в топе мира",
    "ts": 1798879598
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🏎 Дороги Нового Ташкента подгонят под «Формулу-1»",
+   "ts": 1798882278
+  },
+  {
+   "agent": "growth",
+   "text": "предложил переслать в чаты: 🏎 Дороги Нового Ташкента подгонят под «Формулу-1»",
+   "ts": 1798882278
+  },
+  {
+   "agent": "publisher",
+   "text": "в Instagram не беру: обычная новость: оценка 7 < 8, возьму при доборе, если не хватит — 🏎 Дороги Нового Ташкента подгонят под «Формулу-1»",
+   "ts": 1798882278
   }
  ],
  "goals": {
@@ -7328,7 +7344,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798877763.6468964,
+  "checked": 1798882263.4581687,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7356,7 +7372,7 @@
    "log": {},
    "still": 0
   },
-  "media": 85,
+  "media": 86,
   "posts": 83,
   "style_test": {
    "log": {
@@ -7385,7 +7401,7 @@
       "reach": 15,
       "saved": 0,
       "shares": 0,
-      "views": 30
+      "views": 31
      },
      "title": "🦩 В Хорезме приземлились 120+ фламинго",
      "ts": 1798807785.4692676
@@ -7430,7 +7446,7 @@
       "reach": 13,
       "saved": 0,
       "shares": 0,
-      "views": 25
+      "views": 26
      },
      "title": "📲 С 1 января пенсионные документы на бумаге не примут",
      "ts": 1798802329.8701367
@@ -7479,6 +7495,21 @@
      },
      "title": "🎉 Сегодня Новый год. А на Бали его встречают шепотом",
      "ts": 1798799564.9275572
+    },
+    "holiday-2027-01-02": {
+     "arm": "old",
+     "group": "рубрики",
+     "seconds": 16.15,
+     "stats": {
+      "ig_reels_avg_watch_time": 1153,
+      "likes": 0,
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "views": 6
+     },
+     "title": "🤫 Сегодня День интроверта — 2 января",
+     "ts": 1798879293.122242
     },
     "Рецепт-2026-12-31": {
      "arm": "old",
@@ -9204,10 +9235,14 @@
   [
    1798877762,
    81
+  ],
+  [
+   1798882262,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798877761.9390101
+  "last": 1798882262.1298409
  },
  "posts": [
   {
@@ -10797,6 +10832,15 @@
    "title": "🤫 Сегодня День интроверта — 2 января",
    "topic": null,
    "ts": 1798879082.0093558
+  },
+  {
+   "id": "8da0ae9916e4",
+   "msg_id": 219,
+   "rubric": null,
+   "score": 7,
+   "title": "🏎 Дороги Нового Ташкента подгонят под «Формулу-1»",
+   "topic": "sport",
+   "ts": 1798882277.7029037
   }
  ],
  "posts_stats": {
@@ -11543,6 +11587,11 @@
    "date": "2027-01-01T14:16:06",
    "text": "🇺🇿 🧵 Toshkent suzani maktabi YUNESKO platformasida Madina Qosimboyevaning suzani maktabi Y",
    "views": 4
+  },
+  "218": {
+   "date": "2027-01-02T08:38:01",
+   "text": "🇺🇿 🤫 Bugun Introvertlar kuni Norasmiy bayram, 2011-yilda Felisitas Xeyne tashabbusi bilan ",
+   "views": 1
   },
   "22": {
    "date": "2026-12-14T03:47:38",
@@ -16534,6 +16583,10 @@
   [
    1798877763,
    2706
+  ],
+  [
+   1798882263,
+   2707
   ]
  ],
  "views_last": {
@@ -16662,6 +16715,7 @@
   "215": 5,
   "216": 5,
   "217": 4,
+  "218": 1,
   "22": 8,
   "23": 9,
   "24": 9,
