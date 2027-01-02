@@ -2721,12 +2721,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 8428,
+     "ig_reels_avg_watch_time": 8082,
      "likes": 0,
-     "reach": 10,
+     "reach": 11,
      "saved": 0,
      "shares": 0,
-     "views": 20
+     "views": 23
     },
     "ts": 1798802329.8701367,
     "video_url": "https://uyzo.github.io/agent-factory/img/8a25385e484cb5ff.mp4"
@@ -7282,7 +7282,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798847184.6047297,
+  "checked": 1798851668.074295,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7379,12 +7379,12 @@
      "group": "новости",
      "seconds": 11.98,
      "stats": {
-      "ig_reels_avg_watch_time": 8428,
+      "ig_reels_avg_watch_time": 8082,
       "likes": 0,
-      "reach": 10,
+      "reach": 11,
       "saved": 0,
       "shares": 0,
-      "views": 20
+      "views": 23
      },
      "title": "📲 С 1 января пенсионные документы на бумаге не примут",
      "ts": 1798802329.8701367
@@ -9130,10 +9130,14 @@
   [
    1798848061,
    81
+  ],
+  [
+   1798851667,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798848060.5831015
+  "last": 1798851666.492771
  },
  "posts": [
   {
@@ -16542,6 +16546,10 @@
   ],
   [
    1798848062,
+   2706
+  ],
+  [
+   1798851668,
    2706
   ]
  ],
