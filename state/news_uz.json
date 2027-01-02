@@ -741,8 +741,8 @@
    "usd": 3.819509
   },
   "2027-01": {
-   "calls": 54,
-   "usd": 0.138429
+   "calls": 56,
+   "usd": 0.140671
   }
  },
  "daily": {
@@ -4795,6 +4795,36 @@
    "title": "🎉 Сегодня Новый год. А на Бали его встречают шепотом",
    "topic": null
   },
+  "holiday-2027-01-02": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 789,
+   "cover": [
+    "BUGUN INTROVERTLAR KUNI",
+    "СЕГОДНЯ ДЕНЬ ИНТРОВЕРТА"
+   ],
+   "created": 1798858881.4262044,
+   "id": "holiday-2027-01-02",
+   "image_prompt": "A calm young adult in casual modern clothes sits by a window with a cup of tea, reading quietly in a bright Tashkent apartment on a winter morning. Soft natural light falls across the upper two thirds of the frame, with a blurred city street outside and empty space reserved at the bottom.",
+   "link": "https://www.calend.ru/holidays/0/0/3766/",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAxVrOGiC7IrqItE9j87DeZEaIYGYgwACfihrG-dQwUlNKwjPwX9lqAEAAwIAA3kAAz0E",
+   "reel": {
+    "hook": "Сегодня День интроверта: можно молчать",
+    "shots": [
+     "A quiet apartment window in Tashkent on a winter morning with soft daylight.",
+     "A person in casual clothes holding a warm cup of tea while sitting alone on a sofa.",
+     "A open book lying on a wooden table beside a small lamp in a cozy room.",
+     "A young man in a modern coat walking slowly along an empty city street at dawn."
+    ],
+    "voice": "Неофициальный праздник придумали в 2011 году. Интроверт не грубый, он просто заряжается в тишине."
+   },
+   "ru_text": "Неофициальный праздник придумала психолог Фелиситас Хейне в 2011 году. Интроверт не бука, он просто заряжается в тишине. Ваш план: диван или гости?",
+   "rubric": "Праздник дня",
+   "score": 8,
+   "status": "pending",
+   "text": "🇺🇿 <b>🤫 Bugun Introvertlar kuni</b>\nNorasmiy bayram, 2011-yilda Felisitas Xeyne tashabbusi bilan boshlangan. Introvert buka emas, sukunatda quvvat oladi. Reja: divan yoki mehmon?\n\n🇷🇺 <b>🤫 Сегодня День интроверта — 2 января</b>\nНеофициальный праздник придумала психолог Фелиситас Хейне в 2011 году. Интроверт не бука, он просто заряжается в тишине. Ваш план: диван или гости?\n\n🔗 <a href=\"https://www.calend.ru/holidays/0/0/3766/\">Calend.ru</a>\n📲 @uz_life_today",
+   "title": "🤫 Сегодня День интроверта — 2 января",
+   "topic": null
+  },
   "Вечер-2026-12-26": {
    "admin_chat": "-1005642528094:104",
    "admin_msg_id": 576,
@@ -5439,16 +5469,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 💵 Доллар за неделю подорожал на 244 сума",
-   "ts": 1798612543
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🍲 Медовик со сметанным кремом",
-   "ts": 1798614969
-  },
   {
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v4): 🍲 Медовик со сметанным кремом",
@@ -6938,6 +6958,16 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ☀️ Доброе утро, Узбекистан!",
    "ts": 1798855305
+  },
+  {
+   "agent": "writer",
+   "text": "рубрика «Праздник дня» готова",
+   "ts": 1798858881
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🤫 Сегодня День интроверта — 2 января",
+   "ts": 1798858882
   }
  ],
  "goals": {
@@ -14918,7 +14948,7 @@
  "specials": {
   "deals": "2027-01-01",
   "evening": "2027-01-01",
-  "holiday": "2027-01-01",
+  "holiday": "2027-01-02",
   "humor": "2027-01-01",
   "morning": "2027-01-02",
   "recipe": "2027-01-01",
