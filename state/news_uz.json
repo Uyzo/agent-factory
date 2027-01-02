@@ -2722,12 +2722,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 8082,
+     "ig_reels_avg_watch_time": 7785,
      "likes": 0,
-     "reach": 11,
+     "reach": 12,
      "saved": 0,
      "shares": 0,
-     "views": 23
+     "views": 24
     },
     "ts": 1798802329.8701367,
     "video_url": "https://uyzo.github.io/agent-factory/img/8a25385e484cb5ff.mp4"
@@ -3021,12 +3021,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4781,
+     "ig_reels_avg_watch_time": 4929,
      "likes": 1,
-     "reach": 45,
+     "reach": 46,
      "saved": 0,
      "shares": 0,
-     "views": 58
+     "views": 59
     },
     "ts": 1798428958.5468478,
     "video_url": "https://uyzo.github.io/agent-factory/img/c91bd8139a20df64.mp4"
@@ -7342,7 +7342,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798864262.1798213,
+  "checked": 1798868766.277469,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7439,12 +7439,12 @@
      "group": "новости",
      "seconds": 11.98,
      "stats": {
-      "ig_reels_avg_watch_time": 8082,
+      "ig_reels_avg_watch_time": 7785,
       "likes": 0,
-      "reach": 11,
+      "reach": 12,
       "saved": 0,
       "shares": 0,
-      "views": 23
+      "views": 24
      },
      "title": "📲 С 1 января пенсионные документы на бумаге не примут",
      "ts": 1798802329.8701367
@@ -9206,10 +9206,14 @@
   [
    1798864261,
    81
+  ],
+  [
+   1798868765,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798864261.0146441
+  "last": 1798868764.1374118
  },
  "posts": [
   {
@@ -16392,6 +16396,10 @@
   ],
   [
    1798864262,
+   2706
+  ],
+  [
+   1798868766,
    2706
   ]
  ],
