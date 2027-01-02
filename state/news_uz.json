@@ -1872,12 +1872,12 @@
      "voice": "Edge, 9 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2673,
+     "ig_reels_avg_watch_time": 2519,
      "likes": 0,
      "reach": 14,
      "saved": 0,
      "shares": 0,
-     "views": 27
+     "views": 28
     },
     "ts": 1798807785.4692676,
     "video_url": "https://uyzo.github.io/agent-factory/img/b81d56e70842aa87.mp4"
@@ -5527,11 +5527,6 @@
  ],
  "events": [
   {
-   "agent": "publisher",
-   "text": "опубликовал: ⚡️ Запах газа? Срочно звоните 104",
-   "ts": 1798617657
-  },
-  {
    "agent": "growth",
    "text": "предложил переслать в чаты: ⚡️ Запах газа? Срочно звоните 104",
    "ts": 1798617658
@@ -7025,6 +7020,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ❤️ 12 идей для свиданий в Ташкенте на весь год",
    "ts": 1798863410
+  },
+  {
+   "agent": "publisher",
+   "text": "проверка пробных Reels: Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Ree",
+   "ts": 1798864263
   }
  ],
  "goals": {
@@ -7380,7 +7380,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798860659.6622274,
+  "checked": 1798864262.1798213,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7432,12 +7432,12 @@
      "group": "новости",
      "seconds": 10.56,
      "stats": {
-      "ig_reels_avg_watch_time": 2673,
+      "ig_reels_avg_watch_time": 2519,
       "likes": 0,
       "reach": 14,
       "saved": 0,
       "shares": 0,
-      "views": 27
+      "views": 28
      },
      "title": "🦩 В Хорезме приземлились 120+ фламинго",
      "ts": 1798807785.4692676
@@ -7581,11 +7581,11 @@
   },
   "trial_queue": [],
   "trial_status": {
-   "checked": 1798774260.9134984,
+   "checked": 1798864262.7454786,
    "error": "Instagram: Application does not have permission for this action (код 10, error_subcode 2207081, error_user_title Недостаточно подписчиков для пробного видео Reels, error_user_msg Аккаунт Instagram не соответствует требованию к числу подписчиков для создания пробных видео Reels.)",
    "followers": 92,
    "ok": false,
-   "retry_at": 1798860660.9135
+   "retry_at": 1798950662.7454808
   },
   "username": "uz_life_today"
  },
@@ -9240,10 +9240,14 @@
   [
    1798860659,
    81
+  ],
+  [
+   1798864261,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798860658.1146235
+  "last": 1798864261.0146441
  },
  "posts": [
   {
@@ -16462,6 +16466,10 @@
   ],
   [
    1798860659,
+   2706
+  ],
+  [
+   1798864262,
    2706
   ]
  ],
