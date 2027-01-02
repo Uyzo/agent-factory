@@ -976,7 +976,7 @@
   },
   "2027-01-02": {
    "drafts": 7,
-   "expired": 4,
+   "expired": 6,
    "members": 81,
    "usd_from": 3.947608
   }
@@ -1824,12 +1824,12 @@
      "voice": "Edge, 9 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2519,
+     "ig_reels_avg_watch_time": 3008,
      "likes": 0,
-     "reach": 14,
+     "reach": 15,
      "saved": 0,
      "shares": 0,
-     "views": 28
+     "views": 30
     },
     "ts": 1798807785.4692676,
     "video_url": "https://uyzo.github.io/agent-factory/img/b81d56e70842aa87.mp4"
@@ -3373,12 +3373,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2496,
+     "ig_reels_avg_watch_time": 2577,
      "likes": 0,
-     "reach": 10,
+     "reach": 11,
      "saved": 0,
      "shares": 0,
-     "views": 15
+     "views": 16
     },
     "ts": 1798813169.221322,
     "video_url": "https://uyzo.github.io/agent-factory/img/a7c7038e7891ff19.mp4"
@@ -3790,7 +3790,7 @@
    "ru_text": "С 1 января 2027 года налог на дом и квартиру составит 0,38% от кадастровой стоимости вместо 0,36%. Земельный налог для населения в среднем вырастет на 6%.",
    "rubric": "Что изменится",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>🏠 1-yanvardan mol-mulk va yer solig'i oshadi</b>\n2027-yil 1-yanvardan uy, kvartira va yer solig'i stavkalari ko'tariladi. Uy-joy solig'i kadastr qiymatining 0,36 foizi o'rniga 0,38 foiz bo'ladi. Aholi yer solig'i o'rtacha 6 foizga oshadi.\n\n🇷🇺 <b>🏠 С 1 января вырастут налоги на жильё и землю</b>\nС 1 января 2027 года налог на дом и квартиру составит 0,38% от кадастровой стоимости вместо 0,36%. Земельный налог для населения в среднем вырастет на 6%.\n\n🔗 <a href=\"https://kun.uz/ru/news/2026/12/31/s-1-yanvarya-povyshayutsya-stavki-naloga-na-imushchestvo-i-zemlyu-67194\">Kun.uz</a>\n📲 @uz_life_today",
    "title": "🏠 С 1 января вырастут налоги на жильё и землю",
    "topic": null
@@ -5456,7 +5456,7 @@
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAxRrOFqJGr0r3QS0ewP5NK4ZXhltlAACeihrG-dQwUm8eQoS80DRrAEAAwIAA3kAAz0E",
    "rubric": "Утро",
    "score": 9,
-   "status": "pending",
+   "status": "expired",
    "text": "🇺🇿 <b>☀️ Xayrli tong, O'zbekiston!</b>\n🌤 Toshkentda hozir +2.7°, kunduzi +7.8° gacha, tunda +1.3° gacha. Bulutli ☁️, yog'in ehtimoli past (4%). Iliq kiyining, kurtka olib chiqing.\n💵 MB kursi: USD 12 303,85 so'm ▲2,19 · EUR 13 049,46 so'm ▼87,48 · RUB 147,66 so'm ▼2,17\nKuningiz xayrli o'tsin, toshkentliklar! 💛\n\n🇷🇺 <b>☀️ Доброе утро, Узбекистан!</b>\n🌤 Ташкент сейчас +2.7°, днём до +7.8°, ночью до +1.3°. Пасмурно ☁️, осадки маловероятны (4%). Одевайтесь тепло, возьмите куртку.\n💵 Курс ЦБ: USD 12 303,85 сум ▲2,19 · EUR 13 049,46 сум ▼87,48 · RUB 147,66 сум ▼2,17\nТёплого дня, ташкентцы! 💛\n\n📲 @uz_life_today",
    "title": "☀️ Доброе утро, Узбекистан!"
   }
@@ -5489,11 +5489,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🏠 40 молодых людей встретят Новый год в новых домах",
-   "ts": 1798626663
-  },
   {
    "agent": "publisher",
    "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🏠 40 молодых людей встретят Новый год в новых домах",
@@ -6988,6 +6983,11 @@
    "agent": "publisher",
    "text": "прислал на одобрение: ⚡️ Узбекистанцам в Израиле: будьте начеку",
    "ts": 1798875921
+  },
+  {
+   "agent": "publisher",
+   "text": "закрыл устаревших черновиков (старше 6 ч): 2",
+   "ts": 1798877786
   }
  ],
  "goals": {
@@ -7343,7 +7343,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798873264.5577602,
+  "checked": 1798877763.6468964,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7395,12 +7395,12 @@
      "group": "новости",
      "seconds": 10.56,
      "stats": {
-      "ig_reels_avg_watch_time": 2519,
+      "ig_reels_avg_watch_time": 3008,
       "likes": 0,
-      "reach": 14,
+      "reach": 15,
       "saved": 0,
       "shares": 0,
-      "views": 28
+      "views": 30
      },
      "title": "🦩 В Хорезме приземлились 120+ фламинго",
      "ts": 1798807785.4692676
@@ -7470,12 +7470,12 @@
      "group": "новости",
      "seconds": 18.05,
      "stats": {
-      "ig_reels_avg_watch_time": 2496,
+      "ig_reels_avg_watch_time": 2577,
       "likes": 0,
-      "reach": 10,
+      "reach": 11,
       "saved": 0,
       "shares": 0,
-      "views": 15
+      "views": 16
      },
      "title": "🧵 Ташкентская школа сюзане попала в ЮНЕСКО",
      "ts": 1798813169.221322
@@ -9215,10 +9215,14 @@
   [
    1798873263,
    81
+  ],
+  [
+   1798877762,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798873262.9535747
+  "last": 1798877761.9390101
  },
  "posts": [
   {
@@ -16481,6 +16485,10 @@
   ],
   [
    1798873264,
+   2706
+  ],
+  [
+   1798877763,
    2706
   ]
  ],
