@@ -977,7 +977,9 @@
   "2027-01-02": {
    "drafts": 7,
    "expired": 6,
+   "ig_posts": 1,
    "members": 81,
+   "published": 1,
    "usd_from": 3.947608
   }
  },
@@ -2606,6 +2608,7 @@
    "image_prompt": "A calm adult man in everyday casual clothes stands in a well-lit residential stairwell in Israel, holding a passport and a phone, with a heavy shelter door with a small window visible behind him. Main subject in the upper two-thirds of the frame, shot at medium close-up with soft early-morning daylight from a window, neutral modern palette, no text, no logos, no visible signs.",
    "link": "https://kun.uz/news/2027/01/02/ozbekistonning-isroildagi-elchixonasi-ham-vatandoshlarni-ehtiyotkorlikka-chaqirdi-67370",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAx1rOKsQUXse2nkxktsy4kJcCBT5BgACuCFrG-dQyUnGWQABWOtBLFIBAAMCAAN5AAM9BA",
+   "publish_at": 1798897982.0093558,
    "reel": {
     "hook": "Узбекистанцам в Израиле: знать укрытие",
     "shots": [
@@ -2618,7 +2621,7 @@
    },
    "ru_text": "Посольство предупредило узбекистанцев в Израиле, что ситуация может обостриться. Заранее узнайте, где ближайшее укрытие, и всегда носите документы с собой.",
    "score": 6,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>⚡️ Isroildagi o‘zbekistonliklarga ogohlantirish</b>\nElchixona Isroildagi vatandoshlarga vaziyat keskinlashishi mumkinligini aytdi. Yaqin boshpanani oldindan bilib qo‘ying va hujjatingizni doim yoningizda olib yuring.\n\n🇷🇺 <b>⚡️ Узбекистанцам в Израиле: будьте начеку</b>\nПосольство предупредило узбекистанцев в Израиле, что ситуация может обостриться. Заранее узнайте, где ближайшее укрытие, и всегда носите документы с собой.\n\n🔗 <a href=\"https://kun.uz/news/2027/01/02/ozbekistonning-isroildagi-elchixonasi-ham-vatandoshlarni-ehtiyotkorlikka-chaqirdi-67370\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "⚡️ Узбекистанцам в Израиле: будьте начеку",
    "topic": "travel"
@@ -2789,6 +2792,7 @@
    "image_prompt": "A modern race track at dusk in the outskirts of Tashkent, Uzbekistan, with a sleek red racing car in sharp focus in the foreground, its glossy bodywork catching warm evening light from low sun. Behind it, a smooth new asphalt road curves past contemporary glass buildings of New Tashkent under a clear spring sky. Wide cinematic composition, main car placed in the upper two-thirds of the frame, leaving the lower area open and uncluttered. No text, no letters, no logos, no recognizable real people.",
    "link": "https://daryo.uz/ru/2027/01/02/dorogi-novogo-tashkenta-adaptiruyut-pod-gonki-formuli-1/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAxZrOHoxRh5OYLVRW45t9UPpLJL8swACeyFrG-dQyUmQpvIUKbShtwEAAwIAA3kAAz0E",
+   "publish_at": 1798881782.0093558,
    "reel": {
     "hook": "Дороги Ташкента готовят под «Формулу-1»",
     "shots": [
@@ -2801,7 +2805,7 @@
    },
    "ru_text": "До 2030 года в стране построят постоянную гоночную трассу мирового уровня, а Самарканд станет центром автоспортивного туризма. Готовы выжать газ до пола?",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🏎 Yangi Toshkent yo'llari Formula-1 uchun moslashtiriladi</b>\n2030-yilgacha mamlakatda xalqaro darajadagi doimiy poyga trassasi quriladi. Samarqand avtosport turizmi markaziga aylanadi. Gaz bosib ketamizmi?\n\n🇷🇺 <b>🏎 Дороги Нового Ташкента подгонят под «Формулу-1»</b>\nДо 2030 года в стране построят постоянную гоночную трассу мирового уровня, а Самарканд станет центром автоспортивного туризма. Готовы выжать газ до пола?\n\n🔗 <a href=\"https://daryo.uz/ru/2027/01/02/dorogi-novogo-tashkenta-adaptiruyut-pod-gonki-formuli-1/\">Daryo</a>\n📲 @uz_life_today",
    "title": "🏎 Дороги Нового Ташкента подгонят под «Формулу-1»",
    "topic": "sport"
@@ -2877,6 +2881,7 @@
    "image_prompt": "A woman in modern casual clothes fills a clean glass of water from a kitchen tap in a bright apartment, sunlight through a window, a view of a quiet low-rise neighborhood with dusty flat roofs and pale sky in the background, Karakalpakstan spring setting, realistic editorial photo style, soft natural lighting, the main subject (hand, glass, tap) placed in the upper two-thirds of the frame, no text, no letters, no logos, no identifiable real people.",
    "link": "https://nuz.uz/2027/01/02/bolee-80-tysyach-zhitelej-karakalpakstana-poluchili-dostup-k-pitevoj-vode/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAxprOIu1VS6436Z3HmhsA0Zg0qAVAgACjCFrG-dQyUmASek4T2npRgEAAwIAA3kAAz0E",
+   "publish_at": 1798889882.0093558,
    "reel": {
     "hook": "80 тысяч жителей получили воду из-под крана",
     "shots": [
@@ -2889,7 +2894,7 @@
    },
    "ru_text": "В Берунийском и Караузакском районах проложили 441 км водопроводов. Более 80 тысяч человек теперь получают чистую воду из-под крана. Удобно, правда?",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🚰 Qoraqalpog'istonda 80 mingdan ortiq odam suvli bo'ldi</b>\nBeruniy va Qorao'zak tumanlarida 441 km yangi suv quvuri tortildi. 80 mingdan ortiq kishi endi jo'mrakni ochsa, toza suv oqadi. Qulay-ku?\n\n🇷🇺 <b>🚰 80 тысяч жителей Каракалпакстана получили воду</b>\nВ Берунийском и Караузакском районах проложили 441 км водопроводов. Более 80 тысяч человек теперь получают чистую воду из-под крана. Удобно, правда?\n\n🔗 <a href=\"https://nuz.uz/2027/01/02/bolee-80-tysyach-zhitelej-karakalpakstana-poluchili-dostup-k-pitevoj-vode/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🚰 80 тысяч жителей Каракалпакстана получили воду",
    "topic": "places"
@@ -3244,6 +3249,7 @@
    "image_prompt": "A cozy Tashkent burger joint at dusk, a young couple sharing a classic cheeseburger on a wooden table in the foreground, warm golden light from hanging lamps, modern casual clothes, urban Uzbekistan street visible through a large window, shallow depth of field, main subject in the upper two-thirds of the frame, no text or logos.",
    "link": "https://www.afisha.uz/ru/gorod/2027/01/02/date-ideas",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAxdrOHoy36Is2RK_F8TSsnJFBKDZfQACfCFrG-dQyUmYlYfgd1C0kAEAAwIAA3kAAz0E",
+   "publish_at": 1798884482.0093558,
    "reel": {
     "hook": "Свидание на каждый месяц 2027 года",
     "shots": [
@@ -3256,7 +3262,7 @@
    },
    "ru_text": "Afisha.uz придумала свидание на каждый месяц: бургеры, Янгиабад, боулинг, джаз и отдых в горах. С какого начнёте: с бургеров или с боулинга?",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>❤️ Toshkentda 12 oyga 12 ta uchrashuv g'oyasi</b>\nAfisha.uz yilning har oyi uchun uchrashuv g'oyasi tanladi: burger tanlovi, Yangiobod bozori, boulling, jazz va tog'da dam olish. Qaysi birini birinchi sinaysiz?\n\n🇷🇺 <b>❤️ 12 идей для свиданий в Ташкенте на весь год</b>\nAfisha.uz придумала свидание на каждый месяц: бургеры, Янгиабад, боулинг, джаз и отдых в горах. С какого начнёте: с бургеров или с боулинга?\n\n🔗 <a href=\"https://www.afisha.uz/ru/gorod/2027/01/02/date-ideas\">Afisha.uz</a>\n📲 @uz_life_today",
    "title": "❤️ 12 идей для свиданий в Ташкенте на весь год",
    "topic": "places"
@@ -3333,6 +3339,7 @@
    "image_prompt": "A Centrum Air passenger jet parked on a quiet airport apron at dusk, seen from the terminal window, with a large illuminated flight information board in the upper part of the frame showing no readable text. Modern Doha airport setting with soft evening light, a calm traveler in everyday clothes standing near the glass with a small rolling suitcase, cool blue and warm amber tones, winter season, cinematic wide composition with the main subject in the upper two thirds of the frame and empty space below.",
    "link": "https://kun.uz/news/2027/01/02/madinadan-toshkentga-uchayotgan-samolyot-dohaga-yonaltirildi-67365",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAxtrOJnFIB7nYsMTX_K_9tZq1xSQdQACmSFrG-dQyUn1vqMMHRSZawEAAwIAA3kAAz0E",
+   "publish_at": 1798892582.0093558,
    "reel": {
     "hook": "Самолёт Медина — Ташкент сел в Дохе",
     "shots": [
@@ -3345,7 +3352,7 @@
    },
    "ru_text": "Из-за закрытого неба над Ираном, Ираком, Сирией и Ливаном борт Centrum Air сел в запасном аэропорту Дохи. Время рейсов в Дубай тоже поменяли, так что проверьте расписание.",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>✈️ Madinadan Toshkentga uchgan reys Dohaga qo'ndi</b>\nEron, Iroq, Suriya va Livan osmoni yopilgani uchun Centrum Air samolyoti Dohadagi zaxira aeroportga qo'ndi. Dubayga reyslar vaqti ham o'zgardi: jadvalni tekshirib oling.\n\n🇷🇺 <b>✈️ Самолёт Медина — Ташкент сел в Дохе</b>\nИз-за закрытого неба над Ираном, Ираком, Сирией и Ливаном борт Centrum Air сел в запасном аэропорту Дохи. Время рейсов в Дубай тоже поменяли, так что проверьте расписание.\n\n🔗 <a href=\"https://kun.uz/news/2027/01/02/madinadan-toshkentga-uchayotgan-samolyot-dohaga-yonaltirildi-67365\">Kun.uz (uz)</a>\n📲 @uz_life_today",
    "title": "✈️ Самолёт Медина — Ташкент сел в Дохе",
    "topic": "transport"
@@ -3905,6 +3912,7 @@
    "image_prompt": "A cozy family living room in Tashkent on a winter evening, a child in modern casual clothes sitting close to a TV screen glowing with a bright animated 3D fantasy scene, a bowl of popcorn on the rug, warm lamp light mixing with soft blue window light, shallow depth of field, main subject (the glowing TV and the child's delighted face) placed in the upper two thirds of the frame, no text, no letters, no logos, no real people.",
    "link": "https://podrobno.uz/cat/calche/pervyy-uzbekskiy-3d-multfilm-pokazhut-po-televideniyu-v-dni-zimnikh-kanikul-video/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAxxrOKsQ8f0IBXJjVIeqnqfXNFw0GwACtyFrG-dQyUk0Tv__PJ8iZgEAAwIAA3kAAz0E",
+   "publish_at": 1798895282.0093558,
    "reel": {
     "hook": "Первый узбекский 3D-мультфильм идёт по ТВ",
     "shots": [
@@ -3917,7 +3925,7 @@
    },
    "ru_text": "«Сехрландия: Героическая миссия» выйдет на телеканалах в дни каникул. Показы начнутся 2 января и продлятся до 16 января. Попкорн уже готов?",
    "score": 7,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🎬 Birinchi o'zbek 3D-multfilmi TVda</b>\n\"Sehrlandiya: Qahramonlik missiyasi\" qishki ta'til kunlarida telekanallarda ko'rsatiladi. Birinchi ko'rsatuv 2 yanvarda, efir 16 yanvargacha davom etadi. Popkorn tayyormi?\n\n🇷🇺 <b>🎬 Первый узбекский 3D-мультфильм покажут по ТВ</b>\n«Сехрландия: Героическая миссия» выйдет на телеканалах в дни каникул. Показы начнутся 2 января и продлятся до 16 января. Попкорн уже готов?\n\n🔗 <a href=\"https://podrobno.uz/cat/calche/pervyy-uzbekskiy-3d-multfilm-pokazhut-po-televideniyu-v-dni-zimnikh-kanikul-video/\">Podrobno.uz</a>\n📲 @uz_life_today",
    "title": "🎬 Первый узбекский 3D-мультфильм покажут по ТВ",
    "topic": "culture"
@@ -4789,17 +4797,39 @@
    "topic": null
   },
   "holiday-2027-01-02": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 789,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 798,
+   "channel_msg_id": 218,
    "cover": [
     "BUGUN INTROVERTLAR KUNI",
     "СЕГОДНЯ ДЕНЬ ИНТРОВЕРТА"
    ],
    "created": 1798858881.4262044,
    "id": "holiday-2027-01-02",
+   "ig": {
+    "id": "18585194323075067",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/Dhr-IKZKPr7/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "Сегодня День интроверта - второго января. Неофициальный праздник придумала психолог Фелиситас Хейне в две тысячи одиннадцатом году. Интроверт не бука, он просто заряжается в тишине. Ваш план:",
+     "seconds": 16.15,
+     "shots": "ИИ-кадры",
+     "style": "old",
+     "voice": "Edge, 15 с"
+    },
+    "ts": 1798879293.122242,
+    "video_url": "https://uyzo.github.io/agent-factory/img/1277a9e9a21803f7.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798879082,
+    "why": "рубрика «Праздник дня»"
+   },
    "image_prompt": "A calm young adult in casual modern clothes sits by a window with a cup of tea, reading quietly in a bright Tashkent apartment on a winter morning. Soft natural light falls across the upper two thirds of the frame, with a blurred city street outside and empty space reserved at the bottom.",
    "link": "https://www.calend.ru/holidays/0/0/3766/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAxVrOGiC7IrqItE9j87DeZEaIYGYgwACfihrG-dQwUlNKwjPwX9lqAEAAwIAA3kAAz0E",
+   "published": 1798879082.0093527,
    "reel": {
     "hook": "Сегодня День интроверта: можно молчать",
     "shots": [
@@ -4813,7 +4843,7 @@
    "ru_text": "Неофициальный праздник придумала психолог Фелиситас Хейне в 2011 году. Интроверт не бука, он просто заряжается в тишине. Ваш план: диван или гости?",
    "rubric": "Праздник дня",
    "score": 8,
-   "status": "pending",
+   "status": "published",
    "text": "🇺🇿 <b>🤫 Bugun Introvertlar kuni</b>\nNorasmiy bayram, 2011-yilda Felisitas Xeyne tashabbusi bilan boshlangan. Introvert buka emas, sukunatda quvvat oladi. Reja: divan yoki mehmon?\n\n🇷🇺 <b>🤫 Сегодня День интроверта — 2 января</b>\nНеофициальный праздник придумала психолог Фелиситас Хейне в 2011 году. Интроверт не бука, он просто заряжается в тишине. Ваш план: диван или гости?\n\n🔗 <a href=\"https://www.calend.ru/holidays/0/0/3766/\">Calend.ru</a>\n📲 @uz_life_today",
    "title": "🤫 Сегодня День интроверта — 2 января",
    "topic": null
@@ -5265,6 +5295,7 @@
    "image_prompt": "Close-up of a steaming bowl of homemade beef shurpa soup with large chunks of beef, potato wedges, carrot cubes and onion, on a wooden table in a cozy home kitchen, natural window light, no text, no letters",
    "link": "https://eda.rambler.ru/recepty/supy/shurpa-s-govjadinoj-25466",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAxhrOISZVqGaeYG4vrTr104YAT_kcQAChCFrG-dQyUkTTNcLg7mPogEAAwIAA3kAAz0E",
+   "publish_at": 1798887182.0093558,
    "reel": {
     "hook": "Субботняя шурпа на 10 порций",
     "shots": [
@@ -5277,7 +5308,7 @@
    },
    "rubric": "Рецепт",
    "score": 8,
-   "status": "pending",
+   "status": "queued",
    "text": "🇺🇿 <b>🍲 Mol go'shtli sho'rva</b>\nShanba, hamma uyda, shoshmasdan mazali sho'rva pishirishga vaqt bor.\n10 kishiga, 1 soat 30 daqiqa\n<b>Masalliqlar:</b> mol go'shti 500 g; suv 2½ l; kartoshka 750 g; piyoz 2 bosh; sabzi 2 dona; tomat pastasi 2 osh qoshiq; o'simlik moyi 2 osh qoshiq; tuz va qora qalampir ziravori ta'bga ko'ra.\n1. Go'shtdan qaynatma tayyorlang.\n2. Piyozni ingichka to'g'rab qovuring.\n3. Go'shtni bo'laklab qovuring, piyoz bilan aralashtiring, kubik qilib to'g'ralgan sabzi va tomat pastasini qo'shib yana 5 daqiqa qovuring.\n4. Hammasini qozonga solib, qaynatma quying va qaynating. Bo'laklangan kartoshka, tuz, qalampir qo'shib 15–20 daqiqa pishiring.\n\n🇷🇺 <b>🍲 Шурпа с говядиной</b>\nСегодня суббота, все дома, а значит есть время сварить шурпу не спеша.\nНа 10 порций, 1 ч 30 мин\n<b>Продукты:</b> говядина 500 г; вода 2½ л; картофель 750 г; репчатый лук 2 головки; морковь 2 штуки; томатная паста 2 столовые ложки; растительное масло 2 столовые ложки; соль по вкусу; молотый чёрный перец по вкусу.\n1. Сварите бульон на мясе.\n2. Лук нарежьте соломкой и обжарьте.\n3. Мясо нарежьте кусочками и обжарьте, соедините с луком, добавьте морковь кубиками и томатную пасту, жарьте ещё 5 минут.\n4. Переложите всё в кастрюлю, залейте бульоном и доведите до кипения. Добавьте картофель дольками, соль, перец и варите 15–20 минут.\n\n🔗 <a href=\"https://eda.rambler.ru/recepty/supy/shurpa-s-govjadinoj-25466\">Рецепт: Еда.ру</a>\n\n📲 @uz_life_today",
    "title": "🍲 Шурпа с говядиной"
   },
@@ -5489,51 +5520,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "publisher",
-   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🏠 40 молодых людей встретят Новый год в новых домах",
-   "ts": 1798626663
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🏥 С 1 января 2027 новые правила бесплатной медпомощи",
-   "ts": 1798629387
-  },
-  {
-   "agent": "publisher",
-   "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🏥 С 1 января 2027 новые правила бесплатной медпомощи",
-   "ts": 1798629387
-  },
-  {
-   "agent": "collector",
-   "text": "прочитал источники: новых материалов 26",
-   "ts": 1798629400
-  },
-  {
-   "agent": "scorer",
-   "text": "оценил 26, отобрал с учётом микса тем: 4",
-   "ts": 1798629413
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 2",
-   "ts": 1798629453
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798629453
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 😷 В новогоднюю ночь воздух в Ташкенте будет вредным",
-   "ts": 1798629456
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🎬 8 кинопремьер и марафон 1 января в Ташкенте",
-   "ts": 1798629457
-  },
   {
    "agent": "writer",
    "text": "рубрика «Минутка юмора» готова",
@@ -6988,6 +6974,51 @@
    "agent": "publisher",
    "text": "закрыл устаревших черновиков (старше 6 ч): 2",
    "ts": 1798877786
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🤫 Сегодня День интроверта — 2 января",
+   "ts": 1798879082
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🤫 Сегодня День интроверта — 2 января",
+   "ts": 1798879293
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 14:23: 🏎 Дороги Нового Ташкента подгонят под «Формулу-1»",
+   "ts": 1798879294
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 15:08: ❤️ 12 идей для свиданий в Ташкенте на весь год",
+   "ts": 1798879295
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 15:53: 🍲 Шурпа с говядиной",
+   "ts": 1798879296
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 16:38: 🚰 80 тысяч жителей Каракалпакстана получили воду",
+   "ts": 1798879297
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 17:23: ✈️ Самолёт Медина — Ташкент сел в Дохе",
+   "ts": 1798879300
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 18:08: 🎬 Первый узбекский 3D-мультфильм покажут по ТВ",
+   "ts": 1798879301
+  },
+  {
+   "agent": "publisher",
+   "text": "поставил в очередь на 18:53: ⚡️ Узбекистанцам в Израиле: будьте начеку",
+   "ts": 1798879302
   }
  ],
  "goals": {
@@ -7372,7 +7403,7 @@
    "still": 0
   },
   "media": 85,
-  "posts": 82,
+  "posts": 83,
   "style_test": {
    "log": {
     "10296db24c95": {
@@ -7533,7 +7564,7 @@
     },
     "рубрики": {
      "new": 1,
-     "old": 1
+     "old": 2
     }
    }
   },
@@ -10803,6 +10834,15 @@
    "title": "🧵 Ташкентская школа сюзане попала в ЮНЕСКО",
    "topic": "culture",
    "ts": 1798812966.6608627
+  },
+  {
+   "id": "holiday-2027-01-02",
+   "msg_id": 218,
+   "rubric": "Праздник дня",
+   "score": 8,
+   "title": "🤫 Сегодня День интроверта — 2 января",
+   "topic": null,
+   "ts": 1798879082.0093558
   }
  ],
  "posts_stats": {
