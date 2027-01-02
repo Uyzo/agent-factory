@@ -2674,12 +2674,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 7785,
+     "ig_reels_avg_watch_time": 7557,
      "likes": 0,
-     "reach": 12,
+     "reach": 13,
      "saved": 0,
      "shares": 0,
-     "views": 24
+     "views": 25
     },
     "ts": 1798802329.8701367,
     "video_url": "https://uyzo.github.io/agent-factory/img/8a25385e484cb5ff.mp4"
@@ -5284,12 +5284,12 @@
      "voice": "Google, 14 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4897,
+     "ig_reels_avg_watch_time": 4577,
      "likes": 1,
-     "reach": 8,
+     "reach": 9,
      "saved": 0,
      "shares": 0,
-     "views": 12
+     "views": 13
     },
     "ts": 1798805086.8232515,
     "video_url": "https://uyzo.github.io/agent-factory/img/afda28756c4d5d7f.mp4"
@@ -7323,7 +7323,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798868766.277469,
+  "checked": 1798873264.5577602,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7420,12 +7420,12 @@
      "group": "новости",
      "seconds": 11.98,
      "stats": {
-      "ig_reels_avg_watch_time": 7785,
+      "ig_reels_avg_watch_time": 7557,
       "likes": 0,
-      "reach": 12,
+      "reach": 13,
       "saved": 0,
       "shares": 0,
-      "views": 24
+      "views": 25
      },
      "title": "📲 С 1 января пенсионные документы на бумаге не примут",
      "ts": 1798802329.8701367
@@ -7495,12 +7495,12 @@
      "group": "новости",
      "seconds": 15.91,
      "stats": {
-      "ig_reels_avg_watch_time": 4897,
+      "ig_reels_avg_watch_time": 4577,
       "likes": 1,
-      "reach": 8,
+      "reach": 9,
       "saved": 0,
       "shares": 0,
-      "views": 12
+      "views": 13
      },
      "title": "🏷 Скидки недели: что действует сейчас",
      "ts": 1798805086.8232515
@@ -9191,10 +9191,14 @@
   [
    1798868765,
    81
+  ],
+  [
+   1798873263,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798868764.1374118
+  "last": 1798873262.9535747
  },
  "posts": [
   {
@@ -16444,6 +16448,10 @@
   ],
   [
    1798868766,
+   2706
+  ],
+  [
+   1798873264,
    2706
   ]
  ],
