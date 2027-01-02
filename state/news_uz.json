@@ -727,7 +727,7 @@
    "law": 5,
    "money": 8,
    "people": 3,
-   "places": 3,
+   "places": 4,
    "society": 1,
    "sport": 3,
    "tech": 1,
@@ -741,8 +741,8 @@
    "usd": 3.819509
   },
   "2027-01": {
-   "calls": 79,
-   "usd": 0.218243
+   "calls": 84,
+   "usd": 0.232303
   }
  },
  "daily": {
@@ -976,13 +976,13 @@
   },
   "2027-01-02": {
    "community_tips": 1,
-   "drafts": 8,
+   "drafts": 10,
    "expired": 6,
-   "ig_posts": 3,
+   "ig_posts": 4,
    "members": 81,
-   "published": 4,
+   "published": 5,
    "usd_from": 3.947608,
-   "views": 3
+   "views": 5
   }
  },
  "deals_shown": {
@@ -1675,6 +1675,35 @@
    "title": "🏖 На «Ташморе» появятся зоны отдыха и пляжи",
    "topic": null
   },
+  "3829144b311b": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 806,
+   "cover": [
+    "UCHTEPADA SVET O'CHDI",
+    "В УЧТЕПЕ НЕТ СВЕТА"
+   ],
+   "created": 1798890671.5793972,
+   "id": "3829144b311b",
+   "image_prompt": "A quiet residential street in Tashkent, Uzbekistan, at dusk in late autumn, with low Soviet-era apartment blocks and a single street lamp dimmed out on one side of the block while warm light still glows from the windows across the road. In the foreground, a utility repair crew in modern reflective vests kneels beside an open ground hatch, with a cable reel and work light in the lower third, the main subject being the dark, darkened apartment building in the upper two thirds. Photorealistic editorial style, cool blue dusk tones, no text, no logos, no recognizable people.",
+   "link": "https://podrobno.uz/cat/obchestvo/v-uchtepinskom-rayone-tashkenta-proizoshli-pereboi-so-svetom/",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAyZrOOSwr4izaX_nebyyy86iBQQLYgACJCNrG-dQyUnI1iMOsYSE4wEAAwIAA3kAAz0E",
+   "reel": {
+    "hook": "В Учтепе часть домов без света из-за аварии",
+    "shots": [
+     "A narrow residential street in a Tashkent mahalla at dusk, with low apartment buildings and a few windows lit while others stay dark.",
+     "An open ground hatch on an asphalt road with a coil of black cable and orange safety cones beside it.",
+     "A utility worker in a modern reflective vest and helmet kneeling by a street junction, checking cables with a flashlight.",
+     "A close-up of a dark electric meter box on a house wall beside a closed wooden gate, with a flashlight beam resting on it."
+    ],
+    "voice": "В махаллях Богистон и Кехна Чопонота часть домов осталась без электричества из-за аварии на подземном кабеле. Бригады уже устраняют неисправность."
+   },
+   "ru_text": "В махаллях «Богистон» и «Кехна Чопонота» часть домов осталась без электричества из-за аварии на подземном кабеле. Бригады уже чинят линию.",
+   "score": 9,
+   "status": "pending",
+   "text": "🇺🇿 <b>💡 Uchtepada bir necha uyda svet o'chdi</b>\nUchtepa tumanidagi Bog'iston va Eski Chopontota mahallalarida ayrim uylar yorug'siz qoldi. Yer osti kabelida avariya bo'lgan, ustalar uni tuzatmoqda.\n\n🇷🇺 <b>💡 В Учтепе в нескольких домах пропал свет</b>\nВ махаллях «Богистон» и «Кехна Чопонота» часть домов осталась без электричества из-за аварии на подземном кабеле. Бригады уже чинят линию.\n\n🔗 <a href=\"https://podrobno.uz/cat/obchestvo/v-uchtepinskom-rayone-tashkenta-proizoshli-pereboi-so-svetom/\">Podrobno.uz</a>\n📲 @uz_life_today",
+   "title": "💡 В Учтепе в нескольких домах пропал свет",
+   "topic": "energy"
+  },
   "382c746c9c2a": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 721,
@@ -1802,12 +1831,12 @@
      "voice": "Edge, 9 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2943,
+     "ig_reels_avg_watch_time": 3028,
      "likes": 0,
-     "reach": 16,
+     "reach": 17,
      "saved": 0,
      "shares": 0,
-     "views": 31
+     "views": 32
     },
     "ts": 1798807785.4692676,
     "video_url": "https://uyzo.github.io/agent-factory/img/b81d56e70842aa87.mp4"
@@ -2255,6 +2284,35 @@
    "title": "🔌 Туристическая махалля зимой: ни света, ни газа",
    "topic": "people"
   },
+  "54aab6416ebe": {
+   "admin_chat": "-1005642528094:104",
+   "admin_msg_id": 807,
+   "cover": [
+    "IPOTEKA SUBSIDIYASI ONLAYN",
+    "СУБСИДИИ НА ИПОТЕКУ ОНЛАЙН"
+   ],
+   "created": 1798890672.7995784,
+   "id": "54aab6416ebe",
+   "image_prompt": "A young Uzbek couple in modern everyday clothes sits at a bright kitchen table in Tashkent, looking at a tablet that shows a calm blank screen, with a view of a sunny apartment window and distant city blocks behind them. Soft natural daylight from the left, warm neutral tones, spring season, medium close-up with the couple and tablet in the upper two-thirds of the frame, leaving the lower third empty. No text, letters, logos, or recognizable real people.",
+   "link": "https://www.spot.uz/ru/2027/01/02/mortgage-subsidy/",
+   "photo": "AgACAgIAAyEGAAMBUFIlXgACAydrOOSxd3jRXiAbWg6_JRICd1dZ2wACJSNrG-dQyUlw842LsfpNKAEAAwIAA3kAAz0E",
+   "reel": {
+    "hook": "Субсидия на ипотеку: проверьте шансы онлайн",
+    "shots": [
+     "A bright Tashkent apartment kitchen in the morning, with a young couple in casual clothes sitting at a wooden table.",
+     "A close-up of a smartphone resting on a table, its screen showing a simple blank application interface with no readable text.",
+     "A young Uzbek man in a modern jacket reviewing documents at a sunny window in an apartment living room.",
+     "A residential street of new apartment blocks in Tashkent in daylight, with people walking past and trees lining the sidewalk."
+    ],
+    "voice": "В 2027 году выделят 30 тысяч новых субсидий по 30 млн сумов. До 1 октября в Moliyachi появится сервис, где можно заранее проверить свои шансы."
+   },
+   "ru_text": "В 2027 году выделят 30 тысяч новых субсидий до 30 млн сумов. До 1 октября в Moliyachi запустят сервис, где можно заранее проверить свои шансы.",
+   "score": 8,
+   "status": "pending",
+   "text": "🇺🇿 <b>🏠 Ipoteka subsidiyasiga onlayn baho beriladi</b>\n2027-yilda 30 ming yangi subsidiya ajratiladi, har biri 30 mln so'mgacha. 1-oktabrgacha Moliyachi orqali huquqingiz bormi-yo'qmi, onlayn bilib olasiz.\n\n🇷🇺 <b>🏠 Шанс на ипотечную субсидию проверим онлайн</b>\nВ 2027 году выделят 30 тысяч новых субсидий до 30 млн сумов. До 1 октября в Moliyachi запустят сервис, где можно заранее проверить свои шансы.\n\n🔗 <a href=\"https://www.spot.uz/ru/2027/01/02/mortgage-subsidy/\">Spot.uz</a>\n📲 @uz_life_today",
+   "title": "🏠 Шанс на ипотечную субсидию проверим онлайн",
+   "topic": "money"
+  },
   "55a7d79dfaf1": {
    "admin_chat": "-1005642528094:106",
    "admin_msg_id": 724,
@@ -2655,12 +2713,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 7390,
+     "ig_reels_avg_watch_time": 6335,
      "likes": 0,
-     "reach": 14,
+     "reach": 17,
      "saved": 0,
      "shares": 0,
-     "views": 26
+     "views": 33
     },
     "ts": 1798802329.8701367,
     "video_url": "https://uyzo.github.io/agent-factory/img/8a25385e484cb5ff.mp4"
@@ -2826,18 +2884,40 @@
    "topic": "money"
   },
   "95802e811eba": {
-   "admin_chat": "-1005642528094:104",
-   "admin_msg_id": 794,
+   "admin_chat": "-1005642528094:106",
+   "admin_msg_id": 805,
+   "channel_msg_id": 222,
    "cover": [
     "80 MING KISHIGA TOZA SUV",
     "80 ТЫСЯЧ ЛЮДЕЙ С ВОДОЙ"
    ],
    "created": 1798867892.433096,
    "id": "95802e811eba",
+   "ig": {
+    "id": "18023852411745824",
+    "kind": "reel v3",
+    "link": "https://www.instagram.com/reel/DhsTvr7zKsP/",
+    "made": {
+     "music": "свой фоновый бит",
+     "said": "восемьдесят тысяч жителей Каракалпакста́на получили воду. В Берунийском и Караузакском районах проложили четыреста сорок один километр водопроводов. Более восьмидесяти тысяч человек теперь получают чистую воду из-под крана",
+     "seconds": 16.56,
+     "shots": "ИИ-кадры",
+     "style": "old",
+     "voice": "Edge, 15 с"
+    },
+    "ts": 1798890623.70826,
+    "video_url": "https://uyzo.github.io/agent-factory/img/cb7655e4f8756c9d.mp4"
+   },
+   "ig_pick": {
+    "ok": true,
+    "ts": 1798890382,
+    "why": "тема places"
+   },
    "image_prompt": "A woman in modern casual clothes fills a clean glass of water from a kitchen tap in a bright apartment, sunlight through a window, a view of a quiet low-rise neighborhood with dusty flat roofs and pale sky in the background, Karakalpakstan spring setting, realistic editorial photo style, soft natural lighting, the main subject (hand, glass, tap) placed in the upper two-thirds of the frame, no text, no letters, no logos, no identifiable real people.",
    "link": "https://nuz.uz/2027/01/02/bolee-80-tysyach-zhitelej-karakalpakstana-poluchili-dostup-k-pitevoj-vode/",
    "photo": "AgACAgIAAyEGAAMBUFIlXgACAxprOIu1VS6436Z3HmhsA0Zg0qAVAgACjCFrG-dQyUmASek4T2npRgEAAwIAA3kAAz0E",
    "publish_at": 1798889882.0093558,
+   "published": 1798890382.1918786,
    "reel": {
     "hook": "80 тысяч жителей получили воду из-под крана",
     "shots": [
@@ -2850,7 +2930,7 @@
    },
    "ru_text": "В Берунийском и Караузакском районах проложили 441 км водопроводов. Более 80 тысяч человек теперь получают чистую воду из-под крана. Удобно, правда?",
    "score": 7,
-   "status": "queued",
+   "status": "published",
    "text": "🇺🇿 <b>🚰 Qoraqalpog'istonda 80 mingdan ortiq odam suvli bo'ldi</b>\nBeruniy va Qorao'zak tumanlarida 441 km yangi suv quvuri tortildi. 80 mingdan ortiq kishi endi jo'mrakni ochsa, toza suv oqadi. Qulay-ku?\n\n🇷🇺 <b>🚰 80 тысяч жителей Каракалпакстана получили воду</b>\nВ Берунийском и Караузакском районах проложили 441 км водопроводов. Более 80 тысяч человек теперь получают чистую воду из-под крана. Удобно, правда?\n\n🔗 <a href=\"https://nuz.uz/2027/01/02/bolee-80-tysyach-zhitelej-karakalpakstana-poluchili-dostup-k-pitevoj-vode/\">Nuz.uz</a>\n📲 @uz_life_today",
    "title": "🚰 80 тысяч жителей Каракалпакстана получили воду",
    "topic": "places"
@@ -3246,12 +3326,12 @@
      "voice": "Edge, 11 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 4559,
+     "ig_reels_avg_watch_time": 2410,
      "likes": 0,
-     "reach": 1,
+     "reach": 4,
      "saved": 0,
      "shares": 0,
-     "views": 2
+     "views": 8
     },
     "ts": 1798885145.2020755,
     "video_url": "https://uyzo.github.io/agent-factory/img/467b199992ec927c.mp4"
@@ -3396,12 +3476,12 @@
      "voice": "Edge, 16 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2577,
+     "ig_reels_avg_watch_time": 2409,
      "likes": 0,
-     "reach": 11,
+     "reach": 13,
      "saved": 0,
      "shares": 0,
-     "views": 16
+     "views": 18
     },
     "ts": 1798813169.221322,
     "video_url": "https://uyzo.github.io/agent-factory/img/a7c7038e7891ff19.mp4"
@@ -4760,9 +4840,9 @@
      "voice": "Edge, 15 с"
     },
     "stats": {
-     "ig_reels_avg_watch_time": 2234,
+     "ig_reels_avg_watch_time": 1979,
      "likes": 0,
-     "reach": 5,
+     "reach": 6,
      "saved": 0,
      "shares": 0,
      "views": 8
@@ -5255,6 +5335,14 @@
      "style": "new",
      "voice": "Edge, 8 с"
     },
+    "stats": {
+     "ig_reels_avg_watch_time": 6532,
+     "likes": 0,
+     "reach": 2,
+     "saved": 0,
+     "shares": 0,
+     "views": 4
+    },
     "ts": 1798887861.2340827,
     "video_url": "https://uyzo.github.io/agent-factory/img/a2bbf66df29f6c5d.mp4"
    },
@@ -5492,46 +5580,6 @@
   }
  ],
  "events": [
-  {
-   "agent": "scorer",
-   "text": "оценил 19, отобрал с учётом микса тем: 2",
-   "ts": 1798637752
-  },
-  {
-   "agent": "writer",
-   "text": "написал постов: 2, пропустил пустых: 2",
-   "ts": 1798637786
-  },
-  {
-   "agent": "artist",
-   "text": "нарисовал иллюстраций: 2",
-   "ts": 1798637786
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 💸 Таксистам вернут до 707 тыс. сумов в месяц за бензин",
-   "ts": 1798637787
-  },
-  {
-   "agent": "publisher",
-   "text": "прислал на одобрение: 🚦 В Ташкенте заработал второй светофор с ИИ",
-   "ts": 1798637788
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 22:20: 💸 Таксистам вернут до 707 тыс. сумов в месяц за бензин",
-   "ts": 1798638242
-  },
-  {
-   "agent": "publisher",
-   "text": "поставил в очередь на 07:00: 🚦 В Ташкенте заработал второй светофор с ИИ",
-   "ts": 1798638243
-  },
-  {
-   "agent": "publisher",
-   "text": "опубликовал: 🎬 8 кинопремьер и марафон 1 января в Ташкенте",
-   "ts": 1798641056
-  },
   {
    "agent": "publisher",
    "text": "в Instagram не беру: лимит 6 роликов на сегодня — 🎬 8 кинопремьер и марафон 1 января в Ташкенте",
@@ -6991,6 +7039,46 @@
    "agent": "publisher",
    "text": "опубликовал в Instagram (reel v4): 🍲 Шурпа с говядиной",
    "ts": 1798887861
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал: 🚰 80 тысяч жителей Каракалпакстана получили воду",
+   "ts": 1798890382
+  },
+  {
+   "agent": "publisher",
+   "text": "опубликовал в Instagram (reel v3): 🚰 80 тысяч жителей Каракалпакстана получили воду",
+   "ts": 1798890624
+  },
+  {
+   "agent": "collector",
+   "text": "прочитал источники: новых материалов 11",
+   "ts": 1798890636
+  },
+  {
+   "agent": "scorer",
+   "text": "оценил 11, отобрал с учётом микса тем: 2",
+   "ts": 1798890642
+  },
+  {
+   "agent": "writer",
+   "text": "написал постов: 2, пропустил пустых: 0",
+   "ts": 1798890672
+  },
+  {
+   "agent": "artist",
+   "text": "нарисовал иллюстраций: 2",
+   "ts": 1798890672
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 💡 В Учтепе в нескольких домах пропал свет",
+   "ts": 1798890673
+  },
+  {
+   "agent": "publisher",
+   "text": "прислал на одобрение: 🏠 Шанс на ипотечную субсидию проверим онлайн",
+   "ts": 1798890674
   }
  ],
  "goals": {
@@ -7346,7 +7434,7 @@
  },
  "held": [],
  "ig": {
-  "checked": 1798886762.5262628,
+  "checked": 1798890366.0275474,
   "followers": 92,
   "history": {
    "2026-12-15": 81,
@@ -7374,8 +7462,8 @@
    "log": {},
    "still": 0
   },
-  "media": 87,
-  "posts": 85,
+  "media": 88,
+  "posts": 86,
   "style_test": {
    "log": {
     "10296db24c95": {
@@ -7398,12 +7486,12 @@
      "group": "новости",
      "seconds": 10.56,
      "stats": {
-      "ig_reels_avg_watch_time": 2943,
+      "ig_reels_avg_watch_time": 3028,
       "likes": 0,
-      "reach": 16,
+      "reach": 17,
       "saved": 0,
       "shares": 0,
-      "views": 31
+      "views": 32
      },
      "title": "🦩 В Хорезме приземлились 120+ фламинго",
      "ts": 1798807785.4692676
@@ -7443,12 +7531,12 @@
      "group": "новости",
      "seconds": 11.98,
      "stats": {
-      "ig_reels_avg_watch_time": 7390,
+      "ig_reels_avg_watch_time": 6335,
       "likes": 0,
-      "reach": 14,
+      "reach": 17,
       "saved": 0,
       "shares": 0,
-      "views": 26
+      "views": 33
      },
      "title": "📲 С 1 января пенсионные документы на бумаге не примут",
      "ts": 1798802329.8701367
@@ -7458,12 +7546,12 @@
      "group": "новости",
      "seconds": 12.2,
      "stats": {
-      "ig_reels_avg_watch_time": 4559,
+      "ig_reels_avg_watch_time": 2410,
       "likes": 0,
-      "reach": 1,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
-      "views": 2
+      "views": 8
      },
      "title": "❤️ 12 идей для свиданий в Ташкенте на весь год",
      "ts": 1798885145.2020755
@@ -7488,12 +7576,12 @@
      "group": "новости",
      "seconds": 18.05,
      "stats": {
-      "ig_reels_avg_watch_time": 2577,
+      "ig_reels_avg_watch_time": 2409,
       "likes": 0,
-      "reach": 11,
+      "reach": 13,
       "saved": 0,
       "shares": 0,
-      "views": 16
+      "views": 18
      },
      "title": "🧵 Ташкентская школа сюзане попала в ЮНЕСКО",
      "ts": 1798813169.221322
@@ -7518,9 +7606,9 @@
      "group": "рубрики",
      "seconds": 16.15,
      "stats": {
-      "ig_reels_avg_watch_time": 2234,
+      "ig_reels_avg_watch_time": 1979,
       "likes": 0,
-      "reach": 5,
+      "reach": 6,
       "saved": 0,
       "shares": 0,
       "views": 8
@@ -7543,6 +7631,21 @@
      "title": "🍲 Карп с картошкой в духовке",
      "ts": 1798708159.4898791
     },
+    "Рецепт-2027-01-02": {
+     "arm": "new",
+     "group": "рубрики",
+     "seconds": 9.03,
+     "stats": {
+      "ig_reels_avg_watch_time": 6532,
+      "likes": 0,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "views": 4
+     },
+     "title": "🍲 Шурпа с говядиной",
+     "ts": 1798887861.2340827
+    },
     "Скидки-2027-01-01": {
      "arm": "old",
      "group": "новости",
@@ -7562,7 +7665,7 @@
    "n": {
     "новости": {
      "new": 5,
-     "old": 4
+     "old": 5
     },
     "рубрики": {
      "new": 2,
@@ -7635,7 +7738,7 @@
   "Семейный чат и мандарины",
   "Такси в тумане"
  ],
- "last_collect": 1798886778.3835087,
+ "last_collect": 1798890625.2363029,
  "members": [
   [
    1797185305.388206,
@@ -9260,10 +9363,14 @@
   [
    1798886762,
    81
+  ],
+  [
+   1798890364,
+   81
   ]
  ],
  "metrics": {
-  "last": 1798886761.3716965
+  "last": 1798890364.1185672
  },
  "posts": [
   {
@@ -10880,6 +10987,15 @@
    "title": "🍲 Шурпа с говядиной",
    "topic": null,
    "ts": 1798887670.8934586
+  },
+  {
+   "id": "95802e811eba",
+   "msg_id": 222,
+   "rubric": null,
+   "score": 7,
+   "title": "🚰 80 тысяч жителей Каракалпакстана получили воду",
+   "topic": "places",
+   "ts": 1798890382.1918807
   }
  ],
  "posts_stats": {
@@ -11606,6 +11722,7 @@
   "213": {
    "date": "2027-01-01T11:15:57",
    "text": "🇺🇿 📲 1-yanvardan pensiya hujjatlari qog'ozda qabul qilinmaydi Pensiya jamg'armasi qog'oz h",
+   "v24": 6,
    "views": 6
   },
   "214": {
@@ -11631,12 +11748,12 @@
   "218": {
    "date": "2027-01-02T08:38:01",
    "text": "🇺🇿 🤫 Bugun Introvertlar kuni Norasmiy bayram, 2011-yilda Felisitas Xeyne tashabbusi bilan ",
-   "views": 2
+   "views": 3
   },
   "219": {
    "date": "2027-01-02T09:31:17",
    "text": "🇺🇿 🏎 Yangi Toshkent yo'llari Formula-1 uchun moslashtiriladi 2030-yilgacha mamlakatda xalq",
-   "views": 4
+   "views": 5
   },
   "22": {
    "date": "2026-12-14T03:47:38",
@@ -11647,6 +11764,11 @@
   "220": {
    "date": "2027-01-02T10:15:56",
    "text": "🇺🇿 ❤️ Toshkentda 12 oyga 12 ta uchrashuv g'oyasi Afisha.uz yilning har oyi uchun uchrashuv",
+   "views": 3
+  },
+  "221": {
+   "date": "2027-01-02T11:01:10",
+   "text": "🇺🇿 🍲 Mol go'shtli sho'rva Shanba, hamma uyda, shoshmasdan mazali sho'rva pishirishga vaqt ",
    "views": 3
   },
   "23": {
@@ -12093,206 +12215,206 @@
   }
  },
  "recent_stories": [
-  "weather_today",
-  "cbu-cyberattacks-artex",
-  "air-quality-ny",
-  "gta6-ban-iraq",
-  "archaeology_2026",
-  "marketplace-price-discrimination",
-  "zoo-black-kite-crane",
-  "circus-palace-private",
-  "fergana-winter-apples",
-  "brain_time",
-  "uz-nature-vr",
-  "kindergarten-winter",
-  "gas-shortage-jan",
-  "group-ib-cyberattack",
-  "tea-consumption-ranking",
-  "ai_traffic_light",
-  "curiosity-mars",
-  "khusanov-interview",
-  "uzbekistan-wildlife-camera-traps",
-  "tashkent_air_quality",
-  "metro-newyear-schedule",
-  "architecture-2026-review",
-  "pensions_cash_or_card_2027",
-  "customs-export-5000",
-  "product_safety_law",
-  "navoi-checkpoint",
-  "romanov_palace_restoration",
-  "airports-17m",
-  "maktab_film_release",
-  "khorezm-flamingo",
-  "iran-strikes",
-  "charity-fraud-550",
-  "china-canals",
-  "jan1-changes-2027",
-  "f1-track-samarkand",
-  "tashkent-sea-rest-zone",
-  "mobile-tariff-constructor",
-  "direct_flights",
-  "uz_boxers_world_rating",
-  "france2_uzbekistan_tourism",
-  "aristotle_mosaic",
-  "air-arabia-namangan-dammam",
-  "sergeli-kia-crash",
-  "sport_complexes",
-  "student_buses_dec18",
-  "denisovan-bone-china",
-  "gukesh-grandma",
-  "china_space_laser",
-  "uzunbulok-winter-village",
-  "khusanov-city-newcastle",
-  "bank-hack-compensation",
-  "doctor-germany-bukhara-aid",
-  "hamkorbank-outage",
-  "meta-glasses-netherlands-ban",
-  "melnikova-90",
-  "tashkent-weekend-events",
-  "pension_biometric_cards",
-  "energy-tariffs",
-  "ev-cashback",
-  "labor-migration-agencies",
-  "tashkent_bus_extra",
-  "uzb-teen-returned-turkey",
-  "capitalbank-cat-houses",
-  "turkey-entry-warning",
-  "leopard-crocodile",
-  "sport-year-2026",
-  "samarkand-newyear-lights",
-  "cybercab",
-  "chess-nilufarkhon-blitz",
-  "ancient-organisms-uk",
-  "fuel-export-ban",
-  "airports3d",
-  "google-maps-transit-uz",
-  "starship_booster_intact_return",
-  "shomurodov_goal_best_2026",
-  "ev-battery-recycling",
-  "migrant_pension",
-  "selfemployed-social-tax",
-  "pensioner-cards-faceid",
-  "bugatti_auction",
-  "voronezh_compensation",
-  "chess_rating",
-  "vat-refund-fuel-taxi",
-  "holidays-2027",
-  "khusanov-chelsea",
-  "bloomberg-travel-2027",
-  "tashkent-teen-beating",
-  "shelter-pets-new-year",
-  "marvel-multiverse-end",
-  "jumanji-uzbek",
-  "blitz_upset_asaubayeva",
-  "power_outages",
-  "new_rules_2027",
-  "azimova-hate",
-  "taxi_fuel_cashback",
-  "karakalpak-water-80k",
-  "zohidov-interview",
-  "taxes-2027",
-  "reserve_feeding",
-  "recycling-fee-cancel",
-  "iran-flights-doha",
-  "dubai-orion-tower",
-  "odina-own-house",
-  "uzb-3d-cartoon-tv",
-  "gas-poisoning-bukhara-navoi",
-  "gasoline-online-tracking",
-  "tashkent-power-outage-dec29",
-  "pension_app",
-  "handball-sea",
-  "births-first-17-hours-2027",
-  "kerzhakov-uzbekistan",
-  "weather-tashkent",
-  "university-winter-break",
-  "usd-rate-jump",
-  "avengers-doom-tickets",
-  "product-recall-law",
-  "turan_region_new_city",
-  "bank_weekend_hours",
-  "unified_exams",
-  "u20-world-cup-hosts",
-  "bus-fare-fine-5x",
-  "gold-jewelry-tax-1pct",
-  "husanov-everton",
-  "currency-rates-dec15",
-  "gasoline-supply-problems",
-  "school_categories",
-  "chirchik-riverbank-project",
-  "samarkand_bypass_road",
-  "self-employed-social-tax",
-  "tashkent-weekend-dec26",
-  "lusatia-lake",
-  "ski_spots_tashkent",
-  "ugom-chotqol-photo",
-  "gas-shortage",
-  "new-year-films",
-  "tashmor-beaches",
-  "energy-outage-phones",
-  "tashkent_bus_fines",
-  "zomin_forest",
-  "tourism_15m",
-  "cybercrime-liability-law",
-  "uzb_football_japan_win",
-  "cb-floating-rate",
-  "property-tax-2027",
-  "clint-eastwood-death",
-  "museums-50-discount-newyear",
-  "banks_weekend",
-  "rail_tickets",
-  "solar-payment-subsidy",
-  "china-heps-facility",
-  "weather_frost_dec",
-  "winter_holiday_transport",
-  "tashkent-drug-gang-arrest",
-  "taxi-vat-fuel",
-  "notary-utility-debts",
-  "tax_cut_entrepreneurs",
-  "palace-circus-private",
-  "labor-contract-liability",
-  "turan_region",
-  "andijan-airport-fog",
-  "fake-call-center-seized",
-  "halokov-ranking",
-  "cornell-student",
-  "labor-migration-agreements-2026",
-  "chust-greenhouses",
-  "fuel-cash-sales",
-  "tajik-doctor-success",
-  "eastwood-death",
-  "tashkent_pedestrian_plan",
-  "india_concrete",
-  "hemp-plantation-tashkent",
-  "sindarov-chess-prizes",
-  "japan-travel-tashkent",
-  "galina-melnikova-interview",
-  "bukhara-co-poisoning",
-  "nasa-x59",
-  "cinema-searches-2026",
-  "cold-snap-snow-weather",
-  "hiring-order-abolished",
-  "fare-fine-fivefold",
-  "young-researcher-flag",
-  "khusanov_value",
-  "tashkent-motorsport-complex",
-  "petrol_payments",
-  "tax_cuts_districts",
-  "currency_rates_dec15",
-  "ny_buses_tashkent",
-  "coal-compensation",
-  "gram-drone-usa",
-  "tashkent-air-pollution",
   "fergana_orphan_homes",
-  "student-tickets",
-  "deserts-shrinking",
-  "future_materials",
-  "winter-holiday-students-travel",
-  "tashkent-air-quality",
-  "date-ideas-tashkent",
-  "andijan-fog-crash",
+  "gram-drone-usa",
+  "doctor-germany-bukhara-aid",
+  "bukhara-co-poisoning",
+  "eastwood-death",
   "suzane_unesco",
-  "personal-data-law"
+  "jan1-changes-2027",
+  "cold-snap-snow-weather",
+  "gas-shortage",
+  "tourism_15m",
+  "capitalbank-cat-houses",
+  "iran-flights-doha",
+  "holidays-2027",
+  "uzb-teen-returned-turkey",
+  "melnikova-90",
+  "navoi-checkpoint",
+  "winter_holiday_transport",
+  "tashkent-motorsport-complex",
+  "tashkent_pedestrian_plan",
+  "japan-travel-tashkent",
+  "kerzhakov-uzbekistan",
+  "taxes-2027",
+  "school_categories",
+  "archaeology_2026",
+  "avengers-doom-tickets",
+  "currency_rates_dec15",
+  "husanov-everton",
+  "china-canals",
+  "new-year-films",
+  "bus-fare-fine-5x",
+  "maktab_film_release",
+  "jumanji-uzbek",
+  "tashkent-weekend-events",
+  "zohidov-interview",
+  "gasoline-online-tracking",
+  "ny_buses_tashkent",
+  "cinema-searches-2026",
+  "curiosity-mars",
+  "tashkent-teen-beating",
+  "odina-own-house",
+  "taxi-vat-fuel",
+  "circus-palace-private",
+  "recycling-fee-cancel",
+  "tashmor-beaches",
+  "sport-year-2026",
+  "leopard-crocodile",
+  "young-researcher-flag",
+  "khusanov-interview",
+  "azimova-hate",
+  "blitz_upset_asaubayeva",
+  "sergeli-kia-crash",
+  "khorezm-flamingo",
+  "andijan-airport-fog",
+  "tashkent-air-quality",
+  "lusatia-lake",
+  "coal-compensation",
+  "product_safety_law",
+  "khusanov_value",
+  "andijan-fog-crash",
+  "aristotle_mosaic",
+  "tashkent-power-outage-dec29",
+  "gukesh-grandma",
+  "architecture-2026-review",
+  "zoo-black-kite-crane",
+  "air-quality-ny",
+  "university-winter-break",
+  "cb-floating-rate",
+  "turkey-entry-warning",
+  "fuel-cash-sales",
+  "date-ideas-tashkent",
+  "deserts-shrinking",
+  "tashkent-sea-rest-zone",
+  "tashkent_air_quality",
+  "hamkorbank-outage",
+  "births-first-17-hours-2027",
+  "currency-rates-dec15",
+  "fake-call-center-seized",
+  "fuel-export-ban",
+  "khusanov-chelsea",
+  "museums-50-discount-newyear",
+  "taxi_fuel_cashback",
+  "unified_exams",
+  "labor-contract-liability",
+  "brain_time",
+  "france2_uzbekistan_tourism",
+  "notary-utility-debts",
+  "kindergarten-winter",
+  "mobile-tariff-constructor",
+  "weather_today",
+  "sport_complexes",
+  "handball-sea",
+  "group-ib-cyberattack",
+  "samarkand_bypass_road",
+  "marvel-multiverse-end",
+  "tashkent-weekend-dec26",
+  "property-tax-2027",
+  "chust-greenhouses",
+  "samarkand-newyear-lights",
+  "shelter-pets-new-year",
+  "bank_weekend_hours",
+  "cbu-cyberattacks-artex",
+  "solar-payment-subsidy",
+  "ev-cashback",
+  "uz_boxers_world_rating",
+  "tashkent_bus_extra",
+  "migrant_pension",
+  "u20-world-cup-hosts",
+  "tax_cuts_districts",
+  "pension_app",
+  "metro-newyear-schedule",
+  "energy-tariffs",
+  "product-recall-law",
+  "ev-battery-recycling",
+  "power_outages",
+  "ancient-organisms-uk",
+  "tashkent-air-pollution",
+  "reserve_feeding",
+  "hemp-plantation-tashkent",
+  "air-arabia-namangan-dammam",
+  "gas-poisoning-bukhara-navoi",
+  "usd-rate-jump",
+  "gas-shortage-jan",
+  "turan_region",
+  "shomurodov_goal_best_2026",
+  "khusanov-city-newcastle",
+  "chirchik-riverbank-project",
+  "student-tickets",
+  "winter-holiday-students-travel",
+  "china_space_laser",
+  "turan_region_new_city",
+  "zomin_forest",
+  "customs-export-5000",
+  "tashkent_bus_fines",
+  "bugatti_auction",
+  "denisovan-bone-china",
+  "pensions_cash_or_card_2027",
+  "voronezh_compensation",
+  "selfemployed-social-tax",
+  "clint-eastwood-death",
+  "chess_rating",
+  "petrol_payments",
+  "uzb_football_japan_win",
+  "weather-tashkent",
+  "palace-circus-private",
+  "new_rules_2027",
+  "cornell-student",
+  "rail_tickets",
+  "tajik-doctor-success",
+  "ski_spots_tashkent",
+  "pensioner-cards-faceid",
+  "airports3d",
+  "china-heps-facility",
+  "bloomberg-travel-2027",
+  "banks_weekend",
+  "mortgage-subsidy-2027",
+  "india_concrete",
+  "sindarov-chess-prizes",
+  "uz-nature-vr",
+  "pension_biometric_cards",
+  "starship_booster_intact_return",
+  "gta6-ban-iraq",
+  "hiring-order-abolished",
+  "meta-glasses-netherlands-ban",
+  "future_materials",
+  "nasa-x59",
+  "uchtepa-power-outage",
+  "student_buses_dec18",
+  "marketplace-price-discrimination",
+  "cybercab",
+  "charity-fraud-550",
+  "bank-hack-compensation",
+  "tashkent-drug-gang-arrest",
+  "weather_frost_dec",
+  "ugom-chotqol-photo",
+  "chess-nilufarkhon-blitz",
+  "gasoline-supply-problems",
+  "labor-migration-agreements-2026",
+  "uzb-3d-cartoon-tv",
+  "iran-strikes",
+  "gold-jewelry-tax-1pct",
+  "halokov-ranking",
+  "galina-melnikova-interview",
+  "tea-consumption-ranking",
+  "cybercrime-liability-law",
+  "vat-refund-fuel-taxi",
+  "labor-migration-agencies",
+  "personal-data-law",
+  "fergana-winter-apples",
+  "uzunbulok-winter-village",
+  "self-employed-social-tax",
+  "ai_traffic_light",
+  "fare-fine-fivefold",
+  "energy-outage-phones",
+  "direct_flights",
+  "dubai-orion-tower",
+  "tax_cut_entrepreneurs",
+  "uzbekistan-wildlife-camera-traps",
+  "karakalpak-water-80k",
+  "airports-17m",
+  "f1-track-samarkand"
  ],
  "recipes_shown": {
   "osnovnye-blyuda/zapechennij-karp-ili-sazan-s-kartoshkoj-i-lukom-43039": "2026-12-31",
@@ -12306,6 +12428,18 @@
   "chats-1"
  ],
  "reserve": {
+  "1afdd8d8455a": {
+   "id": "1afdd8d8455a",
+   "link": "https://www.gazeta.uz/ru/2027/01/02/iran-us-israel/",
+   "published": 1798888440,
+   "score": 6,
+   "source": "Gazeta.uz",
+   "story_key": "iran-conflict",
+   "summary": "США и Израиль возобновили войну против Ирана, нанеся масштабные удары по стране в ночь на 2 января. Среди целей было руководство Ирана, включая верховного лидера Моджтабу Хаменеи. Тегеран в ответ атаковал Израиль и военные базы США на Ближнем Востоке.",
+   "title": "США и Израиль возобновили удары по Ирану. Главное",
+   "topic": "other",
+   "ts": 1798890641.5652099
+  },
   "1ce8ab1fa537": {
    "id": "1ce8ab1fa537",
    "link": "https://kun.uz/ru/news/2027/01/02/ssha-i-izrail-nanesli-udary-po-iranu-v-pervyy-den-novogo-goda-67361",
@@ -12389,6 +12523,18 @@
    "title": "Стеклянные бусы, дофаминовые цвета и советский винтаж. Рассматриваем главные елочные тренды этого сезона",
    "topic": "holidays",
    "ts": 1798883177.7134967
+  },
+  "ad5ba4090bd6": {
+   "id": "ad5ba4090bd6",
+   "link": "https://kun.uz/news/2027/01/02/bank-ilovalaridagi-uzilishlar-texnik-ishmi-yoki-kiberhujum-67372",
+   "published": 1798887329,
+   "score": 7,
+   "source": "Kun.uz (uz)",
+   "story_key": "bank-app-outages",
+   "summary": "Sönggi kunlarda Özbekistonda bir neçta bankning mobil ilovalarida uzilişlar kuzatildi. Banklar buni texnik işlar bilan izohladi. Markaziy bank esa hakerlar sunʼiy intellekt yordamida bir neçta bank tizimiga kirişga uringanini tasdiqlab, banklar iştirokida yiğiliş ötkazdi. Xöş, bu ikki holat özaro boğliqmi? Markaziy bank nima demoqda? Uzilişlar mijozlarga qanday taʼsir qildi?",
+   "title": "Bank ilovalaridagi uzilişlar texnik işmi yoki kiberhujum?",
+   "topic": "money",
+   "ts": 1798890641.5652099
   },
   "bbabee92a58d": {
    "id": "bbabee92a58d",
@@ -12485,6 +12631,18 @@
    "title": "США и Израиль вновь развязали войну против Ирана",
    "topic": "other",
    "ts": 1798871473.9421642
+  },
+  "ff2f5cc9575c": {
+   "id": "ff2f5cc9575c",
+   "link": "https://daryo.uz/ru/2027/01/02/v-uzbekistane-360-chinovnikov-lishilis-doljnostey-za-ravnodushie-k-jalobam-grajdan/",
+   "published": 1798890061,
+   "score": 6,
+   "source": "Daryo",
+   "story_key": "officials-complaints",
+   "summary": "В 2026 году сотрудники Народных приёмных президента вынесли 8564 меры реагирования из-за нарушений при работе с обращениями в госорганах.",
+   "title": "В Узбекистане 360 чиновников лишились должностей за равнодушие к жалобам граждан",
+   "topic": "society",
+   "ts": 1798890641.5652099
   }
  },
  "rubric_pool": {
@@ -13037,14 +13195,6 @@
   }
  },
  "runs": [
-  {
-   "candidates": 2,
-   "fetched": 13,
-   "images": 2,
-   "skipped": 0,
-   "ts": 1798286536.1392941,
-   "written": 2
-  },
   {
    "candidates": 0,
    "fetched": 13,
@@ -13836,6 +13986,14 @@
    "skipped": 0,
    "ts": 1798886795.7811613,
    "written": 0
+  },
+  {
+   "candidates": 2,
+   "fetched": 11,
+   "images": 2,
+   "skipped": 0,
+   "ts": 1798890671.5723817,
+   "written": 2
   }
  ],
  "seen": {
@@ -13951,8 +14109,10 @@
   "18bb7e408f0d": 1798532198.3001869,
   "18c9f45fd300": 1798695093.3546486,
   "191b03d90f30": 1798552924.6303034,
+  "198466e53981": 1798890641.5647328,
   "19fccb5509d8": 1798732905.8709376,
   "1a9270c0f656": 1798528594.8096192,
+  "1afdd8d8455a": 1798890641.5647328,
   "1b2c1e9fba94": 1798439514.108598,
   "1b688012e29a": 1798605088.8045785,
   "1be5258bbaff": 1798336865.6229382,
@@ -13989,6 +14149,7 @@
   "2158e033864c": 1798561907.8537617,
   "21aeb61f6a9e": 1798552924.6303034,
   "21cf2c011e5c": 1798544790.7466404,
+  "21fb2aeee741": 1798890641.5647328,
   "2226f29fb86f": 1798464697.6553266,
   "2230817f57a6": 1798461095.186416,
   "2250f0cf8159": 1798435908.6548424,
@@ -14084,6 +14245,7 @@
   "37b0b4e24ee9": 1798435908.6548424,
   "37b5073bebc4": 1798456614.6965885,
   "37e3a2be026a": 1798637752.0528145,
+  "3829144b311b": 1798890641.5647328,
   "382c746c9c2a": 1798633915.9282794,
   "383541562072": 1798781474.8404756,
   "3861c759d32b": 1798695093.3546486,
@@ -14233,6 +14395,7 @@
   "542bd80e6b03": 1798544790.7466404,
   "549074ed1273": 1798789584.1320286,
   "5497382e5522": 1798712184.4180179,
+  "54aab6416ebe": 1798890641.5647328,
   "54ae4ef59501": 1798456614.6965885,
   "54ef25ece657": 1798620633.2778206,
   "5526fc1f55b0": 1798540323.7196639,
@@ -14331,6 +14494,7 @@
   "667fdccb13ca": 1798444002.2745833,
   "6744545e30aa": 1798624900.2467813,
   "675109540f8d": 1798444002.2745833,
+  "675624cd9f8a": 1798890641.5647328,
   "677877b79e3f": 1798712184.4180179,
   "6781bc133ba5": 1798439514.108598,
   "67904f76f329": 1798646507.3436527,
@@ -14372,6 +14536,7 @@
   "721a4d6f0266": 1798633915.9282794,
   "7232c098bf92": 1798703237.6931596,
   "724891f301a2": 1798875883.9269462,
+  "727705e6fdc4": 1798890641.5647328,
   "72a4bbf0a036": 1798294569.0881357,
   "731c01f9567d": 1798794069.7412844,
   "739a8f0b10d9": 1798472791.2283695,
@@ -14615,6 +14780,7 @@
   "ac3c5e429bf2": 1798552924.6303034,
   "ad337c8aa419": 1798544790.7466404,
   "ad47c4c5cffd": 1798444002.2745833,
+  "ad5ba4090bd6": 1798890641.5647328,
   "ad7646e516ed": 1798286488.5098538,
   "ad8125b25fa0": 1798544790.7466404,
   "adeeb061e5cf": 1798444002.2745833,
@@ -14662,6 +14828,7 @@
   "b8764da31c88": 1798435908.6548424,
   "b8ac4fce09a3": 1798789584.1320286,
   "b979d69cdda2": 1798366665.5692997,
+  "b97bfed68986": 1798890641.5647328,
   "b9af79f20c39": 1798468295.9727194,
   "b9c7e2f80d4a": 1798802344.2174256,
   "ba06aeab23f8": 1798535806.5080824,
@@ -14818,6 +14985,7 @@
   "db08757a3f42": 1798444002.2745833,
   "db20cca50963": 1798605088.8045785,
   "db377e69be17": 1798456614.6965885,
+  "db4eedadc6fb": 1798890641.5647328,
   "dbf304732a46": 1798362991.7190757,
   "dc192fd7e6e5": 1798435908.6548424,
   "dc39c762ba92": 1798290335.3241534,
@@ -14968,6 +15136,7 @@
   "fec7e8e75362": 1798708180.197186,
   "fef3e9175a4d": 1798633915.9282794,
   "ff0f56f31567": 1798464697.6553266,
+  "ff2f5cc9575c": 1798890641.5647328,
   "ff4bf8b94c37": 1798552924.6303034,
   "ff4f23b685ef": 1798737426.7145562,
   "ff62c10040f9": 1798520993.2187843
@@ -16654,6 +16823,10 @@
   [
    1798886762,
    2717
+  ],
+  [
+   1798890365,
+   2722
   ]
  ],
  "views_last": {
@@ -16782,10 +16955,11 @@
   "215": 5,
   "216": 5,
   "217": 5,
-  "218": 2,
-  "219": 4,
+  "218": 3,
+  "219": 5,
   "22": 8,
   "220": 3,
+  "221": 3,
   "23": 9,
   "24": 9,
   "25": 9,
